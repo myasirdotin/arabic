@@ -12,56 +12,51 @@
   <script src="js/site.js"></script>
 </head>
 <body data-page="home">
-<main class="page">
+<main class="page home">
 
-  <section class="hero">
-    <div class="hero-grid">
-      <div>
-        <p class="eyebrow">Free · 20 lessons · Beginner to advanced</p>
-        <h1>Arabic grammar, one clear step at a time</h1>
-        <p>Short lessons that build on each other. Every rule comes with vowelled examples, a pronunciation guide, and a quick quiz so you know it has sunk in.</p>
-        <div class="hero-actions">
-          <a class="btn primary" id="continue-btn" href="01_noun.html">Start with lesson 1 →</a>
-          <a class="btn ghost" href="speak.html">🎙 Speaking practice</a>
-        </div>
-        <p id="level-line" style="margin-top:16px;font-size:.95rem"></p>
-      </div>
-      <div class="hero-card">
-        <span class="ar" lang="ar" dir="rtl">اِقْرَأْ بِاسْمِ رَبِّكَ الَّذِي خَلَقَ</span>
-        <span class="tr">iqra’ bismi rabbika alladhī khalaq</span>
-        <span class="en">“Read, in the name of your Lord who created.” (Qur’an 96:1)</span>
-      </div>
-    </div>
+  <section class="hero compact">
+    <p class="eyebrow">Free · 20 lessons · Beginner to advanced</p>
+    <h1>Arabic, one clear step at a time</h1>
+    <p id="level-line"></p>
+    <div class="hero-progress"><span class="progress-text">0 of 20 lessons completed</span><div class="bar"><span></span></div></div>
+    <a class="continue" id="continue-btn" href="01_noun.html">
+      <small id="continue-label">Start here</small>
+      <strong id="continue-title">Lesson 1 · Nouns</strong>
+      <span aria-hidden="true">→</span>
+    </a>
   </section>
 
-  <section class="stats" aria-label="Your progress and course size">
-    <div class="stat"><b>20</b><span>lessons in four parts</span></div>
-    <div class="stat"><b>190+</b><span>quiz questions with explanations</span></div>
-    <div class="stat"><b>17</b><span>recorded lines of Arabic conversation for listening practice</span></div>
-    <div class="stat"><span class="progress-text">0 of 20 lessons completed</span><div class="bar"><span></span></div></div>
+  <nav class="tiles" aria-label="Practice">
+    <a href="assess.html"><span aria-hidden="true">🧭</span><b>Level test</b><small>10 minutes</small></a>
+    <a href="listen.html"><span aria-hidden="true">🎧</span><b>Listen</b><small>Conversations</small></a>
+    <a href="speak.html"><span aria-hidden="true">🎙</span><b>Speak</b><small>Say it aloud</small></a>
+    <a href="quiz/index.html"><span aria-hidden="true">🎯</span><b>Verb quiz</b><small>Conjugation</small></a>
+  </nav>
+
+  <section aria-label="Lessons">
+    <div class="tabs" id="part-tabs" role="tablist"></div>
+    <p class="tab-blurb" id="part-blurb"></p>
+    <div class="rows" id="lesson-rows"></div>
+    <noscript><p>The lesson list needs JavaScript. You can start directly at <a href="01_noun.html">Lesson 1: Nouns</a>.</p></noscript>
   </section>
 
-  <div class="section-title"><h2>A learning session, step by step</h2></div>
-  <div class="how">
-    <div><b>1. Start at your level</b><span>The <a href="assess.html">placement test</a> checks reading, vocabulary, verbs, sentences, translation and listening, then picks your first lesson.</span></div>
-    <div><b>2. Read the Arabic aloud</b><span>Every example has a transliteration. Where your device has an Arabic voice, tap 🔊 to hear it.</span></div>
-    <div><b>3. Take the quiz</b><span>Each lesson ends with questions. A wrong answer shows you why, which is where most of the learning happens.</span></div>
-    <div><b>4. Speak every session</b><span>Read every example aloud, then do a round of <a href="speak.html">speaking practice</a>: your browser listens and shows which words you got right.</span></div>
-    <div><b>5. Train your ear</b><span>Use the <a href="listen.html">recorded conversations</a> without the transcript first, then with it.</span></div>
-    <div><b>6. Drill verbs</b><span>The <a href="quiz/index.html">verb conjugation quiz</a> is quick daily practice once you reach lesson 10.</span></div>
-  </div>
+  <details class="reveal">
+    <summary>How a learning session works</summary>
+    <ol>
+      <li><strong>Start at your level.</strong> The <a href="assess.html">level test</a> checks reading, vocabulary, verbs, sentences, translation and listening, then picks your first lesson.</li>
+      <li><strong>Work through one lesson</strong>, a step at a time. Read every Arabic example aloud.</li>
+      <li><strong>Take the quiz</strong> at the end. A wrong answer shows you why.</li>
+      <li><strong>Speak.</strong> Do a round of <a href="speak.html">speaking practice</a>: your browser listens and shows which words you got right.</li>
+      <li><strong>Listen.</strong> Play a <a href="listen.html">recorded conversation</a> without the transcript first, then with it.</li>
+    </ol>
+  </details>
 
-  <div id="lesson-parts"></div>
-  <noscript><p>The lesson list needs JavaScript. You can start directly at <a href="01_noun.html">Lesson 1: Nouns</a>.</p></noscript>
-
-  <section class="diary">
-    <span class="ar" lang="ar" dir="rtl">السَّلَامُ عَلَيْكُمْ</span>
-    <div>
-      <h2>Assalamu alaikum, dear readers and learners</h2>
-      <p>I started learning Arabic through the Kalaam app, and built this digital diary to keep everything I learn organised in one place. If you find it helpful, you are welcome to use it. I will keep adding to it over time.</p>
-      <p><strong>Key tip:</strong> pair each lesson with a video explanation (most lessons link to one at the end), then come back and re-read the notes. The second reading is where it becomes clear.</p>
-    </div>
-  </section>
+  <details class="reveal">
+    <summary>About this notebook</summary>
+    <p><span class="ar" lang="ar" dir="rtl">السَّلَامُ عَلَيْكُمْ</span> — Assalamu alaikum, dear readers and learners.</p>
+    <p>I started learning Arabic through the Kalaam app, and built this digital diary to keep everything I learn organised in one place. If you find it helpful, you are welcome to use it. I will keep adding to it over time.</p>
+    <p><strong>Key tip:</strong> pair each lesson with a video explanation (several lessons link to one at the end), then come back and re-read the notes. The second reading is where it becomes clear.</p>
+  </details>
 
 </main>
 </body>

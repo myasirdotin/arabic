@@ -474,29 +474,48 @@
 
   function initHome() {
     buildTopbar(0, false);
-    var host = document.getElementById('lesson-parts');
-    if (host) {
-      host.innerHTML = PARTS.map(function (p) {
-        return '<div class="section-title"><h2>' + p.name + '</h2><p>' + p.blurb + '</p></div><div class="cards">' +
-          LESSONS.filter(function (l) { return l.n >= p.from && l.n <= p.to; }).map(cardHTML).join('') + '</div>';
-      }).join('');
-    }
+    var nx = nextUp(), d = doneCount();
     var cont = document.getElementById('continue-btn');
     if (cont) {
-      var nx = nextUp(), d = doneCount();
       cont.href = nx.file;
-      if (!state.placement && d === 0) {
-        cont.href = 'assess.html';
-        cont.textContent = 'Find my level (10 min test) →';
-      } else {
-        cont.textContent = d === LESSONS.length ? 'Review from lesson 1 →' : 'Continue: lesson ' + nx.n + ' · ' + nx.title + ' →';
-      }
+      document.getElementById('continue-label').textContent =
+        d === LESSONS.length ? 'All done · review' : d === 0 && !state.placement ? 'Start here' : d === 0 ? 'Your starting point' : 'Continue';
+      document.getElementById('continue-title').textContent = 'Lesson ' + nx.n + ' · ' + nx.title;
     }
     var lv = document.getElementById('level-line');
-    if (lv && state.placement) {
-      lv.innerHTML = 'Your level: <strong>' + state.placement.label + '</strong> · starting at lesson ' + state.placement.start +
-        ' · <a href="assess.html">retake the test</a>';
+    if (lv) {
+      lv.innerHTML = state.placement
+        ? 'Your level: <strong>' + state.placement.label + '</strong> · <a href="assess.html">retake the test</a>'
+        : 'Not sure where to begin? <a href="assess.html">Take the 10-minute level test</a>.';
     }
+
+    var tabs = document.getElementById('part-tabs'), rows = document.getElementById('lesson-rows'), blurb = document.getElementById('part-blurb');
+    if (!tabs) return;
+    var active = 0;
+    PARTS.forEach(function (p, i) { if (nx.n >= p.from && nx.n <= p.to) active = i; });
+    tabs.innerHTML = PARTS.map(function (p, i) {
+      var name = p.name.split(' · ');
+      return '<button type="button" role="tab" data-i="' + i + '"><small>' + name[0] + '</small><span>' + name[1] + '</span></button>';
+    }).join('');
+    function show(i) {
+      active = i;
+      var p = PARTS[i];
+      [].forEach.call(tabs.children, function (b, k) { b.setAttribute('aria-selected', k === i); });
+      blurb.textContent = p.name.split(' · ')[1] + '. ' + p.blurb;
+      rows.innerHTML = LESSONS.filter(function (l) { return l.n >= p.from && l.n <= p.to; }).map(function (l) {
+        var tag = state.done[l.n] ? 'Done' : l.n === nx.n ? 'Next' : l.n < startAt() ? 'Review' : '';
+        return '<a class="row' + (l.n === nx.n ? ' is-next' : '') + '" href="' + l.file + '" data-n="' + l.n + '">' +
+          '<span class="num">' + l.n + '</span>' +
+          '<span class="row-main"><b>' + l.title + '</b><small>' + l.desc + '</small></span>' +
+          (tag ? '<span class="chip' + (tag === 'Next' ? ' beginner' : '') + '">' + tag + '</span>' : '') +
+          '<span class="row-ar ar" lang="ar" dir="rtl">' + l.ar + '</span></a>';
+      }).join('');
+      paintProgress();
+    }
+    tabs.addEventListener('click', function (e) {
+      var b = e.target.closest('button'); if (b) show(parseInt(b.dataset.i, 10));
+    });
+    show(active);
   }
 
   function initContents() {
