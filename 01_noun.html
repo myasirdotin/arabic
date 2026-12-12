@@ -1,313 +1,179 @@
 <!DOCTYPE html>
-<html lang="ar">
+<html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Arabic Grammar – Noun Lesson</title>
-  <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" integrity="sha384-k6RqeWeci5ZR/Lv4MR0sA0FfDOM8d7x1z5l5e5c5e5e5e5e5e5e5e5e5e5e5e5e5e" crossorigin="anonymous" />
-  <link rel="stylesheet" href="css/styles.css" />
-  <!-- jsPDF library for PDF generation -->
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
-  <style>
-    .download-btn {
-      background-color: #4CAF50;
-      color: white;
-      border: none;
-      padding: 10px 20px;
-      text-align: center;
-      text-decoration: none;
-      display: inline-block;
-      font-size: 16px;
-      margin: 20px 0;
-      cursor: pointer;
-      border-radius: 5px;
-      transition: background-color 0.3s;
-    }
-    .download-btn:hover {
-      background-color: #45a049;
-    }
-    .download-btn i {
-      margin-right: 8px;
-    }
-  </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lesson 1: Nouns (الاسم) – Arabic Lessons</title>
+  <meta name="description" content="What a noun is in Arabic, how to recognise one, and the four properties every noun carries: case, number, gender and definiteness.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/site.js"></script>
 </head>
-<body>
-  <div class="container">
-   
+<body data-lesson="1">
+<main class="lesson">
 
-    <h1>📌 What is a Noun in Arabic?</h1>
-    <p><strong>الاسم (Al-Ism)</strong> — The Noun</p>
-    <div class="note">
-      A noun in Arabic is any word that refers to:<br>
-      • A person (e.g., <b>أحمد</b> — Ahmad)<br>
-      • A place (e.g., <b>مكة</b> — Makkah)<br>
-      • A thing (e.g., <b>كتاب</b> — Book)<br>
-      • An idea or concept (e.g., <b>عدالة</b> — Justice)
-    </div>
-    <p>In Arabic, nouns are categorized into different types based on their characteristics and functions.</p>
-    <p>They can be classified as:</p>
-    <h2>✅ Features of Arabic Nouns:</h2>
-    <p>Arabic nouns have four main properties: <a href="https://drive.google.com/file/d/1vlikkiiVVpHPN8tAMILqRAgT27rnarV6/view" target="_blank">View Image</a></p>
-    
+  <header class="lesson-head">
+    <h1>Nouns</h1>
+    <p class="ar-title" lang="ar" dir="rtl">الاِسْم</p>
+    <p class="lead">Every Arabic word is one of three things: a noun, a verb, or a particle. We begin with the noun, because most of the words you will ever meet are nouns.</p>
+  </header>
+
+  <section class="goals">
+    <h2>In this lesson</h2>
     <ul>
-      <li><b>Gender:</b> Masculine (مذكر) or Feminine (مؤنث)</li>
-      <li><b>Number:</b> Singular (مفرد), Dual (مثنى), or Plural (جمع)</li>
-      <li><b>Case Endings (الإِعْرَاب):</b> Change based on sentence role</li>
-      <li><b>Definiteness:</b> The noun can be definite (مُعَرَّف) or indefinite (نَكِرَة).</li>
+      <li>The three kinds of word in Arabic</li>
+      <li>What counts as a noun (it is more than you might expect)</li>
+      <li>Five quick signs for recognising a noun</li>
+      <li>The four properties every noun carries</li>
     </ul>
-    <div class="note" style="background-color: #fff3cd; border-left: 5px solid #ffeeba; padding: 10px; margin: 20px 0;">
-      📌 <strong>Reminder:</strong> For now, just <b>remember</b> the four main properties of a noun (<b>Ism</b>):<br>
-      <i>Status, Gender, Number, and Definiteness</i>.<br>
-      You don't need to fully understand them yet — each one will be explained clearly in the next lessons.
+  </section>
+
+  <h2>The three kinds of word</h2>
+  <p>Arabic grammarians sort every word (<span class="ar" lang="ar" dir="rtl">كَلِمَة</span>, <span class="tr">kalimah</span>) into three groups. English has eight or more parts of speech; Arabic has three.</p>
+  <table>
+    <thead><tr><th>Kind</th><th>Arabic</th><th>What it is</th><th>Example</th></tr></thead>
+    <tbody>
+      <tr><td><strong>Noun</strong> (ism)</td><td class="ar" lang="ar" dir="rtl">اِسْم</td><td>A word with a meaning of its own that is not tied to a time</td><td><span class="ar" lang="ar" dir="rtl">كِتَابٌ</span> a book</td></tr>
+      <tr><td><strong>Verb</strong> (fi‘l)</td><td class="ar" lang="ar" dir="rtl">فِعْل</td><td>An action tied to a time: past, present or future</td><td><span class="ar" lang="ar" dir="rtl">كَتَبَ</span> he wrote</td></tr>
+      <tr><td><strong>Particle</strong> (ḥarf)</td><td class="ar" lang="ar" dir="rtl">حَرْف</td><td>A small word that only makes sense next to another word</td><td><span class="ar" lang="ar" dir="rtl">فِي</span> in</td></tr>
+    </tbody>
+  </table>
+
+  <h2>What counts as a noun?</h2>
+  <p>The Arabic <em>ism</em> is wider than the English “noun”. It covers people, places, things and ideas, and also words that English would call adjectives, pronouns and adverbs.</p>
+  <div class="vocab-grid">
+    <div class="vocab"><span class="ar" lang="ar" dir="rtl">أَحْمَدُ</span><span class="tr">Aḥmadu</span><span class="en">Ahmad (a person)</span></div>
+    <div class="vocab"><span class="ar" lang="ar" dir="rtl">مَكَّةُ</span><span class="tr">Makkatu</span><span class="en">Makkah (a place)</span></div>
+    <div class="vocab"><span class="ar" lang="ar" dir="rtl">كِتَابٌ</span><span class="tr">kitābun</span><span class="en">a book (a thing)</span></div>
+    <div class="vocab"><span class="ar" lang="ar" dir="rtl">عَدْلٌ</span><span class="tr">‘adlun</span><span class="en">justice (an idea)</span></div>
+    <div class="vocab"><span class="ar" lang="ar" dir="rtl">كَبِيرٌ</span><span class="tr">kabīrun</span><span class="en">big (a description)</span></div>
+    <div class="vocab"><span class="ar" lang="ar" dir="rtl">هُوَ</span><span class="tr">huwa</span><span class="en">he (a pronoun)</span></div>
+    <div class="vocab"><span class="ar" lang="ar" dir="rtl">هٰذَا</span><span class="tr">hādhā</span><span class="en">this (a pointer)</span></div>
+    <div class="vocab"><span class="ar" lang="ar" dir="rtl">الْيَوْمَ</span><span class="tr">al-yawma</span><span class="en">today (a time)</span></div>
+  </div>
+  <div class="note">
+    <p><strong>A useful test:</strong> if the word is not a verb and not a particle, it is a noun. That is why adjectives such as <span class="ar" lang="ar" dir="rtl">كَبِيرٌ</span> and pronouns such as <span class="ar" lang="ar" dir="rtl">هُوَ</span> are treated as nouns in Arabic grammar.</p>
+  </div>
+
+  <h2>Five signs of a noun</h2>
+  <p>You do not need to know what a word means to tell that it is a noun. If you see any one of these signs, the word is a noun. Verbs and particles never take them.</p>
+  <table>
+    <thead><tr><th>Sign</th><th>What to look for</th><th>Example</th><th>Meaning</th></tr></thead>
+    <tbody>
+      <tr><td>1. The article <span class="ar" lang="ar" dir="rtl">الـ</span></td><td>“the” attached to the front</td><td class="ar" lang="ar" dir="rtl"><span class="hl">الْ</span>بَيْتُ</td><td>the house</td></tr>
+      <tr><td>2. Tanwīn</td><td>A doubled vowel at the end: <span class="ar" lang="ar" dir="rtl">ـٌ ـً ـٍ</span></td><td class="ar" lang="ar" dir="rtl">بَيْ<span class="hl">تٌ</span></td><td>a house</td></tr>
+      <tr><td>3. A preposition before it</td><td>Words such as <span class="ar" lang="ar" dir="rtl">فِي، مِنْ، إِلَى، عَلَى</span></td><td class="ar" lang="ar" dir="rtl"><span class="hl">فِي</span> الْبَيْتِ</td><td>in the house</td></tr>
+      <tr><td>4. Being called</td><td>The calling word <span class="ar" lang="ar" dir="rtl">يَا</span> before it</td><td class="ar" lang="ar" dir="rtl"><span class="hl">يَا</span> أَحْمَدُ</td><td>O Ahmad!</td></tr>
+      <tr><td>5. A kasrah ending</td><td>The jarr case, which only nouns have</td><td class="ar" lang="ar" dir="rtl">بَابُ الْبَيْ<span class="hl">تِ</span></td><td>the door of the house</td></tr>
+    </tbody>
+  </table>
+
+  <h2>The four properties of a noun</h2>
+  <p>Every noun in a sentence has four properties. To describe a noun fully, you answer four questions about it.</p>
+  <table>
+    <thead><tr><th>Property</th><th>Arabic</th><th>The question</th><th>Possible answers</th><th>Lesson</th></tr></thead>
+    <tbody>
+      <tr><td><strong>Status (case)</strong></td><td class="ar" lang="ar" dir="rtl">الإِعْرَاب</td><td>What job is it doing?</td><td>raf‘, naṣb, or jarr</td><td><a href="04_irab.html">4</a></td></tr>
+      <tr><td><strong>Number</strong></td><td class="ar" lang="ar" dir="rtl">العَدَد</td><td>How many?</td><td>singular, dual, or plural</td><td><a href="03_number.html">3</a></td></tr>
+      <tr><td><strong>Gender</strong></td><td class="ar" lang="ar" dir="rtl">الجِنْس</td><td>Masculine or feminine?</td><td>masculine or feminine</td><td><a href="02_gender.html">2</a></td></tr>
+      <tr><td><strong>Definiteness</strong></td><td class="ar" lang="ar" dir="rtl">التَّعْرِيف وَالتَّنْكِير</td><td>“The” or “a”?</td><td>definite or indefinite</td><td><a href="05_definite.html">5</a></td></tr>
+    </tbody>
+  </table>
+  <div class="tip">
+    <h3>Just remember the four names for now</h3>
+    <p>Status, number, gender, definiteness. You do not need to understand them fully yet. The next four lessons take them one at a time. The short previews below are only there to show you where we are heading.</p>
+  </div>
+
+  <h3>Preview 1: Status (i‘rāb)</h3>
+  <p>The last vowel of a noun changes to show its job in the sentence. Watch the ending of <span class="ar" lang="ar" dir="rtl">طَالِب</span> (student):</p>
+  <div class="ex-grid">
+    <div class="ex"><p class="ar" lang="ar" dir="rtl">جَاءَ طَالِ<span class="hl">بٌ</span></p><p class="tr">jā’a ṭālib<strong>un</strong></p><p class="en">A student came.</p><p class="why">Raf‘ (ḍammah): he is the doer.</p></div>
+    <div class="ex"><p class="ar" lang="ar" dir="rtl">رَأَيْتُ طَالِ<span class="hl">بًا</span></p><p class="tr">ra’aytu ṭālib<strong>an</strong></p><p class="en">I saw a student.</p><p class="why">Naṣb (fatḥah): he is the object.</p></div>
+    <div class="ex"><p class="ar" lang="ar" dir="rtl">مَرَرْتُ بِطَالِ<span class="hl">بٍ</span></p><p class="tr">marartu bi-ṭālib<strong>in</strong></p><p class="en">I passed by a student.</p><p class="why">Jarr (kasrah): he follows a preposition.</p></div>
+  </div>
+
+  <h3>Preview 2: Number</h3>
+  <p>Arabic has a special form for exactly two.</p>
+  <div class="vocab-grid">
+    <div class="vocab"><span class="ar" lang="ar" dir="rtl">طَالِبٌ</span><span class="tr">ṭālibun</span><span class="en">one student</span></div>
+    <div class="vocab"><span class="ar" lang="ar" dir="rtl">طَالِبَانِ</span><span class="tr">ṭālibāni</span><span class="en">two students</span></div>
+    <div class="vocab"><span class="ar" lang="ar" dir="rtl">طُلَّابٌ</span><span class="tr">ṭullābun</span><span class="en">three or more</span></div>
+  </div>
+
+  <h3>Preview 3: Gender</h3>
+  <p>Every noun is masculine or feminine, including objects. The most common feminine sign is the letter <span class="ar" lang="ar" dir="rtl">ة</span> at the end.</p>
+  <div class="vocab-grid">
+    <div class="vocab"><span class="ar" lang="ar" dir="rtl">مُعَلِّمٌ</span><span class="tr">mu‘allimun</span><span class="en">teacher (m.)</span></div>
+    <div class="vocab"><span class="ar" lang="ar" dir="rtl">مُعَلِّمَةٌ</span><span class="tr">mu‘allimatun</span><span class="en">teacher (f.)</span></div>
+    <div class="vocab"><span class="ar" lang="ar" dir="rtl">قَلَمٌ</span><span class="tr">qalamun</span><span class="en">pen (m.)</span></div>
+    <div class="vocab"><span class="ar" lang="ar" dir="rtl">سَيَّارَةٌ</span><span class="tr">sayyāratun</span><span class="en">car (f.)</span></div>
+  </div>
+
+  <h3>Preview 4: Definiteness</h3>
+  <p>Arabic has a word for “the” but no separate word for “a”. An indefinite noun usually ends in tanwīn instead.</p>
+  <div class="vocab-grid">
+    <div class="vocab"><span class="ar" lang="ar" dir="rtl">كِتَابٌ</span><span class="tr">kitābun</span><span class="en">a book</span></div>
+    <div class="vocab"><span class="ar" lang="ar" dir="rtl">الْكِتَابُ</span><span class="tr">al-kitābu</span><span class="en">the book</span></div>
+  </div>
+
+  <h2>Putting it together</h2>
+  <p>Here are four nouns described by all four properties. Come back to this table after lesson 5 and it will read easily.</p>
+  <table>
+    <thead><tr><th>Noun</th><th>Meaning</th><th>Status</th><th>Number</th><th>Gender</th><th>Definiteness</th></tr></thead>
+    <tbody>
+      <tr><td class="ar" lang="ar" dir="rtl">طَالِبٌ</td><td>a student</td><td>Raf‘</td><td>Singular</td><td>Masculine</td><td>Indefinite</td></tr>
+      <tr><td class="ar" lang="ar" dir="rtl">الْمَدْرَسَةِ</td><td>the school</td><td>Jarr</td><td>Singular</td><td>Feminine</td><td>Definite</td></tr>
+      <tr><td class="ar" lang="ar" dir="rtl">كُرْسِيَّيْنِ</td><td>two chairs</td><td>Naṣb or jarr</td><td>Dual</td><td>Masculine</td><td>Indefinite</td></tr>
+      <tr><td class="ar" lang="ar" dir="rtl">الْمُعَلِّمَاتُ</td><td>the teachers (f.)</td><td>Raf‘</td><td>Plural</td><td>Feminine</td><td>Definite</td></tr>
+    </tbody>
+  </table>
+
+  <h2>Check your understanding</h2>
+  <section class="quiz">
+    <div class="q" data-answer="2">
+      <p class="q-text">How many kinds of word does Arabic grammar recognise?</p>
+      <ul class="q-options"><li>Two</li><li>Three</li><li>Eight</li></ul>
+      <p class="q-explain">Three: the noun (ism), the verb (fi‘l) and the particle (ḥarf).</p>
     </div>
-    
-    <h2>🎯 Examples of Nouns (with Properties):</h2>
-    <table>
-      <tr>
-        <th>Arabic</th>
-        <th>English</th>
-        <th>Type</th>
-        <th>Gender</th>
-        <th>Number</th>
-        <th>Definiteness</th>
-        <th>I‘rāb (Status)</th>
-      </tr>
-      <tr>
-        <td>طالبٌ</td>
-        <td>Student</td>
-        <td>Person</td>
-        <td>Masculine</td>
-        <td>Singular</td>
-        <td>Indefinite</td>
-        <td>Raf‘ (Nominative)</td>
-      </tr>
-      <tr>
-        <td>المدرسةِ</td>
-        <td>The School</td>
-        <td>Place</td>
-        <td>Feminine</td>
-        <td>Singular</td>
-        <td>Definite</td>
-        <td>Jarr (Genitive)</td>
-      </tr>
-      <tr>
-        <td>كرسيينَ</td>
-        <td>Two Chairs</td>
-        <td>Object</td>
-        <td>Masculine</td>
-        <td>Dual</td>
-        <td>Indefinite</td>
-        <td>Nasb (Accusative)</td>
-      </tr>
-      <tr>
-        <td>الحريةُ</td>
-        <td>Freedom</td>
-        <td>Idea</td>
-        <td>Feminine</td>
-        <td>Singular</td>
-        <td>Definite</td>
-        <td>Raf‘ (Nominative)</td>
-      </tr>
-    </table>
-    
-    <h2>🧩 Four Core Properties of an Ism (الاسم):</h2>
-    <table>
-      <tr>
-        <th>Property</th>
-        <th>Arabic</th>
-        <th>Description</th>
-        <th>Examples</th>
-      </tr>
-      <tr>
-        <td>Status (Case)</td>
-        <td>الإِعْرَاب</td>
-        <td>Shows grammatical role (subject, object, etc.) using vowel endings</td>
-        <td>طالبٌ (Talibun – subject), طالبًا (Taliban – object)</td>
-      </tr>
-      <tr>
-        <td>Number</td>
-        <td>العدد</td>
-        <td>Singular, Dual, or Plural</td>
-        <td>طالب (1), طالبان (2), طلاب (3+)</td>
-      </tr>
-      <tr>
-        <td>Gender</td>
-        <td>الجنس</td>
-        <td>Masculine or Feminine</td>
-        <td>معلم (M), معلمة (F)</td>
-      </tr>
-      <tr>
-        <td>Definiteness</td>
-        <td>التعريف والتنكير</td>
-        <td>Definite (with ال) or Indefinite</td>
-        <td>الكتاب (the book), كتابٌ (a book)</td>
-      </tr>
-    </table>
-
-    <h2>📘 What is I‘rāb (الإِعْرَاب)?</h2>
-    <p><strong>I‘rāb</strong> means the grammatical case ending that shows the word's role in a sentence (subject, object, preposition-following). It appears as a vowel at the end of a word.</p>
-
-    <h3>🔄 3 Main Types of I‘rāb for Nouns:</h3>
-    <table>
-      <tr>
-        <th>Case</th>
-        <th>Arabic</th>
-        <th>Ending</th>
-        <th>Function</th>
-      </tr>
-      <tr>
-        <td>Raf‘</td>
-        <td>الرفع</td>
-        <td>ُ (Dammah)</td>
-        <td>Subject / Doer</td>
-      </tr>
-      <tr>
-        <td>Nasb</td>
-        <td>النصب</td>
-        <td>َ (Fathah)</td>
-        <td>Object / After certain particles</td>
-      </tr>
-      <tr>
-        <td>Jarr</td>
-        <td>الجرّ</td>
-        <td>ِ (Kasrah)</td>
-        <td>After a preposition / Idafah</td>
-      </tr>
-    </table>
-
-    <h3>🧠 Examples of I‘rāb in Action (noun: <b>طالب</b>):</h3>
-    <div class="example">جاءَ طالبٌ. → <i>Talibun</i> (Raf‘ – subject)</div>
-    <div class="example">رأيتُ طالبًا. → <i>Taliban</i> (Nasb – object)</div>
-    <div class="example">مررتُ بطالبِ. → <i>Talibin</i> (Jarr – after preposition)</div>
-
-    <section class="feminine-markers">
-    <h2>✨ Recognizing Feminine Nouns</h2>
-    <p>While many feminine nouns refer to females, not all do. Arabic has specific signs and conventions to identify feminine nouns:</p>
-
-    <h3>1. The Taa Marbuta (<bdi>ـة / ة</bdi>)</h3>
-    <p>This is the most common sign. If a noun ends with a <bdi>تَاء مَرْبُوطَة</bdi> (taa marbuta), it is usually feminine.</p>
-    <div class="example-box">
-        <ul>
-            <li><bdi>طالبةٌ</bdi> (<span>ṭālibatun</span>) - Female student</li>
-            <li><bdi>مدينةٌ</bdi> (<span>madīnatun</span>) - City (even though a city is not biologically female)</li>
-            <li><bdi>شجرةٌ</bdi> (<span>shajaratun</span>) - Tree</li>
-        </ul>
+    <div class="q" data-answer="3">
+      <p class="q-text">Which of these is <em>not</em> a noun in Arabic grammar?</p>
+      <ul class="q-options"><li><span class="ar" lang="ar" dir="rtl">كَبِيرٌ</span> (big)</li><li><span class="ar" lang="ar" dir="rtl">هُوَ</span> (he)</li><li><span class="ar" lang="ar" dir="rtl">كَتَبَ</span> (he wrote)</li></ul>
+      <p class="q-explain"><span class="ar" lang="ar" dir="rtl">كَتَبَ</span> is an action tied to the past, so it is a verb. Adjectives and pronouns count as nouns.</p>
     </div>
-
-    <h3>2. Alif Maqsoora (<bdi>ـى</bdi>)</h3>
-    <p>Nouns ending with <bdi>ألف مقصورة</bdi> (a special form of Alif that looks like a `ي` without dots) are feminine.</p>
-    <div class="example-box">
-        <ul>
-            <li><bdi>كُبْرَى</bdi> (<span>kubrā</span>) - Greatest (feminine form)</li>
-            <li><bdi>صُغْرَى</bdi> (<span>ṣughrā</span>) - Smallest (feminine form)</li>
-        </ul>
+    <div class="q" data-answer="1">
+      <p class="q-text">Which sign tells you that <span class="ar" lang="ar" dir="rtl">الْقَلَمُ</span> is a noun?</p>
+      <ul class="q-options"><li>It begins with the article <span class="ar" lang="ar" dir="rtl">الـ</span></li><li>It ends in tanwīn</li><li>It follows a preposition</li></ul>
+      <p class="q-explain">The article <span class="ar" lang="ar" dir="rtl">الـ</span> only ever attaches to nouns. A word with <span class="ar" lang="ar" dir="rtl">الـ</span> cannot also have tanwīn.</p>
     </div>
-
-    <h3>3. Alif Mamdooda (<bdi>ـاء</bdi>)</h3>
-    <p>Nouns ending with <bdi>ألف ممدودة</bdi> (Alif followed by Hamza) are also typically feminine.</p>
-    <div class="example-box">
-        <ul>
-            <li><bdi>حمراء</bdi> (<span>ḥamrāʼ</span>) - Red (feminine form)</li>
-            <li><bdi>صحراء</bdi> (<span>ṣaḥrāʼ</span>) - Desert</li>
-        </ul>
+    <div class="q" data-answer="2">
+      <p class="q-text">In <span class="ar" lang="ar" dir="rtl">رَأَيْتُ طَالِبًا</span> (I saw a student), why does “student” end in <span class="ar" lang="ar" dir="rtl">ـًا</span>?</p>
+      <ul class="q-options"><li>Because it is the doer of the action</li><li>Because it is the object of the action</li><li>Because it is feminine</li></ul>
+      <p class="q-explain">The object of a verb takes the naṣb case, shown by fatḥah. With tanwīn that is written <span class="ar" lang="ar" dir="rtl">ـًا</span>.</p>
     </div>
+    <div class="q" data-answer="3">
+      <p class="q-text">Which list names the four properties of a noun?</p>
+      <ul class="q-options"><li>Tense, person, mood, voice</li><li>Root, pattern, meaning, sound</li><li>Status, number, gender, definiteness</li></ul>
+      <p class="q-explain">Status (i‘rāb), number, gender and definiteness. The next four lessons cover one each.</p>
+    </div>
+  </section>
 
-    <h3>Feminine by Convention (No Obvious Sign):</h3>
-    <p>Some nouns are considered feminine despite not having the above endings. These often include:</p>
+  <section class="summary">
+    <h2>Key points</h2>
     <ul>
-        <li>Paired body parts (e.g., <bdi>عين</bdi> - eye, <bdi>يد</bdi> - hand)</li>
-        <li>Names of countries and cities (e.g., <bdi>مصر</bdi> - Egypt, <bdi>دمشق</bdi> - Damascus)</li>
-        <li>Certain natural phenomena (e.g., <bdi>شمس</bdi> - sun, <bdi>نار</bdi> - fire)</li>
+      <li>Arabic words are nouns, verbs or particles. Anything that is not a verb or a particle is a noun.</li>
+      <li>A noun can be recognised by <span class="ar" lang="ar" dir="rtl">الـ</span>, tanwīn, a preceding preposition, the calling word <span class="ar" lang="ar" dir="rtl">يَا</span>, or a kasrah ending.</li>
+      <li>Every noun has four properties: status, number, gender and definiteness.</li>
     </ul>
-</section>
+  </section>
 
-    <h2>📝 Summary:</h2>
-    <table>
-      <tr>
-        <th>Term</th>
-        <th>Arabic</th>
-        <th>Meaning</th>
-      </tr>
-      <tr>
-        <td>Noun</td>
-        <td>الاسم</td>
-        <td>Person, place, thing, or idea</td>
-      </tr>
-      <tr>
-        <td>I‘rāb</td>
-        <td>الإِعْرَاب</td>
-        <td>Grammatical case ending</td>
-      </tr>
-    </table>
+  <h2>Watch and learn</h2>
+  <ul class="resources">
+    <li><a href="https://www.youtube.com/watch?v=ruGDTHDC2nA&list=PL7ryrm4bCxy8Hkdco9fRz3LGffuQqeMD4&index=3" target="_blank" rel="noopener noreferrer"><span>Noun and I‘rāb<small>Qari Aaqib · Urdu · 23:10</small></span></a></li>
+    <li><a href="https://www.youtube.com/watch?v=024tOQ2G0Uw&list=PLK2neZI9VJXxH28kgwFOSmAY3N7K54RLW" target="_blank" rel="noopener noreferrer"><span>Aasaan Arabic Grammar<small>Dr Khalid Ul Hakeem · Urdu · 34:53</small></span></a></li>
+  </ul>
 
-    <h2>📝 Online Resources:</h2>
-    <table>
-      <tr>
-        <th>Name</th>
-        <th>Description</th>
-        <th>Language | Duration </th>
-        <th>Link</th>
-      </tr>
-      <tr>
-        <td>Qari Aaqib</td>
-        <td>NOUN & AERAAB</td>
-        <td>Urdu | 23:10</td>
-        <td>
-          <a href="https://www.youtube.com/watch?v=ruGDTHDC2nA&list=PL7ryrm4bCxy8Hkdco9fRz3LGffuQqeMD4&index=3" 
-             target="_blank" rel="noopener noreferrer" class="youtube-button">
-            View on YouTube
-          </a>
-        </td>
-      </tr>
-      <tr>
-        <td>Dr Khalid Ul Hakeem</td>
-        <td>Aasaan Arabic Grammar</td>
-        <td>Urdu | 34:53</td>
-        <td>
-          <a href="https://www.youtube.com/watch?v=024tOQ2G0Uw&list=PLK2neZI9VJXxH28kgwFOSmAY3N7K54RLW" 
-             target="_blank" rel="noopener noreferrer" class="youtube-button">
-            View on YouTube
-          </a>
-        </td>
-      </tr>
-    </table>
-    <div class="button-group">
-      <button id="downloadPdf" class="download-btn">
-        <i class="fas fa-file-pdf"></i> Download PDF
-      </button>
-      <button id="sharePage" class="download-btn
-        <i class="fas fa-share-alt"></i> Share Lesson
-      </button>
-      <button id="facebookShare" class="download-btn">
-        <i class="fab fa-facebook-f"></i> Share on Facebook
-      </button>
-    </div>
-
-      <div class="footer">
-    
-         <div class="nav-buttons">
-      <a href="index.html">⬅️ Previous Lesson</a>
-      <a href="index.html">📚 View All Lessons</a>
-      <a href="02_gender.html">Next Lesson ➡️</a>
-    </div>
-  </div>
-  
-  </div>
-  
-
-  
-  <!-- Google tag (gtag.js) -->
-<script src="js/download-pdf.js"></script>
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-E8RSVHS80Z"></script>
-  <script>
-      window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-  
-    gtag('config', 'G-E8RSVHS80Z');
-  </script>
-
+</main>
 </body>
 </html>
