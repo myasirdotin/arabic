@@ -509,3 +509,34 @@ html[data-theme="dark"] .filters button[aria-pressed="true"] { color: #0c1a15; }
 .lesson-end h2 { border: 0; margin: 0 0 .4em; padding: 0; font-size: 1.25rem; }
 @media (max-width: 720px) { .meter { grid-template-columns: 110px 1fr 40px; } .dialogue .who { flex-basis: 48px; } }
 .hero #level-line, .hero #level-line a { color: rgba(255,255,255,.9); }
+
+/* ---------- Speaking drills ---------- */
+.drill {
+  background: var(--surface); border: 1px solid var(--line); border-radius: 20px;
+  padding: 24px 26px; margin: 1.2em 0 2em; box-shadow: var(--shadow);
+}
+.drill h2 { border: 0; margin: 0 0 .3em; padding: 0; }
+.drill .big { font-size: 1.2rem; font-weight: 600; color: var(--brand-strong); }
+.drill-top { display: flex; gap: 8px; margin-bottom: 14px; }
+.drill-ar { font-size: 2.1rem; margin: 0; text-align: right; color: var(--brand-strong); }
+.drill-en { font-size: 1.15rem; font-weight: 500; margin: .2em 0 .8em; }
+.drill-actions { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; margin: 16px 0; }
+.drill .mic { font-size: 1.05rem; padding: 14px 24px; border-radius: 99px; }
+.drill .mic.live { background: var(--rose); border-color: var(--rose); color: #fff; }
+.type-form { display: flex; gap: 8px; flex: 1 1 260px; }
+.type-form input {
+  flex: 1; min-width: 0; font-family: var(--font-ar); font-size: 1.25rem; padding: 8px 14px;
+  border-radius: 10px; border: 1.5px solid var(--line); background: var(--surface); color: var(--ink);
+}
+.drill-out:empty { display: none; }
+.drill-out { background: var(--surface-2); border-radius: var(--radius); padding: 14px 18px; margin: 10px 0 16px; }
+.drill-out p { margin: 0 0 .5em; }
+.drill-out .chips { font-family: var(--font-ar); font-size: 1.6rem; line-height: 2.2; text-align: right; }
+.w { display: inline-block; padding: 0 10px; border-radius: 8px; margin: 2px; }
+.w.ok { background: var(--brand-soft); color: var(--brand-strong); }
+.w.miss { background: var(--rose-soft); color: var(--rose); }
+.w.own { background: var(--gold-soft); color: var(--gold); font-family: var(--font); font-size: .85rem; }
+.fb.ok { color: var(--brand-strong); }
+.fb.bad { color: var(--rose); }
+.drill-out .why { margin: 0 0 .6em; font-size: .95rem; }
+.drill-nav { display: flex; justify-content: space-between; gap: 10px; flex-wrap: wrap; }

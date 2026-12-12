@@ -260,7 +260,7 @@ document.addEventListener('DOMContentLoaded', function () {
     if (weak.length) html += '<h3>What to work on</h3><ul>' + weak.map(function (s) { return '<li>' + ADVICE[s] + '</li>'; }).join('') + '</ul>';
     else html += '<p>No weak areas showed up. Keep all six skills moving together.</p>';
     html += '<div class="lesson-actions" style="justify-content:flex-start;margin-top:18px"><a class="btn primary" href="' + lesson.file + '">Go to lesson ' + start + ' →</a>' +
-      '<a class="btn" href="listen.html">🎧 Listening practice</a></div>';
+      '<a class="btn" href="speak.html">🎙 Speaking practice</a></div>';
     var r = document.getElementById('result');
     r.innerHTML = html; r.hidden = false;
     document.getElementById('pending').hidden = true;

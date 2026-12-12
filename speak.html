@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Speaking Practice – Arabic Lessons</title>
+  <meta name="description" content="Free Arabic speaking practice in your browser: answer questions, translate and transform sentences aloud, and see which words you got right.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/site.js"></script>
+  <script src="js/speak.js"></script>
+</head>
+<body data-page="speak">
+<main class="page narrow">
+  <div class="section-title" style="margin-top:34px"><h1>Speaking practice</h1></div>
+  <p class="lead">Say it aloud in Arabic. Your browser listens, shows which words you got right, explains the slip in English, and asks you to say it again.</p>
+
+  <div class="form-row">
+    <label>Level
+      <select id="level">
+        <option value="beginner">Beginner: greetings and first sentences</option>
+        <option value="elementary">Elementary: phrases and present tense</option>
+        <option value="intermediate">Intermediate: past, future, negation</option>
+      </select>
+    </label>
+  </div>
+  <p id="support" class="tr"></p>
+
+  <section class="drill" id="drill"></section>
+
+  <h2>How it works</h2>
+  <div class="how">
+    <div><b>1. Read the task</b><span>Repeat a sentence, answer a question, translate from English, or change a sentence.</span></div>
+    <div><b>2. Tap and speak</b><span>Give a full Arabic sentence. If speaking is not possible where you are, type the answer instead.</span></div>
+    <div><b>3. Read the feedback</b><span>Green words were right. A missed word is hidden at first so you can try again before seeing it.</span></div>
+    <div><b>4. Say it again</b><span>Repeat until it matches, then once more from memory before moving on.</span></div>
+  </div>
+
+  <div class="note">
+    <p><strong>What it can and cannot check.</strong> Speech recognition writes down your words without vowel marks. So this checks your words and their order, not your case endings or fine pronunciation. It also sometimes mishears: if you are sure you said it correctly, compare with the model answer and move on.</p>
+    <p>It is free and needs no account. In Chrome and Edge the audio is sent to the browser maker’s speech service to be transcribed; nothing is stored by this site.</p>
+  </div>
+
+  <h2>Useful phrases</h2>
+  <div class="vocab-grid">
+    <div class="vocab"><span class="ar" lang="ar" dir="rtl">لَا أَفْهَمُ</span><span class="tr">lā afhamu</span><span class="en">I do not understand</span></div>
+    <div class="vocab"><span class="ar" lang="ar" dir="rtl">مَرَّةً أُخْرَى</span><span class="tr">marratan ukhrā</span><span class="en">once more</span></div>
+    <div class="vocab"><span class="ar" lang="ar" dir="rtl">مَا مَعْنَى …؟</span><span class="tr">mā ma‘nā …?</span><span class="en">what does … mean?</span></div>
+    <div class="vocab"><span class="ar" lang="ar" dir="rtl">أَنَا مِنْ كَشْمِيرَ</span><span class="tr">anā min Kashmīra</span><span class="en">I am from Kashmir</span></div>
+  </div>
+</main>
+</body>
+</html>

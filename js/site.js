@@ -90,6 +90,7 @@
         link('index.html', 'Home', '🏠') +
         link('contents.html', 'Lessons', '📚') +
         link('listen.html', 'Listen', '🎧') +
+        link('speak.html', 'Speak', '🎙') +
         '<button class="icon-btn theme-btn" type="button" aria-label="Switch between light and dark theme"></button>' +
       '</nav>');
     document.body.prepend(bar);
@@ -157,7 +158,7 @@
     var end = el('section', { class: 'lesson-end' },
       '<h2>Now say it aloud</h2>' +
       '<p>Reading is half the lesson. Go back over the examples and read each one aloud twice, then cover the Arabic and try to say it from the English alone.</p>' +
-      '<div class="lesson-actions"><a class="btn primary" href="listen.html">🎧 Listening practice</a></div>' +
+      '<div class="lesson-actions"><a class="btn primary" href="speak.html">🎙 Speaking practice</a><a class="btn" href="listen.html">🎧 Listening practice</a></div>' +
       '<p style="margin-top:22px">Finished? Mark the lesson so your progress is saved on this device.</p>' +
       '<div class="lesson-actions">' +
         '<button type="button" class="btn mark-btn"></button>' +

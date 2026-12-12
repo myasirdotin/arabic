@@ -1,6 +1,6 @@
 # Arabic Lessons
 
-A free, static Arabic grammar course: 20 lessons from nouns to full sentences with a placement test and listening practice.
+A free, static Arabic grammar course: 20 lessons from nouns to full sentences with a placement test, listening practice and free in-browser speaking practice.
 
 Live site: https://arabic-phi.vercel.app
 
@@ -13,6 +13,7 @@ Live site: https://arabic-phi.vercel.app
 | `01_noun.html` … `20_review_test.html` | The lessons |
 | `assess.html` | Placement test that sets the starting lesson |
 | `listen.html` | Recorded conversations with questions (audio in `audio/`) |
+| `speak.html` | Free speaking drills using the browser's speech recognition (`js/speak.js`) |
 | `quiz/` | Verb conjugation quiz |
 
 ## How it is built
