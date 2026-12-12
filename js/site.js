@@ -89,6 +89,7 @@
       '<nav aria-label="Main">' +
         link('index.html', 'Home', '🏠') +
         link('contents.html', 'Lessons', '📚') +
+        link('stories.html', 'Stories', '📖') +
         link('listen.html', 'Listen', '🎧') +
         link('speak.html', 'Speak', '🎙') +
         '<button class="icon-btn theme-btn" type="button" aria-label="Switch between light and dark theme"></button>' +
@@ -458,6 +459,55 @@
     });
   }
 
+  /* Narrated stories: one recording per story, the current sentence is highlighted,
+     and the translation can be hidden for the whole page or per sentence. */
+  function initStories(root) {
+    var boxes = [].slice.call(root.querySelectorAll('.story'));
+    if (!boxes.length) return;
+    var players = [];
+    function paintHide() {
+      document.body.classList.toggle('no-en', !!state.hideEn);
+      boxes.forEach(function (b) {
+        b.querySelector('.tr').textContent = state.hideEn ? 'Show translation' : 'Hide translation';
+        b.querySelectorAll('.s-line').forEach(function (l) { l.classList.remove('flip'); });
+      });
+    }
+    boxes.forEach(function (box) {
+      var lines = [].slice.call(box.querySelectorAll('.s-line'));
+      var audio = new Audio(); audio.preload = 'none'; audio.src = box.dataset.src;
+      var bar = el('div', { class: 'dialogue-bar' },
+        '<button type="button" class="btn primary play">▶ Listen</button>' +
+        '<button type="button" class="btn tr"></button>' +
+        '<label class="slow"><input type="checkbox"> Slower</label>');
+      box.prepend(bar);
+      var play = bar.querySelector('.play'), slow = bar.querySelector('input');
+      function mark() {
+        if (!box.offsetParent && !audio.paused) { audio.pause(); return; } // moved on to another step
+        var t = audio.currentTime + 0.15, cur = -1;
+        lines.forEach(function (l, k) { if (t >= +l.dataset.t) cur = k; });
+        lines.forEach(function (l, k) { l.classList.toggle('now', k === cur && !audio.paused); });
+      }
+      function label() { play.textContent = audio.paused ? (audio.currentTime > 0 && !audio.ended ? '▶ Continue' : '▶ Listen') : '❚❚ Pause'; }
+      audio.addEventListener('timeupdate', mark);
+      ['play', 'pause', 'ended'].forEach(function (ev) { audio.addEventListener(ev, function () { label(); mark(); }); });
+      audio.addEventListener('error', function () { play.textContent = 'Audio unavailable'; });
+      play.addEventListener('click', function () {
+        if (!audio.paused) { audio.pause(); return; }
+        players.forEach(function (a) { if (a !== audio) a.pause(); });
+        if (window.speechSynthesis) speechSynthesis.cancel();
+        audio.playbackRate = slow.checked ? 0.75 : 1;
+        audio.play().catch(function () {});
+      });
+      slow.addEventListener('change', function () { audio.playbackRate = slow.checked ? 0.75 : 1; });
+      bar.querySelector('.tr').addEventListener('click', function () { state.hideEn = !state.hideEn; save(state); paintHide(); });
+      lines.forEach(function (l) {
+        l.addEventListener('click', function (e) { if (!e.target.closest('.ar')) l.classList.toggle('flip'); });
+      });
+      players.push(audio);
+    });
+    paintHide();
+  }
+
   window.ArabicLessons = {
     lessons: LESSONS,
     get: function () { return state; },
@@ -557,6 +607,7 @@
     initQuizzes(document, n);
     initSpeech(document);
     initDialogues(document);
+    initStories(document);
     var stepMain = document.querySelector('main.lesson, main[data-stepper]');
     if (stepMain) initStepper(stepMain, n ? 'l' + n : body.dataset.page);
     paintProgress();
