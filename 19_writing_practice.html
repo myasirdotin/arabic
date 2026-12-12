@@ -1,173 +1,328 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Arabic Grammar – Writing Practice</title>
-  <link rel="stylesheet" href="css/styles.css" />
-  <!-- Google tag (gtag.js) -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-E8RSVHS80Z"></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-    gtag('config', 'G-E8RSVHS80Z');
-  </script>
-  <style>
-    .writing-prompt {
-      background: #fff8e1;
-      border-left: 4px solid #ffa000;
-      padding: 20px;
-      margin: 25px 0;
-    }
-    textarea {
-      width: 100%;
-      height: 150px;
-      padding: 12px;
-      font-family: 'Traditional Arabic', serif;
-      font-size: 1.2em;
-      border: 1px solid #ddd;
-      border-radius: 5px;
-      resize: vertical;
-      direction: rtl;
-    }
-    .checklist {
-      background: #e3f2fd;
-      padding: 15px;
-      border-radius: 5px;
-    }
-    .checklist li {
-      margin: 8px 0;
-    }
-    .sample-answer {
-      background: #f5f5f5;
-      padding: 15px;
-      border-left: 3px solid #4caf50;
-      margin: 15px 0;
-      display: none;
-    }
-    .islamic-icon {
-      color: #006400;
-      margin-right: 5px;
-    }
-  </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lesson 19: Writing Practice (الكِتَابَة) – Arabic Lessons</title>
+  <meta name="description" content="Seven staged Arabic writing exercises with model answers, from adding case endings to writing a short paragraph about yourself, plus spelling tips for hamzah, tā’ marbūṭah and alif maqṣūrah.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/site.js"></script>
 </head>
-<body>
-  <div class="container">
-    <h1><span class="islamic-icon">📿</span> Arabic Writing Practice (التعبير الكتابي)</h1>
-    <p><strong>تمارين في الكتابة العربية</strong> — Structured Composition Exercises</p>
-    
-    <div class="note">
-      Develop your Arabic writing skills through guided exercises that apply grammar rules in context.
-    </div>
+<body data-lesson="19">
+<main class="lesson">
 
-    <h2><span class="islamic-icon">🕌</span> Writing Exercise 1: Islamic Story</h2>
-    <div class="writing-prompt">
-      <h3>📝 Prompt:</h3>
-      <p>Write a short paragraph about the Prophet's Hijrah (migration to Medina) using:</p>
-      <ul>
-        <li>5+ past tense verbs</li>
-        <li>One relative clause (<span class="arabic">الَّذِي/الَّتِي</span>)</li>
-        <li>Two descriptive adjectives</li>
-        <li>Time expressions (<span class="arabic">قَبْلَ، بَعْدَ، فِي</span>)</li>
-      </ul>
-      
-      <textarea id="islamic-story" placeholder="اكتب هنا..."></textarea>
-      
-      <div class="checklist">
-        <h3>✓ Checklist:</h3>
-        <ul>
-          <li>All verbs are properly conjugated in past tense</li>
-          <li>Includes at least one name of a companion</li>
-          <li>Uses proper nouns like <span class="arabic">مَكَّةَ، المَدِينَةَ</span></li>
-          <li>Contains one compound sentence</li>
-        </ul>
-      </div>
-      
-      <button onclick="showSample('islamic-sample')" class="hint-btn">Show Sample Answer</button>
-      <div id="islamic-sample" class="sample-answer">
-        <p class="arabic">هَاجَرَ الرَّسُولُ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ مِنْ مَكَّةَ إِلَى المَدِينَةِ مَعَ صَدِيقِهِ أَبِي بَكْرٍ الصِّدِّيقِ. تَرَكُوا مَكَّةَ لَيْلًا وَأَخْفَى اللهُ آثَارَهُمَا. نَزَلُوا فِي غَارِ ثَوْرٍ الَّذِي كَانَ أَمِينًا. بَعْدَ ثَلَاثَةِ أَيَّامٍ، وَاصَلُوا رِحْلَتَهُمَا إِلَى المَدِينَةِ حَيْثُ اسْتَقْبَلَهُمُ الأَنْصَارُ بِفَرَحٍ عَظِيمٍ.</p>
-        <p><i>Translation: The Prophet (peace be upon him) migrated from Makkah to Madinah with his companion Abu Bakr As-Siddiq. They left Makkah at night and Allah concealed their traces. They stayed in the cave of Thawr which was safe. After three days, they continued their journey to Madinah where the Ansar welcomed them with great joy.</i></p>
-      </div>
-    </div>
+  <header class="lesson-head">
+    <h1>Writing Practice</h1>
+    <p class="ar-title" lang="ar" dir="rtl">الكِتَابَة</p>
+    <p class="lead">Reading shows you that a rule exists. Writing shows you whether you own it. These seven stages go from single words to a short paragraph about yourself. Use a pen and paper, and write every vowel.</p>
+  </header>
 
-    <h2>🎯 Writing Exercise 2: Daily Routine</h2>
-    <div class="writing-prompt">
-      <h3>📝 Prompt:</h3>
-      <p>Describe your daily routine using at least 5 different verbs in the present tense. Include time markers like:</p>
-      <ul>
-        <li><span class="arabic">في الصباح</span> (in the morning)</li>
-        <li><span class="arabic">بعد الظهر</span> (in the afternoon)</li>
-        <li><span class="arabic">قبل النوم</span> (before sleep)</li>
-      </ul>
-      
-      <textarea id="daily-routine" placeholder="اكتب هنا..."></textarea>
-      
-      <div class="checklist">
-        <h3>✓ Checklist:</h3>
-        <ul>
-          <li>All verbs agree with subject in gender/number</li>
-          <li>Time expressions are properly connected</li>
-          <li>At least one Form II verb (e.g., <span class="arabic">أُحَضِّرُ</span>)</li>
-          <li>Two adjectives describing activities</li>
-        </ul>
-      </div>
-      
-      <button onclick="showSample('routine-sample')" class="hint-btn">Show Sample Answer</button>
-      <div id="routine-sample" class="sample-answer">
-        <p class="arabic">في الصباح، أَسْتَيْقِظُ مُبَكِّراً وَأُصَلِّي الفَجْرَ. بَعْدَ ذَلِكَ، أَتَناوَلُ فَطُوراً صِحِّياً وَأَذْهَبُ إِلَى العَمَلِ. في الظُّهْرِ، آكُلُ غَدَاءً مَع زُمَلَائِي. أَعُودُ إِلَى البَيْتِ حَوَالَيْ السَّاعَةِ الخَامِسَةِ وَأُحَضِّرُ العَشَاءَ. قَبْلَ النَّوْمِ، أَقْرَأُ كِتَاباً   </p>
-        <p><i>Translation: In the morning, I wake up early and pray Fajr. After that, I eat a healthy breakfast and go to work. At noon, I eat lunch with my colleagues. I return home around 5 o'clock and prepare dinner. Before sleep, I read a book.</i></p>
-      </div>
-    </div>
+  <section class="goals">
+    <h2>In this lesson</h2>
+    <ul>
+      <li>Spelling tips for the three places learners slip most</li>
+      <li>Stages 1–3: endings, noun-adjective phrases and iḍāfah</li>
+      <li>Stages 4–6: building, translating and transforming sentences</li>
+      <li>Stage 7: a guided paragraph about yourself</li>
+      <li>A checklist for correcting your own writing</li>
+    </ul>
+  </section>
 
-    <h2>📘 Writing Exercise 3: Opinion Paragraph</h2>
-    <div class="writing-prompt">
-      <h3>📝 Prompt:</h3>
-      <p>Express your opinion about technology in education using:</p>
-      <ul>
-        <li>Present tense for general truths</li>
-        <li>One Form IV verb (e.g., <span class="arabic">أَسْهَمَتْ</span> - contributed)</li>
-        <li>Connectors (<span class="arabic">لِأَنَّ، بِالإضَافَةِ إِلَى، مَعَ ذَلِكَ</span>)</li>
-        <li>At least one passive verb</li>
-      </ul>
-      
-      <textarea id="opinion-piece" placeholder="اكتب هنا..."></textarea>
-      
-      <button onclick="showSample('opinion-sample')" class="hint-btn">Show Sample Answer</button>
-      <div id="opinion-sample" class="sample-answer">
-        <p class="arabic">أَعْتَقِدُ أَنَّ التِّكْنُولُوجْيَا أَسْهَمَتْ فِي تَطْوِيرِ التَّعْلِيمِ. بِالإضَافَةِ إِلَى ذَلِكَ، يُسْتَخْدَمُ الحاسوبُ فِي كَثِيرٍ مِنَ الفُصُولِ الدِّراسِيَّةِ لِأَنَّهُ يُسَهِّلُ العَمَلِيَّةَ التَّعْلِيمِيَّةَ. مَعَ ذَلِكَ، لا يَنْبَغِي أَنْ نَعْتَمِدَ عَلَيْهَا كُلِّيَّاً.</p>
-        <p><i>Translation: I believe technology has contributed to developing education. Additionally, computers are used in many classrooms because they facilitate the educational process. However, we shouldn't depend on them completely.</i></p>
-      </div>
-    </div>
+  <p>Every exercise below uses grammar from lessons 1 to 17 and vocabulary you met in the lessons and in the reading texts of <a href="18_reading_practice.html">lesson 18</a>. Cover the answers, write your own, then open “Show answer” and compare letter by letter and vowel by vowel.</p>
 
-    <h2>📝 Writing Checklist:</h2>
-    <div class="checklist">
-      <h3>Before Submitting Any Writing:</h3>
-      <ol>
-        <li>Check all verbs agree with their subjects</li>
-        <li>Verify case endings on nouns</li>
-        <li>Ensure definite/indefinite markers are correct</li>
-        <li>Use at least one complex sentence structure</li>
-        <li>Include vocabulary from recent lessons</li>
-      </ol>
-    </div>
+  <h2>Before you write: spelling tips</h2>
+  <p>Arabic is written from right to left, and most letters join to the next one. Six letters never join to the letter after them: <span class="ar" lang="ar" dir="rtl">ا د ذ ر ز و</span>. Write the whole skeleton of a word first, then go back and add its dots and vowels.</p>
 
-    <div class="nav-buttons">
-      <a href="18_reading_practice.html">⬅️ Previous Lesson</a>
-        
-      <a href="20_review_test.html">Next Lesson ➡️</a>
-    </div>
+  <h3>1. Hamzah</h3>
+  <p>The hamzah (<span class="ar" lang="ar" dir="rtl">ء</span>) is a consonant, a small catch in the throat. It is written on a “seat” that depends on where it falls.</p>
+  <table>
+    <thead><tr><th>Position</th><th>Rule</th><th>Examples</th></tr></thead>
+    <tbody>
+      <tr><td>Start of a word</td><td>Always on an alif. Above it for fatḥah or ḍammah, below it for kasrah.</td><td><span class="ar" lang="ar" dir="rtl"><span class="hl">أَ</span>كَلَ</span> he ate · <span class="ar" lang="ar" dir="rtl"><span class="hl">أُ</span>مٌّ</span> mother · <span class="ar" lang="ar" dir="rtl"><span class="hl">إِ</span>سْلَامٌ</span> Islam</td></tr>
+      <tr><td>Middle of a word</td><td>Compare the hamzah’s vowel with the vowel before it. The stronger one chooses the seat: kasrah → <span class="ar" lang="ar" dir="rtl">ئ</span>, ḍammah → <span class="ar" lang="ar" dir="rtl">ؤ</span>, fatḥah → <span class="ar" lang="ar" dir="rtl">أ</span>.</td><td><span class="ar" lang="ar" dir="rtl">سُ<span class="hl">ئِ</span>لَ</span> he was asked · <span class="ar" lang="ar" dir="rtl">سُ<span class="hl">ؤَ</span>الٌ</span> a question · <span class="ar" lang="ar" dir="rtl">سَ<span class="hl">أَ</span>لَ</span> he asked</td></tr>
+      <tr><td>End of a word</td><td>The vowel before it chooses the seat. After a sukūn or a long vowel it sits alone on the line.</td><td><span class="ar" lang="ar" dir="rtl">قَرَ<span class="hl">أَ</span></span> he read · <span class="ar" lang="ar" dir="rtl">قَارِ<span class="hl">ئٌ</span></span> a reader · <span class="ar" lang="ar" dir="rtl">شَيْ<span class="hl">ءٌ</span></span> a thing · <span class="ar" lang="ar" dir="rtl">مَا<span class="hl">ءٌ</span></span> water</td></tr>
+    </tbody>
+  </table>
+  <div class="note">
+    <p><strong>The plain alif at the start of some words is not a hamzah.</strong> Words such as <span class="ar" lang="ar" dir="rtl">اِسْمٌ</span> (name), <span class="ar" lang="ar" dir="rtl">اِبْنٌ</span> (son), the article <span class="ar" lang="ar" dir="rtl">الـ</span> and Form I commands like <span class="ar" lang="ar" dir="rtl">اُكْتُبْ</span> begin with a joining alif (hamzat al-waṣl). It is written without the <span class="ar" lang="ar" dir="rtl">ء</span> sign and is silent when another word comes before it.</p>
   </div>
 
-  <script>
-    function showSample(id) {
-      const sample = document.getElementById(id);
-      if (sample.style.display === 'none') {
-        sample.style.display = 'block';
-      } else {
-        sample.style.display = 'none';
-      }
-    }
-  </script>
+  <h3>2. Tā’ marbūṭah (<span class="ar" lang="ar" dir="rtl">ة</span>) or hā’ (<span class="ar" lang="ar" dir="rtl">ه</span>)?</h3>
+  <p>The two look alike at the end of a word, but <span class="ar" lang="ar" dir="rtl">ة</span> has two dots.</p>
+  <ul>
+    <li><span class="ar" lang="ar" dir="rtl">ة</span> is the feminine ending of nouns and adjectives. It sounds like <span class="tr">t</span> when you read on and like <span class="tr">h</span> when you stop: <span class="ar" lang="ar" dir="rtl">مَدْرَسَةٌ</span> <span class="tr">madrasatun</span>, or <span class="tr">madrasah</span> at a pause.</li>
+    <li><span class="ar" lang="ar" dir="rtl">ه</span> is a real <span class="tr">h</span>. It is either a root letter, as in <span class="ar" lang="ar" dir="rtl">وَجْهٌ</span> (face), or the pronoun “his / him”, as in <span class="ar" lang="ar" dir="rtl">كِتَابُهُ</span> (his book).</li>
+  </ul>
+  <p><strong>The test:</strong> say the word with its full ending. If you hear a <span class="tr">t</span>, write <span class="ar" lang="ar" dir="rtl">ة</span>. Compare <span class="ar" lang="ar" dir="rtl">كِتَابَةٌ</span> <span class="tr">kitābatun</span> (writing) with <span class="ar" lang="ar" dir="rtl">كِتَابُهُ</span> <span class="tr">kitābuhu</span> (his book). When anything is attached to <span class="ar" lang="ar" dir="rtl">ة</span> it opens into an ordinary <span class="ar" lang="ar" dir="rtl">ت</span>: <span class="ar" lang="ar" dir="rtl">مَدْرَسَةٌ</span> → <span class="ar" lang="ar" dir="rtl">مَدْرَسَتِي</span> (my school).</p>
+
+  <h3>3. Alif maqṣūrah (<span class="ar" lang="ar" dir="rtl">ى</span>) or yā’ (<span class="ar" lang="ar" dir="rtl">ي</span>)?</h3>
+  <ul>
+    <li><span class="ar" lang="ar" dir="rtl">ى</span> has <strong>no dots</strong>. It comes only at the end of a word, after a fatḥah, and sounds like a long <span class="tr">ā</span>: <span class="ar" lang="ar" dir="rtl">عَلَى</span> <span class="tr">‘alā</span> (on), <span class="ar" lang="ar" dir="rtl">إِلَى</span> <span class="tr">ilā</span> (to), <span class="ar" lang="ar" dir="rtl">مُوسَى</span> <span class="tr">Mūsā</span>.</li>
+    <li><span class="ar" lang="ar" dir="rtl">ي</span> has <strong>two dots</strong> and sounds like <span class="tr">ī</span> or <span class="tr">y</span>: <span class="ar" lang="ar" dir="rtl">فِي</span> <span class="tr">fī</span> (in), <span class="ar" lang="ar" dir="rtl">كِتَابِي</span> <span class="tr">kitābī</span> (my book), <span class="ar" lang="ar" dir="rtl">عَلِيٌّ</span> <span class="tr">‘Aliyyun</span> (Ali).</li>
+  </ul>
+  <p>The dots change the meaning: <span class="ar" lang="ar" dir="rtl">عَلَى</span> is “on”, <span class="ar" lang="ar" dir="rtl">عَلِيٌّ</span> is a man’s name. When a pronoun is attached to <span class="ar" lang="ar" dir="rtl">عَلَى</span> or <span class="ar" lang="ar" dir="rtl">إِلَى</span>, the <span class="ar" lang="ar" dir="rtl">ى</span> turns into a real yā’: <span class="ar" lang="ar" dir="rtl">عَلَيْهِ</span> (on him), <span class="ar" lang="ar" dir="rtl">إِلَيْكَ</span> (to you).</p>
+
+  <div class="tip">
+    <h3>The alif of tanwīn</h3>
+    <p>Fatḥah tanwīn is written with an extra alif: <span class="ar" lang="ar" dir="rtl">كِتَابًا</span>, <span class="ar" lang="ar" dir="rtl">طَالِبًا</span>. There is no alif after <span class="ar" lang="ar" dir="rtl">ة</span> or after a hamzah that follows an alif: <span class="ar" lang="ar" dir="rtl">مَدْرَسَةً</span>, <span class="ar" lang="ar" dir="rtl">مَاءً</span>.</p>
+  </div>
+
+  <h2>Stage 1: Endings</h2>
+  <p>Write the word in brackets with the correct form and final vowel. Where you see <span class="ar" lang="ar" dir="rtl">ال +</span>, add the article. Think about definiteness (<a href="05_definite.html">lesson 5</a>) and case (<a href="04_irab.html">lesson 4</a>).</p>
+  <ol>
+    <li><span class="ar" lang="ar" dir="rtl">هٰذَا (كتاب) جَدِيدٌ.</span> This is a new book.</li>
+    <li><span class="ar" lang="ar" dir="rtl">قَرَأْتُ (ال + كتاب).</span> I read the book.</li>
+    <li><span class="ar" lang="ar" dir="rtl">ذَهَبْتُ إِلَى (ال + مسجد).</span> I went to the mosque.</li>
+    <li><span class="ar" lang="ar" dir="rtl">رَأَيْتُ (طالب) فِي الْمَدْرَسَةِ.</span> I saw a student in the school.</li>
+    <li><span class="ar" lang="ar" dir="rtl">(ال + شمس) جَمِيلَةٌ.</span> The sun is beautiful.</li>
+    <li><span class="ar" lang="ar" dir="rtl">جَلَسَ (ال + معلّم) عَلَى (كرسيّ).</span> The teacher sat on a chair.</li>
+    <li><span class="ar" lang="ar" dir="rtl">شَرِبَتِ الْبِنْتُ (ماء).</span> The girl drank some water.</li>
+  </ol>
+  <details class="reveal"><summary>Show answer</summary>
+    <ol>
+      <li><span class="ar" lang="ar" dir="rtl">كِتَابٌ</span>: indefinite, raf‘ (it is the khabar).</li>
+      <li><span class="ar" lang="ar" dir="rtl">الْكِتَابَ</span>: definite, naṣb (the object). No tanwīn with <span class="ar" lang="ar" dir="rtl">الـ</span>.</li>
+      <li><span class="ar" lang="ar" dir="rtl">الْمَسْجِدِ</span>: jarr after the preposition <span class="ar" lang="ar" dir="rtl">إِلَى</span>.</li>
+      <li><span class="ar" lang="ar" dir="rtl">طَالِبًا</span>: indefinite object, naṣb, with the alif of tanwīn.</li>
+      <li><span class="ar" lang="ar" dir="rtl">الشَّمْسُ</span> <span class="tr">ash-shamsu</span>: raf‘. <span class="ar" lang="ar" dir="rtl">ش</span> is a sun letter, so the <span class="ar" lang="ar" dir="rtl">ل</span> is silent and the <span class="ar" lang="ar" dir="rtl">ش</span> takes shaddah.</li>
+      <li><span class="ar" lang="ar" dir="rtl">الْمُعَلِّمُ</span> (the doer, raf‘) and <span class="ar" lang="ar" dir="rtl">كُرْسِيٍّ</span> (indefinite, jarr after <span class="ar" lang="ar" dir="rtl">عَلَى</span>).</li>
+      <li><span class="ar" lang="ar" dir="rtl">مَاءً</span>: indefinite object, naṣb, with no extra alif.</li>
+    </ol>
+  </details>
+
+  <h2>Stage 2: Noun and adjective</h2>
+  <p>Build each phrase from the two words given. Remember the four matches from <a href="06_adjectives.html">lesson 6</a>: gender, number, definiteness and case. Write every phrase in raf‘.</p>
+  <ol>
+    <li>a big house: <span class="ar" lang="ar" dir="rtl">بَيْتٌ</span> + <span class="ar" lang="ar" dir="rtl">كَبِيرٌ</span></li>
+    <li>the big house</li>
+    <li>a new car: <span class="ar" lang="ar" dir="rtl">سَيَّارَةٌ</span> + <span class="ar" lang="ar" dir="rtl">جَدِيدٌ</span></li>
+    <li>the hard-working student (f.): <span class="ar" lang="ar" dir="rtl">طَالِبَةٌ</span> + <span class="ar" lang="ar" dir="rtl">مُجْتَهِدٌ</span></li>
+    <li>two small boys: <span class="ar" lang="ar" dir="rtl">وَلَدٌ</span> + <span class="ar" lang="ar" dir="rtl">صَغِيرٌ</span></li>
+    <li>many books: <span class="ar" lang="ar" dir="rtl">كُتُبٌ</span> + <span class="ar" lang="ar" dir="rtl">كَثِيرٌ</span></li>
+    <li>the truthful Muslims (m.): <span class="ar" lang="ar" dir="rtl">مُسْلِمٌ</span> + <span class="ar" lang="ar" dir="rtl">صَادِقٌ</span></li>
+  </ol>
+  <details class="reveal"><summary>Show answer</summary>
+    <ol>
+      <li><span class="ar" lang="ar" dir="rtl">بَيْتٌ كَبِيرٌ</span></li>
+      <li><span class="ar" lang="ar" dir="rtl">الْبَيْتُ الْكَبِيرُ</span>. Both words take <span class="ar" lang="ar" dir="rtl">الـ</span>.</li>
+      <li><span class="ar" lang="ar" dir="rtl">سَيَّارَةٌ جَدِيدَةٌ</span></li>
+      <li><span class="ar" lang="ar" dir="rtl">الطَّالِبَةُ الْمُجْتَهِدَةُ</span></li>
+      <li><span class="ar" lang="ar" dir="rtl">وَلَدَانِ صَغِيرَانِ</span>. The adjective is dual too.</li>
+      <li><span class="ar" lang="ar" dir="rtl">كُتُبٌ كَثِيرَةٌ</span>. A non-human plural takes a feminine singular adjective.</li>
+      <li><span class="ar" lang="ar" dir="rtl">الْمُسْلِمُونَ الصَّادِقُونَ</span></li>
+    </ol>
+  </details>
+  <div class="warn">
+    <p><strong>Phrase or sentence?</strong> <span class="ar" lang="ar" dir="rtl">الْبَيْتُ الْكَبِيرُ</span> is a phrase: “the big house”. <span class="ar" lang="ar" dir="rtl">الْبَيْتُ كَبِيرٌ</span> is a full sentence: “The house is big.” One missing <span class="ar" lang="ar" dir="rtl">الـ</span> changes everything.</p>
+  </div>
+
+  <h2>Stage 3: Iḍāfah</h2>
+  <p>Write each phrase as an iḍāfah (<a href="07_possession.html">lesson 7</a>). The first word loses <span class="ar" lang="ar" dir="rtl">الـ</span> and tanwīn. The second word is in jarr. Put the first word in raf‘.</p>
+  <ol>
+    <li>the door of the house</li>
+    <li>the teacher’s book</li>
+    <li>a student’s pen</li>
+    <li>the Messenger of Allah</li>
+    <li>my mother’s car</li>
+    <li>the door of the big house</li>
+    <li>the teachers of the school (harder: start from <span class="ar" lang="ar" dir="rtl">مُعَلِّمُونَ</span>)</li>
+  </ol>
+  <details class="reveal"><summary>Show answer</summary>
+    <ol>
+      <li><span class="ar" lang="ar" dir="rtl">بَابُ الْبَيْتِ</span></li>
+      <li><span class="ar" lang="ar" dir="rtl">كِتَابُ الْمُعَلِّمِ</span></li>
+      <li><span class="ar" lang="ar" dir="rtl">قَلَمُ طَالِبٍ</span>. The second word is indefinite, so the whole phrase is indefinite.</li>
+      <li><span class="ar" lang="ar" dir="rtl">رَسُولُ اللَّهِ</span></li>
+      <li><span class="ar" lang="ar" dir="rtl">سَيَّارَةُ أُمِّي</span>. Here <span class="ar" lang="ar" dir="rtl">أُمِّي</span> is itself “mother” + “my”.</li>
+      <li><span class="ar" lang="ar" dir="rtl">بَابُ الْبَيْتِ الْكَبِيرِ</span>. The adjective follows <span class="ar" lang="ar" dir="rtl">الْبَيْتِ</span> in jarr, so it describes the house.</li>
+      <li><span class="ar" lang="ar" dir="rtl">مُعَلِّمُو الْمَدْرَسَةِ</span>. As the first word of an iḍāfah, a sound masculine plural drops its final <span class="ar" lang="ar" dir="rtl">ن</span>.</li>
+    </ol>
+  </details>
+
+  <h2>Stage 4: Word order</h2>
+  <p>Put the words in order to make the sentence given in English. The case endings are your clues (<a href="13_sentence_structure.html">lesson 13</a>).</p>
+  <ol>
+    <li>The mosque is beautiful. <span class="ar" lang="ar" dir="rtl">جَمِيلٌ / الْمَسْجِدُ</span></li>
+    <li>The student is in the classroom. <span class="ar" lang="ar" dir="rtl">فِي / الطَّالِبُ / الْفَصْلِ</span></li>
+    <li>The boy wrote the lesson. <span class="ar" lang="ar" dir="rtl">الدَّرْسَ / الْوَلَدُ / كَتَبَ</span></li>
+    <li>Fatimah went to the market. <span class="ar" lang="ar" dir="rtl">إِلَى / ذَهَبَتْ / السُّوقِ / فَاطِمَةُ</span></li>
+    <li>The teacher’s house is near the mosque. <span class="ar" lang="ar" dir="rtl">مِنَ / بَيْتُ / قَرِيبٌ / الْمَسْجِدِ / الْمُعَلِّمِ</span></li>
+    <li>The hard-working student read a useful book. <span class="ar" lang="ar" dir="rtl">الْمُجْتَهِدُ / كِتَابًا / قَرَأَ / مُفِيدًا / الطَّالِبُ</span></li>
+  </ol>
+  <details class="reveal"><summary>Show answer</summary>
+    <ol>
+      <li><span class="ar" lang="ar" dir="rtl">الْمَسْجِدُ جَمِيلٌ.</span> Nominal: definite subject, then indefinite khabar.</li>
+      <li><span class="ar" lang="ar" dir="rtl">الطَّالِبُ فِي الْفَصْلِ.</span></li>
+      <li><span class="ar" lang="ar" dir="rtl">كَتَبَ الْوَلَدُ الدَّرْسَ.</span> Verbal: verb, doer (raf‘), object (naṣb).</li>
+      <li><span class="ar" lang="ar" dir="rtl">ذَهَبَتْ فَاطِمَةُ إِلَى السُّوقِ.</span></li>
+      <li><span class="ar" lang="ar" dir="rtl">بَيْتُ الْمُعَلِّمِ قَرِيبٌ مِنَ الْمَسْجِدِ.</span></li>
+      <li><span class="ar" lang="ar" dir="rtl">قَرَأَ الطَّالِبُ الْمُجْتَهِدُ كِتَابًا مُفِيدًا.</span> Each adjective sits right after its noun and copies its ending.</li>
+    </ol>
+    <p>Sentences 3, 4 and 6 can also begin with the doer (<span class="ar" lang="ar" dir="rtl">الْوَلَدُ كَتَبَ الدَّرْسَ</span>). That makes a nominal sentence with a slight emphasis on the doer. Verb-first is the normal order.</p>
+  </details>
+
+  <h2>Stage 5: Translate into Arabic</h2>
+  <p>The sentences get harder as you go. Write each one with full vowels.</p>
+  <ol>
+    <li>The house is big.</li>
+    <li>This is a new book.</li>
+    <li>The teacher (f.) is in the school.</li>
+    <li>I am a student and he is a teacher.</li>
+    <li>The boy wrote the lesson.</li>
+    <li>The girl goes to the mosque.</li>
+    <li>I read the teacher’s book.</li>
+    <li>Did you (m.) understand the lesson?</li>
+    <li>The student did not go to the school.</li>
+    <li>Indeed, the book that I read is useful.</li>
+  </ol>
+  <details class="reveal"><summary>Show answer</summary>
+    <ol>
+      <li><span class="ar" lang="ar" dir="rtl">الْبَيْتُ كَبِيرٌ.</span></li>
+      <li><span class="ar" lang="ar" dir="rtl">هٰذَا كِتَابٌ جَدِيدٌ.</span></li>
+      <li><span class="ar" lang="ar" dir="rtl">الْمُعَلِّمَةُ فِي الْمَدْرَسَةِ.</span></li>
+      <li><span class="ar" lang="ar" dir="rtl">أَنَا طَالِبٌ وَهُوَ مُعَلِّمٌ.</span> (A woman writes <span class="ar" lang="ar" dir="rtl">أَنَا طَالِبَةٌ</span>.)</li>
+      <li><span class="ar" lang="ar" dir="rtl">كَتَبَ الْوَلَدُ الدَّرْسَ.</span></li>
+      <li><span class="ar" lang="ar" dir="rtl">تَذْهَبُ الْبِنْتُ إِلَى الْمَسْجِدِ.</span></li>
+      <li><span class="ar" lang="ar" dir="rtl">قَرَأْتُ كِتَابَ الْمُعَلِّمِ.</span> The first word of the iḍāfah is the object, so it is in naṣb.</li>
+      <li><span class="ar" lang="ar" dir="rtl">هَلْ فَهِمْتَ الدَّرْسَ؟</span></li>
+      <li><span class="ar" lang="ar" dir="rtl">لَمْ يَذْهَبِ الطَّالِبُ إِلَى الْمَدْرَسَةِ.</span> or <span class="ar" lang="ar" dir="rtl">مَا ذَهَبَ الطَّالِبُ إِلَى الْمَدْرَسَةِ.</span> The jussive <span class="ar" lang="ar" dir="rtl">يَذْهَبْ</span> takes a helping kasrah before <span class="ar" lang="ar" dir="rtl">الـ</span>.</li>
+      <li><span class="ar" lang="ar" dir="rtl">إِنَّ الْكِتَابَ الَّذِي قَرَأْتُهُ مُفِيدٌ.</span> Ism of <span class="ar" lang="ar" dir="rtl">إِنَّ</span> in naṣb, khabar in raf‘, and a returning pronoun on the verb (<a href="17_advanced_sentences.html">lesson 17</a>).</li>
+    </ol>
+  </details>
+
+  <h2>Stage 6: Change the sentence</h2>
+  <p><strong>A. Make it feminine.</strong></p>
+  <ol>
+    <li><span class="ar" lang="ar" dir="rtl">هٰذَا طَالِبٌ مُجْتَهِدٌ.</span></li>
+    <li><span class="ar" lang="ar" dir="rtl">ذَهَبَ الْمُعَلِّمُ إِلَى الْبَيْتِ.</span></li>
+  </ol>
+  <details class="reveal"><summary>Show answer</summary>
+    <ol>
+      <li><span class="ar" lang="ar" dir="rtl">هٰذِهِ طَالِبَةٌ مُجْتَهِدَةٌ.</span> Three words change: the demonstrative, the noun and the adjective.</li>
+      <li><span class="ar" lang="ar" dir="rtl">ذَهَبَتِ الْمُعَلِّمَةُ إِلَى الْبَيْتِ.</span> The verb takes <span class="ar" lang="ar" dir="rtl">ـتْ</span>, read with a helping kasrah before <span class="ar" lang="ar" dir="rtl">الـ</span>.</li>
+    </ol>
+  </details>
+  <p><strong>B. Make it plural.</strong></p>
+  <ol>
+    <li><span class="ar" lang="ar" dir="rtl">الْمُسْلِمُ صَادِقٌ.</span></li>
+    <li><span class="ar" lang="ar" dir="rtl">الطَّالِبُ كَتَبَ الدَّرْسَ.</span></li>
+    <li><span class="ar" lang="ar" dir="rtl">كَتَبَ الطَّالِبُ الدَّرْسَ.</span></li>
+  </ol>
+  <details class="reveal"><summary>Show answer</summary>
+    <ol>
+      <li><span class="ar" lang="ar" dir="rtl">الْمُسْلِمُونَ صَادِقُونَ.</span></li>
+      <li><span class="ar" lang="ar" dir="rtl">الطُّلَّابُ كَتَبُوا الدَّرْسَ.</span> The verb comes after its doer, so it becomes plural.</li>
+      <li><span class="ar" lang="ar" dir="rtl">كَتَبَ الطُّلَّابُ الدَّرْسَ.</span> The verb comes before its doer, so it stays singular (<a href="13_sentence_structure.html">lesson 13</a>).</li>
+    </ol>
+  </details>
+  <p><strong>C. Make it negative</strong> (<a href="15_negation.html">lesson 15</a>).</p>
+  <ol>
+    <li><span class="ar" lang="ar" dir="rtl">الْبَيْتُ كَبِيرٌ.</span></li>
+    <li><span class="ar" lang="ar" dir="rtl">يَكْتُبُ الْوَلَدُ الدَّرْسَ.</span></li>
+    <li><span class="ar" lang="ar" dir="rtl">كَتَبَ الْوَلَدُ الدَّرْسَ.</span></li>
+    <li><span class="ar" lang="ar" dir="rtl">سَيَكْتُبُ الْوَلَدُ الدَّرْسَ.</span></li>
+  </ol>
+  <details class="reveal"><summary>Show answer</summary>
+    <ol>
+      <li><span class="ar" lang="ar" dir="rtl">لَيْسَ الْبَيْتُ كَبِيرًا.</span> The khabar moves to naṣb.</li>
+      <li><span class="ar" lang="ar" dir="rtl">لَا يَكْتُبُ الْوَلَدُ الدَّرْسَ.</span></li>
+      <li><span class="ar" lang="ar" dir="rtl">لَمْ يَكْتُبِ الْوَلَدُ الدَّرْسَ.</span> or <span class="ar" lang="ar" dir="rtl">مَا كَتَبَ الْوَلَدُ الدَّرْسَ.</span></li>
+      <li><span class="ar" lang="ar" dir="rtl">لَنْ يَكْتُبَ الْوَلَدُ الدَّرْسَ.</span> The <span class="ar" lang="ar" dir="rtl">سَـ</span> disappears and the verb is in naṣb.</li>
+    </ol>
+  </details>
+  <p><strong>D. Turn it into a question</strong> (<a href="14_questions.html">lesson 14</a>).</p>
+  <ol>
+    <li><span class="ar" lang="ar" dir="rtl">الْمَسْجِدُ قَرِيبٌ.</span> Ask a yes/no question.</li>
+    <li><span class="ar" lang="ar" dir="rtl">ذَهَبَ أَحْمَدُ إِلَى السُّوقِ.</span> Ask “where?”, then ask “who?”.</li>
+  </ol>
+  <details class="reveal"><summary>Show answer</summary>
+    <ol>
+      <li><span class="ar" lang="ar" dir="rtl">هَلِ الْمَسْجِدُ قَرِيبٌ؟</span> (<span class="ar" lang="ar" dir="rtl">هَلْ</span> takes a helping kasrah before <span class="ar" lang="ar" dir="rtl">الـ</span>.)</li>
+      <li><span class="ar" lang="ar" dir="rtl">أَيْنَ ذَهَبَ أَحْمَدُ؟</span> Where did Ahmad go? · <span class="ar" lang="ar" dir="rtl">مَنْ ذَهَبَ إِلَى السُّوقِ؟</span> Who went to the market?</li>
+    </ol>
+  </details>
+
+  <h2>Stage 7: A paragraph about yourself</h2>
+  <p>Write five sentences about yourself by filling in this template. Then read your paragraph aloud.</p>
+  <table>
+    <thead><tr><th>Sentence</th><th>Template</th><th>What to add</th></tr></thead>
+    <tbody>
+      <tr><td>1</td><td class="ar" lang="ar" dir="rtl">اِسْمِي …</td><td>your name</td></tr>
+      <tr><td>2</td><td class="ar" lang="ar" dir="rtl">أَنَا مِنْ …</td><td>your country or city</td></tr>
+      <tr><td>3</td><td class="ar" lang="ar" dir="rtl">أَنَا …</td><td>what you are: <span class="ar" lang="ar" dir="rtl">طَالِبٌ</span> / <span class="ar" lang="ar" dir="rtl">طَالِبَةٌ</span>, <span class="ar" lang="ar" dir="rtl">مُعَلِّمٌ</span> / <span class="ar" lang="ar" dir="rtl">مُعَلِّمَةٌ</span>, <span class="ar" lang="ar" dir="rtl">طَبِيبٌ</span> / <span class="ar" lang="ar" dir="rtl">طَبِيبَةٌ</span> …</td></tr>
+      <tr><td>4</td><td class="ar" lang="ar" dir="rtl">أَسْكُنُ فِي …</td><td>where you live, with an adjective</td></tr>
+      <tr><td>5</td><td class="ar" lang="ar" dir="rtl">أَدْرُسُ … لِأَنِّي …</td><td>what you study, and why</td></tr>
+    </tbody>
+  </table>
+  <details class="reveal"><summary>Show a model paragraph</summary>
+    <div class="ex">
+      <p class="ar" lang="ar" dir="rtl">اِسْمِي يُوسُفُ. أَنَا مِنْ بَاكِسْتَانَ. أَنَا طَالِبٌ فِي الْجَامِعَةِ. أَسْكُنُ فِي بَيْتٍ صَغِيرٍ مَعَ أُسْرَتِي. أَدْرُسُ اللُّغَةَ الْعَرَبِيَّةَ كُلَّ يَوْمٍ لِأَنِّي أُحِبُّ الْقُرْآنَ.</p>
+      <p class="tr">ismī Yūsufu. anā min Bākistāna. anā ṭālibun fī l-jāmi‘ati. askunu fī baytin ṣaghīrin ma‘a usratī. adrusu l-lughata l-‘arabiyyata kulla yawmin li-annī uḥibbu l-qur’āna.</p>
+      <p class="en">My name is Yusuf. I am from Pakistan. I am a student at the university. I live in a small house with my family. I study the Arabic language every day because I love the Qur’an.</p>
+    </div>
+    <ul>
+      <li><span class="ar" lang="ar" dir="rtl">يُوسُفُ</span> and <span class="ar" lang="ar" dir="rtl">بَاكِسْتَانَ</span> are foreign proper names. They take no tanwīn, and in jarr they take fatḥah: <span class="ar" lang="ar" dir="rtl">مِنْ بَاكِسْتَانَ</span>.</li>
+      <li><span class="ar" lang="ar" dir="rtl">بَيْتٍ صَغِيرٍ</span>: jarr after <span class="ar" lang="ar" dir="rtl">فِي</span>, and the adjective follows.</li>
+      <li><span class="ar" lang="ar" dir="rtl">لِأَنِّي</span> is <span class="ar" lang="ar" dir="rtl">لِأَنَّ</span> + <span class="ar" lang="ar" dir="rtl">ـي</span> “because I” (<a href="17_advanced_sentences.html">lesson 17</a>).</li>
+      <li><span class="ar" lang="ar" dir="rtl">أُحِبُّ</span> “I love” is a Form IV verb, which is why its prefix has ḍammah (<a href="16_verb_doubling.html">lesson 16</a>).</li>
+    </ul>
+  </details>
+  <div class="tip">
+    <h3>Ready for more?</h3>
+    <p>Write a second paragraph about your day, using Text 3 of <a href="18_reading_practice.html">lesson 18</a> as your model. Change the verbs, the times and the people to fit your own life. Then write a third about your family, using Text 1.</p>
+  </div>
+
+  <h2>Check your own writing</h2>
+  <p>Go through this list every time you finish a piece of writing. Most mistakes are caught by one of these seven questions.</p>
+  <ul>
+    <li><strong>Vowels:</strong> does every word have its vowels, including the last one?</li>
+    <li><strong>Definiteness:</strong> does any word have both <span class="ar" lang="ar" dir="rtl">الـ</span> and tanwīn? It must have only one.</li>
+    <li><strong>Case:</strong> doer and subject in raf‘, object in naṣb, jarr after every preposition and on the second word of an iḍāfah?</li>
+    <li><strong>Adjectives:</strong> does each adjective match its noun in gender, number, definiteness and case?</li>
+    <li><strong>Iḍāfah:</strong> is the first word free of both <span class="ar" lang="ar" dir="rtl">الـ</span> and tanwīn?</li>
+    <li><strong>Verbs:</strong> does each verb match its doer in gender? If the verb comes first, is it singular?</li>
+    <li><strong>Spelling:</strong> hamzah on the right seat, two dots on <span class="ar" lang="ar" dir="rtl">ة</span> and <span class="ar" lang="ar" dir="rtl">ي</span>, none on <span class="ar" lang="ar" dir="rtl">ى</span>, and the alif of tanwīn where it belongs?</li>
+  </ul>
+
+  <h2>Check your understanding</h2>
+  <section class="quiz">
+    <div class="q" data-answer="2">
+      <p class="q-text">Which is the correct spelling of “a question”?</p>
+      <ul class="q-options"><li><span class="ar" lang="ar" dir="rtl">سُأَالٌ</span></li><li><span class="ar" lang="ar" dir="rtl">سُؤَالٌ</span></li><li><span class="ar" lang="ar" dir="rtl">سُئَالٌ</span></li><li><span class="ar" lang="ar" dir="rtl">سُءَالٌ</span></li></ul>
+      <p class="q-explain">The hamzah has fatḥah and the letter before it has ḍammah. Ḍammah is stronger, so the seat is <span class="ar" lang="ar" dir="rtl">و</span>.</p>
+    </div>
+    <div class="q" data-answer="3">
+      <p class="q-text">Which word ends in tā’ marbūṭah, not hā’?</p>
+      <ul class="q-options"><li><span class="ar" lang="ar" dir="rtl">كِتَابُهُ</span> (his book)</li><li><span class="ar" lang="ar" dir="rtl">وَجْهٌ</span> (a face)</li><li><span class="ar" lang="ar" dir="rtl">مَدْرَسَةٌ</span> (a school)</li><li><span class="ar" lang="ar" dir="rtl">فِيهِ</span> (in it)</li></ul>
+      <p class="q-explain">Read on and you hear a <span class="tr">t</span>: <span class="tr">madrasatun</span>. In the other three the last letter is a real <span class="tr">h</span>.</p>
+    </div>
+    <div class="q" data-answer="1">
+      <p class="q-text">How do you write “on” (‘alā)?</p>
+      <ul class="q-options"><li><span class="ar" lang="ar" dir="rtl">عَلَى</span></li><li><span class="ar" lang="ar" dir="rtl">عَلَي</span></li><li><span class="ar" lang="ar" dir="rtl">عَلَا</span></li><li><span class="ar" lang="ar" dir="rtl">عَلِيٌّ</span></li></ul>
+      <p class="q-explain">It ends in alif maqṣūrah: a yā’ shape with no dots, read as a long ā. <span class="ar" lang="ar" dir="rtl">عَلِيٌّ</span> is the name Ali.</p>
+    </div>
+    <div class="q" data-answer="4">
+      <p class="q-text">Which word is written correctly in naṣb with tanwīn?</p>
+      <ul class="q-options"><li><span class="ar" lang="ar" dir="rtl">مَدْرَسَةًا</span></li><li><span class="ar" lang="ar" dir="rtl">كِتَابً</span></li><li><span class="ar" lang="ar" dir="rtl">مَاءًا</span></li><li><span class="ar" lang="ar" dir="rtl">كِتَابًا</span></li></ul>
+      <p class="q-explain">Fatḥah tanwīn takes an alif, except after <span class="ar" lang="ar" dir="rtl">ة</span> and after a hamzah that follows an alif: <span class="ar" lang="ar" dir="rtl">مَدْرَسَةً</span>, <span class="ar" lang="ar" dir="rtl">مَاءً</span>.</p>
+    </div>
+  </section>
+
+  <section class="summary">
+    <h2>Key points</h2>
+    <ul>
+      <li>Hamzah at the start of a word sits on an alif. In the middle, the stronger vowel chooses the seat: kasrah, then ḍammah, then fatḥah.</li>
+      <li><span class="ar" lang="ar" dir="rtl">ة</span> is a feminine ending that sounds like <span class="tr">t</span> when you read on. <span class="ar" lang="ar" dir="rtl">ى</span> has no dots and sounds like <span class="tr">ā</span>.</li>
+      <li>Build up in steps: the word with its ending, then the phrase, then the sentence, then the paragraph.</li>
+      <li>Check every piece of writing for vowels, definiteness, case, agreement and spelling.</li>
+      <li>Write a little every day. Five correct sentences are worth more than a page of guesses.</li>
+    </ul>
+  </section>
+
+</main>
 </body>
 </html>
+

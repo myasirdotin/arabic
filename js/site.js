@@ -68,8 +68,11 @@
   function doneCount() {
     return LESSONS.filter(function (l) { return state.done[l.n]; }).length;
   }
+  function startAt() { return (state.placement && state.placement.start) || 1; }
   function nextUp() {
-    for (var i = 0; i < LESSONS.length; i++) if (!state.done[LESSONS[i].n]) return LESSONS[i];
+    var i;
+    for (i = startAt() - 1; i < LESSONS.length; i++) if (!state.done[LESSONS[i].n]) return LESSONS[i];
+    for (i = 0; i < LESSONS.length; i++) if (!state.done[LESSONS[i].n]) return LESSONS[i];
     return LESSONS[0];
   }
 
@@ -85,8 +88,9 @@
       '<a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">ع</span><span class="brand-name">Arabic Lessons</span></a>' +
       '<nav aria-label="Main">' +
         link('index.html', 'Home', '🏠') +
-        link('contents.html', 'All lessons', '📚') +
-        '<a href="quiz/index.html"><span aria-hidden="true">🎯</span><span class="label">Verb quiz</span></a>' +
+        link('contents.html', 'Lessons', '📚') +
+        link('listen.html', 'Listen', '🎧') +
+        link('speak.html', 'Speak', '🎙') +
         '<button class="icon-btn theme-btn" type="button" aria-label="Switch between light and dark theme"></button>' +
       '</nav>');
     document.body.prepend(bar);
@@ -152,9 +156,13 @@
       '<span class="chip">⏱ about ' + mins + ' min</span>'));
 
     var end = el('section', { class: 'lesson-end' },
-      '<p>Finished reading? Mark the lesson so your progress is saved on this device.</p>' +
+      '<h2>Now say it aloud</h2>' +
+      '<p>Reading is half the lesson. Spend five minutes using <strong>' + lesson.title.toLowerCase() + '</strong> in conversation: the teacher asks in Arabic, you answer aloud, and your mistakes are explained in English.</p>' +
+      '<div class="lesson-actions"><a class="btn primary" href="speak.html?lesson=' + n + '">🎙 Practise speaking this lesson</a>' +
+      '<a class="btn" href="listen.html">🎧 Listening practice</a></div>' +
+      '<p style="margin-top:22px">Finished? Mark the lesson so your progress is saved on this device.</p>' +
       '<div class="lesson-actions">' +
-        '<button type="button" class="btn primary mark-btn"></button>' +
+        '<button type="button" class="btn mark-btn"></button>' +
         '<button type="button" class="btn print-btn">🖨 Print or save as PDF</button>' +
         '<button type="button" class="btn share-btn">🔗 Share</button>' +
       '</div>');
@@ -169,7 +177,6 @@
       var d = !!state.done[n];
       mark.textContent = d ? '✓ Completed' : 'Mark lesson as complete';
       mark.classList.toggle('is-done', d);
-      mark.classList.toggle('primary', !d);
       mark.setAttribute('aria-pressed', d);
     }
     mark.addEventListener('click', function () {
@@ -227,6 +234,7 @@
           out.textContent = answered + ' of ' + qs.length + ' answered' + (best != null ? ' · best so far ' + best + '/' + qs.length : '');
         } else {
           if (best == null || score > best) { state.scores[id] = score; save(state); }
+          quiz.dispatchEvent(new CustomEvent('quizdone', { bubbles: true, detail: { score: score, total: qs.length } }));
           out.textContent = 'You scored ' + score + ' out of ' + qs.length +
             (score === qs.length ? ' — excellent, مُمْتَاز!' : score >= qs.length * 0.6 ? ' — good work.' : ' — review the lesson and try again.');
         }
@@ -291,12 +299,57 @@
     if (speechSynthesis.addEventListener) speechSynthesis.addEventListener('voiceschanged', pick);
   }
 
+  /* Recorded conversations: plays the lines in order and highlights the speaker. */
+  function initDialogues(root) {
+    root.querySelectorAll('.dialogue').forEach(function (box) {
+      var lines = [].slice.call(box.querySelectorAll('.line'));
+      var audio = new Audio(), i = -1, playing = false;
+      var bar = el('div', { class: 'dialogue-bar' },
+        '<button type="button" class="btn primary play">▶ Play conversation</button>' +
+        (box.dataset.transcript === 'never' ? '' : '<button type="button" class="btn show">Show transcript</button>') +
+        '<label class="slow"><input type="checkbox"> Slower</label>');
+      box.prepend(bar);
+      var play = bar.querySelector('.play'), slow = bar.querySelector('input');
+      function stop() {
+        playing = false; audio.pause(); i = -1;
+        lines.forEach(function (l) { l.classList.remove('now'); });
+        play.textContent = '▶ Play again';
+      }
+      function step() {
+        i++;
+        lines.forEach(function (l) { l.classList.remove('now'); });
+        if (i >= lines.length) { stop(); return; }
+        lines[i].classList.add('now');
+        audio.src = lines[i].dataset.src;
+        audio.playbackRate = slow.checked ? 0.75 : 1;
+        audio.play().catch(stop);
+      }
+      audio.addEventListener('ended', function () { if (playing) setTimeout(step, 450); });
+      audio.addEventListener('error', function () { if (playing) stop(); });
+      play.addEventListener('click', function () {
+        if (playing) { stop(); return; }
+        playing = true; i = -1; play.textContent = '■ Stop'; step();
+      });
+      var show = bar.querySelector('.show');
+      if (show) show.addEventListener('click', function () {
+        var open = box.classList.toggle('open');
+        show.textContent = open ? 'Hide transcript' : 'Show transcript';
+      });
+    });
+  }
+
+  window.ArabicLessons = {
+    lessons: LESSONS,
+    get: function () { return state; },
+    set: function (k, v) { state[k] = v; save(state); }
+  };
+
   /* ---------- home and contents pages ---------- */
   function cardHTML(l) {
     return '<a class="card" href="' + l.file + '" data-n="' + l.n + '" data-level="' + l.level + '">' +
       '<div class="card-top"><span class="num">' + l.n + '</span><span class="ar" lang="ar" dir="rtl">' + l.ar + '</span></div>' +
       '<h3>' + l.title + '</h3><p>' + l.desc + '</p>' +
-      '<span class="go">' + (state.done[l.n] ? '✓ Completed · review' : 'Open lesson →') + '</span></a>';
+      '<span class="go">' + (state.done[l.n] ? '✓ Completed · review' : l.n < startAt() ? 'Below your level · optional review' : l.n === startAt() && state.placement ? '★ Your starting point →' : 'Open lesson →') + '</span></a>';
   }
 
   function initHome() {
@@ -312,7 +365,17 @@
     if (cont) {
       var nx = nextUp(), d = doneCount();
       cont.href = nx.file;
-      cont.textContent = d === 0 ? 'Start with lesson 1 →' : d === LESSONS.length ? 'Review from lesson 1 →' : 'Continue: lesson ' + nx.n + ' · ' + nx.title + ' →';
+      if (!state.placement && d === 0) {
+        cont.href = 'assess.html';
+        cont.textContent = 'Find my level (10 min test) →';
+      } else {
+        cont.textContent = d === LESSONS.length ? 'Review from lesson 1 →' : 'Continue: lesson ' + nx.n + ' · ' + nx.title + ' →';
+      }
+    }
+    var lv = document.getElementById('level-line');
+    if (lv && state.placement) {
+      lv.innerHTML = 'Your level: <strong>' + state.placement.label + '</strong> · starting at lesson ' + state.placement.start +
+        ' · <a href="assess.html">retake the test</a>';
     }
   }
 
@@ -349,10 +412,12 @@
     if (n) initLesson(n);
     else if (body.dataset.page === 'home') initHome();
     else if (body.dataset.page === 'contents') initContents();
+    else if (body.dataset.page) buildTopbar(0, false);
 
     wrapTables(document);
     initQuizzes(document, n);
     initSpeech(document);
+    initDialogues(document);
     paintProgress();
 
     if (!document.querySelector('.site-foot')) {

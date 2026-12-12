@@ -1,158 +1,295 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Arabic Grammar – Verb Doubling</title>
-  <link rel="stylesheet" href="css/styles.css" />
-  <!-- Google tag (gtag.js) -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-E8RSVHS80Z"></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-    gtag('config', 'G-E8RSVHS80Z');
-  </script>
-  <style>
-    .doubled-letter {
-      color: #d32f2f;
-      font-weight: bold;
-    }
-    .form-box {
-      background: #f1f8e9;
-      border-left: 4px solid #689f38;
-      padding: 15px;
-      margin: 20px 0;
-      border-radius: 0 8px 8px 0;
-    }
-  </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lesson 16: Verb Forms II &amp; IV (فَعَّلَ وَأَفْعَلَ) – Arabic Lessons</title>
+  <meta name="description" content="How Arabic builds new verbs from a root: the map of forms I to X, then Form II (fa‘‘ala) and Form IV (af‘ala) with meanings, conjugation tables and commands.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/site.js"></script>
 </head>
-<body>
-  <div class="container">
-    <h1>📌 Verb Doubling in Arabic (التضعيف)</h1>
-    <p><strong>الفعل المضعف</strong> — Form II, IV and Beyond</p>
-    
-    <div class="note">
-      Arabic verb doubling (تضعيف) refers to verbs where the second and third root letters are identical, creating intensive or causative meanings.
-    </div>
+<body data-lesson="16">
+<main class="lesson">
 
-    <h2>✅ Key Doubled Verb Forms:</h2>
-    <table>
-      <tr>
-        <th>Form</th>
-        <th>Pattern</th>
-        <th>Example</th>
-        <th>Meaning Shift</th>
-      </tr>
-      <tr>
-        <td>Form I</td>
-        <td class="arabic">فَعَلَ</td>
-        <td class="arabic">مَدَّ</td>
-        <td>Basic action (to extend)</td>
-      </tr>
-      <tr>
-        <td>Form II</td>
-        <td class="arabic">فَعَّلَ</td>
-        <td class="arabic">مَدَّدَ</td>
-        <td>Intensive/causative (to prolong)</td>
-      </tr>
-      <tr>
-        <td>Form IV</td>
-        <td class="arabic">أَفْعَلَ</td>
-        <td class="arabic">أَمَدَّ</td>
-        <td>Causative (to cause to extend)</td>
-      </tr>
-    </table>
+  <header class="lesson-head">
+    <h1>Verb Forms II &amp; IV</h1>
+    <p class="ar-title" lang="ar" dir="rtl">فَعَّلَ وَأَفْعَلَ</p>
+    <p class="lead">Arabic does not need a new word for every new action. It takes a root you already know and pours it into a new mould. Double the middle letter, or add a hamzah at the front, and “he knew” becomes “he taught”.</p>
+  </header>
 
-    <h2>🎯 Form II Doubling Rules:</h2>
-    <div class="form-box">
-      <h3>1. Structure</h3>
-      <p>Second radical is doubled with shaddah:</p>
-      <div class="arabic-large">فَـ<u>عَّ</u>ـلَ</div>
-      
-      <h3>2. Meaning Changes</h3>
-      <ul>
-        <li><strong>Intensification</strong>: <span class="arabic">قَطَعَ</span> (cut) → <span class="arabic">قَطَّعَ</span> (cut into pieces)</li>
-        <li><strong>Causation</strong>: <span class="arabic">عَلِمَ</span> (know) → <span class="arabic">عَلَّمَ</span> (teach)</li>
-        <li><strong>Repetition</strong>: <span class="arabic">دَقَّ</span> (knocked repeatedly)</li>
-      </ul>
-      
-      <h3>3. Conjugation Example (مَدَّدَ)</h3>
-      <div class="example">
-        <span class="arabic">يُمَدِّدُ</span> (he prolongs, present)<br>
-        <span class="arabic">مَدَّدُوا</span> (they prolonged, past)
-      </div>
-    </div>
+  <section class="goals">
+    <h2>In this lesson</h2>
+    <ul>
+      <li>What a “derived form” is, with a quick map of forms I to X</li>
+      <li>Form II <span class="ar" lang="ar" dir="rtl">فَعَّلَ</span>: its pattern, meanings and conjugation</li>
+      <li>Form IV <span class="ar" lang="ar" dir="rtl">أَفْعَلَ</span>: its pattern, meanings and conjugation</li>
+      <li>The ḍammah on the present-tense prefix, and how to make commands</li>
+      <li>How to tell a Form II verb from a doubled-root verb such as <span class="ar" lang="ar" dir="rtl">مَدَّ</span></li>
+    </ul>
+  </section>
 
-    <h2>📘 Form IV Doubling Rules:</h2>
-    <div class="form-box">
-      <h3>1. Structure</h3>
-      <p>Hamza prefix + doubled second radical:</p>
-      <div class="arabic-large">أَفْـ<u>عَّ</u>ـلَ</div>
-      
-      <h3>2. Meaning Changes</h3>
-      <ul>
-        <li><strong>Strong causation</strong>: <span class="arabic">أَكْرَمَ</span> (honored someone)</li>
-        <li><strong>Transformative</strong>: <span class="arabic">أَحَبَّ</span> (made someone love)</li>
-      </ul>
-      
-      <h3>3. Conjugation Example (أَمَدَّ)</h3>
-      <div class="example">
-        <span class="arabic">يُمِدُّ</span> (he causes to extend, present)<br>
-        <span class="arabic">أَمَدُّوا</span> (they caused to extend, past)
-      </div>
-    </div>
+  <p>In <a href="10_verbs.html">lesson 10</a> you met the three-letter root and conjugated <span class="ar" lang="ar" dir="rtl">كَتَبَ</span> / <span class="ar" lang="ar" dir="rtl">يَكْتُبُ</span>. In <a href="11_verb_types.html">lesson 11</a> you saw that a verb is either transitive (it takes an object) or intransitive (it does not). All of those verbs were the plain, basic shape. Grammarians call that shape <strong>Form I</strong>. This lesson shows what happens when letters are added to it.</p>
 
-    <h2>📝 Doubled Verb Types:</h2>
-    <table>
-      <tr>
-        <th>Type</th>
-        <th>Root</th>
-        <th>Example</th>
-        <th>Challenge</th>
-      </tr>
-      <tr>
-        <td>Regular</td>
-        <td class="arabic">م-د-د</td>
-        <td class="arabic">مَدَّ</td>
-        <td>Normal conjugation</td>
-      </tr>
-      <tr>
-        <td>Assimilated</td>
-        <td class="arabic">و-د-د</td>
-        <td class="arabic">وَدَّ</td>
-        <td>Initial weak letter</td>
-      </tr>
-      <tr>
-        <td>Hollow</td>
-        <td class="arabic">ق-و-ل</td>
-        <td class="arabic">قَالَ</td>
-        <td>Middle weak letter</td>
-      </tr>
-    </table>
-
-    <h3>🧠 Pronunciation Tips:</h3>
-    <div class="example-box">
-      <p><strong>Shaddah Emphasis</strong>: Hold the doubled consonant twice as long</p>
-      <p><span class="arabic">مَدَّ</span> = mad-da (not ma-da)</p>
-      <p><span class="arabic">يُمَدِّدُ</span> = yu-ma-ddi-du (4 syllables)</p>
-    </div>
-
-    <div class="practice-box">
-      <h3>✍️ Practice:</h3>
-      <p>Convert these Form I verbs to Form II:</p>
-      <ol>
-        <li><span class="arabic">كَسَرَ</span> (break) → <span class="hint"><span class="arabic">كَسَّرَ</span> (shatter)</span></li>
-        <li><span class="arabic">ضَرَبَ</span> (hit) → <span class="hint"><span class="arabic">ضَرَّبَ</span> (hit repeatedly)</span></li>
-        <li><span class="arabic">فَهِمَ</span> (understand) → <span class="hint"><span class="arabic">فَهَّمَ</span> (explain)</span></li>
-      </ol>
-    </div>
-
-    <div class="nav-buttons">
-      <a href="15_negation.html">⬅️ Previous Lesson</a>
-      <a href="index.html">📚 View All Lessons</a>
-      <a href="17_advanced_sentences.html">Next Lesson ➡️</a>
-    </div>
+  <h2>The idea of verb forms</h2>
+  <p>Grammarians use the root <span class="ar" lang="ar" dir="rtl">ف ع ل</span> as a stand-in for any root: <span class="ar" lang="ar" dir="rtl">ف</span> is the first root letter, <span class="ar" lang="ar" dir="rtl">ع</span> the second and <span class="ar" lang="ar" dir="rtl">ل</span> the third. So the pattern <span class="ar" lang="ar" dir="rtl">فَعَلَ</span> describes <span class="ar" lang="ar" dir="rtl">كَتَبَ</span>, <span class="ar" lang="ar" dir="rtl">ذَهَبَ</span> and <span class="ar" lang="ar" dir="rtl">نَصَرَ</span> all at once.</p>
+  <p>A <strong>derived form</strong> is a pattern that adds something to the three root letters: a doubled letter, a hamzah, a long vowel, a <span class="ar" lang="ar" dir="rtl">تَـ</span>. Each pattern adds a typical shade of meaning. Western books number the forms I to X. You only need to <em>recognise</em> this map for now. The two forms in bold are the ones you will learn properly today.</p>
+  <table>
+    <thead><tr><th>Form</th><th>Pattern</th><th>Typical meaning</th><th>Example</th><th>Meaning</th></tr></thead>
+    <tbody>
+      <tr><td>I</td><td class="ar" lang="ar" dir="rtl">فَعَلَ</td><td>The basic action</td><td class="ar" lang="ar" dir="rtl">كَتَبَ</td><td>he wrote</td></tr>
+      <tr><td><strong>II</strong></td><td class="ar" lang="ar" dir="rtl">فَ<span class="hl">عَّ</span>لَ</td><td>Making someone do it; doing it intensely</td><td class="ar" lang="ar" dir="rtl">عَلَّمَ</td><td>he taught</td></tr>
+      <tr><td>III</td><td class="ar" lang="ar" dir="rtl">فَ<span class="hl">ا</span>عَلَ</td><td>Doing it to or with someone</td><td class="ar" lang="ar" dir="rtl">قَاتَلَ</td><td>he fought (someone)</td></tr>
+      <tr><td><strong>IV</strong></td><td class="ar" lang="ar" dir="rtl"><span class="hl">أَ</span>فْعَلَ</td><td>Making someone or something do it</td><td class="ar" lang="ar" dir="rtl">أَرْسَلَ</td><td>he sent</td></tr>
+      <tr><td>V</td><td class="ar" lang="ar" dir="rtl"><span class="hl">تَ</span>فَ<span class="hl">عَّ</span>لَ</td><td>The result of Form II on oneself</td><td class="ar" lang="ar" dir="rtl">تَعَلَّمَ</td><td>he learned</td></tr>
+      <tr><td>VI</td><td class="ar" lang="ar" dir="rtl"><span class="hl">تَ</span>فَ<span class="hl">ا</span>عَلَ</td><td>Doing it to one another</td><td class="ar" lang="ar" dir="rtl">تَعَاوَنَ</td><td>he cooperated</td></tr>
+      <tr><td>VII</td><td class="ar" lang="ar" dir="rtl"><span class="hl">اِنْ</span>فَعَلَ</td><td>It happened to it (passive-like)</td><td class="ar" lang="ar" dir="rtl">اِنْكَسَرَ</td><td>it broke, it got broken</td></tr>
+      <tr><td>VIII</td><td class="ar" lang="ar" dir="rtl"><span class="hl">اِ</span>فْ<span class="hl">تَ</span>عَلَ</td><td>Doing it for oneself, with effort</td><td class="ar" lang="ar" dir="rtl">اِجْتَمَعَ</td><td>he met, gathered (with others)</td></tr>
+      <tr><td>IX</td><td class="ar" lang="ar" dir="rtl"><span class="hl">اِ</span>فْعَ<span class="hl">لَّ</span></td><td>Becoming a colour</td><td class="ar" lang="ar" dir="rtl">اِحْمَرَّ</td><td>it turned red</td></tr>
+      <tr><td>X</td><td class="ar" lang="ar" dir="rtl"><span class="hl">اِسْتَ</span>فْعَلَ</td><td>Asking for it, seeking it</td><td class="ar" lang="ar" dir="rtl">اِسْتَغْفَرَ</td><td>he sought forgiveness</td></tr>
+    </tbody>
+  </table>
+  <div class="note">
+    <p><strong>The meanings are tendencies, not laws.</strong> A pattern tells you what a verb is <em>likely</em> to mean. Always confirm the real meaning in a dictionary. Also, not every root is used in every form.</p>
   </div>
+
+  <h2>Form II: <span class="ar" lang="ar" dir="rtl">فَعَّلَ</span></h2>
+  <p>To make Form II, put a <strong>shaddah on the middle root letter</strong>. Nothing else is added.</p>
+  <table>
+    <thead><tr><th></th><th>Pattern</th><th>Example</th><th>Transliteration</th><th>Meaning</th></tr></thead>
+    <tbody>
+      <tr><td>Past</td><td class="ar" lang="ar" dir="rtl">فَ<span class="hl">عَّ</span>لَ</td><td class="ar" lang="ar" dir="rtl">عَ<span class="hl">لَّ</span>مَ</td><td class="tr">‘allama</td><td>he taught</td></tr>
+      <tr><td>Present</td><td class="ar" lang="ar" dir="rtl"><span class="hl">يُ</span>فَ<span class="hl">عِّ</span>لُ</td><td class="ar" lang="ar" dir="rtl"><span class="hl">يُ</span>عَ<span class="hl">لِّ</span>مُ</td><td class="tr">yu‘allimu</td><td>he teaches</td></tr>
+      <tr><td>Verbal noun (maṣdar)</td><td class="ar" lang="ar" dir="rtl">تَفْعِيلٌ</td><td class="ar" lang="ar" dir="rtl">تَعْلِيمٌ</td><td class="tr">ta‘līmun</td><td>teaching, education</td></tr>
+    </tbody>
+  </table>
+  <p>The <strong>maṣdar</strong> is the noun that names the action itself (“teaching”). Each form has its own maṣdar pattern, which is why it is worth learning with the verb.</p>
+
+  <h3>What Form II means</h3>
+  <p><strong>1. Causative: making someone do the action.</strong> This is the most common meaning. If the Form I verb had no object, Form II gains one. If it already had one object, Form II can take two.</p>
+  <p><strong>2. Intensive: doing the action thoroughly or repeatedly.</strong></p>
+  <table>
+    <thead><tr><th>Form I</th><th>Meaning</th><th>Form II</th><th>Meaning</th><th>Kind</th></tr></thead>
+    <tbody>
+      <tr><td class="ar" lang="ar" dir="rtl">عَلِمَ</td><td>he knew</td><td class="ar" lang="ar" dir="rtl">عَ<span class="hl">لَّ</span>مَ</td><td>he taught (made someone know)</td><td>Causative</td></tr>
+      <tr><td class="ar" lang="ar" dir="rtl">دَرَسَ</td><td>he studied</td><td class="ar" lang="ar" dir="rtl">دَ<span class="hl">رَّ</span>سَ</td><td>he taught (made someone study)</td><td>Causative</td></tr>
+      <tr><td class="ar" lang="ar" dir="rtl">نَزَلَ</td><td>he came down</td><td class="ar" lang="ar" dir="rtl">نَ<span class="hl">زَّ</span>لَ</td><td>he sent down</td><td>Causative</td></tr>
+      <tr><td class="ar" lang="ar" dir="rtl">فَهِمَ</td><td>he understood</td><td class="ar" lang="ar" dir="rtl">فَ<span class="hl">هَّ</span>مَ</td><td>he explained (made someone understand)</td><td>Causative</td></tr>
+      <tr><td class="ar" lang="ar" dir="rtl">كَسَرَ</td><td>he broke</td><td class="ar" lang="ar" dir="rtl">كَ<span class="hl">سَّ</span>رَ</td><td>he smashed to pieces</td><td>Intensive</td></tr>
+      <tr><td class="ar" lang="ar" dir="rtl">قَطَعَ</td><td>he cut</td><td class="ar" lang="ar" dir="rtl">قَ<span class="hl">طَّ</span>عَ</td><td>he cut up, chopped</td><td>Intensive</td></tr>
+    </tbody>
+  </table>
+  <div class="ex-grid">
+    <div class="ex"><p class="ar" lang="ar" dir="rtl"><span class="hl">عَلَّمَ</span> الْقُرْآنَ</p><p class="tr">‘allama l-qur’āna</p><p class="en">He taught the Qur’an. (Sūrat ar-Raḥmān 55:2)</p><p class="why">Form II of <span class="ar" lang="ar" dir="rtl">عَلِمَ</span>. The thing taught is the object, in naṣb.</p></div>
+    <div class="ex"><p class="ar" lang="ar" dir="rtl"><span class="hl">دَرَّسَ</span> الْمُعَلِّمُ الطُّلَّابَ</p><p class="tr">darrasa l-mu‘allimu ṭ-ṭullāba</p><p class="en">The teacher taught the students.</p><p class="why"><span class="ar" lang="ar" dir="rtl">دَرَسَ</span> “he studied” becomes “he made others study”.</p></div>
+    <div class="ex"><p class="ar" lang="ar" dir="rtl"><span class="hl">كَسَّرَ</span> الْوَلَدُ الْكُوبَ</p><p class="tr">kassara l-waladu l-kūba</p><p class="en">The boy smashed the cup.</p><p class="why">Stronger than <span class="ar" lang="ar" dir="rtl">كَسَرَ</span> “he broke”.</p></div>
+  </div>
+  <div class="tip">
+    <h3>Words you already know</h3>
+    <p><span class="ar" lang="ar" dir="rtl">مُعَلِّمٌ</span> (teacher) is “one who does <span class="ar" lang="ar" dir="rtl">عَلَّمَ</span>”, and <span class="ar" lang="ar" dir="rtl">مُدَرِّسٌ</span> (teacher) is “one who does <span class="ar" lang="ar" dir="rtl">دَرَّسَ</span>”. The shaddah in those nouns comes straight from Form II. Many maṣdars are everyday words too: <span class="ar" lang="ar" dir="rtl">تَعْلِيمٌ</span> education, <span class="ar" lang="ar" dir="rtl">تَدْرِيسٌ</span> teaching, <span class="ar" lang="ar" dir="rtl">تَنْزِيلٌ</span> sending down, <span class="ar" lang="ar" dir="rtl">تَكْبِيرٌ</span> saying “Allāhu akbar”.</p>
+  </div>
+
+  <h3>Conjugating <span class="ar" lang="ar" dir="rtl">عَلَّمَ</span></h3>
+  <p>The endings are exactly the ones you learned for <span class="ar" lang="ar" dir="rtl">كَتَبَ</span> in <a href="10_verbs.html">lesson 10</a>. Only the stem is different: <span class="ar" lang="ar" dir="rtl">عَلَّمْـ</span> in the past, <span class="ar" lang="ar" dir="rtl">ـعَلِّمُ</span> in the present.</p>
+  <table>
+    <thead><tr><th>Person</th><th>Pronoun</th><th>Past</th><th>Present</th><th>Meaning (past / present)</th></tr></thead>
+    <tbody>
+      <tr><td>he</td><td class="ar" lang="ar" dir="rtl">هُوَ</td><td class="ar" lang="ar" dir="rtl">عَلَّمَ</td><td class="ar" lang="ar" dir="rtl"><span class="hl">يُ</span>عَلِّمُ</td><td>he taught / teaches</td></tr>
+      <tr><td>she</td><td class="ar" lang="ar" dir="rtl">هِيَ</td><td class="ar" lang="ar" dir="rtl">عَلَّمَتْ</td><td class="ar" lang="ar" dir="rtl"><span class="hl">تُ</span>عَلِّمُ</td><td>she taught / teaches</td></tr>
+      <tr><td>you (m.)</td><td class="ar" lang="ar" dir="rtl">أَنْتَ</td><td class="ar" lang="ar" dir="rtl">عَلَّمْتَ</td><td class="ar" lang="ar" dir="rtl"><span class="hl">تُ</span>عَلِّمُ</td><td>you taught / teach</td></tr>
+      <tr><td>you (f.)</td><td class="ar" lang="ar" dir="rtl">أَنْتِ</td><td class="ar" lang="ar" dir="rtl">عَلَّمْتِ</td><td class="ar" lang="ar" dir="rtl"><span class="hl">تُ</span>عَلِّمِينَ</td><td>you taught / teach</td></tr>
+      <tr><td>I</td><td class="ar" lang="ar" dir="rtl">أَنَا</td><td class="ar" lang="ar" dir="rtl">عَلَّمْتُ</td><td class="ar" lang="ar" dir="rtl"><span class="hl">أُ</span>عَلِّمُ</td><td>I taught / teach</td></tr>
+      <tr><td>they (m.)</td><td class="ar" lang="ar" dir="rtl">هُمْ</td><td class="ar" lang="ar" dir="rtl">عَلَّمُوا</td><td class="ar" lang="ar" dir="rtl"><span class="hl">يُ</span>عَلِّمُونَ</td><td>they taught / teach</td></tr>
+      <tr><td>they (f.)</td><td class="ar" lang="ar" dir="rtl">هُنَّ</td><td class="ar" lang="ar" dir="rtl">عَلَّمْنَ</td><td class="ar" lang="ar" dir="rtl"><span class="hl">يُ</span>عَلِّمْنَ</td><td>they taught / teach</td></tr>
+      <tr><td>you (m. pl.)</td><td class="ar" lang="ar" dir="rtl">أَنْتُمْ</td><td class="ar" lang="ar" dir="rtl">عَلَّمْتُمْ</td><td class="ar" lang="ar" dir="rtl"><span class="hl">تُ</span>عَلِّمُونَ</td><td>you taught / teach</td></tr>
+      <tr><td>we</td><td class="ar" lang="ar" dir="rtl">نَحْنُ</td><td class="ar" lang="ar" dir="rtl">عَلَّمْنَا</td><td class="ar" lang="ar" dir="rtl"><span class="hl">نُ</span>عَلِّمُ</td><td>we taught / teach</td></tr>
+    </tbody>
+  </table>
+
+  <h2>Form IV: <span class="ar" lang="ar" dir="rtl">أَفْعَلَ</span></h2>
+  <p>To make Form IV, put a <strong>hamzah with fatḥah in front</strong> of the root and place a sukūn on the first root letter.</p>
+  <table>
+    <thead><tr><th></th><th>Pattern</th><th>Example</th><th>Transliteration</th><th>Meaning</th></tr></thead>
+    <tbody>
+      <tr><td>Past</td><td class="ar" lang="ar" dir="rtl"><span class="hl">أَ</span>فْعَلَ</td><td class="ar" lang="ar" dir="rtl"><span class="hl">أَ</span>رْسَلَ</td><td class="tr">arsala</td><td>he sent</td></tr>
+      <tr><td>Present</td><td class="ar" lang="ar" dir="rtl"><span class="hl">يُ</span>فْعِلُ</td><td class="ar" lang="ar" dir="rtl"><span class="hl">يُ</span>رْسِلُ</td><td class="tr">yursilu</td><td>he sends</td></tr>
+      <tr><td>Verbal noun (maṣdar)</td><td class="ar" lang="ar" dir="rtl">إِفْعَالٌ</td><td class="ar" lang="ar" dir="rtl">إِرْسَالٌ</td><td class="tr">irsālun</td><td>sending</td></tr>
+    </tbody>
+  </table>
+
+  <h3>What Form IV means</h3>
+  <p>Form IV is mainly <strong>causative</strong>: it makes someone or something do the Form I action. An intransitive verb becomes transitive.</p>
+  <table>
+    <thead><tr><th>Form I</th><th>Meaning</th><th>Form IV</th><th>Meaning</th><th>Maṣdar</th></tr></thead>
+    <tbody>
+      <tr><td class="ar" lang="ar" dir="rtl">نَزَلَ</td><td>he came down</td><td class="ar" lang="ar" dir="rtl"><span class="hl">أَ</span>نْزَلَ</td><td>he sent down</td><td class="ar" lang="ar" dir="rtl">إِنْزَالٌ</td></tr>
+      <tr><td class="ar" lang="ar" dir="rtl">خَرَجَ</td><td>he went out</td><td class="ar" lang="ar" dir="rtl"><span class="hl">أَ</span>خْرَجَ</td><td>he took out, brought out</td><td class="ar" lang="ar" dir="rtl">إِخْرَاجٌ</td></tr>
+      <tr><td class="ar" lang="ar" dir="rtl">جَلَسَ</td><td>he sat</td><td class="ar" lang="ar" dir="rtl"><span class="hl">أَ</span>جْلَسَ</td><td>he seated (someone)</td><td class="ar" lang="ar" dir="rtl">إِجْلَاسٌ</td></tr>
+      <tr><td class="ar" lang="ar" dir="rtl">دَخَلَ</td><td>he entered</td><td class="ar" lang="ar" dir="rtl"><span class="hl">أَ</span>دْخَلَ</td><td>he brought in, admitted</td><td class="ar" lang="ar" dir="rtl">إِدْخَالٌ</td></tr>
+      <tr><td class="ar" lang="ar" dir="rtl">سَلِمَ</td><td>he was safe</td><td class="ar" lang="ar" dir="rtl"><span class="hl">أَ</span>سْلَمَ</td><td>he submitted, became a Muslim</td><td class="ar" lang="ar" dir="rtl">إِسْلَامٌ</td></tr>
+      <tr><td>(not used in Form I)</td><td></td><td class="ar" lang="ar" dir="rtl"><span class="hl">أَ</span>رْسَلَ</td><td>he sent</td><td class="ar" lang="ar" dir="rtl">إِرْسَالٌ</td></tr>
+    </tbody>
+  </table>
+  <div class="ex-grid">
+    <div class="ex"><p class="ar" lang="ar" dir="rtl">إِنَّا <span class="hl">أَنْزَلْنَاهُ</span> فِي لَيْلَةِ الْقَدْرِ</p><p class="tr">innā anzalnāhu fī laylati l-qadri</p><p class="en">Indeed, We sent it down in the Night of Decree. (Sūrat al-Qadr 97:1)</p><p class="why"><span class="ar" lang="ar" dir="rtl">أَنْزَلْ</span> + <span class="ar" lang="ar" dir="rtl">نَا</span> (we) + <span class="ar" lang="ar" dir="rtl">هُ</span> (it). The word <span class="ar" lang="ar" dir="rtl">إِنَّ</span> is covered in <a href="17_advanced_sentences.html">lesson 17</a>.</p></div>
+    <div class="ex"><p class="ar" lang="ar" dir="rtl">وَمَا <span class="hl">أَرْسَلْنَاكَ</span> إِلَّا رَحْمَةً لِلْعَالَمِينَ</p><p class="tr">wa-mā arsalnāka illā raḥmatan lil-‘ālamīna</p><p class="en">And We have not sent you except as a mercy to the worlds. (Sūrat al-Anbiyā’ 21:107)</p><p class="why"><span class="ar" lang="ar" dir="rtl">أَرْسَلْ</span> + <span class="ar" lang="ar" dir="rtl">نَا</span> (we) + <span class="ar" lang="ar" dir="rtl">كَ</span> (you).</p></div>
+    <div class="ex"><p class="ar" lang="ar" dir="rtl"><span class="hl">أَخْرَجَ</span> الطَّالِبُ الْكِتَابَ مِنَ الْحَقِيبَةِ</p><p class="tr">akhraja ṭ-ṭālibu l-kitāba mina l-ḥaqībati</p><p class="en">The student took the book out of the bag.</p><p class="why"><span class="ar" lang="ar" dir="rtl">خَرَجَ</span> “went out” becomes “made go out”.</p></div>
+  </div>
+  <div class="note">
+    <p><strong>Not every Form IV verb is a neat causative.</strong> <span class="ar" lang="ar" dir="rtl">أَسْلَمَ</span> means “he submitted” and <span class="ar" lang="ar" dir="rtl">أَرْسَلَ</span> has no Form I in normal use. Learn such verbs as words in their own right. Their maṣdars are well known: <span class="ar" lang="ar" dir="rtl">إِسْلَامٌ</span> (Islam, submission), <span class="ar" lang="ar" dir="rtl">إِيمَانٌ</span> (faith, from <span class="ar" lang="ar" dir="rtl">آمَنَ</span>).</p>
+  </div>
+  <div class="note">
+    <p><strong><span class="ar" lang="ar" dir="rtl">نَزَّلَ</span> and <span class="ar" lang="ar" dir="rtl">أَنْزَلَ</span></strong> both mean “he sent down”, and the Qur’an uses both. Many scholars explain that <span class="ar" lang="ar" dir="rtl">نَزَّلَ</span> (Form II) suggests sending down step by step, while <span class="ar" lang="ar" dir="rtl">أَنْزَلَ</span> (Form IV) suggests sending down as a whole. When one root has both forms, expect a small difference like this.</p>
+  </div>
+
+  <h3>Conjugating <span class="ar" lang="ar" dir="rtl">أَرْسَلَ</span></h3>
+  <p>Again the endings are the familiar ones. Notice that the hamzah of the past <strong>disappears in the present</strong>: we say <span class="ar" lang="ar" dir="rtl">يُرْسِلُ</span>, never <span class="ar" lang="ar" dir="rtl">يُأَرْسِلُ</span>.</p>
+  <table>
+    <thead><tr><th>Person</th><th>Pronoun</th><th>Past</th><th>Present</th><th>Meaning (past / present)</th></tr></thead>
+    <tbody>
+      <tr><td>he</td><td class="ar" lang="ar" dir="rtl">هُوَ</td><td class="ar" lang="ar" dir="rtl">أَرْسَلَ</td><td class="ar" lang="ar" dir="rtl"><span class="hl">يُ</span>رْسِلُ</td><td>he sent / sends</td></tr>
+      <tr><td>she</td><td class="ar" lang="ar" dir="rtl">هِيَ</td><td class="ar" lang="ar" dir="rtl">أَرْسَلَتْ</td><td class="ar" lang="ar" dir="rtl"><span class="hl">تُ</span>رْسِلُ</td><td>she sent / sends</td></tr>
+      <tr><td>you (m.)</td><td class="ar" lang="ar" dir="rtl">أَنْتَ</td><td class="ar" lang="ar" dir="rtl">أَرْسَلْتَ</td><td class="ar" lang="ar" dir="rtl"><span class="hl">تُ</span>رْسِلُ</td><td>you sent / send</td></tr>
+      <tr><td>you (f.)</td><td class="ar" lang="ar" dir="rtl">أَنْتِ</td><td class="ar" lang="ar" dir="rtl">أَرْسَلْتِ</td><td class="ar" lang="ar" dir="rtl"><span class="hl">تُ</span>رْسِلِينَ</td><td>you sent / send</td></tr>
+      <tr><td>I</td><td class="ar" lang="ar" dir="rtl">أَنَا</td><td class="ar" lang="ar" dir="rtl">أَرْسَلْتُ</td><td class="ar" lang="ar" dir="rtl"><span class="hl">أُ</span>رْسِلُ</td><td>I sent / send</td></tr>
+      <tr><td>they (m.)</td><td class="ar" lang="ar" dir="rtl">هُمْ</td><td class="ar" lang="ar" dir="rtl">أَرْسَلُوا</td><td class="ar" lang="ar" dir="rtl"><span class="hl">يُ</span>رْسِلُونَ</td><td>they sent / send</td></tr>
+      <tr><td>they (f.)</td><td class="ar" lang="ar" dir="rtl">هُنَّ</td><td class="ar" lang="ar" dir="rtl">أَرْسَلْنَ</td><td class="ar" lang="ar" dir="rtl"><span class="hl">يُ</span>رْسِلْنَ</td><td>they sent / send</td></tr>
+      <tr><td>you (m. pl.)</td><td class="ar" lang="ar" dir="rtl">أَنْتُمْ</td><td class="ar" lang="ar" dir="rtl">أَرْسَلْتُمْ</td><td class="ar" lang="ar" dir="rtl"><span class="hl">تُ</span>رْسِلُونَ</td><td>you sent / send</td></tr>
+      <tr><td>we</td><td class="ar" lang="ar" dir="rtl">نَحْنُ</td><td class="ar" lang="ar" dir="rtl">أَرْسَلْنَا</td><td class="ar" lang="ar" dir="rtl"><span class="hl">نُ</span>رْسِلُ</td><td>we sent / send</td></tr>
+    </tbody>
+  </table>
+
+  <h2>The present prefix takes ḍammah</h2>
+  <p>In Form I the present-tense prefix has a fatḥah: <span class="ar" lang="ar" dir="rtl">يَكْتُبُ</span>, <span class="ar" lang="ar" dir="rtl">تَكْتُبُ</span>, <span class="ar" lang="ar" dir="rtl">أَكْتُبُ</span>, <span class="ar" lang="ar" dir="rtl">نَكْتُبُ</span>. In Forms II and IV it has a <strong>ḍammah</strong>, and the letter before the last has a <strong>kasrah</strong>.</p>
+  <table>
+    <thead><tr><th>Form</th><th>Past</th><th>Letters in the past</th><th>Present</th><th>Prefix vowel</th></tr></thead>
+    <tbody>
+      <tr><td>I</td><td class="ar" lang="ar" dir="rtl">كَتَبَ</td><td>3</td><td class="ar" lang="ar" dir="rtl"><span class="hl">يَ</span>كْتُبُ</td><td>fatḥah (ya-)</td></tr>
+      <tr><td>II</td><td class="ar" lang="ar" dir="rtl">عَلَّمَ</td><td>4 (the doubled letter counts twice)</td><td class="ar" lang="ar" dir="rtl"><span class="hl">يُ</span>عَلِّمُ</td><td>ḍammah (yu-)</td></tr>
+      <tr><td>IV</td><td class="ar" lang="ar" dir="rtl">أَرْسَلَ</td><td>4</td><td class="ar" lang="ar" dir="rtl"><span class="hl">يُ</span>رْسِلُ</td><td>ḍammah (yu-)</td></tr>
+    </tbody>
+  </table>
+  <p>The rule is simple: <strong>if the past tense has four letters, the present prefix takes ḍammah.</strong></p>
+  <div class="warn">
+    <p><strong>Do not confuse this with the passive.</strong> In <a href="12_advanced_verbs.html">lesson 12</a> you learned that the passive present also begins with ḍammah: <span class="ar" lang="ar" dir="rtl">يُكْتَبُ</span> “it is written”. Look at the vowel before the last letter. A <strong>kasrah</strong> means an active Form II or IV verb; a <strong>fatḥah</strong> means the passive. Compare <span class="ar" lang="ar" dir="rtl">يُرْ<span class="hl">سِ</span>لُ</span> <span class="tr">yursilu</span> “he sends” with <span class="ar" lang="ar" dir="rtl">يُرْ<span class="hl">سَ</span>لُ</span> <span class="tr">yursalu</span> “he is sent”.</p>
+  </div>
+
+  <h2>Commands</h2>
+  <p>You make a command as in <a href="10_verbs.html">lesson 10</a>: start from the “you” form of the present, remove the prefix <span class="ar" lang="ar" dir="rtl">تُـ</span>, and put a sukūn on the end.</p>
+  <table>
+    <thead><tr><th>Form</th><th>Present (you, m.)</th><th>Command (m.)</th><th>Command (f.)</th><th>Command (pl.)</th><th>Meaning</th></tr></thead>
+    <tbody>
+      <tr><td>II</td><td class="ar" lang="ar" dir="rtl">تُعَلِّمُ</td><td class="ar" lang="ar" dir="rtl">عَلِّمْ</td><td class="ar" lang="ar" dir="rtl">عَلِّمِي</td><td class="ar" lang="ar" dir="rtl">عَلِّمُوا</td><td>Teach!</td></tr>
+      <tr><td>IV</td><td class="ar" lang="ar" dir="rtl">تُرْسِلُ</td><td class="ar" lang="ar" dir="rtl"><span class="hl">أَ</span>رْسِلْ</td><td class="ar" lang="ar" dir="rtl"><span class="hl">أَ</span>رْسِلِي</td><td class="ar" lang="ar" dir="rtl"><span class="hl">أَ</span>رْسِلُوا</td><td>Send!</td></tr>
+    </tbody>
+  </table>
+  <ul>
+    <li><strong>Form II</strong> needs no helping letter. After you remove <span class="ar" lang="ar" dir="rtl">تُـ</span> the word begins with a vowelled letter, so <span class="ar" lang="ar" dir="rtl">عَلِّمْ</span> is ready to say.</li>
+    <li><strong>Form IV</strong> brings back the hamzah of the past: <span class="ar" lang="ar" dir="rtl">أَرْسِلْ</span>. This is <em>hamzat al-qaṭ‘</em>, the “cutting” hamzah. It is written <span class="ar" lang="ar" dir="rtl">أَ</span> with a fatḥah and is <strong>always pronounced</strong>, even in the middle of speech.</li>
+  </ul>
+  <div class="warn">
+    <p><strong>Two different hamzahs.</strong> The Form I command <span class="ar" lang="ar" dir="rtl">اُكْتُبْ</span> begins with <em>hamzat al-waṣl</em>, a helping alif that falls silent when a word comes before it: <span class="ar" lang="ar" dir="rtl">وَاكْتُبْ</span> <span class="tr">wa-ktub</span>. The Form IV command keeps its hamzah: <span class="ar" lang="ar" dir="rtl">وَأَرْسِلْ</span> <span class="tr">wa-arsil</span>. Write the Form IV one with the hamzah sign (<span class="ar" lang="ar" dir="rtl">أَ</span>) and the Form I one without it (<span class="ar" lang="ar" dir="rtl">ا</span>).</p>
+  </div>
+  <p>To forbid, use <span class="ar" lang="ar" dir="rtl">لَا</span> with the jussive mood you met in <a href="12_advanced_verbs.html">lesson 12</a>: <span class="ar" lang="ar" dir="rtl">لَا تُرْسِلْ</span> “do not send”, <span class="ar" lang="ar" dir="rtl">لَا تُعَلِّمُوا</span> “do not teach (pl.)”.</p>
+
+  <h2>Form II is not a “doubled” verb</h2>
+  <p>Two different things can put a shaddah on a verb, and they are easy to mix up.</p>
+  <ul>
+    <li>A <strong>Form II verb</strong> doubles the <em>middle root letter on purpose</em> to change the meaning: <span class="ar" lang="ar" dir="rtl">عَلَّمَ</span> from the root <span class="ar" lang="ar" dir="rtl">ع ل م</span>.</li>
+    <li>A <strong>doubled-root verb</strong> (<span class="tr">muḍa‘‘af</span>) is an ordinary Form I verb whose <em>second and third root letters happen to be the same</em>. The two are merged into one letter with shaddah: <span class="ar" lang="ar" dir="rtl">مَدَّ</span> “he stretched, extended” from the root <span class="ar" lang="ar" dir="rtl">م د د</span>.</li>
+  </ul>
+  <table>
+    <thead><tr><th></th><th>Doubled root (Form I)</th><th>Form II</th></tr></thead>
+    <tbody>
+      <tr><td>Example</td><td class="ar" lang="ar" dir="rtl">مَ<span class="hl">دَّ</span></td><td class="ar" lang="ar" dir="rtl">عَ<span class="hl">لَّ</span>مَ</td></tr>
+      <tr><td>Root</td><td class="ar" lang="ar" dir="rtl">م د د</td><td class="ar" lang="ar" dir="rtl">ع ل م</td></tr>
+      <tr><td>Where the shaddah sits</td><td>On the last letter (two root letters merged)</td><td>On the middle letter, with a third root letter after it</td></tr>
+      <tr><td>Present</td><td><span class="ar" lang="ar" dir="rtl">يَمُدُّ</span> (prefix with fatḥah)</td><td><span class="ar" lang="ar" dir="rtl">يُعَلِّمُ</span> (prefix with ḍammah)</td></tr>
+      <tr><td>“I …” in the past</td><td><span class="ar" lang="ar" dir="rtl">مَدَدْتُ</span> (the two letters separate)</td><td><span class="ar" lang="ar" dir="rtl">عَلَّمْتُ</span> (the shaddah stays)</td></tr>
+      <tr><td>Meaning</td><td>Basic action</td><td>Causative or intensive</td></tr>
+    </tbody>
+  </table>
+  <p>Other common doubled-root verbs are <span class="ar" lang="ar" dir="rtl">رَدَّ</span> (he returned something), <span class="ar" lang="ar" dir="rtl">ظَنَّ</span> (he thought, supposed) and <span class="ar" lang="ar" dir="rtl">مَرَّ</span> (he passed by). A doubled root can itself be put into Form II. Then you see all three letters: <span class="ar" lang="ar" dir="rtl">مَدَّدَ</span> / <span class="ar" lang="ar" dir="rtl">يُمَدِّدُ</span> “he stretched out, extended”.</p>
+  <div class="tip">
+    <h3>A quick test</h3>
+    <p>Count the letters after the shaddah. In <span class="ar" lang="ar" dir="rtl">عَلَّمَ</span> there is one more root letter after the doubled one, so it is Form II. In <span class="ar" lang="ar" dir="rtl">مَدَّ</span> the doubled letter is the end of the word, so it is a doubled root.</p>
+  </div>
+
+  <h2>Practice</h2>
+  <p><strong>1.</strong> Put these Form I verbs into Form II and give the new meaning: <span class="ar" lang="ar" dir="rtl">فَهِمَ</span> (he understood), <span class="ar" lang="ar" dir="rtl">ذَكَرَ</span> (he remembered, mentioned), <span class="ar" lang="ar" dir="rtl">كَبُرَ</span> (he was great).</p>
+  <details class="reveal"><summary>Show answer</summary>
+    <p><span class="ar" lang="ar" dir="rtl">فَهَّمَ</span> he explained, made someone understand. <span class="ar" lang="ar" dir="rtl">ذَكَّرَ</span> he reminded. <span class="ar" lang="ar" dir="rtl">كَبَّرَ</span> he declared great, he said “Allāhu akbar”.</p>
+  </details>
+  <p><strong>2.</strong> Put these Form I verbs into Form IV and give the new meaning: <span class="ar" lang="ar" dir="rtl">دَخَلَ</span> (he entered), <span class="ar" lang="ar" dir="rtl">سَمِعَ</span> (he heard), <span class="ar" lang="ar" dir="rtl">كَرُمَ</span> (he was noble).</p>
+  <details class="reveal"><summary>Show answer</summary>
+    <p><span class="ar" lang="ar" dir="rtl">أَدْخَلَ</span> he brought in. <span class="ar" lang="ar" dir="rtl">أَسْمَعَ</span> he made someone hear. <span class="ar" lang="ar" dir="rtl">أَكْرَمَ</span> he honoured, treated someone generously.</p>
+  </details>
+  <p><strong>3.</strong> Give the present tense (“he …”) of: <span class="ar" lang="ar" dir="rtl">دَرَّسَ</span>, <span class="ar" lang="ar" dir="rtl">كَسَّرَ</span>, <span class="ar" lang="ar" dir="rtl">أَخْرَجَ</span>, <span class="ar" lang="ar" dir="rtl">أَنْزَلَ</span>.</p>
+  <details class="reveal"><summary>Show answer</summary>
+    <p><span class="ar" lang="ar" dir="rtl">يُدَرِّسُ</span> he teaches, <span class="ar" lang="ar" dir="rtl">يُكَسِّرُ</span> he smashes, <span class="ar" lang="ar" dir="rtl">يُخْرِجُ</span> he takes out, <span class="ar" lang="ar" dir="rtl">يُنْزِلُ</span> he sends down. All four begin with <span class="ar" lang="ar" dir="rtl">يُـ</span>.</p>
+  </details>
+  <p><strong>4.</strong> Which form is each verb: Form II, Form IV, or a doubled-root Form I? <span class="ar" lang="ar" dir="rtl">نَزَّلَ</span> · <span class="ar" lang="ar" dir="rtl">أَجْلَسَ</span> · <span class="ar" lang="ar" dir="rtl">رَدَّ</span> · <span class="ar" lang="ar" dir="rtl">يُكَبِّرُ</span> · <span class="ar" lang="ar" dir="rtl">يُسْلِمُ</span></p>
+  <details class="reveal"><summary>Show answer</summary>
+    <p><span class="ar" lang="ar" dir="rtl">نَزَّلَ</span> Form II. <span class="ar" lang="ar" dir="rtl">أَجْلَسَ</span> Form IV. <span class="ar" lang="ar" dir="rtl">رَدَّ</span> doubled root, Form I (root <span class="ar" lang="ar" dir="rtl">ر د د</span>). <span class="ar" lang="ar" dir="rtl">يُكَبِّرُ</span> Form II present. <span class="ar" lang="ar" dir="rtl">يُسْلِمُ</span> Form IV present of <span class="ar" lang="ar" dir="rtl">أَسْلَمَ</span>.</p>
+  </details>
+  <p><strong>5.</strong> Translate into English: <span class="ar" lang="ar" dir="rtl">عَلَّمَتِ الْمُعَلِّمَةُ الْبَنَاتِ</span> · <span class="ar" lang="ar" dir="rtl">أَرْسَلْتُ رِسَالَةً إِلَى أَبِي</span> · <span class="ar" lang="ar" dir="rtl">نُعَلِّمُ أَوْلَادَنَا الْقُرْآنَ</span></p>
+  <details class="reveal"><summary>Show answer</summary>
+    <p>The teacher (f.) taught the girls. · I sent a letter to my father. · We teach our children the Qur’an. (In the last sentence <span class="ar" lang="ar" dir="rtl">عَلَّمَ</span> takes two objects: the people taught and the thing taught.)</p>
+  </details>
+  <p><strong>6.</strong> Write these commands in Arabic: “Send a letter!” (to one man) · “Teach your children!” (to a group)</p>
+  <details class="reveal"><summary>Show answer</summary>
+    <p><span class="ar" lang="ar" dir="rtl">أَرْسِلْ رِسَالَةً</span> <span class="tr">arsil risālatan</span> · <span class="ar" lang="ar" dir="rtl">عَلِّمُوا أَوْلَادَكُمْ</span> <span class="tr">‘allimū awlādakum</span></p>
+  </details>
+
+  <h2>Check your understanding</h2>
+  <section class="quiz">
+    <div class="q" data-answer="2">
+      <p class="q-text">How is Form II made from a three-letter root?</p>
+      <ul class="q-options"><li>By adding a hamzah at the front</li><li>By doubling the middle root letter</li><li>By adding a long alif after the first letter</li><li>By doubling the last root letter</li></ul>
+      <p class="q-explain">Form II is <span class="ar" lang="ar" dir="rtl">فَعَّلَ</span>: a shaddah on the middle root letter. The hamzah at the front makes Form IV.</p>
+    </div>
+    <div class="q" data-answer="3">
+      <p class="q-text"><span class="ar" lang="ar" dir="rtl">جَلَسَ</span> means “he sat”. What does <span class="ar" lang="ar" dir="rtl">أَجْلَسَ</span> mean?</p>
+      <ul class="q-options"><li>He sat for a long time</li><li>He sat with someone</li><li>He seated someone</li><li>He was seated</li></ul>
+      <p class="q-explain">Form IV is causative: he made someone sit. It now takes an object.</p>
+    </div>
+    <div class="q" data-answer="1">
+      <p class="q-text">Which is the correct present tense of <span class="ar" lang="ar" dir="rtl">عَلَّمَ</span>?</p>
+      <ul class="q-options"><li><span class="ar" lang="ar" dir="rtl">يُعَلِّمُ</span></li><li><span class="ar" lang="ar" dir="rtl">يَعْلَمُ</span></li><li><span class="ar" lang="ar" dir="rtl">يَعَلِّمُ</span></li><li><span class="ar" lang="ar" dir="rtl">يُعْلِمُ</span></li></ul>
+      <p class="q-explain">Form II present is <span class="ar" lang="ar" dir="rtl">يُفَعِّلُ</span>, with ḍammah on the prefix. <span class="ar" lang="ar" dir="rtl">يَعْلَمُ</span> is Form I, “he knows”.</p>
+    </div>
+    <div class="q" data-answer="4">
+      <p class="q-text">What is the command “Send!” (to one man) from <span class="ar" lang="ar" dir="rtl">أَرْسَلَ</span>?</p>
+      <ul class="q-options"><li><span class="ar" lang="ar" dir="rtl">اُرْسُلْ</span></li><li><span class="ar" lang="ar" dir="rtl">رْسِلْ</span></li><li><span class="ar" lang="ar" dir="rtl">اِرْسِلْ</span></li><li><span class="ar" lang="ar" dir="rtl">أَرْسِلْ</span></li></ul>
+      <p class="q-explain">The Form IV command brings back the hamzah of the past, with fatḥah: <span class="ar" lang="ar" dir="rtl">أَرْسِلْ</span>. It is always pronounced.</p>
+    </div>
+    <div class="q" data-answer="2">
+      <p class="q-text">Which of these verbs is a doubled-root Form I verb, not Form II?</p>
+      <ul class="q-options"><li><span class="ar" lang="ar" dir="rtl">كَسَّرَ</span></li><li><span class="ar" lang="ar" dir="rtl">مَدَّ</span></li><li><span class="ar" lang="ar" dir="rtl">دَرَّسَ</span></li><li><span class="ar" lang="ar" dir="rtl">نَزَّلَ</span></li></ul>
+      <p class="q-explain"><span class="ar" lang="ar" dir="rtl">مَدَّ</span> comes from the root <span class="ar" lang="ar" dir="rtl">م د د</span>; its shaddah is two root letters merged at the end of the word. The other three double the middle letter of a three-letter root.</p>
+    </div>
+    <div class="q" data-answer="3">
+      <p class="q-text"><span class="ar" lang="ar" dir="rtl">يُرْسِلُ</span> and <span class="ar" lang="ar" dir="rtl">يُرْسَلُ</span> both begin with ḍammah. What is the difference?</p>
+      <ul class="q-options"><li>There is none; they are two spellings</li><li>The first is past, the second is present</li><li>The first is active (“he sends”), the second is passive (“he is sent”)</li><li>The first is Form II, the second is Form IV</li></ul>
+      <p class="q-explain">The kasrah before the last letter marks the active Form IV verb. The fatḥah marks the passive (<a href="12_advanced_verbs.html">lesson 12</a>).</p>
+    </div>
+  </section>
+
+  <section class="summary">
+    <h2>Key points</h2>
+    <ul>
+      <li>Derived forms add letters to a root to add a shade of meaning. There are ten common forms; Form I is the basic one.</li>
+      <li>Form II: <span class="ar" lang="ar" dir="rtl">فَعَّلَ</span> / <span class="ar" lang="ar" dir="rtl">يُفَعِّلُ</span>, maṣdar <span class="ar" lang="ar" dir="rtl">تَفْعِيلٌ</span>. It is causative or intensive: <span class="ar" lang="ar" dir="rtl">عَلِمَ</span> he knew, <span class="ar" lang="ar" dir="rtl">عَلَّمَ</span> he taught.</li>
+      <li>Form IV: <span class="ar" lang="ar" dir="rtl">أَفْعَلَ</span> / <span class="ar" lang="ar" dir="rtl">يُفْعِلُ</span>, maṣdar <span class="ar" lang="ar" dir="rtl">إِفْعَالٌ</span>. It is mainly causative: <span class="ar" lang="ar" dir="rtl">نَزَلَ</span> he came down, <span class="ar" lang="ar" dir="rtl">أَنْزَلَ</span> he sent down.</li>
+      <li>Both forms take ḍammah on the present prefix (<span class="ar" lang="ar" dir="rtl">يُـ</span>) and kasrah before the last letter. The hamzah of Form IV drops in the present.</li>
+      <li>Commands: <span class="ar" lang="ar" dir="rtl">عَلِّمْ</span> (no helping letter) and <span class="ar" lang="ar" dir="rtl">أَرْسِلْ</span> (with a hamzah that is always pronounced).</li>
+      <li>A doubled-root verb such as <span class="ar" lang="ar" dir="rtl">مَدَّ</span> is Form I. Its shaddah merges two identical root letters; it does not add meaning.</li>
+    </ul>
+  </section>
+
+</main>
 </body>
 </html>
+
