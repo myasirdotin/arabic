@@ -540,3 +540,45 @@ html[data-theme="dark"] .filters button[aria-pressed="true"] { color: #0c1a15; }
 .fb.bad { color: var(--rose); }
 .drill-out .why { margin: 0 0 .6em; font-size: .95rem; }
 .drill-nav { display: flex; justify-content: space-between; gap: 10px; flex-wrap: wrap; }
+
+/* ---------- Step-by-step view ---------- */
+.stepped > .step { display: none; }
+.stepped > .step.active { display: block; animation: step-in .25s ease; }
+@keyframes step-in { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+.stepped { padding-bottom: 110px; min-height: calc(100vh - var(--topbar-h)); }
+.step > h2:first-child { margin-top: .4em; }
+.stepbar {
+  position: fixed; left: 0; right: 0; bottom: 0; z-index: 44;
+  display: flex; align-items: center; justify-content: space-between; gap: 10px;
+  padding: 10px 16px calc(10px + env(safe-area-inset-bottom));
+  background: color-mix(in srgb, var(--surface) 94%, transparent);
+  backdrop-filter: blur(10px); border-top: 1px solid var(--line);
+}
+.stepbar[hidden] { display: none; }
+.stepbar .btn { min-width: 104px; padding: 12px 18px; }
+.stepbar .btn:disabled { opacity: .35; cursor: default; }
+.step-pick { flex: 1; min-width: 0; display: flex; align-items: center; justify-content: center; gap: 8px; font-size: .85rem; font-weight: 600; color: var(--ink-soft); }
+.step-pick select {
+  max-width: min(46vw, 340px); font: inherit; font-weight: 500; color: var(--ink);
+  padding: 8px 10px; border-radius: 10px; border: 1.5px solid var(--line); background: var(--surface);
+}
+.one-page { display: block; margin: 40px auto 0; background: none; border: 0; font: inherit; font-size: .85rem; color: var(--ink-soft); text-decoration: underline; cursor: pointer; }
+@media (min-width: 1081px) { body:has(.sidebar) .stepbar { left: var(--sidebar-w); } }
+@media (max-width: 720px) {
+  .stepbar .btn { min-width: 0; padding: 12px 14px; }
+  .step-count { display: none; }
+}
+body:has(.stepbar:not([hidden])) .site-foot { padding-bottom: 110px; }
+
+/* quizzes: one question at a time */
+.quiz.paged > :not(.quiz-foot):not(.cur) { display: none; }
+.quiz.paged .q { border-bottom: 0; }
+.quiz.paged.finished::before { content: "✓"; display: grid; place-items: center; width: 54px; height: 54px; margin: 22px auto 4px; border-radius: 50%; background: var(--brand-soft); color: var(--brand-strong); font-size: 1.5rem; }
+.quiz.paged.finished .quiz-foot { justify-content: center; flex-direction: column; text-align: center; }
+.quiz-btns { display: flex; gap: 8px; }
+
+@media print {
+  .stepbar, .one-page { display: none !important; }
+  .stepped > .step { display: block !important; }
+  .quiz.paged > * { display: block !important; }
+}

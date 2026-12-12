@@ -197,14 +197,108 @@
       }
     });
 
-    var rp = document.querySelector('.read-progress');
-    window.addEventListener('scroll', function () {
-      var h = document.documentElement.scrollHeight - innerHeight;
-      rp.style.width = (h > 0 ? Math.min(100, scrollY / h * 100) : 0) + '%';
-    }, { passive: true });
 
     var cur = document.querySelector('.sidebar a[aria-current="page"]');
     if (cur && cur.scrollIntoView) cur.scrollIntoView({ block: 'center' });
+  }
+
+  /* ---------- step-by-step view: one section per screen, like an app ---------- */
+  function initStepper(main, key) {
+    var kids = [].slice.call(main.children), groups = [], g = null;
+    function open(title) { g = { title: title, nodes: [] }; groups.push(g); }
+    open('Start');
+    kids.forEach(function (k) {
+      if (k.tagName === 'H2') open(k.textContent.trim());
+      else if (k.classList.contains('summary')) open('Key points');
+      else if (k.classList.contains('lesson-end') || k.classList.contains('result')) open('Finish');
+      g.nodes.push(k);
+    });
+    // Long sections are split again at their sub-headings.
+    var out = [];
+    groups.forEach(function (gr) {
+      var len = gr.nodes.reduce(function (n, x) { return n + x.textContent.length; }, 0);
+      var h3s = gr.nodes.filter(function (x) { return x.tagName === 'H3'; });
+      if (len < 2200 || h3s.length < 2) { out.push(gr); return; }
+      var part = { title: gr.title, nodes: [] }, parts = [part];
+      gr.nodes.forEach(function (x) {
+        if (x.tagName === 'H3') { part = { title: gr.title + ' · ' + x.textContent.trim(), nodes: [] }; parts.push(part); }
+        part.nodes.push(x);
+      });
+      var firstLen = parts[0].nodes.reduce(function (n, x) { return n + x.textContent.length; }, 0);
+      if (firstLen < 400 && parts.length > 1) {          // a bare heading: keep it with the first sub-section
+        parts[1].nodes = parts[0].nodes.concat(parts[1].nodes);
+        parts.shift();
+      }
+      out = out.concat(parts);
+    });
+    groups = out.filter(function (gr) { return gr.nodes.length; });
+    if (groups.length < 3) return;
+
+    var steps = groups.map(function (gr, i) {
+      var sec = el('section', { class: 'step', 'data-title': gr.title });
+      main.insertBefore(sec, gr.nodes[0]);
+      gr.nodes.forEach(function (x) { sec.appendChild(x); });
+      return sec;
+    });
+    main.classList.add('stepped');
+
+    var bar = el('nav', { class: 'stepbar', 'aria-label': 'Steps' },
+      '<button type="button" class="btn prev" aria-label="Previous step">← Back</button>' +
+      '<label class="step-pick"><span class="step-count"></span><select aria-label="Jump to a step"></select></label>' +
+      '<button type="button" class="btn primary next" aria-label="Next step">Next →</button>');
+    document.body.appendChild(bar);
+    var sel = bar.querySelector('select'), count = bar.querySelector('.step-count');
+    sel.innerHTML = groups.map(function (gr, i) { return '<option value="' + i + '">' + (i + 1) + '. ' + gr.title.replace(/</g, '&lt;') + '</option>'; }).join('');
+    var prog = document.querySelector('.read-progress') || document.body.appendChild(el('div', { class: 'read-progress' }));
+    state.pos = state.pos || {};
+    var cur = 0;
+
+    function go(i, quiet) {
+      cur = Math.max(0, Math.min(steps.length - 1, i));
+      steps.forEach(function (st, k) { st.classList.toggle('active', k === cur); });
+      sel.value = cur;
+      count.textContent = (cur + 1) + ' / ' + steps.length;
+      bar.querySelector('.prev').disabled = cur === 0;
+      bar.querySelector('.next').style.visibility = cur === steps.length - 1 ? 'hidden' : '';
+      prog.style.width = ((cur + 1) / steps.length * 100) + '%';
+      if (!quiet) {
+        window.scrollTo(0, 0);
+        state.pos[key] = cur; save(state);
+        try { history.replaceState(null, '', '#step-' + (cur + 1)); } catch (e) { /* file:// */ }
+      }
+    }
+    bar.querySelector('.prev').addEventListener('click', function () { go(cur - 1); });
+    bar.querySelector('.next').addEventListener('click', function () { go(cur + 1); });
+    sel.addEventListener('change', function () { go(parseInt(sel.value, 10)); });
+    document.addEventListener('keydown', function (e) {
+      if (/INPUT|SELECT|TEXTAREA/.test(e.target.tagName) || !main.classList.contains('stepped')) return;
+      if (e.key === 'ArrowRight') go(cur + 1); else if (e.key === 'ArrowLeft') go(cur - 1);
+    });
+    var x0 = null, y0 = 0;
+    main.addEventListener('touchstart', function (e) {
+      x0 = e.target.closest('.table-wrap, input, .dialogue') ? null : e.touches[0].clientX; y0 = e.touches[0].clientY;
+    }, { passive: true });
+    main.addEventListener('touchend', function (e) {
+      if (x0 === null || !main.classList.contains('stepped')) return;
+      var dx = e.changedTouches[0].clientX - x0, dy = e.changedTouches[0].clientY - y0;
+      if (Math.abs(dx) > 80 && Math.abs(dy) < 50) go(cur + (dx < 0 ? 1 : -1));
+    }, { passive: true });
+    // Something inside a hidden step asked to be seen (e.g. the placement result): go to it.
+    main.addEventListener('showstep', function (e) {
+      var st = e.target.closest('.step'); if (st) go(steps.indexOf(st));
+    });
+
+    var toggle = el('button', { type: 'button', class: 'one-page' }, 'Show everything on one page');
+    main.appendChild(toggle);
+    toggle.addEventListener('click', function () {
+      var on = main.classList.toggle('stepped');
+      bar.hidden = !on;
+      toggle.textContent = on ? 'Show everything on one page' : 'Back to step-by-step view';
+      if (on) go(cur);
+    });
+
+    var m = /^#step-(\d+)$/.exec(location.hash);
+    go(m ? parseInt(m[1], 10) - 1 : (state.pos[key] || 0), true);
   }
 
   /* ---------- content enhancements ---------- */
@@ -223,17 +317,42 @@
       var id = (n || location.pathname) + ':' + qi;
       var score = 0, answered = 0;
       var foot = el('div', { class: 'quiz-foot' },
-        '<span class="quiz-score" role="status"></span><button type="button" class="btn retry">Try again</button>');
+        '<span class="quiz-score" role="status"></span><span class="quiz-btns"><button type="button" class="btn retry">Start again</button>' +
+        '<button type="button" class="btn primary q-next" hidden>Next question →</button></span>');
       quiz.appendChild(foot);
       var out = foot.querySelector('.quiz-score');
+      var nextBtn = foot.querySelector('.q-next');
+
+      /* Paged: show one question at a time, with any shared context (a heading or audio clip) above it. */
+      var ctx = [], group = [], cur = 0;
+      [].slice.call(quiz.children).forEach(function (c) {
+        if (c === foot) return;
+        if (c.classList.contains('q')) { ctx.push(group); }
+        else { if (ctx.length && ctx[ctx.length - 1] === group) group = []; group.push(c); }
+      });
+      quiz.classList.add('paged');
+      function showQ(k) {
+        cur = k;
+        [].slice.call(quiz.children).forEach(function (c) { if (c !== foot) c.classList.remove('cur'); });
+        if (k >= qs.length) {
+          quiz.classList.add('finished'); nextBtn.hidden = true;
+          quiz.dispatchEvent(new CustomEvent('quizdone', { bubbles: true, detail: { score: score, total: qs.length } }));
+          return;
+        }
+        quiz.classList.remove('finished');
+        qs[k].classList.add('cur');
+        ctx[k].forEach(function (c) { c.classList.add('cur'); });
+        nextBtn.hidden = !qs[k].classList.contains('answered');
+        nextBtn.textContent = k === qs.length - 1 ? 'See my score →' : 'Next question →';
+      }
+      nextBtn.addEventListener('click', function () { showQ(cur + 1); });
 
       function paint() {
         var best = state.scores[id];
         if (answered < qs.length) {
-          out.textContent = answered + ' of ' + qs.length + ' answered' + (best != null ? ' · best so far ' + best + '/' + qs.length : '');
+          out.textContent = 'Question ' + Math.min(cur + 1, qs.length) + ' of ' + qs.length + (best != null ? ' · best so far ' + best + '/' + qs.length : '');
         } else {
           if (best == null || score > best) { state.scores[id] = score; save(state); }
-          quiz.dispatchEvent(new CustomEvent('quizdone', { bubbles: true, detail: { score: score, total: qs.length } }));
           out.textContent = 'You scored ' + score + ' out of ' + qs.length +
             (score === qs.length ? ' — excellent, مُمْتَاز!' : score >= qs.length * 0.6 ? ' — good work.' : ' — review the lesson and try again.');
         }
@@ -253,6 +372,7 @@
             all.forEach(function (x) { x.disabled = true; });
             if (all[ans - 1]) all[ans - 1].classList.add('correct');
             if (i + 1 === ans) score++; else b.classList.add('wrong');
+            nextBtn.hidden = false;
             paint();
           });
         });
@@ -264,9 +384,10 @@
           q.classList.remove('answered');
           q.querySelectorAll('button').forEach(function (x) { x.disabled = false; x.className = ''; });
         });
+        showQ(0);
         paint();
-        quiz.scrollIntoView({ block: 'start' });
       });
+      showQ(0);
       paint();
     });
   }
@@ -417,6 +538,8 @@
     initQuizzes(document, n);
     initSpeech(document);
     initDialogues(document);
+    var stepMain = document.querySelector('main.lesson, main[data-stepper]');
+    if (stepMain) initStepper(stepMain, n ? 'l' + n : body.dataset.page);
     paintProgress();
 
     if (!document.querySelector('.site-foot')) {

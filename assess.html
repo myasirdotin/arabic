@@ -12,7 +12,7 @@
   <script src="js/site.js"></script>
 </head>
 <body data-page="assess">
-<main class="page narrow">
+<main class="page narrow" data-stepper>
   <div class="section-title" style="margin-top:34px"><h1>Find your starting level</h1></div>
   <p class="lead">This test assumes you can already read Arabic letters and vowel marks. It checks six skills, about ten minutes in all, and then picks the lesson you should start from.</p>
   <div class="note"><p>Answer honestly and do not look anything up. If you do not know an answer, take your best guess and move on: a wrong answer simply tells the course what to teach you.</p></div>
@@ -215,7 +215,7 @@
   </section>
 
   <section class="result" id="result" hidden></section>
-  <p id="pending" class="empty">Finish all six sections to see your level.</p>
+  <p id="pending" class="empty">Finish all six sections to see your level. Use the step menu below to go back to any you skipped.</p>
 </main>
 <script>
 document.addEventListener('DOMContentLoaded', function () {
@@ -264,7 +264,7 @@ document.addEventListener('DOMContentLoaded', function () {
     var r = document.getElementById('result');
     r.innerHTML = html; r.hidden = false;
     document.getElementById('pending').hidden = true;
-    r.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    r.dispatchEvent(new CustomEvent('showstep', { bubbles: true }));
   }
 });
 </script>
