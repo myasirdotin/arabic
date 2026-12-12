@@ -222,7 +222,7 @@ document.addEventListener('DOMContentLoaded', function () {
   var NAMES = { reading: 'Reading', vocabulary: 'Vocabulary', verbs: 'Verbs', structure: 'Sentences', translation: 'Translation', listening: 'Listening' };
   var ADVICE = {
     reading: 'Reading was your weakest area, so the course starts you at the beginning and you should read every example aloud with its vowel marks.',
-    vocabulary: 'Build vocabulary: learn the word cards in each lesson and use the new words in the speaking sessions.',
+    vocabulary: 'Build vocabulary: learn the word cards in each lesson and say each new word aloud in a sentence of your own.',
     verbs: 'Verbs need work: lesson 10 (conjugation) is essential before the advanced lessons.',
     structure: 'Sentence building needs work: lessons 6, 7 and 13 cover phrases and sentence types.',
     translation: 'Translation needs work: do the reading practice in lesson 18 after each part of the course.',
@@ -260,7 +260,7 @@ document.addEventListener('DOMContentLoaded', function () {
     if (weak.length) html += '<h3>What to work on</h3><ul>' + weak.map(function (s) { return '<li>' + ADVICE[s] + '</li>'; }).join('') + '</ul>';
     else html += '<p>No weak areas showed up. Keep all six skills moving together.</p>';
     html += '<div class="lesson-actions" style="justify-content:flex-start;margin-top:18px"><a class="btn primary" href="' + lesson.file + '">Go to lesson ' + start + ' →</a>' +
-      '<a class="btn" href="speak.html">🎙 Start a speaking session</a></div>';
+      '<a class="btn" href="listen.html">🎧 Listening practice</a></div>';
     var r = document.getElementById('result');
     r.innerHTML = html; r.hidden = false;
     document.getElementById('pending').hidden = true;
