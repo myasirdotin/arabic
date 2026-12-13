@@ -94,6 +94,32 @@
 
   document.addEventListener('DOMContentLoaded', function () {
     var A = window.ArabicLessons;
+
+    // Speaker button: plays the recorded question (one part of a shared recording).
+    var player = new Audio(), stopAt = 0, active = null, raf = 0;
+    function halt() { player.pause(); cancelAnimationFrame(raf); if (active) active.classList.remove('playing'); active = null; }
+    function watch() { if (player.currentTime >= stopAt || player.ended) { halt(); return; } raf = requestAnimationFrame(watch); }
+    [].forEach.call(document.querySelectorAll('.q[data-clip]'), function (q) {
+      var text = q.querySelector('.q-text'); if (!text) return;
+      var b = document.createElement('button');
+      b.type = 'button'; b.className = 'q-speak'; b.textContent = '🔊'; b.title = 'Listen to the question';
+      b.setAttribute('aria-label', 'Listen to the question');
+      b.addEventListener('click', function () {
+        var same = active === b; halt(); if (same) return;
+        var from = +q.dataset.from; stopAt = +q.dataset.to;
+        function go() {
+          player.currentTime = from; player.playbackRate = 0.9;
+          active = b; b.classList.add('playing');
+          player.play().then(function () { raf = requestAnimationFrame(watch); }).catch(halt);
+        }
+        if (player.getAttribute('src') !== q.dataset.clip) {
+          player.src = q.dataset.clip;
+          player.addEventListener('loadedmetadata', go, { once: true });
+          player.load();
+        } else go();
+      });
+      text.insertBefore(b, text.firstChild);
+    });
     [].forEach.call(document.querySelectorAll('.q-text > .ar'), function (span) {
       var text = span.textContent.trim(), p = span.parentNode, open = false;
       var tokens = text.split(/\s+/).map(function (t) { return t.replace(/[؟،.!:]/g, ''); }).filter(Boolean);

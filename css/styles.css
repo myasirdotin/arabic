@@ -706,3 +706,5 @@ body:has(.stepbar:not([hidden])) .site-foot { padding-bottom: 110px; }
 .split-note span.base, .split-note span.why, .split-note span.added { display: block; margin-top: 4px; }
 .split-note span.added { color: var(--ink-soft); font-size: .82rem; }
 .word-chip.sel { box-shadow: 0 0 0 2px var(--brand); }
+.q-speak { float: left; width: 40px; height: 40px; margin: 2px 10px 0 0; border-radius: 50%; border: 1px solid var(--line); background: var(--surface); font-size: 1.05rem; cursor: pointer; }
+.q-speak.playing { background: var(--brand-soft); border-color: var(--brand); box-shadow: 0 0 0 2px var(--brand); }
