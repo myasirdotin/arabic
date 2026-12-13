@@ -523,7 +523,10 @@ html[data-theme="dark"] .filters button[aria-pressed="true"] { color: #0c1a15; }
 .drill-actions { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; margin: 16px 0; }
 .drill .mic { font-size: 1.05rem; padding: 14px 24px; border-radius: 99px; }
 .drill .mic.live { background: var(--rose); border-color: var(--rose); color: #fff; }
-.type-form { display: flex; gap: 8px; flex: 1 1 260px; }
+.type-form { display: flex; gap: 8px; flex: 1 1 260px; min-width: 0; max-width: 100%; }
+.type-form input { min-width: 0; }
+.type-form .btn { flex: none; }
+.drill { overflow-wrap: anywhere; }
 .type-form input {
   flex: 1; min-width: 0; font-family: var(--font-ar); font-size: 1.25rem; padding: 8px 14px;
   border-radius: 10px; border: 1.5px solid var(--line); background: var(--surface); color: var(--ink);
