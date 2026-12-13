@@ -574,11 +574,64 @@
     boxes.forEach(function (box) {
       var lines = [].slice.call(box.querySelectorAll('.s-line'));
       var audio = new Audio(); audio.preload = 'none'; audio.src = box.dataset.src;
+      // On a wide screen a story is an open book: three sentences a page, two pages at a time,
+      // first page on the right as in an Arabic book. On a phone the pages are not shown as pages.
+      var book = null;
+      if (document.body.dataset.story && lines.length) {
+        (function () {
+          var PER = 3, wrap = el('div', { class: 'bk-pages' }), pages = [], spread = 0;
+          lines[0].before(wrap);
+          lines.forEach(function (l, k) {
+            if (k % PER === 0) { pages.push(el('div', { class: 'bk-page' })); wrap.appendChild(pages[pages.length - 1]); }
+            pages[pages.length - 1].appendChild(l);
+          });
+          if (pages.length % 2) {
+            pages.push(el('div', { class: 'bk-page bk-end' }, '<span class="ar" lang="ar" dir="rtl">النِّهَايَةُ</span><b>The end</b><a class="btn primary" href="#story-quiz">Answer the questions ↓</a>'));
+            wrap.appendChild(pages[pages.length - 1]);
+          }
+          pages.forEach(function (pg, i) { pg.appendChild(el('span', { class: 'bk-num' }, String(i + 1))); });
+          var nav = el('div', { class: 'bk-nav' }, '<button type="button" class="btn bk-next">← Next page</button><span class="bk-pos"></span><button type="button" class="btn bk-prev">Previous page →</button>');
+          wrap.after(nav);
+          var total = pages.length / 2, nextB = nav.querySelector('.bk-next'), prevB = nav.querySelector('.bk-prev'), pos = nav.querySelector('.bk-pos');
+          function show(n, anim) {
+            n = Math.max(0, Math.min(total - 1, n));
+            var dir = n > spread ? 'turn-f' : 'turn-b', changed = n !== spread;
+            spread = n;
+            pages.forEach(function (pg, i) { pg.classList.toggle('on', Math.floor(i / 2) === spread); });
+            pos.textContent = 'Pages ' + (spread * 2 + 1) + '–' + (spread * 2 + 2) + ' of ' + pages.length;
+            nextB.disabled = spread === total - 1; prevB.disabled = spread === 0;
+            if (anim && changed) { wrap.classList.remove('turn-f', 'turn-b'); void wrap.offsetWidth; wrap.classList.add(dir); }
+          }
+          nextB.addEventListener('click', function () { show(spread + 1, 1); });
+          prevB.addEventListener('click', function () { show(spread - 1, 1); });
+          document.addEventListener('keydown', function (e) {
+            if (/^(INPUT|TEXTAREA|SELECT)$/.test(e.target.tagName) || !window.matchMedia('(min-width: 960px)').matches) return;
+            if (state.storyView === 'list') return;
+            if (e.key === 'ArrowLeft') show(spread + 1, 1); else if (e.key === 'ArrowRight') show(spread - 1, 1);
+          });
+          var q = document.querySelector('.story-page .quiz'); if (q && !q.id) q.id = 'story-quiz';
+          show(0);
+          book = { showLine: function (k) { show(Math.floor(Math.floor(k / PER) / 2), 1); } };
+        })();
+      }
       var bar = el('div', { class: 'dialogue-bar' },
         '<button type="button" class="btn primary play ico-btn" aria-label="Play the story">▶</button>' +
         '<button type="button" class="btn tr ico-btn">🌐</button>' +
+        (book ? '<span class="view-switch" role="group" aria-label="How to show the story"><button type="button" class="btn small" data-view="book">📖 Book</button><button type="button" class="btn small" data-view="list">☰ List</button></span>' : '') +
         '<button type="button" class="btn tools-btn" aria-expanded="false" aria-label="Settings" title="Settings">⚙</button>');
       box.prepend(bar);
+      if (book) {
+        var paintView = function () {
+          var list = state.storyView === 'list';
+          box.classList.toggle('book', !list); box.classList.toggle('as-list', list);
+          [].forEach.call(bar.querySelectorAll('[data-view]'), function (b) { b.setAttribute('aria-pressed', String((b.dataset.view === 'list') === list)); });
+        };
+        bar.querySelector('.view-switch').addEventListener('click', function (e) {
+          var b = e.target.closest('[data-view]'); if (!b) return;
+          state.storyView = b.dataset.view; save(state); paintView();
+        });
+        paintView();
+      }
       // Settings: choose which helper buttons appear on each sentence.
       var panel = el('div', { class: 'tools-panel' }, '<label class="slow"><input type="checkbox"> 🐢 Play slower</label><b>Show on each sentence</b>' + TOOLS.map(function (t) {
         return '<label><input type="checkbox" data-tool="' + t[0] + '"> ' + t[1] + '</label>';
@@ -598,6 +651,7 @@
         var t = audio.currentTime + 0.15, cur = -1;
         lines.forEach(function (l, k) { if (t >= +l.dataset.t) cur = k; });
         lines.forEach(function (l, k) { l.classList.toggle('now', k === cur && !audio.paused); });
+        if (book && cur >= 0 && !audio.paused && state.storyView !== 'list') book.showLine(cur);
       }
       function label() { play.textContent = audio.paused ? '▶' : '⏸'; play.setAttribute('aria-label', audio.paused ? 'Play the story' : 'Pause'); }
       audio.addEventListener('timeupdate', mark);

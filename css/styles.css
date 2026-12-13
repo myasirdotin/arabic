@@ -1120,3 +1120,44 @@ body[data-page="assess"] .q-text .ar-say { display: block; margin: 0 0 6px auto;
 .voice-note { position: fixed; right: 16px; bottom: 16px; z-index: 80; width: min(380px, calc(100vw - 32px)); padding: 16px 18px; border-radius: 16px; background: var(--surface); border: 1px solid var(--line); box-shadow: 0 12px 40px rgba(0, 0, 0, .25); font-size: .92rem; }
 .voice-note p { margin: 6px 0 12px; color: var(--ink-soft); line-height: 1.5; }
 @media (max-width: 959px) { .voice-note { bottom: 84px; } }
+
+/* ----- Story as an open book (wide screens only) ----- */
+.bk-page { display: contents; }
+.bk-page + .bk-page > .s-line:first-child { border-top: 1px dashed var(--line); }
+.bk-end, .bk-num, .bk-nav, .view-switch { display: none; }
+@media (min-width: 960px) {
+  .story-page { max-width: 1180px; }
+  .story-page:has(.story.as-list) { max-width: 940px; }
+  .view-switch { display: inline-flex; margin-left: 10px; padding: 4px; border-radius: 999px; background: var(--surface-2); gap: 2px; }
+  .view-switch .btn { border: 0; background: none; border-radius: 999px; box-shadow: none; padding: 7px 14px; }
+  .view-switch .btn[aria-pressed="true"] { background: var(--surface); color: var(--brand-strong, var(--brand)); box-shadow: var(--shadow); }
+  .story.as-list .bk-pages { display: block; border: 0; box-shadow: none; background: none; }
+  .story.as-list .bk-pages::after { display: none; }
+  .story.as-list .bk-page, .story.as-list .bk-page.on { display: contents; }
+  .story.as-list .bk-num, .story.as-list .bk-end.on, .story.as-list .bk-nav { display: none; }
+  .story.as-list .bk-page + .bk-page > .s-line:first-child { border-top: 1px dashed var(--line); }
+  .story.book { background: none; border: 0; box-shadow: none; padding: 0; }
+  .story.book .dialogue-bar { margin-bottom: 14px; }
+  .bk-pages { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); direction: rtl; position: relative; border-radius: 10px 10px 10px 10px; background: var(--surface); border: 1px solid var(--line); box-shadow: 0 2px 0 var(--line), 0 5px 0 var(--surface), 0 6px 0 var(--line), 0 26px 50px rgba(16, 35, 28, .18); perspective: 2200px; }
+  .bk-pages::after { content: ""; position: absolute; top: 0; bottom: 0; left: 50%; width: 70px; margin-left: -35px; pointer-events: none; background: linear-gradient(90deg, transparent, rgba(0, 0, 0, .1) 48%, rgba(0, 0, 0, .16) 50%, rgba(0, 0, 0, .1) 52%, transparent); }
+  .bk-page { display: none; direction: ltr; position: relative; min-height: 600px; padding: 34px 44px 56px; background: var(--surface); }
+  .bk-page.on { display: block; }
+  .bk-page:nth-child(odd) { border-radius: 0 10px 10px 0; transform-origin: left center; }
+  .bk-page:nth-child(even) { border-radius: 10px 0 0 10px; transform-origin: right center; }
+  .bk-page + .bk-page > .s-line:first-child { border-top: 0; }
+  .story.book .s-line { padding: 14px 8px; }
+  .story-page .story.book .s-line > .ar { font-size: 1.85rem; line-height: 2.1; }
+  .bk-num { display: block; position: absolute; bottom: 18px; left: 0; right: 0; text-align: center; font-size: .85rem; color: var(--ink-soft); }
+  .bk-page.bk-end.on { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 14px; text-align: center; }
+  .bk-end .ar { font-size: 2.6rem; color: var(--brand); }
+  .bk-end b { font-size: 1.2rem; color: var(--ink-soft); font-weight: 500; }
+  .bk-nav { display: flex; align-items: center; justify-content: space-between; gap: 16px; margin: 22px 4px 34px; }
+  .bk-nav .btn { min-width: 170px; border-radius: 999px; }
+  .bk-nav .btn:disabled { opacity: .35; cursor: default; }
+  .bk-pos { color: var(--ink-soft); font-size: .95rem; }
+  .turn-f .bk-page.on:nth-child(even) { animation: bk-f .5s ease-out; }
+  .turn-b .bk-page.on:nth-child(odd) { animation: bk-b .5s ease-out; }
+  @keyframes bk-f { from { transform: rotateY(100deg); box-shadow: -30px 0 40px rgba(0, 0, 0, .25); } to { transform: none; } }
+  @keyframes bk-b { from { transform: rotateY(-100deg); box-shadow: 30px 0 40px rgba(0, 0, 0, .25); } to { transform: none; } }
+}
+@media (min-width: 960px) and (prefers-reduced-motion: reduce) { .turn-f .bk-page.on, .turn-b .bk-page.on { animation: none !important; } }
