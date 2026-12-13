@@ -701,11 +701,13 @@
     paintHide(); paintTools();
   }
 
+  var wordAudio = null;
+  (function () { var sc = document.createElement('script'); sc.src = 'js/word-audio.js?v=1'; sc.async = true; document.head.appendChild(sc); })();
   function noVoiceNote() {
     if (document.querySelector('.voice-note')) return;
     var n = document.createElement('div');
     n.className = 'voice-note'; n.setAttribute('role', 'status');
-    n.innerHTML = '<b>No Arabic voice on this computer</b><p>The 🔊 button uses your device’s own voice, and this browser has none for Arabic. ' +
+    n.innerHTML = '<b>No Arabic voice on this computer</b><p>Most words here are recorded, but this one uses your device’s own voice, and this browser has none for Arabic. ' +
       'On Windows, open this site in <strong>Microsoft Edge</strong>, or add Arabic under Settings › Time &amp; language › Speech. ' +
       'On a Mac, add an Arabic voice under System Settings › Accessibility › Spoken Content. The story and conversation recordings play everywhere.</p>' +
       '<button type="button" class="btn small">OK</button>';
@@ -717,9 +719,26 @@
     get: function () { return state; },
     // Reads Arabic aloud with the device's own voice (free, nothing is sent by this site).
     // Android often lists no voices yet still speaks when the language is set, so always try.
-    canSay: 'speechSynthesis' in window && 'SpeechSynthesisUtterance' in window,
+    canSay: true,
     say: function (text, rate) {
-      if (!('speechSynthesis' in window) || !text) return false;
+      if (!text) return false;
+      // Recorded words first (they play on every computer); anything else uses the device voice.
+      var map = window.ArabicWordAudio || {}, clean = function (x) { return x.replace(/[…?؟.]/g, '').trim(); };
+      var parts = map[clean(String(text))] ? [clean(String(text))] : String(text).split(/\s*\/\s*/).map(clean).filter(Boolean);
+      if (parts.length && parts.every(function (x) { return map[x]; })) {
+        if (window.speechSynthesis) speechSynthesis.cancel();
+        if (wordAudio) wordAudio.pause();
+        var k = 0;
+        (function next() {
+          if (k >= parts.length) return;
+          var id = String(map[parts[k++]]); while (id.length < 3) id = '0' + id;
+          wordAudio = new Audio('audio/w/' + id + '.mp3');
+          wordAudio.onended = function () { setTimeout(next, 250); };
+          wordAudio.play().catch(function () {});
+        })();
+        return true;
+      }
+      if (!('speechSynthesis' in window)) { noVoiceNote(); return false; }
       try {
         speechSynthesis.cancel();
         var u = new SpeechSynthesisUtterance(String(text).replace(/\s*\/\s*/g, '، ').replace(/[…?؟]/g, ''));
