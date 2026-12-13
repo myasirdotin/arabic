@@ -1181,3 +1181,62 @@ body[data-page="assess"] .q-text .ar-say { display: block; margin: 0 0 6px auto;
 .yt-top span { display: grid; place-items: center; width: 24px; height: 24px; border-radius: 7px; background: #c4302b; color: #fff; font-size: .62rem; }
 @media (max-width: 420px) { .yt-top b { display: none; } .yt-top { padding: 6px 7px; } }
 .topbar nav a.yt-top { display: inline-flex; }
+
+/* Desktop layouts: Words, Listen, Speak, level test */
+@media (min-width: 960px) {
+  .vocab-page, .speak-page, .listen-page, .assess-page { max-width: 1160px; }
+  .vocab-page { max-width: 1240px; }
+  .vocab-page .section-title h1, .speak-page .section-title h1, .listen-page .section-title h1, .assess-page .section-title h1 { font-size: 2.6rem; letter-spacing: -.02em; }
+
+  /* Words: card on the left, list on the right */
+  .words-cols { display: grid; grid-template-columns: minmax(0, 440px) minmax(0, 1fr); gap: 48px; align-items: start; margin-top: 22px; }
+  .words-card { position: sticky; top: calc(var(--topbar-h) + 22px); background: var(--surface); border: 1px solid var(--line); border-radius: 22px; padding: 22px; box-shadow: var(--shadow); }
+  .vocab-page .flip { height: 300px; }
+  .words-list .home-head { margin-top: 0; }
+  .words-list .home-head h2 { margin-top: 0; }
+  .words-list .word-list .ar { min-width: 4.2em; }
+  .words-list .word-list .en { min-width: 0; }
+  .words-list .word-list .empty { grid-column: 1 / -1; }
+  .vocab-page .word-stats { max-width: 760px; margin: 14px 0 0; }
+  .vocab-page .word-stats > * { padding: 16px 10px; box-shadow: none; }
+  .vocab-page .word-stats b { font-size: 1.5rem; }
+
+  /* Listen: clip grid, then text beside questions */
+  .listen-page .clip-cards { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; margin: 1.6em 0; }
+  .listen-page .clip-card { padding: 20px; border-radius: 18px; box-shadow: var(--shadow); transition: transform .15s, border-color .15s; }
+  .listen-page .clip-card:hover { transform: translateY(-3px); border-color: var(--brand); }
+  .listen-page .clip-card b { font-size: 1.08rem; }
+  .listen-page > .step:first-child .reveal { max-width: 760px; }
+  .listen-page > .step:not(:first-child) { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); column-gap: 40px; align-items: start; }
+  .listen-page.stepped > .step:not(:first-child):not(.active) { display: none; }
+  .listen-page > .step:not(:first-child) > * { grid-column: 1 / -1; }
+  .listen-page > .step:not(:first-child) > .dialogue { grid-column: 1; position: sticky; top: calc(var(--topbar-h) + 20px); margin-top: 0; }
+  .listen-page > .step:not(:first-child) > .quiz { grid-column: 2; margin-top: 0; }
+
+  /* Speak: task on the left, help on the right */
+  .speak-cols { display: grid; grid-template-columns: minmax(0, 1fr) 360px; gap: 44px; align-items: start; margin-top: 18px; }
+  .speak-side { position: sticky; top: calc(var(--topbar-h) + 20px); }
+  .speak-side h2 { margin-top: 0; font-size: 1.15rem; }
+  .speak-side .how { grid-template-columns: 1fr; gap: 0; margin-top: 10px; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 4px 18px; }
+  .speak-side .how div { background: none; border: 0; border-bottom: 1px solid var(--line); border-radius: 0; padding: 12px 0; }
+  .speak-side .how div:last-child { border-bottom: 0; }
+  .speak-side .how span { font-size: .88rem; }
+  .speak-side .note { font-size: .88rem; margin-top: 14px; }
+  .speak-page .drill { padding: 34px 36px; }
+  .speak-page .drill-ar { font-size: 2.6rem; }
+  .speak-page .vocab-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+
+  /* Level test: intro beside the six sections */
+  .assess-page > .step:first-child { display: grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); grid-template-rows: repeat(5, auto) 1fr; column-gap: 56px; align-items: start; }
+  .assess-page.stepped > .step:first-child:not(.active) { display: none; }
+  .assess-page > .step:first-child > * { grid-column: 1; }
+  .assess-page > .step:first-child > .sec-cards { grid-column: 2; grid-row: 1 / -1; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; margin: 34px 0 0; }
+  .assess-page .sec-card { padding: 20px; border-radius: 18px; box-shadow: var(--shadow); transition: transform .15s, border-color .15s; }
+  .assess-page .sec-card:hover { transform: translateY(-3px); border-color: var(--brand); }
+  .assess-page .start-test { display: inline-block; padding: 15px 34px; }
+  .assess-page > .step:not(:first-child) { max-width: 820px; margin-inline: auto; }
+}
+@media (min-width: 1500px) {
+  .words-list .word-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 26px; }
+  .words-list .word-list .mark-btn { width: 40px; height: 40px; }
+}

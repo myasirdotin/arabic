@@ -820,7 +820,7 @@
       var STORIES = [
         ['The lion and the mouse', 'الْأَسَدُ وَالْفَأْرُ', 'Easy', 18], ['The thirsty crow', 'الْغُرَابُ الْعَطْشَانُ', 'Easy', 14],
         ['The shepherd boy and the wolf', 'الرَّاعِي وَالذِّئْبُ', 'Medium', 16], ['Juha, his son and the donkey', 'جُحَا وَابْنُهُ وَالْحِمَارُ', 'Medium', 16],
-        ['Sami’s football match', 'مُبَارَاةُ سَامِي', 'Medium', 14]
+        ['Sami’s match', 'مُبَارَاةُ سَامِي', 'Medium', 14]
       ];
       var readOf = function (k) {
         var best = null;
