@@ -806,3 +806,5 @@ body:has(.stepbar:not([hidden])) .site-foot { padding-bottom: 110px; }
 .tools-panel input { width: 20px; height: 20px; accent-color: var(--brand); }
 .no-tool-speak .s-line .l-speak, .no-tool-words .s-line .words-hint, .no-tool-words .s-line .word-row, .no-tool-words .s-line .split-note:not(.say-out),
 .no-tool-rules .s-line .rules-hint, .no-tool-tr .s-line .tr-hint, .no-tool-say .s-line .say-hint, .no-tool-say .s-line .say-out { display: none !important; }
+.tools-btn { width: 44px; height: 44px; padding: 0; border-radius: 50%; font-size: 1.2rem; }
+.tools-panel b { margin-top: 4px; }

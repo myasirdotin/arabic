@@ -445,20 +445,9 @@
       var bar = el('div', { class: 'dialogue-bar' },
         '<button type="button" class="btn primary play">▶ Play conversation</button>' +
         (box.dataset.transcript === 'never' ? '' : '<button type="button" class="btn show">Show transcript</button>') +
-        '<label class="slow"><input type="checkbox"> Slower</label>' +
-        '<button type="button" class="btn tools-btn" aria-expanded="false">⚙ Settings</button>');
+        '<label class="slow"><input type="checkbox"> Slower</label>');
       box.prepend(bar);
-      // Settings: choose which helper buttons appear on each sentence.
-      var panel = el('div', { class: 'tools-panel' }, '<b>Show on each sentence</b>' + TOOLS.map(function (t) {
-        return '<label><input type="checkbox" data-tool="' + t[0] + '"> ' + t[1] + '</label>';
-      }).join(''));
-      panel.hidden = true; bar.after(panel);
-      var tbtn = bar.querySelector('.tools-btn');
-      tbtn.addEventListener('click', function () { panel.hidden = !panel.hidden; tbtn.setAttribute('aria-expanded', String(!panel.hidden)); });
-      panel.addEventListener('change', function (e) {
-        state.tools = state.tools || {}; state.tools[e.target.dataset.tool] = e.target.checked ? 1 : 0; save(state); paintTools();
-      });
-      var play = bar.querySelector('.play'), slow = bar.querySelector('input');
+      var play = bar.querySelector('.play'), slow = bar.querySelector('.slow input');
       function stop() {
         playing = false; audio.pause(); i = -1;
         lines.forEach(function (l) { l.classList.remove('now'); });
@@ -512,20 +501,20 @@
       var bar = el('div', { class: 'dialogue-bar' },
         '<button type="button" class="btn primary play">▶ Listen</button>' +
         '<button type="button" class="btn tr"></button>' +
-        '<label class="slow"><input type="checkbox"> Slower</label>' +
-        '<button type="button" class="btn tools-btn" aria-expanded="false">⚙ Settings</button>');
+        '<button type="button" class="btn tools-btn" aria-expanded="false" aria-label="Settings" title="Settings">⚙</button>');
       box.prepend(bar);
       // Settings: choose which helper buttons appear on each sentence.
-      var panel = el('div', { class: 'tools-panel' }, '<b>Show on each sentence</b>' + TOOLS.map(function (t) {
+      var panel = el('div', { class: 'tools-panel' }, '<label class="slow"><input type="checkbox"> 🐢 Play slower</label><b>Show on each sentence</b>' + TOOLS.map(function (t) {
         return '<label><input type="checkbox" data-tool="' + t[0] + '"> ' + t[1] + '</label>';
       }).join(''));
       panel.hidden = true; bar.after(panel);
       var tbtn = bar.querySelector('.tools-btn');
       tbtn.addEventListener('click', function () { panel.hidden = !panel.hidden; tbtn.setAttribute('aria-expanded', String(!panel.hidden)); });
       panel.addEventListener('change', function (e) {
+        if (!e.target.dataset.tool) return;
         state.tools = state.tools || {}; state.tools[e.target.dataset.tool] = e.target.checked ? 1 : 0; save(state); paintTools();
       });
-      var play = bar.querySelector('.play'), slow = bar.querySelector('input');
+      var play = bar.querySelector('.play'), slow = panel.querySelector('.slow input');
       function mark() {
         if (!box.offsetParent && !audio.paused) { audio.pause(); return; } // moved on to another step
         var t = audio.currentTime + 0.15, cur = -1;
