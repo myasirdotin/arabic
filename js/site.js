@@ -88,6 +88,29 @@
     document.documentElement.style.setProperty('--ar-scale', String(state.arSize || 1));
   }
   applyFont();
+  var FONTS = [['amiri', 'Arab style (Amiri)'], ['indopak', 'Indo-Pak style'], ['nastaliq', 'Nastaliq (Urdu style)']];
+  // Size and lettering controls, used in the top-bar settings and in each story's settings.
+  function lookHTML(group) {
+    return '<b>Arabic text size</b><div class="size-row"><button type="button" class="btn size-dn" aria-label="Smaller Arabic text">A−</button><span class="size-now"></span><button type="button" class="btn size-up" aria-label="Larger Arabic text">A+</button></div>' +
+      '<b>Arabic lettering</b>' + FONTS.map(function (f) {
+        return '<label><input type="radio" name="font-' + group + '" data-font="' + f[0] + '"> ' + f[1] + '</label>';
+      }).join('');
+  }
+  function paintLook() {
+    [].forEach.call(document.querySelectorAll('.size-now'), function (x) { x.textContent = Math.round((state.arSize || 1) * 100) + '%'; });
+    [].forEach.call(document.querySelectorAll('input[data-font]'), function (i) { i.checked = (state.font || 'amiri') === i.dataset.font; });
+  }
+  function wireLook(panel) {
+    panel.addEventListener('click', function (e) {
+      var up = e.target.closest('.size-up'), dn = e.target.closest('.size-dn');
+      if (!up && !dn) return;
+      var s = Math.round(((state.arSize || 1) + (up ? 0.1 : -0.1)) * 10) / 10;
+      state.arSize = Math.max(0.8, Math.min(1.8, s)); save(state); applyFont(); paintLook();
+    });
+    panel.addEventListener('change', function (e) {
+      if (e.target.dataset.font) { state.font = e.target.dataset.font; save(state); applyFont(); paintLook(); }
+    });
+  }
 
   function buildTopbar(current, hasSidebar) {
     var page = location.pathname.split('/').pop() || 'index.html';
@@ -105,9 +128,15 @@
         link('vocab.html', 'Words', '🃏') +
         link('listen.html', 'Listen', '🎧') +
         link('speak.html', 'Speak', '🎙') +
+        '<button class="icon-btn look-btn" type="button" aria-label="Arabic text size and lettering" aria-expanded="false">⚙</button>' +
         '<button class="icon-btn theme-btn" type="button" aria-label="Switch between light and dark theme"></button>' +
       '</nav>');
     document.body.prepend(bar);
+    var look = el('div', { class: 'tools-panel look-panel' }, lookHTML('top'));
+    look.hidden = true; bar.after(look); wireLook(look);
+    var lb = bar.querySelector('.look-btn');
+    lb.addEventListener('click', function (e) { e.stopPropagation(); look.hidden = !look.hidden; lb.setAttribute('aria-expanded', String(!look.hidden)); paintLook(); });
+    document.addEventListener('click', function (e) { if (!look.hidden && !look.contains(e.target)) { look.hidden = true; lb.setAttribute('aria-expanded', 'false'); } });
     // On phones the same links sit in a tab bar at the bottom, within thumb reach, each with its name.
     document.body.appendChild(el('nav', { class: 'tabbar', 'aria-label': 'Main' },
       link('index.html', 'Home', '🏠') + link('contents.html', 'Lessons', '📚') + link('stories.html', 'Stories', '📖') +
@@ -494,15 +523,12 @@
     var boxes = [].slice.call(root.querySelectorAll('.story'));
     if (!boxes.length) return;
     var players = [];
-    var FONTS = [['amiri', 'Arab style (Amiri)'], ['indopak', 'Indo-Pak style'], ['nastaliq', 'Nastaliq (Urdu style)']];
     var TOOLS = [['speak', '🔊 Hear the sentence'], ['words', '🧩 Word by word'], ['rules', '📐 Grammar rules'], ['tr', '🌐 Translation button'], ['say', '🎙 Read it aloud']];
     function paintTools() {
       var t = state.tools || {};
       TOOLS.forEach(function (x) { document.body.classList.toggle('no-tool-' + x[0], t[x[0]] === 0); });
-      [].forEach.call(root.querySelectorAll('.size-now'), function (x) { x.textContent = Math.round((state.arSize || 1) * 100) + '%'; });
-      [].forEach.call(root.querySelectorAll('.tools-panel input'), function (i) {
-        if (i.dataset.font) i.checked = (state.font || 'amiri') === i.dataset.font; else if (i.dataset.tool) i.checked = t[i.dataset.tool] !== 0;
-      });
+      [].forEach.call(root.querySelectorAll('.tools-panel input[data-tool]'), function (i) { i.checked = t[i.dataset.tool] !== 0; });
+      paintLook();
     }
     function paintHide() {
       document.body.classList.toggle('no-en', !!state.hideEn);
@@ -524,21 +550,12 @@
       var panel = el('div', { class: 'tools-panel' }, '<label class="slow"><input type="checkbox"> 🐢 Play slower</label><b>Show on each sentence</b>' + TOOLS.map(function (t) {
         return '<label><input type="checkbox" data-tool="' + t[0] + '"> ' + t[1] + '</label>';
       }).join('') +
-        '<b>Arabic text size</b><div class="size-row"><button type="button" class="btn size-dn" aria-label="Smaller Arabic text">A−</button><span class="size-now"></span><button type="button" class="btn size-up" aria-label="Larger Arabic text">A+</button></div>' +
-        '<b>Arabic lettering</b>' + FONTS.map(function (f) {
-          return '<label><input type="radio" name="font-' + players.length + '" data-font="' + f[0] + '"> ' + f[1] + '</label>';
-        }).join(''));
+        lookHTML('s' + players.length));
+      wireLook(panel);
       panel.hidden = true; bar.after(panel);
       var tbtn = bar.querySelector('.tools-btn');
       tbtn.addEventListener('click', function () { panel.hidden = !panel.hidden; tbtn.setAttribute('aria-expanded', String(!panel.hidden)); });
-      panel.addEventListener('click', function (e) {
-        var up = e.target.closest('.size-up'), dn = e.target.closest('.size-dn');
-        if (!up && !dn) return;
-        var s = Math.round(((state.arSize || 1) + (up ? 0.1 : -0.1)) * 10) / 10;
-        state.arSize = Math.max(0.8, Math.min(1.8, s)); save(state); applyFont(); paintTools();
-      });
       panel.addEventListener('change', function (e) {
-        if (e.target.dataset.font) { state.font = e.target.dataset.font; save(state); applyFont(); paintTools(); return; }
         if (!e.target.dataset.tool) return;
         state.tools = state.tools || {}; state.tools[e.target.dataset.tool] = e.target.checked ? 1 : 0; save(state); paintTools();
       });
