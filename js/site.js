@@ -427,7 +427,7 @@
             if (q.classList.contains('answered')) return;
             q.classList.add('answered');
             answered++;
-            var all = q.querySelectorAll('button');
+            var all = q.querySelectorAll('.q-options button');   // only the answers, not the speaker or word-help buttons
             all.forEach(function (x) { x.disabled = true; });
             if (all[ans - 1]) all[ans - 1].classList.add('correct');
             if (i + 1 === ans) score++; else b.classList.add('wrong');
@@ -441,7 +441,7 @@
         score = 0; answered = 0;
         qs.forEach(function (q) {
           q.classList.remove('answered');
-          q.querySelectorAll('button').forEach(function (x) { x.disabled = false; x.className = ''; });
+          q.querySelectorAll('.q-options button').forEach(function (x) { x.disabled = false; x.className = ''; });
         });
         showQ(0);
         paint();
