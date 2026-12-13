@@ -658,3 +658,30 @@ body:has(.stepbar:not([hidden])) .site-foot { padding-bottom: 110px; }
 .no-en .story .s-line .en { display: none; }
 .story .s-line.flip .en { display: none; }
 .no-en .story .s-line.flip .en { display: block; }
+
+/* ---------- Vocabulary ticks and flip cards ---------- */
+.tiles { grid-template-columns: repeat(6, 1fr); }
+@media (max-width: 720px) { .tiles { grid-template-columns: repeat(3, 1fr); } }
+.vocab .know { display: flex; align-items: center; justify-content: center; gap: 6px; margin-top: 8px; padding-top: 8px; border-top: 1px dashed var(--line); font-size: .8rem; color: var(--ink-soft); cursor: pointer; }
+.vocab .know input { width: 18px; height: 18px; accent-color: var(--brand); }
+.vocab.known { background: var(--brand-soft); border-color: var(--brand); }
+.small-note { font-size: .9rem; color: var(--ink-soft); }
+.counts { color: var(--ink-soft); margin: 0 0 14px; }
+.flip { perspective: 1000px; height: 240px; cursor: pointer; outline: none; }
+.flip-inner { position: relative; width: 100%; height: 100%; transition: transform .45s; transform-style: preserve-3d; }
+.flip.flipped .flip-inner { transform: rotateY(180deg); }
+.flip-face { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; text-align: center; padding: 20px; border-radius: 22px; border: 1px solid var(--line); background: var(--surface); box-shadow: var(--shadow); backface-visibility: hidden; -webkit-backface-visibility: hidden; }
+.flip:focus-visible .flip-face { border-color: var(--brand); }
+.flip-front .ar { font-size: 3.2rem; line-height: 1.8; color: var(--brand-strong); }
+.flip-back { transform: rotateY(180deg); background: var(--brand-soft); border-color: var(--brand); font-size: 1.5rem; font-weight: 600; }
+.card-hint { text-align: center; color: var(--ink-soft); margin: 12px 0; }
+.card-btns { display: flex; gap: 12px; }
+.card-btns .btn { flex: 1; padding: 14px 10px; font-size: 1rem; }
+.word-list { list-style: none; padding: 0; margin: .6em 0 1.4em; }
+.word-list li { display: flex; align-items: center; gap: 12px; padding: 8px 4px; border-bottom: 1px solid var(--line); }
+.word-list .ar { font-size: 1.45rem; min-width: 5.5em; }
+.word-list .en { flex: 1; }
+.word-list .empty { color: var(--ink-soft); }
+.btn.small { padding: 4px 10px; font-size: .8rem; }
+@media (prefers-reduced-motion: reduce) { .flip-inner { transition: none; } }
+.card-btns[hidden], .flip[hidden] { display: none; }
