@@ -78,10 +78,10 @@
 
   /* ---------- top bar ---------- */
   // The learner's choice of Arabic lettering; the extra fonts are only downloaded when chosen.
-  var FONT_CSS = { indopak: 'Lateef:wght@400;700', nastaliq: 'Noto+Nastaliq+Urdu:wght@400;700' };
+  var FONT_CSS = { nastaliq: 'Noto+Nastaliq+Urdu:wght@400;700' }, FONT_OK = { indopak: 1, nastaliq: 1 };  // indopak is a local file, see css
   function applyFont() {
-    var f = FONT_CSS[state.font] ? state.font : '';
-    if (f && !document.getElementById('font-' + f)) {
+    var f = FONT_OK[state.font] ? state.font : '';
+    if (FONT_CSS[f] && !document.getElementById('font-' + f)) {
       document.head.appendChild(el('link', { id: 'font-' + f, rel: 'stylesheet', href: 'https://fonts.googleapis.com/css2?family=' + FONT_CSS[f] + '&display=swap' }));
     }
     if (f) document.documentElement.dataset.font = f; else delete document.documentElement.dataset.font;
@@ -494,7 +494,7 @@
     var boxes = [].slice.call(root.querySelectorAll('.story'));
     if (!boxes.length) return;
     var players = [];
-    var FONTS = [['amiri', 'Arab style (Amiri)'], ['indopak', 'Indo-Pak style (Lateef)'], ['nastaliq', 'Nastaliq (Urdu style)']];
+    var FONTS = [['amiri', 'Arab style (Amiri)'], ['indopak', 'Indo-Pak style'], ['nastaliq', 'Nastaliq (Urdu style)']];
     var TOOLS = [['speak', '🔊 Hear the sentence'], ['words', '🧩 Word by word'], ['rules', '📐 Grammar rules'], ['tr', '🌐 Translation button'], ['say', '🎙 Read it aloud']];
     function paintTools() {
       var t = state.tools || {};
