@@ -292,9 +292,18 @@
           var html = '<b><span class="ar" lang="ar" dir="rtl"></span> · ' + g[0] + '</b>';
           if (g[1] && g[1] !== t) html += '<span class="base">Basic form: <span class="ar" lang="ar" dir="rtl"></span> (' + g[2] + ')</span>';
           if (W[t]) html += '<span class="why">' + W[t] + '</span>';
-          // Where the note says "before a verb", point at the verb in this very sentence.
-          var kind = /before a (verb|noun)/.exec(W[t] || ''), ni = tokens.indexOf(t) + 1, neg = /^(لَمْ|لَا|لَنْ|مَا)$/.test(tokens[ni] || ''), nx = tokens[neg ? ni + 1 : ni];
-          if (kind && nx && G[nx]) html += '<span class="why">Here the ' + kind[1] + ' is ' + (neg ? 'after ' + tokens[ni] + ' (not)' : 'the next word') + ': <span class="ar nx" lang="ar" dir="rtl"></span> (' + G[nx][0] + ').</span>';
+          // When a note talks about a neighbouring word, show which word that is in this very sentence.
+          var w = W[t] || '', ti = tokens.indexOf(t), kind = /before a (verb|noun)/.exec(w), nx = '', nxLabel = '';
+          if (kind) {
+            var neg = /^(لَمْ|لَا|لَنْ|مَا)$/.test(tokens[ti + 1] || '');
+            nx = tokens[neg ? ti + 2 : ti + 1];
+            nxLabel = 'Here the ' + kind[1] + ' is ' + (neg ? 'after ' + tokens[ti + 1] + ' (not)' : 'the next word');
+          } else if (/after it|next word|first word of a/.test(w.replace(/With another verb after it/, ''))) {
+            nx = tokens[ti + 1]; nxLabel = 'In this sentence the word after it is';
+          } else if (/comes after a preposition|second word of|it follows|comes (right )?after|it describes/.test(w) && !/(follows|after|describes)( the plural)? [\u0600-\u06FF]/.test(w)) {
+            nx = tokens[ti - 1]; nxLabel = 'In this sentence the word before it is';
+          }
+          if (nx && G[nx]) html += '<span class="why">' + nxLabel + ': <span class="ar nx" lang="ar" dir="rtl"></span> (' + G[nx][0] + ').</span>';
           var canSave = g[1] && A;
           if (canSave) html += '<span class="word-acts"><button type="button" class="btn small act-know">★ I know it</button><button type="button" class="btn small act-learn">? Add to flip cards</button></span><span class="added"></span>';
           note.innerHTML = html;
