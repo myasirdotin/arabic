@@ -774,3 +774,8 @@ body:has(.stepbar:not([hidden])) .site-foot { padding-bottom: 110px; }
 .s-line .l-speak + .ar { min-height: 0; }
 .icon-key { font-size: .9rem; color: var(--ink-soft); }
 .story .s-line.flip { height: auto; perspective: none; }
+/* Finger-sized icon buttons with room between them */
+.split-hint.ico { width: 48px; height: 48px; margin: 10px 16px 4px 0; font-size: 1.3rem; }
+.split-hint.ico:last-of-type { margin-right: 0; }
+.story .s-line .l-speak { width: 42px; height: 42px; margin: 6px 6px 0 0; font-size: 1.05rem; }
+.q-speak { width: 46px; height: 46px; font-size: 1.15rem; }
