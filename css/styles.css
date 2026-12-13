@@ -825,3 +825,5 @@ html[data-font="nastaliq"] .story .s-line .ar, html[data-font="nastaliq"] .word-
 .size-now { min-width: 3.2em; text-align: center; font-weight: 600; }
 .look-panel { position: fixed; top: calc(var(--topbar-h) + 6px); right: 8px; z-index: 55; width: min(300px, calc(100vw - 16px)); margin: 0; background: var(--surface); box-shadow: 0 12px 40px rgba(0, 0, 0, .25); }
 .look-btn { font-size: 1.15rem; }
+.q-tr { margin: 0 0 10px; padding: 8px 12px; border-radius: 10px; background: var(--surface-2); color: var(--ink-soft); font-size: .95rem; font-weight: 400; }
+.q-tr[hidden] { display: none; }
