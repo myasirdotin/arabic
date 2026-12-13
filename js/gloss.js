@@ -278,6 +278,43 @@
       row.className = 'word-row'; row.dir = 'rtl'; row.hidden = true;
       var note = document.createElement('div');
       note.className = 'split-note'; note.hidden = true;
+      // When a note talks about a neighbouring word, find which word that is in this very sentence.
+      function near(t) {
+        var w = W[t] || '', ti = tokens.indexOf(t), kind = /before a (verb|noun)/.exec(w), nx = '', label = '';
+        if (kind) {
+          var neg = /^(لَمْ|لَا|لَنْ|مَا)$/.test(tokens[ti + 1] || '');
+          nx = tokens[neg ? ti + 2 : ti + 1];
+          label = 'Here the ' + kind[1] + ' is ' + (neg ? 'after ' + tokens[ti + 1] + ' (not)' : 'the next word');
+        } else if (/after it|next word|first word of a/.test(w.replace(/With another verb after it/, ''))) {
+          nx = tokens[ti + 1]; label = 'In this sentence the word after it is';
+        } else if (/comes after a preposition|second word of|it follows|comes (right )?after|it describes/.test(w) && !/(follows|after|describes)( the plural)? [\u0600-\u06FF]/.test(w)) {
+          nx = tokens[ti - 1]; label = 'In this sentence the word before it is';
+        }
+        return nx && G[nx] ? [label, nx] : null;
+      }
+      // "Rules": every grammar rule at work in this sentence, word by word, in one list.
+      var rulesBtn = document.createElement('button');
+      rulesBtn.type = 'button'; rulesBtn.className = 'split-hint rules-hint';
+      var rules = document.createElement('div');
+      rules.className = 'split-note rules-box'; rules.hidden = true;
+      var seen = {}, items = tokens.filter(function (t) { if (seen[t] || !G[t] || !W[t]) return false; seen[t] = 1; return true; });
+      function paintRules() { rulesBtn.textContent = rules.hidden ? 'Rules' : 'Hide the rules'; }
+      rulesBtn.addEventListener('click', function () {
+        if (rules.hidden && !rules.firstChild) {
+          rules.innerHTML = '<b>Rules in this sentence</b><ol></ol>';
+          items.forEach(function (t) {
+            var li = document.createElement('li'), nb = near(t);
+            li.innerHTML = '<span class="ar" lang="ar" dir="rtl"></span> <i></i> — ' + W[t] +
+              (nb ? ' ' + nb[0] + ': <span class="ar" lang="ar" dir="rtl"></span> (' + G[nb[1]][0] + ').' : '');
+            var ars = li.querySelectorAll('.ar');
+            ars[0].textContent = t; li.querySelector('i').textContent = '(' + G[t][0] + ')';
+            if (nb) ars[ars.length - 1].textContent = nb[1];
+            rules.firstChild.nextSibling.appendChild(li);
+          });
+        }
+        rules.hidden = !rules.hidden; paintRules();
+      });
+      paintRules();
       tokens.forEach(function (t) {
         var b = document.createElement('button');
         b.type = 'button'; b.className = 'word-chip';
@@ -292,18 +329,8 @@
           var html = '<b><span class="ar" lang="ar" dir="rtl"></span> · ' + g[0] + '</b>';
           if (g[1] && g[1] !== t) html += '<span class="base">Basic form: <span class="ar" lang="ar" dir="rtl"></span> (' + g[2] + ')</span>';
           if (W[t]) html += '<span class="why">' + W[t] + '</span>';
-          // When a note talks about a neighbouring word, show which word that is in this very sentence.
-          var w = W[t] || '', ti = tokens.indexOf(t), kind = /before a (verb|noun)/.exec(w), nx = '', nxLabel = '';
-          if (kind) {
-            var neg = /^(لَمْ|لَا|لَنْ|مَا)$/.test(tokens[ti + 1] || '');
-            nx = tokens[neg ? ti + 2 : ti + 1];
-            nxLabel = 'Here the ' + kind[1] + ' is ' + (neg ? 'after ' + tokens[ti + 1] + ' (not)' : 'the next word');
-          } else if (/after it|next word|first word of a/.test(w.replace(/With another verb after it/, ''))) {
-            nx = tokens[ti + 1]; nxLabel = 'In this sentence the word after it is';
-          } else if (/comes after a preposition|second word of|it follows|comes (right )?after|it describes/.test(w) && !/(follows|after|describes)( the plural)? [\u0600-\u06FF]/.test(w)) {
-            nx = tokens[ti - 1]; nxLabel = 'In this sentence the word before it is';
-          }
-          if (nx && G[nx]) html += '<span class="why">' + nxLabel + ': <span class="ar nx" lang="ar" dir="rtl"></span> (' + G[nx][0] + ').</span>';
+          var nb = near(t), nx = nb && nb[1];
+          if (nb) html += '<span class="why">' + nb[0] + ': <span class="ar nx" lang="ar" dir="rtl"></span> (' + G[nx][0] + ').</span>';
           var canSave = g[1] && A;
           if (canSave) html += '<span class="word-acts"><button type="button" class="btn small act-know">★ I know it</button><button type="button" class="btn small act-learn">? Add to flip cards</button></span><span class="added"></span>';
           note.innerHTML = html;
@@ -340,13 +367,15 @@
       p.appendChild(hint);
       if (story) {
         // Inside a story line a tap normally shows or hides the translation; keep the word help separate.
-        p.appendChild(row); p.appendChild(note);
-        [hint, row, note].forEach(function (x) { x.addEventListener('click', function (e) { e.stopPropagation(); }); });
+        if (items.length) p.appendChild(rulesBtn);
+        p.appendChild(row); p.appendChild(note); p.appendChild(rules);
+        [hint, row, note, rulesBtn, rules].forEach(function (x) { x.addEventListener('click', function (e) { e.stopPropagation(); }); });
       } else {
         span.classList.add('splittable');
         span.addEventListener('click', toggle);
         p.parentNode.insertBefore(row, p.nextSibling);
         row.parentNode.insertBefore(note, row.nextSibling);
+        if (items.length) { p.appendChild(rulesBtn); note.parentNode.insertBefore(rules, note.nextSibling); }
       }
       paint();
     });

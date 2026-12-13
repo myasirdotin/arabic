@@ -745,3 +745,10 @@ body:has(.stepbar:not([hidden])) .site-foot { padding-bottom: 110px; }
 }
 @media print { .tabbar { display: none !important; } }
 .story .s-line .l-speak { width: 36px; height: 36px; margin: 8px 10px 0 0; font-size: .95rem; }
+.split-hint { display: inline-block; margin-right: 16px; }
+.rules-box { margin-top: 8px; cursor: auto; }
+.rules-box ol { margin: 6px 0 0; padding-left: 1.3em; }
+.rules-box li { margin: 0 0 8px; }
+.rules-box li > .ar:first-child { font-size: 1.3em; color: var(--brand); }
+.rules-box i { color: var(--ink-soft); }
+.story .s-line .rules-box .ar { display: inline; font-size: 1.3em; line-height: inherit; text-align: inherit; }
