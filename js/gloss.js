@@ -302,6 +302,16 @@
       var text = span.textContent.trim(), p = span.parentNode, open = false, talk = p.classList.contains('text'), story = talk || p.classList.contains('s-line');
       var tokens = text.split(/\s+/).map(function (t) { return t.replace(/[؟،.!:]/g, ''); }).filter(Boolean);
       if (!tokens.some(function (t) { return G[t]; })) return;
+      // With a mouse, pointing at a word in a story or conversation shows its meaning straight away.
+      if (story && window.matchMedia && window.matchMedia('(hover: hover) and (min-width: 960px)').matches && !span.children.length) {
+        span.textContent = '';
+        text.split(/(\s+)/).forEach(function (piece) {
+          var key = piece.replace(/[؟،.!:]/g, '');
+          if (!key.trim() || !G[key]) { span.appendChild(document.createTextNode(piece)); return; }
+          var w = document.createElement('span'); w.className = 'hw'; w.textContent = piece; w.dataset.tip = G[key][0];
+          span.appendChild(w);
+        });
+      }
       var hint = document.createElement('button');
       hint.type = 'button'; hint.className = 'split-hint';
       var row = document.createElement('div');
