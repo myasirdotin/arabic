@@ -268,6 +268,19 @@
       });
       text.insertBefore(b, text.firstChild);
     });
+    // One pop-up window shared by every "Rules" link, with a Close button at the bottom.
+    var dlg = document.createElement('dialog');
+    dlg.className = 'rules-dlg';
+    dlg.innerHTML = '<h3>Rules in this sentence</h3><div class="rules-body"></div><button type="button" class="btn primary rules-close">Close</button>';
+    document.body.appendChild(dlg);
+    function closeRules() { if (dlg.close) dlg.close(); else dlg.removeAttribute('open'); }
+    dlg.querySelector('.rules-close').addEventListener('click', closeRules);
+    dlg.addEventListener('click', function (e) { if (e.target === dlg) closeRules(); }); // tap outside
+    function showRules(box) {
+      var body = dlg.querySelector('.rules-body');
+      body.textContent = ''; body.appendChild(box); body.scrollTop = 0;
+      if (dlg.showModal) dlg.showModal(); else dlg.setAttribute('open', '');
+    }
     [].forEach.call(document.querySelectorAll('.q-text > .ar, .s-line > .ar'), function (span) {
       var text = span.textContent.trim(), p = span.parentNode, open = false, story = p.classList.contains('s-line');
       var tokens = text.split(/\s+/).map(function (t) { return t.replace(/[؟،.!:]/g, ''); }).filter(Boolean);
@@ -296,12 +309,13 @@
       var rulesBtn = document.createElement('button');
       rulesBtn.type = 'button'; rulesBtn.className = 'split-hint rules-hint';
       var rules = document.createElement('div');
-      rules.className = 'split-note rules-box'; rules.hidden = true;
+      rules.className = 'rules-box';
       var seen = {}, items = tokens.filter(function (t) { if (seen[t] || !G[t] || !W[t]) return false; seen[t] = 1; return true; });
-      function paintRules() { rulesBtn.textContent = rules.hidden ? 'Rules' : 'Hide the rules'; }
+      rulesBtn.textContent = 'Rules';
       rulesBtn.addEventListener('click', function () {
-        if (rules.hidden && !rules.firstChild) {
-          rules.innerHTML = '<b>Rules in this sentence</b><ol></ol>';
+        if (!rules.firstChild) {
+          rules.innerHTML = '<p class="rules-sent ar" lang="ar" dir="rtl"></p><ol></ol>';
+          rules.firstChild.textContent = text;
           items.forEach(function (t) {
             var li = document.createElement('li'), nb = near(t);
             li.innerHTML = '<span class="ar" lang="ar" dir="rtl"></span> <i></i> — ' + W[t] +
@@ -309,12 +323,11 @@
             var ars = li.querySelectorAll('.ar');
             ars[0].textContent = t; li.querySelector('i').textContent = '(' + G[t][0] + ')';
             if (nb) ars[ars.length - 1].textContent = nb[1];
-            rules.firstChild.nextSibling.appendChild(li);
+            rules.lastChild.appendChild(li);
           });
         }
-        rules.hidden = !rules.hidden; paintRules();
+        showRules(rules);
       });
-      paintRules();
       tokens.forEach(function (t) {
         var b = document.createElement('button');
         b.type = 'button'; b.className = 'word-chip';
@@ -379,14 +392,19 @@
       if (story) {
         // Inside a story line a tap normally shows or hides the translation; keep the word help separate.
         if (items.length) p.appendChild(rulesBtn);
-        p.appendChild(row); p.appendChild(note); p.appendChild(rules);
-        [hint, row, note, rulesBtn, rules].forEach(function (x) { x.addEventListener('click', function (e) { e.stopPropagation(); }); });
+        // A link that shows or hides this one sentence's translation, next to the other two links.
+        var trBtn = document.createElement('button');
+        trBtn.type = 'button'; trBtn.className = 'split-hint tr-hint'; trBtn.textContent = 'Translation';
+        trBtn.addEventListener('click', function () { p.classList.toggle('flip'); });
+        if (p.querySelector('.en')) p.appendChild(trBtn);
+        p.appendChild(row); p.appendChild(note);
+        [hint, row, note, rulesBtn, trBtn].forEach(function (x) { x.addEventListener('click', function (e) { e.stopPropagation(); }); });
       } else {
         span.classList.add('splittable');
         span.addEventListener('click', toggle);
         p.parentNode.insertBefore(row, p.nextSibling);
         row.parentNode.insertBefore(note, row.nextSibling);
-        if (items.length) { p.appendChild(rulesBtn); note.parentNode.insertBefore(rules, note.nextSibling); }
+        if (items.length) p.appendChild(rulesBtn);
       }
       paint();
     });
