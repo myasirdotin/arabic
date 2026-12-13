@@ -664,13 +664,13 @@
     var stats = document.getElementById('home-stats');
     if (stats) {
       var ws = state.words || {}, known = 0, learning = 0;
-      Object.keys(ws).forEach(function (k) { if (ws[k].k) known++; else learning++; });
+      Object.keys(ws).forEach(function (k) { if (ws[k].k) known++; else if (ws[k].m) learning++; });
       var sn = (state.streak && state.streak.n) || 1;
       stats.innerHTML =
         '<div><b>🔥 ' + sn + '</b><small>day' + (sn === 1 ? '' : 's') + ' in a row</small></div>' +
         '<a href="contents.html"><b>✓ ' + d + '<i>/' + LESSONS.length + '</i></b><small>lessons done</small></a>' +
         '<a href="vocab.html"><b>★ ' + known + '</b><small>words known</small></a>' +
-        '<a href="vocab.html"><b>? ' + learning + '</b><small>words to learn</small></a>';
+        '<a href="vocab.html"><b>? ' + learning + '</b><small>my flip cards</small></a>';
       var wt = document.getElementById('tile-words');
       if (wt) wt.textContent = learning ? learning + ' to review' : 'Flip cards';
     }

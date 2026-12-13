@@ -14,33 +14,42 @@
 </head>
 <body data-page="vocab">
 <main class="page narrow vocab-page">
-  <div class="section-title" style="margin-top:34px"><h1>Vocabulary</h1></div>
-  <p class="lead">Look at the Arabic word, say its meaning, then flip the card to check.</p>
-  <label class="src-pick">Words from <select id="src-filter"></select></label>
-  <p class="counts" id="counts"></p>
+  <div class="section-title" style="margin-top:34px"><h1>Words</h1></div>
+  <div class="home-stats word-stats" id="word-stats" aria-label="Your words"></div>
+  <label class="src-pick">Cards from <select id="src-filter"></select></label>
 
+  <div class="round" id="round"><span id="round-text"></span><div class="bar"><span id="round-bar"></span></div></div>
   <div class="flip" id="card" role="button" tabindex="0" aria-label="Flip the card">
     <div class="flip-inner">
       <div class="flip-face flip-front"><span class="ar" lang="ar" dir="rtl" id="card-ar"></span></div>
-      <div class="flip-face flip-back"><span id="card-en"></span></div>
+      <div class="flip-face flip-back"><span class="ar back-ar" lang="ar" dir="rtl" id="card-ar2"></span><span id="card-en"></span></div>
     </div>
+    <button type="button" class="ico-btn card-say" id="say" aria-label="Hear the word" title="Hear the word" hidden>🔊</button>
   </div>
   <p class="card-hint" id="card-hint"></p>
   <div class="card-btns" id="card-btns" hidden>
-    <button type="button" class="btn" id="no">↻ Not yet</button>
+    <button type="button" class="btn no" id="no">↻ Not yet</button>
     <button type="button" class="btn primary" id="yes">✓ I knew it</button>
+  </div>
+  <div class="tip" id="round-done" hidden>
+    <h3 id="round-title">Round finished</h3>
+    <p id="round-sum"></p>
+    <p><button type="button" class="btn primary" id="next-round">Next 10 cards →</button></p>
   </div>
   <div class="tip" id="all-done" hidden>
     <h3>No cards left</h3>
-    <p>You have marked every word as known. Read another <a href="stories.html">story</a> or open a lesson to collect more words, or choose another set above.</p>
+    <p>You have marked every word in this set as known. Read another <a href="stories.html">story</a> or open a lesson to collect more words, or choose another set above.</p>
     <p><button type="button" class="btn" id="again">Go through the words I know again</button></p>
   </div>
 
-  <details class="reveal"><summary>Still learning (shows the meanings)</summary>
-  <ul class="word-list" id="learn-list"></ul></details>
-  <details class="reveal"><summary>Words I know</summary>
-  <ul class="word-list" id="known-list"></ul></details>
-  <p class="small-note">The words come from the <a href="stories.html">stories</a> and the <a href="contents.html">lessons</a>. You can also tick “I know this” on any word box there. Your lists are saved only in this browser on this device.</p>
+  <div class="home-head"><h2>Word list</h2></div>
+  <div class="filters word-filters">
+    <input type="search" id="word-search" placeholder="Search Arabic or English" aria-label="Search words">
+    <button class="btn" type="button" data-tab="learn" aria-pressed="true">To learn</button>
+    <button class="btn" type="button" data-tab="known" aria-pressed="false">Known</button>
+  </div>
+  <ul class="word-list" id="word-list"></ul>
+  <p class="small-note">The words come from the <a href="stories.html">stories</a> and the <a href="contents.html">lessons</a>. In a story, tap a word and press <b>?</b> to add it to “My flip cards”, or <b>★</b> if you know it. Your lists are saved only in this browser on this device.</p>
 </main>
 </body>
 </html>

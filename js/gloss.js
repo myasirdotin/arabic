@@ -374,13 +374,14 @@
           var know = note.querySelector('.act-know'), learn = note.querySelector('.act-learn'), msg = note.querySelector('.added');
           function mark() {
             var w = (A.get().words || {})[g[1]];
-            know.classList.toggle('on', !!(w && w.k)); learn.classList.toggle('on', !!(w && !w.k));
+            know.classList.toggle('on', !!(w && w.k)); learn.classList.toggle('on', isLearning(w));
             paintChips();
-            msg.innerHTML = !w ? '' : w.k ? 'Saved in “Words I know”.' : 'Waiting in your <a href="vocab.html">flip cards</a>.';
+            msg.innerHTML = !w ? '' : w.k ? 'Saved in “Words I know”.' : isLearning(w) ? 'Waiting in your <a href="vocab.html">flip cards</a>.' : '';
           }
           function set(k) {
             var words = A.get().words || {};
             if (!words[g[1]]) words[g[1]] = { en: g[2], k: k, s: 0 }; else words[g[1]].k = k;
+            if (!k) words[g[1]].m = 1;   // m = added to the flip cards by the learner
             A.set('words', words); mark();
           }
           know.addEventListener('click', function () { set(1); });
@@ -390,12 +391,14 @@
         row.appendChild(b);
       });
       // Colour the words by what the learner has saved: green = known, yellow = waiting in the flip cards.
+      // A word is 'learning' only if the learner added it with the ? button (older saves had no such flag).
+      function isLearning(w) { return !!(w && !w.k && (w.m || !A.get().wm)); }
       function paintChips() {
         var words = (A && A.get().words) || {};
         [].forEach.call(row.children, function (c) {
           var w = c.dataset.lemma && words[c.dataset.lemma];
-          c.classList.toggle('known', !!(w && w.k)); c.classList.toggle('learning', !!(w && !w.k));
-          c.dataset.mark = w ? (w.k ? '★' : '?') : '';
+          c.classList.toggle('known', !!(w && w.k)); c.classList.toggle('learning', isLearning(w));
+          c.dataset.mark = w && w.k ? '★' : isLearning(w) ? '?' : '';
         });
       }
       function paint() {
