@@ -1018,3 +1018,105 @@ body[data-page="assess"] .q-text .ar-say { display: block; margin: 0 0 6px auto;
 /* In the reading section the voice would give the answer away, so it appears after you answer */
 .quiz[data-section="reading"] .q:not(.answered) .ar-say { display: none; }
 .parts .row.done .num, .rows .row.done .num { font-size: 0; }
+
+/* ----- Desktop layout for the home and lessons pages ----- */
+.wide-only { display: none; }
+@media (min-width: 960px) { .wide-only { display: revert; } }
+.lesson-top .stat { max-width: 520px; }
+@media (min-width: 960px) {
+  /* home: full-width bands like a website, not a phone column */
+  .home { max-width: none; padding: 0; --gut: max(40px, calc((100% - 1160px) / 2)); }
+  .home > *, .home > .hero.compact { padding-left: var(--gut); padding-right: var(--gut); }
+  .home .hero.compact { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, .85fr); column-gap: 64px; align-items: center; margin: 0; border-radius: 0; padding-top: 72px; padding-bottom: 104px; }
+  .home .hero.compact > * { grid-column: 1; }
+  .home .hero.compact h1 { font-size: 3.3rem; line-height: 1.1; letter-spacing: -.02em; margin-bottom: .35em; }
+  .home .hero.compact > .hero-lead { font-size: 1.15rem; line-height: 1.6; max-width: 52ch; margin-bottom: 0; }
+  .home .hero.compact > #level-line { font-size: 1rem; margin: 14px 0 0; order: 5; }
+  .home .hero.compact > .hero-actions { margin-top: 26px; }
+  .home .hero.compact .hero-actions .btn { padding: 13px 24px; font-size: 1rem; border-radius: 999px; }
+  .home .hero.compact .hero-actions .btn.primary { color: #2b2206; }
+  .home .hero.compact .hero-actions .btn.ghost { color: #fff; }
+  .home .hero.compact > .continue { grid-column: 2; grid-row: 2 / span 2; align-self: end; margin: 0; padding: 24px 26px; border-radius: 20px; }
+  .home .hero.compact > .continue strong { font-size: 1.35rem; line-height: 1.3; }
+  .home .hero.compact > .hero-progress { grid-column: 2; grid-row: 4; align-self: start; margin-top: 20px; font-size: .95rem; }
+  .home-stats { position: relative; gap: 18px; margin: -52px 0 0; }
+  .home-stats > * { padding: 24px 10px; border-radius: 20px; box-shadow: 0 10px 30px rgba(16, 35, 28, .1); }
+  .home-stats b { font-size: 1.9rem; }
+  .home-stats small { font-size: .92rem; }
+  .home .band { padding-top: 64px; padding-bottom: 64px; }
+  .home .band.alt { background: var(--surface); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+  .home-head { margin: 0 0 6px; }
+  .home-head h2 { font-size: 2rem; letter-spacing: -.01em; }
+  .home-head a { font-size: 1rem; }
+  .band-sub { color: var(--ink-soft); font-size: 1.08rem; max-width: 62ch; margin: 0 0 28px; }
+  .shelf { grid-auto-flow: row; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 18px; overflow: visible; padding: 0; }
+  .shelf-card { padding: 22px 20px; border-radius: 20px; gap: 8px; min-height: 190px; transition: transform .15s, box-shadow .15s; }
+  .shelf-card:hover { transform: translateY(-3px); box-shadow: 0 12px 28px rgba(16, 35, 28, .12); }
+  .shelf-card .ar { font-size: 1.75rem; }
+  .shelf-card b { font-size: 1.08rem; }
+  .shelf-card small { font-size: .86rem; }
+  .home .tiles { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; margin: 0; }
+  .home .tiles a { display: grid; grid-template-columns: 60px minmax(0, 1fr); column-gap: 18px; row-gap: 2px; align-items: start; text-align: left; padding: 24px; border-radius: 20px; background: var(--bg); transition: transform .15s, box-shadow .15s; }
+  .home .tiles a:hover { transform: translateY(-3px); }
+  .home .tiles span { grid-row: 1 / span 3; width: 60px; height: 60px; border-radius: 16px; display: grid; place-items: center; background: var(--brand-soft); font-size: 1.8rem; }
+  .home .tiles b { font-size: 1.15rem; }
+  .home .tiles small { display: block; font-size: .82rem; font-weight: 600; color: var(--brand); }
+  .home .tiles em { font-style: normal; font-size: .95rem; line-height: 1.5; color: var(--ink-soft); margin-top: 4px; }
+  .home .tabs { max-width: 760px; }
+  .home .tabs button { flex: 1; }
+  .home .tab-blurb { font-size: 1rem; margin: 16px 2px 14px; }
+  .home .rows { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); margin-bottom: 0; }
+  .home .rows .row { border-bottom: 1px solid var(--line); padding-top: 18px; padding-bottom: 18px; }
+  .home .rows .row:nth-child(odd) { border-right: 1px solid var(--line); }
+  .home .rows .row-ar { display: none; }
+  .home-extra { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; align-items: start; padding-bottom: 72px; }
+
+  .lesson-top { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; align-items: stretch; margin-top: 8px; }
+  .lesson-top .stat { max-width: none; display: flex; flex-direction: column; justify-content: center; }
+  .lesson-top .continue-card { max-width: none; margin: 0; }
+  .parts { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 28px; align-items: start; }
+  .parts .empty { grid-column: 1 / -1; }
+  .parts .row-ar { font-size: 1.1rem; }
+}
+
+/* ----- Desktop layout for the stories ----- */
+.lesson-top .story-stat { max-width: 520px; }
+@media (min-width: 960px) {
+  .stories-list { max-width: 1120px; }
+  .stories-list .lead { max-width: 60ch; }
+  .lesson-top .story-stat { max-width: none; margin-bottom: 0; }
+  .lesson-top:has(.continue-card[hidden]) { grid-template-columns: minmax(0, 1fr); max-width: 560px; }
+  .stories-list .story-cards { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; align-items: stretch; }
+  .stories-list .story-card.big { flex-direction: column; padding: 22px; gap: 10px; }
+  .stories-list .story-card.big .num { margin: 0; }
+  .stories-list .story-card.big .t { width: 100%; flex: 1; }
+  .stories-list .story-card.big .t > .ar { font-size: 1.9rem; }
+  .stories-list .story-card.big .status { margin-top: auto; padding-top: 10px; }
+  .stories-list details.reveal { max-width: 760px; }
+
+  /* one story: slim Back / Story / Next row under the top bar, wider reading column */
+  .story-nav { top: var(--topbar-h); bottom: auto; justify-content: center; gap: 28px; padding: 0 16px; min-height: 44px; border-top: 0; border-bottom: 1px solid var(--line); background: var(--surface); backdrop-filter: none; }
+  .story-nav .btn, .story-nav .btn.primary { background: none; border: 0; box-shadow: none; color: var(--brand); font-weight: 600; font-size: .95rem; padding: 10px 12px; min-width: 0; }
+  .story-nav .btn:hover { text-decoration: underline; }
+  .story-page { max-width: 940px; padding-top: 52px; padding-bottom: 60px; }
+  .story-page .story-h { font-size: 2rem; }
+  .story-page .story .s-line > .ar { font-size: 2.1rem; }
+  .story-page .story .s-line > .en { font-size: 1.05rem; }
+  .story-page .vocab-grid { grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); }
+}
+
+/* ----- Site footer ----- */
+.site-foot .foot-cols { display: none; }
+@media (min-width: 960px) {
+  .site-foot { text-align: left; padding: 0; background: var(--surface); }
+  .site-foot .foot-cols { display: grid; grid-template-columns: 1.6fr 1fr 1fr 1fr; gap: 40px; max-width: 1240px; margin: 0 auto; padding: 52px 40px 36px; }
+  .site-foot .foot-cols b { display: block; color: var(--ink); font-size: 1rem; margin-bottom: 12px; }
+  .site-foot .foot-brand b { font-size: 1.2rem; }
+  .site-foot .foot-brand p { max-width: 36ch; line-height: 1.6; margin: 0; }
+  .site-foot .foot-cols a { display: block; color: var(--ink-soft); text-decoration: none; padding: 5px 0; font-size: .95rem; }
+  .site-foot .foot-cols a:hover { color: var(--brand); text-decoration: underline; }
+  .site-foot .foot-line { max-width: 1240px; margin: 0 auto; padding: 18px 40px 28px; border-top: 1px solid var(--line); font-size: .88rem; }
+}
+.voice-note { position: fixed; right: 16px; bottom: 16px; z-index: 80; width: min(380px, calc(100vw - 32px)); padding: 16px 18px; border-radius: 16px; background: var(--surface); border: 1px solid var(--line); box-shadow: 0 12px 40px rgba(0, 0, 0, .25); font-size: .92rem; }
+.voice-note p { margin: 6px 0 12px; color: var(--ink-soft); line-height: 1.5; }
+@media (max-width: 959px) { .voice-note { bottom: 84px; } }

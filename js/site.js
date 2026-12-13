@@ -647,6 +647,17 @@
     paintHide(); paintTools();
   }
 
+  function noVoiceNote() {
+    if (document.querySelector('.voice-note')) return;
+    var n = document.createElement('div');
+    n.className = 'voice-note'; n.setAttribute('role', 'status');
+    n.innerHTML = '<b>No Arabic voice on this computer</b><p>The 🔊 button uses your device’s own voice, and this browser has none for Arabic. ' +
+      'On Windows, open this site in <strong>Microsoft Edge</strong>, or add Arabic under Settings › Time &amp; language › Speech. ' +
+      'On a Mac, add an Arabic voice under System Settings › Accessibility › Spoken Content. The story and conversation recordings play everywhere.</p>' +
+      '<button type="button" class="btn small">OK</button>';
+    n.querySelector('button').addEventListener('click', function () { n.remove(); });
+    document.body.appendChild(n);
+  }
   window.ArabicLessons = {
     lessons: LESSONS,
     get: function () { return state; },
@@ -658,8 +669,12 @@
       try {
         speechSynthesis.cancel();
         var u = new SpeechSynthesisUtterance(String(text).replace(/\s*\/\s*/g, '، ').replace(/[…?؟]/g, ''));
-        var v = speechSynthesis.getVoices().filter(function (x) { return /^ar/i.test(x.lang); })[0];
+        var all = speechSynthesis.getVoices();
+        var v = all.filter(function (x) { return /^ar/i.test(x.lang); })[0];
         if (v) u.voice = v;
+        // A computer that lists voices but none for Arabic stays silent: say so instead of doing nothing.
+        else if (all.length) noVoiceNote();
+        u.onerror = function (e) { if (e.error !== 'interrupted' && e.error !== 'canceled') noVoiceNote(); };
         u.lang = v ? v.lang : 'ar-SA'; u.rate = rate || 0.8;
         speechSynthesis.speak(u);
         return true;
@@ -880,7 +895,12 @@
 
     if (!document.querySelector('.site-foot')) {
       document.body.appendChild(el('footer', { class: 'site-foot' },
-        'A learner’s Arabic notebook, shared freely. If it helps you, pass it on. · <a href="contents.html">All lessons</a>'));
+        '<div class="foot-cols">' +
+        '<div class="foot-brand"><b>Arabic Lessons</b><p>Stories, twenty grammar lessons and practice for learners of Arabic. Free to use, with nothing to sign up for.</p></div>' +
+        '<div><b>Learn</b><a href="index.html">Home</a><a href="contents.html">All lessons</a><a href="stories.html">Stories</a><a href="assess.html">Level test</a></div>' +
+        '<div><b>Practise</b><a href="vocab.html">Words</a><a href="listen.html">Listen</a><a href="speak.html">Speak</a><a href="quiz/index.html">Verb quiz</a></div>' +
+        '<div><b>Test yourself</b><a href="20_review_test.html">Final test</a><a href="16_verb_doubling.html">Verb forms</a><a href="01_noun.html">Start at lesson 1</a></div>' +
+        '</div><div class="foot-line">A learner’s Arabic notebook, shared freely. If it helps you, pass it on. · <a href="contents.html">All lessons</a></div>'));
     }
   });
 })();
