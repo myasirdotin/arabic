@@ -966,3 +966,11 @@ html[data-theme="dark"] .word-list li.learning { background: color-mix(in srgb, 
 .clip-card.read .num { background: var(--brand); color: #fff; }
 .dialogue:not(.show-ar) .text .words-hint, .dialogue:not(.show-ar) .text .rules-hint, .dialogue:not(.show-ar) .text .say-hint,
 .dialogue:not(.show-ar) .text .word-row, .dialogue:not(.show-ar) .text .split-note { display: none !important; }
+
+/* Hear a single word */
+.vocab { position: relative; }
+.vocab-say { position: absolute; top: 6px; left: 6px; width: 40px; height: 40px; padding: 0; border: 1px solid var(--line); border-radius: 50%; background: var(--surface); font-size: 1rem; cursor: pointer; }
+.word-acts { display: flex; flex-wrap: wrap; gap: 8px; }
+.word-acts .btn.small { padding: 9px 12px; font-size: .88rem; }
+.word-list .say-btn { margin-right: -4px; }
+.split-note .word-acts .btn.act-say { flex: 0 0 48px; font-size: 1.1rem; }

@@ -43,6 +43,12 @@
         v.classList.toggle('known', box.checked);
       });
       lab.addEventListener('click', function (e) { e.stopPropagation(); });
+      if (A.canSay) {
+        var sp = document.createElement('button');
+        sp.type = 'button'; sp.className = 'vocab-say'; sp.textContent = '🔊'; sp.setAttribute('aria-label', 'Hear this word');
+        sp.addEventListener('click', function (e) { e.stopPropagation(); A.say(ar); });
+        v.appendChild(sp);
+      }
       v.appendChild(lab);
     });
   }
@@ -75,21 +81,8 @@
     function shuffle(a) { for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)), t = a[i]; a[i] = a[j]; a[j] = t; } return a; }
 
     /* free browser voice, if the device has an Arabic one */
-    var voice = null;
-    function pickVoice() {
-      if (!('speechSynthesis' in window)) return;
-      voice = speechSynthesis.getVoices().filter(function (v) { return /^ar/i.test(v.lang); })[0] || null;
-      sayBtn.hidden = !voice;
-    }
-    pickVoice();
-    if (window.speechSynthesis && speechSynthesis.addEventListener) speechSynthesis.addEventListener('voiceschanged', pickVoice);
-    sayBtn.addEventListener('click', function (e) {
-      e.stopPropagation();
-      if (!voice || !cur) return;
-      speechSynthesis.cancel();
-      var u = new SpeechSynthesisUtterance(cur.split(' / ')[0]); u.voice = voice; u.lang = voice.lang; u.rate = 0.8;
-      speechSynthesis.speak(u);
-    });
+    sayBtn.hidden = !A.canSay;
+    sayBtn.addEventListener('click', function (e) { e.stopPropagation(); if (cur) A.say(cur); });
 
     function stats() {
       var all = Object.keys(words), k = all.filter(function (w) { return words[w].k; }).length, my = all.filter(mine).length;
@@ -107,6 +100,7 @@
       list.innerHTML = ws.length ? ws.map(function (w) {
         var k = words[w].k;
         return '<li class="' + (k ? 'known' : mine(w) ? 'learning' : '') + '">' + arSpan(w) + '<span class="en">' + esc(words[w].en) + '</span>' +
+          (A.canSay ? '<button type="button" class="ico-btn mark-btn say-btn" data-say="' + esc(w) + '" aria-label="Hear this word" title="Hear it">🔊</button>' : '') +
           '<button type="button" class="ico-btn mark-btn" data-w="' + esc(w) + '" aria-label="' + (k ? 'Learn again' : 'I know it') + '" title="' + (k ? 'Learn again' : 'I know it') + '">' + (k ? '↻' : '★') + '</button></li>';
       }).join('') : '<li class="empty">' + (q ? 'No word matches.' : tab === 'known' ? 'No known words here yet. Tap ★ on a word you know.' : 'Nothing left to learn here.') + '</li>';
     }
@@ -168,6 +162,7 @@
     $('again').addEventListener('click', function () { start(true); });
     $('next-round').addEventListener('click', function () { start(false); window.scrollTo(0, 0); });
     list.addEventListener('click', function (e) {
+      var sb = e.target.closest('button[data-say]'); if (sb) { A.say(sb.dataset.say); return; }
       var b = e.target.closest('button[data-w]'); if (!b) return;
       var w = b.dataset.w, i = deck.indexOf(w);
       words[w].k = words[w].k ? 0 : 1; save();

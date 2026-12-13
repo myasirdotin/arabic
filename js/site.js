@@ -650,6 +650,21 @@
   window.ArabicLessons = {
     lessons: LESSONS,
     get: function () { return state; },
+    // Reads Arabic aloud with the device's own voice (free, nothing is sent by this site).
+    // Android often lists no voices yet still speaks when the language is set, so always try.
+    canSay: 'speechSynthesis' in window && 'SpeechSynthesisUtterance' in window,
+    say: function (text, rate) {
+      if (!('speechSynthesis' in window) || !text) return false;
+      try {
+        speechSynthesis.cancel();
+        var u = new SpeechSynthesisUtterance(String(text).replace(/\s*\/\s*/g, '، ').replace(/[…?؟]/g, ''));
+        var v = speechSynthesis.getVoices().filter(function (x) { return /^ar/i.test(x.lang); })[0];
+        if (v) u.voice = v;
+        u.lang = v ? v.lang : 'ar-SA'; u.rate = rate || 0.8;
+        speechSynthesis.speak(u);
+        return true;
+      } catch (e) { return false; }
+    },
     set: function (k, v) { state[k] = v; save(state); }
   };
 

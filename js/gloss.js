@@ -362,13 +362,16 @@
           if (W[t]) html += '<span class="why">' + W[t] + '</span>';
           var nb = near(t), nx = nb && nb[1];
           if (nb) html += '<span class="why">' + nb[0] + ': <span class="ar nx" lang="ar" dir="rtl"></span> (' + G[nx][0] + ').</span>';
-          var canSave = g[1] && A;
-          if (canSave) html += '<span class="word-acts"><button type="button" class="btn small act-know">★ I know it</button><button type="button" class="btn small act-learn">? Add to flip cards</button></span><span class="added"></span>';
+          var canSave = g[1] && A, canSay = A && A.canSay;
+          if (canSave || canSay) html += '<span class="word-acts">' + (canSay ? '<button type="button" class="btn small act-say" aria-label="Hear this word" title="Hear it">🔊</button>' : '') +
+            (canSave ? '<button type="button" class="btn small act-know">★ I know it</button><button type="button" class="btn small act-learn">? Add to flip cards</button>' : '') + '</span><span class="added"></span>';
           note.innerHTML = html;
           var nxEl = note.querySelector('.nx'); if (nxEl) nxEl.textContent = nx;
           var ars = note.querySelectorAll('.ar');
           ars[0].textContent = t; var bs = note.querySelector('.base .ar'); if (bs) bs.textContent = g[1];
           note.hidden = false;
+          var sayB = note.querySelector('.act-say');
+          if (sayB) sayB.addEventListener('click', function () { A.say(t); });
           if (!canSave) return;
           // ★ marks the word as known; ? sends it to the flip cards. Nothing is saved until one is tapped.
           var know = note.querySelector('.act-know'), learn = note.querySelector('.act-learn'), msg = note.querySelector('.added');

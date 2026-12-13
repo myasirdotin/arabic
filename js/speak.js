@@ -121,13 +121,7 @@
     }
     pickVoice();
     if (window.speechSynthesis && speechSynthesis.addEventListener) speechSynthesis.addEventListener('voiceschanged', pickVoice);
-    function say(text) {
-      if (!voice) return;
-      speechSynthesis.cancel();
-      var u = new SpeechSynthesisUtterance(text);
-      u.voice = voice; u.lang = voice.lang; u.rate = 0.8;
-      speechSynthesis.speak(u);
-    }
+    function say(text) { api.say(text); }
 
     var items, idx, results, tries, rec = null, listening = false;
 
@@ -174,7 +168,7 @@
         prompt +
         '<div class="drill-icons">' +
           (Rec ? '<button type="button" class="ico-btn mic" aria-label="Tap and speak" title="Tap and speak">🎙</button>' : '') +
-          (it.ar && voice ? '<button type="button" class="ico-btn hear" aria-label="Hear it" title="Hear it">🔊</button>' : '') +
+          (it.ar && api.canSay ? '<button type="button" class="ico-btn hear" aria-label="Hear it" title="Hear it">🔊</button>' : '') +
           '<button type="button" class="ico-btn type-btn" aria-label="Type your answer" title="Type your answer">⌨</button>' +
           '<button type="button" class="ico-btn reveal-btn" aria-label="Show model answer" title="Show model answer">💡</button>' +
         '</div>' +
