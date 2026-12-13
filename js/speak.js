@@ -131,6 +131,31 @@
 
     var items, idx, results, tries, rec = null, listening = false;
 
+    // Same slim Back / name / Next row as the story pages.
+    var main = root.closest('main');
+    main.classList.add('stepped');
+    var bar = document.createElement('nav');
+    bar.className = 'stepbar'; bar.setAttribute('aria-label', 'Tasks');
+    bar.innerHTML = '<button type="button" class="btn prev" aria-label="Previous task">← Back</button>' +
+      '<label class="step-pick"><span class="step-count"></span><span class="step-short" aria-hidden="true"></span><select aria-label="Jump to a task"></select></label>' +
+      '<button type="button" class="btn primary next">Next <span class="unit">task </span>→</button>';
+    document.body.appendChild(bar);
+    var sel = bar.querySelector('select');
+    bar.querySelector('.prev').addEventListener('click', function () { if (idx >= items.length) { idx = items.length - 1; show(); } else if (idx > 0) { idx--; show(); } });
+    bar.querySelector('.next').addEventListener('click', next);
+    sel.addEventListener('change', function () { idx = parseInt(sel.value, 10); show(); });
+    function paintBar() {
+      var done = idx >= items.length;
+      sel.innerHTML = items.map(function (it, i) { return '<option value="' + i + '">' + (i + 1) + '. ' + KIND[it.kind] + (results[i] ? ' ✓' : '') + '</option>'; }).join('');
+      if (!done) sel.value = idx;
+      bar.querySelector('.step-count').textContent = done ? 'Done' : (idx + 1) + ' / ' + items.length;
+      bar.querySelector('.step-short').textContent = (done ? 'Done' : 'Task ' + (idx + 1) + ' of ' + items.length) + ' ▾';
+      bar.querySelector('.prev').disabled = idx === 0;
+      var nx = bar.querySelector('.next');
+      nx.style.visibility = done ? 'hidden' : '';
+      nx.innerHTML = idx === items.length - 1 ? 'Finish →' : 'Next <span class="unit">task </span>→';
+    }
+
     function start() {
       items = SETS[levelSel.value].slice();
       idx = 0; results = [];
@@ -145,15 +170,22 @@
         ? '<p class="drill-en">' + it.en + '</p>'
         : '<p class="ar drill-ar" lang="ar" dir="rtl">' + it.ar + '</p><p class="drill-en">' + it.en + '</p>';
       root.innerHTML =
-        '<div class="drill-top"><span class="chip">' + (idx + 1) + ' of ' + items.length + '</span><span class="chip intermediate">' + KIND[it.kind] + '</span></div>' +
+        '<div class="drill-top"><span class="chip intermediate">' + KIND[it.kind] + '</span></div>' +
         prompt +
-        (it.ar && voice ? '<button type="button" class="btn hear">🔊 Hear it</button>' : '') +
-        '<div class="drill-actions">' +
-          (Rec ? '<button type="button" class="btn primary mic">🎙 Tap and speak</button>' : '') +
-          '<form class="type-form"><input type="text" dir="rtl" lang="ar" placeholder="أو اكتب جوابك هنا" aria-label="Type your answer in Arabic"><button class="btn" type="submit">Check</button></form>' +
+        '<div class="drill-icons">' +
+          (Rec ? '<button type="button" class="ico-btn mic" aria-label="Tap and speak" title="Tap and speak">🎙</button>' : '') +
+          (it.ar && voice ? '<button type="button" class="ico-btn hear" aria-label="Hear it" title="Hear it">🔊</button>' : '') +
+          '<button type="button" class="ico-btn type-btn" aria-label="Type your answer" title="Type your answer">⌨</button>' +
+          '<button type="button" class="ico-btn reveal-btn" aria-label="Show model answer" title="Show model answer">💡</button>' +
         '</div>' +
-        '<div class="drill-out" role="status" aria-live="polite"></div>' +
-        '<div class="drill-nav"><button type="button" class="btn reveal-btn">Show model answer</button><button type="button" class="btn next">Skip →</button></div>';
+        '<form class="type-form"' + (Rec ? ' hidden' : '') + '><input type="text" dir="rtl" lang="ar" placeholder="اكتب جوابك هنا" aria-label="Type your answer in Arabic"><button class="ico-btn" type="submit" aria-label="Check" title="Check">✓</button></form>' +
+        '<div class="drill-out" role="status" aria-live="polite"></div>';
+      paintBar();
+      root.querySelector('.type-btn').addEventListener('click', function () {
+        var f = root.querySelector('.type-form'); f.hidden = !f.hidden; this.classList.toggle('on', !f.hidden);
+        if (!f.hidden) f.querySelector('input').focus();
+      });
+      if (!Rec) root.querySelector('.type-btn').classList.add('on');
       var hear = root.querySelector('.hear');
       if (hear) hear.addEventListener('click', function () { say(it.ar); });
       var mic = root.querySelector('.mic');
@@ -164,7 +196,6 @@
         if (v.trim()) check(v);
       });
       root.querySelector('.reveal-btn').addEventListener('click', function () { revealModel(true); });
-      root.querySelector('.next').addEventListener('click', next);
       if (it.ar && it.kind !== 'repeat') say(it.ar);
     }
 
@@ -183,7 +214,8 @@
       rec = new Rec();
       rec.lang = 'ar-SA'; rec.interimResults = false; rec.maxAlternatives = 3;
       var out = root.querySelector('.drill-out');
-      listening = true; mic.textContent = '● Listening… tap to stop'; mic.classList.add('live');
+      listening = true; mic.textContent = '⏹'; mic.setAttribute('aria-label', 'Listening, tap to stop'); mic.classList.add('live');
+      out.innerHTML = '<p class="fb">Listening… speak now.</p>';
       var got = false;
       rec.onresult = function (e) {
         got = true;
@@ -201,7 +233,7 @@
         out.innerHTML = '<p class="fb bad">' + msg + '</p>';
       };
       rec.onend = function () {
-        listening = false; mic.textContent = '🎙 Tap and speak'; mic.classList.remove('live');
+        listening = false; mic.textContent = '🎙'; mic.setAttribute('aria-label', 'Tap and speak'); mic.classList.remove('live');
         if (!got) out.innerHTML = '<p class="fb bad">No speech was heard. Tap the button and speak straight away.</p>';
       };
       try { rec.start(); } catch (err) { listening = false; }
@@ -214,7 +246,7 @@
       if (it.free) {
         html += '<p class="fb ok">This one has no single right answer. Compare what you said with the model, then say the model aloud.</p><p class="fb">' + it.note + '</p>';
         out.innerHTML = html; revealModel(false);
-        record(1); root.querySelector('.next').textContent = idx + 1 < items.length ? 'Next →' : 'Finish →';
+        record(1);
         return;
       }
       var r = grade(it, heard), pct = Math.round(r.score * 100);
@@ -231,7 +263,6 @@
         html += '<p class="fb ok"><strong>أَحْسَنْتَ!</strong> Well done' + (pct < 100 ? ' (' + pct + '% match)' : '') + '. Say it once more from memory, then move on.</p>';
         out.innerHTML = html; revealModel(false);
         record(tries === 1 ? 1 : 0.5);
-        root.querySelector('.next').textContent = idx + 1 < items.length ? 'Next →' : 'Finish →';
       } else {
         html += '<p class="fb bad"><strong>Not quite</strong> (' + pct + '% match). ' + (tries === 1 ? 'Green words were right; ؟ marks a word you missed.' : 'The missing words are now shown in red.') + '</p>' +
           '<ul class="why">' + explain(it, r).map(function (x) { return '<li>' + x + '</li>'; }).join('') + '</ul>' +
@@ -242,12 +273,13 @@
       }
     }
 
-    function record(v) { results[idx] = Math.max(results[idx] || 0, v); }
+    function record(v) { results[idx] = Math.max(results[idx] || 0, v); paintBar(); }
 
     function next() {
       if (results[idx] == null) results[idx] = 0;
       idx++;
-      if (idx < items.length) { show(); root.scrollIntoView({ block: 'start' }); return; }
+      if (idx < items.length) { show(); window.scrollTo(0, 0); return; }
+      paintBar(); window.scrollTo(0, 0);
       var first = results.filter(function (x) { return x === 1; }).length;
       var later = results.filter(function (x) { return x === 0.5; }).length;
       var redo = items.filter(function (it, i) { return results[i] === 0; });
@@ -262,8 +294,8 @@
       root.querySelector('.again').addEventListener('click', start);
     }
 
-    document.getElementById('support').innerHTML = Rec
-      ? 'Your browser supports speech recognition. Allow the microphone when asked.'
+    document.getElementById('support').hidden = !!Rec;
+    document.getElementById('support').innerHTML = Rec ? ''
       : 'This browser has no speech recognition, so type your answers in Arabic instead. For speaking, open this page in Chrome, Edge or Safari.';
     levelSel.addEventListener('change', start);
     start();

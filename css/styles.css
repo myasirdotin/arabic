@@ -873,3 +873,12 @@ html[data-font="nastaliq"] .story .s-line .ar, html[data-font="nastaliq"] .word-
 .story-card small { color: var(--ink-soft); }
 .story-card .ar { font-size: 1.3em; }
 @media (max-width: 720px) { .story-page { padding-top: 48px; padding-bottom: 30px; } .story-nav .btn { text-decoration: none; } }
+
+/* Speaking page: icon row like the story pages */
+.drill-icons { display: flex; flex-wrap: wrap; align-items: center; gap: 16px; margin: 14px 0 6px; }
+.drill .ico-btn { width: 48px; height: 48px; padding: 0; flex: none; border: 1px solid var(--line); border-radius: 50%; background: var(--surface); color: var(--ink); font-size: 1.3rem; line-height: 1; cursor: pointer; display: inline-flex; align-items: center; justify-content: center; }
+.drill .ico-btn.on { background: var(--brand-soft); border-color: var(--brand); }
+.drill .ico-btn.mic { width: 64px; height: 64px; font-size: 1.7rem; background: var(--brand); border-color: var(--brand); color: #fff; }
+.drill .ico-btn.mic.live { background: var(--rose); border-color: var(--rose); animation: mic-pulse 1s infinite; }
+.drill .type-form { margin: 10px 0 4px; flex: none; }
+.drill .type-form[hidden] { display: none; }
