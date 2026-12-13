@@ -708,3 +708,8 @@ body:has(.stepbar:not([hidden])) .site-foot { padding-bottom: 110px; }
 .word-chip.sel { box-shadow: 0 0 0 2px var(--brand); }
 .q-speak { float: left; width: 40px; height: 40px; margin: 2px 10px 0 0; border-radius: 50%; border: 1px solid var(--line); background: var(--surface); font-size: 1.05rem; cursor: pointer; }
 .q-speak.playing { background: var(--brand-soft); border-color: var(--brand); box-shadow: 0 0 0 2px var(--brand); }
+.s-line .split-hint { font-size: .8rem; margin-top: 6px; }
+.s-line .word-row { margin-top: 8px; }
+.s-line .split-note { cursor: auto; }
+.story .s-line .split-note .ar { display: inline; font-size: 1.3em; line-height: inherit; text-align: inherit; }
+.story .s-line .word-chip .ar { font-size: 1.5rem; line-height: 1.7; text-align: center; }

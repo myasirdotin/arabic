@@ -9,7 +9,7 @@
     'مَتَى': ['when?'], 'كَمْ': ['how many?'], 'لِمَاذَا': ['why?'], 'بِمَاذَا': ['with what?'], 'بِكَمِ': ['for how much?'],
     'فِي': ['in'], 'مِنَ': ['from'], 'إِلَى': ['to'], 'عَنِ': ['about'], 'بَعْدَ': ['after'], 'عِنْدَمَا': ['when (at the time that)'],
     'لَمْ': ['did not (makes the past negative)'], 'أَنْ': ['that (links to a verb)'], 'ذٰلِكَ': ['that'], 'مَعًا': ['together'],
-    'أَوَّلًا': ['first, at first'], 'لَهُ': ['he has (lit. for him)'], 'بِهَا': ['with it'], 'الَّتِي': ['which, that (feminine)'],
+    'أَوَّلًا': ['first, at first'], 'لَهُ': ['to him, for him; he has'], 'بِهَا': ['with it'], 'الَّتِي': ['which, that (feminine)'],
     'كَانَ': ['was', 'كَانَ', 'he was'],
     'لَعِبَ': ['played', 'لَعِبَ', 'he played'], 'سَاعَدَ': ['helped', 'سَاعَدَ', 'he helped'],
     'يَفْعَلُ': ['does, is doing', 'فَعَلَ', 'he did'], 'فَعَلَ': ['did', 'فَعَلَ', 'he did'], 'فَعَلَا': ['the two of them did', 'فَعَلَ', 'he did'],
@@ -35,7 +35,7 @@
     'جُحَا': ['Juha (a name)'], 'وَابْنُهُ': ['and his son', 'اِبْنٌ', 'son'], 'الْآخِرِ': ['the end', 'آخِرٌ', 'end, last'],
     'الرَّجُلُ': ['the man', 'رَجُلٌ', 'man'], 'لِلْكَلْبِ': ['for the dog', 'كَلْبٌ', 'dog'], 'الْكَلْبُ': ['the dog', 'كَلْبٌ', 'dog'],
     'الْبِئْرِ': ['the well', 'بِئْرٌ', 'well'], 'الْبِئْرَ': ['the well', 'بِئْرٌ', 'well'], 'التُّرَابَ': ['the soil', 'تُرَابٌ', 'soil, dust'],
-    'مَرَّةً': ['time (as in “how many times”)', 'مَرَّةٌ', 'one time, once'],
+    'مَرَّةً': ['time, once', 'مَرَّةٌ', 'one time, once'],
     'الْقَلَمُ': ['the pen', 'قَلَمٌ', 'pen'], 'الْكِتَابُ': ['the book', 'كِتَابٌ', 'book'], 'الْكَلِمَةُ': ['the word', 'كَلِمَةٌ', 'word'],
     'الثَّمَنِ': ['the price', 'ثَمَنٌ', 'price'], 'أَخًا': ['brother', 'أَخٌ', 'brother'], 'أُخْتًا': ['sister', 'أُخْتٌ', 'sister'],
     'الْبَيْتُ': ['the house', 'بَيْتٌ', 'house'], 'الْمَرْأَةُ': ['the woman', 'اِمْرَأَةٌ', 'woman']
@@ -59,7 +59,7 @@
     'لَمْ': 'Comes before a present-tense verb, gives it a past negative meaning and shortens its ending.',
     'أَنْ': 'Links two parts of a sentence: بَعْدَ أَنْ خَرَجَ = “after he came out”.', 'ذٰلِكَ': 'Pointing word for something far or already mentioned.',
     'مَعًا': 'مَعَ (with) + ـًا, used as “together”.', 'أَوَّلًا': 'أَوَّل (first) + ـًا. The ـًا ending turns it into “firstly, at first”.',
-    'لَهُ': 'لِـ (for) + ـهُ (him). “For him” is how Arabic says “he has”.', 'بِهَا': 'بِـ (with) + ـهَا (it, feminine), referring back to الْكَلِمَة.',
+    'لَهُ': 'لِـ (for, to) + ـهُ (him). In لَهُ أَخٌ, “for him is a brother” means “he has a brother”.', 'بِهَا': 'بِـ (with) + ـهَا (it, feminine), referring back to الْكَلِمَة.',
     'الَّتِي': 'Joins a feminine noun to a description: الْكَلِمَةُ الَّتِي… = “the word which…”.',
     'كَانَ': PAST + ' With another verb after it (كَانَ يَفْعَلُ) it means “was doing”.',
     'لَعِبَ': PAST, 'سَاعَدَ': PAST, 'فَعَلَ': PAST, 'وَقَعَ': PAST, 'وَضَعَ': PAST, 'حَدَثَ': PAST, 'وَجَدَ': PAST, 'قَالَ': PAST,
@@ -89,8 +89,154 @@
     'أَحَدٌ': 'No الـ, so it ends in tanwīn (ـٌ). With a negative it means “nobody”.',
     'جُحَا': 'A name. It ends in alif, so its ending does not show any vowel.',
     'وَابْنُهُ': 'وَ (and) + اِبْن (son) + ـهُ (his) = “and his son”.',
-    'مَرَّةً': 'It ends in ـً because it comes after كَمْ.', 'أَخًا': 'أَخ (brother) + ـًا. The noun after كَمْ ends this way.', 'أُخْتًا': 'أُخْت (sister) + ـًا. The noun after كَمْ ends this way.'
+    'مَرَّةً': 'مَرَّة + ـً. This ending is used when counting times: after كَمْ (how many times?), or in مَرَّةً ثَانِيَةً (a second time).', 'أَخًا': 'أَخ (brother) + ـًا. The noun after كَمْ ends this way.', 'أُخْتًا': 'أُخْت (sister) + ـًا. The noun after كَمْ ends this way.'
   };
+
+  // Words of the story sentences: word: [meaning here, dictionary form, its meaning, why it looks like this]
+  var S = { "أَسَدٌ": [ "a lion", "أَسَدٌ", "lion", "It has no الـ, so it ends in tanwīn (ـٌ) and means “a …”. It is the subject of كَانَ." ],
+    "نَائِمًا": [ "sleeping", "نَائِمٌ", "sleeping", "It ends in ـًا because it tells what the subject of كَانَ was. كَانَ makes this word end that way." ],
+    "جَاءَ": [ "came", "جَاءَ", "he came", "Past-tense verb in its basic “he” form, so nothing is added." ],
+    "فَأْرٌ": [ "a mouse", "فَأْرٌ", "mouse", "It has no الـ, so it ends in tanwīn (ـٌ) and means “a …”. It is the one doing the action." ],
+    "صَغِيرٌ": [ "small", "صَغِيرٌ", "small", "It describes فَأْرٌ, so it comes after it and copies its ending (ـٌ)." ],
+    "وَلَعِبَ": [ "and played", "لَعِبَ", "he played", "وَ (and) is joined to the front of لَعِبَ." ],
+    "عَلَى": [ "on", null, null, "Preposition. The noun after it ends in kasrah." ],
+    "ظَهْرِهِ": [ "his back", "ظَهْرٌ", "back", "ظَهْر (back) + ـهِ (his). It ends in kasrah because it follows عَلَى." ],
+    "اِسْتَيْقَظَ": [ "woke up", "اِسْتَيْقَظَ", "he woke up", "Past-tense verb in its basic “he” form, so nothing is added." ],
+    "غَاضِبًا": [ "angry", "غَاضِبٌ", "angry", "It ends in ـًا because it describes the state someone was in when the action happened." ],
+    "وَأَمْسَكَ": [ "and seized", "أَمْسَكَ", "he seized, held", "وَ (and) is joined to the front of أَمْسَكَ." ],
+    "الْفَأْرَ": [ "the mouse", "فَأْرٌ", "mouse", "الـ (the) is added at the front. It ends in fatḥah (ـَ) because the action is done to it (it is the object)." ],
+    "اُتْرُكْنِي": [ "let me go", "تَرَكَ", "he left, let go", "Command form of تَرَكَ: اُتْرُكْ (leave!) + ـنِي (me)." ],
+    "وَسَأُسَاعِدُكَ": [ "and I will help you", "سَاعَدَ", "he helped", "Four parts: وَ (and) + سَـ (will) + أُسَاعِدُ (I help) + ـكَ (you)." ],
+    "يَوْمًا": [ "one day, some day", "يَوْمٌ", "day", "يَوْم + ـًا. This ending makes it a time expression: “some day”." ],
+    "ضَحِكَ": [ "laughed", "ضَحِكَ", "he laughed", "Past-tense verb in its basic “he” form, so nothing is added." ],
+    "وَتَرَكَهُ": [ "and let him go", "تَرَكَ", "he left, let go", "Three parts: وَ (and) + تَرَكَ (left) + ـهُ (him)." ],
+    "شَبَكَةِ": [ "the net of", "شَبَكَةٌ", "net", "Kasrah because it follows فِي. No tanwīn because it is the first word of a possessive pair: شَبَكَةِ صَيَّادٍ = a hunter’s net." ],
+    "صَيَّادٍ": [ "a hunter", "صَيَّادٌ", "hunter", "Second word of a possessive pair, so it ends in ـٍ." ],
+    "سَمِعَ": [ "heard", "سَمِعَ", "he heard", "Past-tense verb in its basic “he” form, so nothing is added." ],
+    "صَوْتَهُ": [ "his voice", "صَوْتٌ", "voice, sound", "صَوْت (voice) + ـهُ (his). Fatḥah on the ت because it is the thing heard (the object)." ],
+    "فَجَاءَ": [ "so he came", "جَاءَ", "he came", "فَـ (so, then) is joined to the front of جَاءَ." ],
+    "وَقَطَعَ": [ "and cut", "قَطَعَ", "he cut", "وَ (and) is joined to the front of قَطَعَ." ],
+    "الشَّبَكَةَ": [ "the net", "شَبَكَةٌ", "net", "الـ (the) is added at the front. It ends in fatḥah (ـَ) because the action is done to it (it is the object)." ],
+    "بِأَسْنَانِهِ": [ "with his teeth", "سِنٌّ", "tooth", "Three parts: بِـ (with) + أَسْنَان (teeth, the plural of سِنّ) + ـهِ (his)." ],
+    "شُكْرًا": [ "thank you", "شُكْرٌ", "thanks", "A fixed expression. It is always said with ـًا." ],
+    "لَكَ": [ "to you", null, null, "لِـ (to) + ـكَ (you, speaking to a male)." ],
+    "يَا": [ "O … (calling someone)", null, null, "Calling word placed before the person you are speaking to." ],
+    "صَدِيقِي": [ "my friend", "صَدِيقٌ", "friend", "صَدِيق (friend) + ـِي (my)." ],
+    "الصَّغِيرَ": [ "the little", "صَغِيرٌ", "small", "الـ + صَغِير. It describes صَدِيقِي. It ends in fatḥah because a person called with يَا and “my” is treated like an object." ],
+    "حَارًّا": [ "hot", "حَارٌّ", "hot", "It ends in ـًا because it tells what the subject of كَانَ was. كَانَ makes this word end that way." ],
+    "وَكَانَ": [ "and was", "كَانَ", "he was", "وَ (and) is joined to the front of كَانَ." ],
+    "عَطْشَانَ": [ "thirsty", "عَطْشَانُ", "thirsty", "It tells what the subject of كَانَ was, so it takes fatḥah. Words of this pattern never take tanwīn." ],
+    "بَحَثَ": [ "searched", "بَحَثَ", "he searched", "Past-tense verb in its basic “he” form, so nothing is added. With عَنْ after it, it means “looked for”." ],
+    "الْمَاءِ": [ "the water", "مَاءٌ", "water", "الـ (the) is added at the front. It ends in kasrah (ـِ) because it comes after a preposition." ],
+    "كُلِّ": [ "every", "كُلٌّ", "every, all", "Kasrah because it follows فِي. The noun after كُلّ also ends in kasrah." ],
+    "مَكَانٍ": [ "place", "مَكَانٌ", "place", "It follows كُلِّ, so it ends in ـٍ. كُلِّ مَكَانٍ = every place." ],
+    "ثُمَّ": [ "then", null, null, "Joining word: “then, after that”. Its ending never changes." ],
+    "جَرَّةً": [ "a jar", "جَرَّةٌ", "jar", "It ends in ـً because the action is done to it (he saw it) and it has no الـ." ],
+    "فِيهَا": [ "in it", null, null, "فِي (in) + ـهَا (it, feminine), referring back to the jar." ],
+    "مَاءٌ": [ "water", "مَاءٌ", "water", "No الـ, so it ends in tanwīn (ـٌ): “some water”." ],
+    "قَلِيلٌ": [ "a little", "قَلِيلٌ", "little, few", "It describes مَاءٌ, so it comes after it and copies its ending (ـٌ)." ],
+    "لٰكِنَّ": [ "but", null, null, "The noun right after لٰكِنَّ ends in fatḥah (here الْمَاءَ)." ],
+    "بَعِيدًا": [ "far", "بَعِيدٌ", "far", "It ends in ـًا because it tells what the subject of كَانَ was. كَانَ makes this word end that way." ],
+    "عَنْ": [ "from, away from", null, null, "Preposition. The noun after it ends in kasrah." ],
+    "مِنْقَارِهِ": [ "his beak", "مِنْقَارٌ", "beak", "مِنْقَار (beak) + ـهِ (his). It ends in kasrah because it follows عَنْ." ],
+    "فَكَّرَ": [ "thought", "فَكَّرَ", "he thought", "Past tense, “he” form. The doubled middle letter (ـكَّـ) belongs to this verb pattern." ],
+    "قَلِيلًا": [ "a little, for a while", "قَلِيلٌ", "little, few", "قَلِيل + ـًا. The ـًا ending turns it into “a little (while)”." ],
+    "جَمَعَ": [ "gathered", "جَمَعَ", "he gathered", "Past-tense verb in its basic “he” form, so nothing is added." ],
+    "حِجَارَةً": [ "stones", "حَجَرٌ", "stone", "Plural of حَجَر (stone). It ends in ـً because it is the thing gathered (the object) and has no الـ." ],
+    "صَغِيرَةً": [ "small", "صَغِيرٌ", "small", "Feminine form (with ة) because it describes the plural حِجَارَة, and it copies its ـً ending." ],
+    "الْحِجَارَةَ": [ "the stones", "حَجَرٌ", "stone", "الـ + حِجَارَة, the plural of حَجَر (stone). It ends in fatḥah (ـَ) because the action is done to it (it is the object)." ],
+    "حَجَرًا": [ "one stone", "حَجَرٌ", "stone", "حَجَر (stone) + ـًا. The ـًا ending here shows the manner: one stone at a time." ],
+    "حَجَرٍ": [ "a stone", "حَجَرٌ", "stone", "حَجَر (stone) + ـٍ. It ends in kasrah with tanwīn because it comes after بَعْدَ and has no الـ." ],
+    "اِرْتَفَعَ": [ "rose", "اِرْتَفَعَ", "it rose", "Past-tense verb in its basic “he” form, so nothing is added." ],
+    "فَشَرِبَ": [ "so he drank", "شَرِبَ", "he drank", "فَـ (so, then) is joined to the front of شَرِبَ." ],
+    "وَطَارَ": [ "and flew", "طَارَ", "he flew", "وَ (and) is joined to the front of طَارَ." ],
+    "سَعِيدًا": [ "happy", "سَعِيدٌ", "happy", "It ends in ـًا because it describes the state someone was in when the action happened." ],
+    "وَلَدٌ": [ "a boy", "وَلَدٌ", "boy", "It has no الـ, so it ends in tanwīn (ـٌ) and means “a …”. It is the subject of كَانَ." ],
+    "الْغَنَمَ": [ "the sheep", "غَنَمٌ", "sheep", "الـ (the) is added at the front. It ends in fatḥah (ـَ) because the action is done to it (it is the object)." ],
+    "قُرْبَ": [ "near", null, null, "A place word. The noun after it ends in kasrah." ],
+    "قَرْيَتِهِ": [ "his village", "قَرْيَةٌ", "village", "قَرْيَة (village) + ـهِ (his). The ة is written ت when an ending is added. Kasrah because it follows قُرْبَ." ],
+    "ذَاتَ": [ "one (in “one day”)", null, null, "Fixed expression: ذَاتَ يَوْمٍ = “one day”." ],
+    "يَوْمٍ": [ "day", "يَوْمٌ", "day", "It ends in ـٍ because it follows ذَاتَ." ],
+    "صَاحَ": [ "shouted", "صَاحَ", "he shouted", "Past-tense verb in its basic “he” form, so nothing is added." ],
+    "الذِّئْبُ": [ "the wolf", "ذِئْبٌ", "wolf", "الـ (the) is added at the front. It ends in ḍammah (ـُ) because it is the one doing the action, or the thing being talked about." ],
+    "مُسْرِعِينَ": [ "hurrying", "مُسْرِعٌ", "hurrying, quick", "مُسْرِع + ـِينَ (plural ending). It describes the state the people came in." ],
+    "وَلٰكِنْ": [ "but", null, null, "وَ (and) + لٰكِنْ (but)." ],
+    "يَجِدُوا": [ "(they) find", "وَجَدَ", "he found", "Present tense يَجِدُونَ (“they find”). After لَمْ the final ن is dropped. لَمْ يَجِدُوا = “they did not find”." ],
+    "ذِئْبًا": [ "a wolf", "ذِئْبٌ", "wolf", "It ends in ـًا because the action is done to it and it has no الـ." ],
+    "وَقَالَ": [ "and said", "قَالَ", "he said", "وَ (and) is joined to the front of قَالَ." ],
+    "كُنْتُ": [ "I was", "كَانَ", "he was", "كَانَ with the ending ـتُ (I). The middle alif drops out: كُنْتُ." ],
+    "أَمْزَحُ": [ "I joke", "مَزَحَ", "he joked", "Present tense of مَزَحَ. The أَ at the front means “I”. كُنْتُ أَمْزَحُ = I was joking." ],
+    "الثَّانِي": [ "the second", "ثَانٍ", "second", "الـ + ثَانِي. It describes الْيَوْمِ. Its kasrah does not show because the word ends in ي." ],
+    "الشَّيْءَ": [ "the thing", "شَيْءٌ", "thing", "الـ (the) is added at the front. It ends in fatḥah (ـَ) because the action is done to it (it is the object)." ],
+    "نَفْسَهُ": [ "itself, the same", "نَفْسٌ", "self", "نَفْس (self) + ـهُ (it). الشَّيْءَ نَفْسَهُ = the same thing." ],
+    "وَفِي": [ "and on, and in", null, null, "وَ (and) + فِي (in, on)." ],
+    "حَقًّا": [ "really, truly", "حَقٌّ", "truth", "حَقّ (truth) + ـًا = “truly”." ],
+    "كَثِيرًا": [ "a lot", "كَثِيرٌ", "much, many", "كَثِير + ـًا. The ـًا ending turns it into “a lot”." ],
+    "تَعَلَّمَ": [ "learned", "تَعَلَّمَ", "he learned", "Past tense, “he” form. The تَـ at the front and the doubled لّ belong to this verb pattern." ],
+    "أَنَّ": [ "that", null, null, "Introduces a sentence. The noun right after أَنَّ ends in fatḥah (here الْكَذَّابَ)." ],
+    "الْكَذَّابَ": [ "the liar", "كَذَّابٌ", "liar", "الـ (the) is added at the front. It ends in fatḥah because it comes right after أَنَّ." ],
+    "لَا": [ "not", null, null, "Before a present-tense verb it means “does not” or “cannot”." ],
+    "يُصَدِّقُهُ": [ "believe him", "صَدَّقَ", "he believed", "يُصَدِّقُ (believes) + ـهُ (him). The doer, النَّاسُ, comes after the verb." ],
+    "مَعَ": [ "with", null, null, "The noun after it ends in kasrah." ],
+    "ابْنِهِ": [ "his son", "اِبْنٌ", "son", "اِبْن (son) + ـهِ (his). Kasrah because it follows مَعَ." ],
+    "السُّوقِ": [ "the market", "سُوقٌ", "market", "الـ (the) is added at the front. It ends in kasrah (ـِ) because it comes after a preposition." ],
+    "وَمَعَهُمَا": [ "and with the two of them", null, null, "Three parts: وَ (and) + مَعَ (with) + ـهُمَا (the two of them)." ],
+    "حِمَارٌ": [ "a donkey", "حِمَارٌ", "donkey", "It has no الـ, so it ends in tanwīn (ـٌ) and means “a …”." ],
+    "وَمَشَى": [ "and walked", "مَشَى", "he walked", "وَ (and) is joined to the front of مَشَى." ],
+    "ابْنُهُ": [ "his son", "اِبْنٌ", "son", "اِبْن (son) + ـهُ (his). Ḍammah because he is the one doing the action." ],
+    "خَلْفَهُ": [ "behind him", null, null, "خَلْفَ (behind) + ـهُ (him)." ],
+    "اُنْظُرُوا": [ "look! (to a group)", "نَظَرَ", "he looked", "Command form of نَظَرَ. The ـُوا ending speaks to several people." ],
+    "الْأَبُ": [ "the father", "أَبٌ", "father", "الـ (the) is added at the front. It ends in ḍammah (ـُ) because it is the one doing the action, or the thing being talked about." ],
+    "يَرْكَبُ": [ "rides", "رَكِبَ", "he rode", "Present tense of رَكِبَ. The يَـ at the front means “he”." ],
+    "وَالْوَلَدُ": [ "and the boy", "وَلَدٌ", "boy", "Three parts: وَ (and) + الـ (the) + وَلَد (boy). It ends in ḍammah (ـُ) because it is the one doing the action, or the thing being talked about." ],
+    "الصَّغِيرُ": [ "the little", "صَغِيرٌ", "small", "It describes الْوَلَدُ, so it copies its الـ and its ḍammah." ],
+    "يَمْشِي": [ "walks", "مَشَى", "he walked", "Present tense of مَشَى. The يَـ at the front means “he”." ],
+    "فَنَزَلَ": [ "so he got down", "نَزَلَ", "he went down", "فَـ (so, then) is joined to the front of نَزَلَ." ],
+    "وَرَكِبَ": [ "and rode", "رَكِبَ", "he rode", "وَ (and) is joined to the front of رَكِبَ." ],
+    "وَأَبُوهُ": [ "and his father", "أَبٌ", "father", "Three parts: وَ (and) + أَبُو (father) + ـهُ (his). أَب becomes أَبُو before an ending when it is the doer." ],
+    "الْكَبِيرُ": [ "the old, the big", "كَبِيرٌ", "big, old", "It describes أَبُوهُ, so it takes الـ and ḍammah like it." ],
+    "فَرَكِبَا": [ "so the two of them rode", "رَكِبَ", "he rode", "فَـ (so) + رَكِبَ + ـَا. The added alif shows that two people did it." ],
+    "مِسْكِينٌ": [ "poor (to be pitied)", "مِسْكِينٌ", "poor, to be pitied", "No الـ, so it ends in tanwīn. It is put first in the sentence for emphasis." ],
+    "هٰذَا": [ "this", null, null, "Pointing word for something near (masculine). Its ending never changes." ],
+    "الْحِمَارُ": [ "the donkey", "حِمَارٌ", "donkey", "الـ (the) is added at the front. It ends in ḍammah (ـُ) because it is the one doing the action, or the thing being talked about." ],
+    "فَنَزَلَا": [ "so the two of them got down", "نَزَلَ", "he went down", "فَـ (so) + نَزَلَ + ـَا. The added alif shows that two people did it." ],
+    "وَمَشَيَا": [ "and the two of them walked", "مَشَى", "he walked", "وَ (and) + مَشَى + ـَا (two people). The final ى turns into ي before the ending: مَشَيَا." ],
+    "وَقَالُوا": [ "and they said", "قَالَ", "he said", "وَ (and) + قَالَ + ـُوا. The ـُوا ending shows that a group did it." ],
+    "عِنْدَهُمَا": [ "the two of them have", null, null, "عِنْدَ (at, with) + ـهُمَا (the two of them). “With them is…” is how Arabic says “they have”." ],
+    "وَلَا": [ "and not", null, null, "وَ (and) + لَا (not)." ],
+    "يَرْكَبَانِهِ": [ "the two of them ride it", "رَكِبَ", "he rode", "يَرْكَبَانِ (the two of them ride; ـَانِ shows two people) + ـهِ (it)." ],
+    "لِابْنِهِ": [ "to his son", "اِبْنٌ", "son", "Three parts: لِـ (to) + اِبْن (son) + ـهِ (his)." ],
+    "بُنَيَّ": [ "my dear son", "اِبْنٌ", "son", "A loving “small” form of اِبْن (son) with “my” built in: “my little son”." ],
+    "رِضَا": [ "the approval of", "رِضًا", "approval, being pleased", "First word of a possessive pair: رِضَا النَّاسِ = people’s approval. It ends in alif, so no vowel shows." ],
+    "النَّاسِ": [ "the people", "نَاسٌ", "people", "الـ (the) is added at the front. It ends in kasrah because it is the second word of a possessive pair." ],
+    "غَايَةٌ": [ "a goal", "غَايَةٌ", "goal", "It has no الـ, so it ends in tanwīn (ـٌ) and means “a …”." ],
+    "تُدْرَكُ": [ "is reached", "أَدْرَكَ", "he reached", "Passive form: the تُـ at the front, with fatḥah before the last letter, means “is reached”. لَا تُدْرَكُ = cannot be reached." ],
+    "رَجُلٌ": [ "a man", "رَجُلٌ", "man", "It has no الـ, so it ends in tanwīn (ـٌ) and means “a …”. It is the subject of كَانَ." ],
+    "طَرِيقٍ": [ "a road", "طَرِيقٌ", "road", "It ends in ـٍ because it follows فِي and has no الـ." ],
+    "فَاشْتَدَّ": [ "and became severe", "اِشْتَدَّ", "it became severe", "فَـ (so) + اِشْتَدَّ. اِشْتَدَّ عَلَيْهِ الْعَطَشُ = the thirst became hard on him." ],
+    "عَلَيْهِ": [ "on him", null, null, "عَلَى (on) + ـهِ (him). عَلَى is written عَلَيْـ before an ending." ],
+    "الْعَطَشُ": [ "the thirst", "عَطَشٌ", "thirst", "الـ (the) is added at the front. It ends in ḍammah (ـُ) because it is the one doing the action, or the thing being talked about." ],
+    "بِئْرًا": [ "a well", "بِئْرٌ", "well", "It ends in ـًا because the action is done to it and it has no الـ." ],
+    "وَشَرِبَ": [ "and drank", "شَرِبَ", "he drank", "وَ (and) is joined to the front of شَرِبَ." ],
+    "فَرَأَى": [ "then he saw", "رَأَى", "he saw", "فَـ (so, then) is joined to the front of رَأَى." ],
+    "كَلْبًا": [ "a dog", "كَلْبٌ", "dog", "It ends in ـًا because the action is done to it and it has no الـ." ],
+    "يَلْهَثُ": [ "panting", "لَهَثَ", "he panted", "Present tense of لَهَثَ. The يَـ at the front means “he”." ],
+    "وَيَأْكُلُ": [ "and eating", "أَكَلَ", "he ate", "وَ (and) + يَأْكُلُ, the present tense of أَكَلَ. The يَـ means “he”." ],
+    "الْعَطَشِ": [ "the thirst", "عَطَشٌ", "thirst", "الـ (the) is added at the front. It ends in kasrah because it follows مِنَ: “from thirst”." ],
+    "نَفْسِهِ": [ "himself", "نَفْسٌ", "self", "نَفْس (self) + ـهِ (his). فِي نَفْسِهِ = to himself, in his mind." ],
+    "عَطْشَانُ": [ "thirsty", "عَطْشَانُ", "thirsty", "Ḍammah because it is what is being said about the dog. Words of this pattern never take tanwīn." ],
+    "كَمَا": [ "just as", null, null, "كَـ (like) + مَا = “just as”." ],
+    "أَنَا": [ "I", null, null, "Pronoun. Its ending never changes." ],
+    "ثَانِيَةً": [ "second", "ثَانٍ", "second", "Feminine form (with ة) to match مَرَّةً, and it copies its ـً ending." ],
+    "وَمَلَأَ": [ "and filled", "مَلَأَ", "he filled", "وَ (and) is joined to the front of مَلَأَ." ],
+    "خُفَّهُ": [ "his leather sock", "خُفٌّ", "leather sock", "خُفّ + ـهُ (his). Fatḥah on the ف because it is the thing filled (the object)." ],
+    "مَاءً": [ "with water", "مَاءٌ", "water", "مَاء + ـً. The ending shows what it was filled with." ],
+    "وَسَقَى": [ "and gave a drink to", "سَقَى", "he gave a drink to", "وَ (and) is joined to the front of سَقَى." ],
+    "الْكَلْبَ": [ "the dog", "كَلْبٌ", "dog", "الـ (the) is added at the front. It ends in fatḥah (ـَ) because the action is done to it (it is the object)." ],
+    "فَشَكَرَ": [ "so (He) appreciated", "شَكَرَ", "he thanked", "فَـ (so, then) is joined to the front of شَكَرَ." ],
+    "اللهُ": [ "Allah", null, null, "Ḍammah because He is the one doing the action." ],
+    "وَغَفَرَ": [ "and forgave", "غَفَرَ", "he forgave", "وَ (and) is joined to the front of غَفَرَ." ] };
+  Object.keys(S).forEach(function (w) { var e = S[w]; G[w] = e[1] ? [e[0], e[1], e[2]] : [e[0]]; W[w] = e[3]; });
 
   document.addEventListener('DOMContentLoaded', function () {
     var A = window.ArabicLessons;
@@ -120,8 +266,8 @@
       });
       text.insertBefore(b, text.firstChild);
     });
-    [].forEach.call(document.querySelectorAll('.q-text > .ar'), function (span) {
-      var text = span.textContent.trim(), p = span.parentNode, open = false;
+    [].forEach.call(document.querySelectorAll('.q-text > .ar, .s-line > .ar'), function (span) {
+      var text = span.textContent.trim(), p = span.parentNode, open = false, story = p.classList.contains('s-line');
       var tokens = text.split(/\s+/).map(function (t) { return t.replace(/[؟،.!:]/g, ''); }).filter(Boolean);
       if (!tokens.some(function (t) { return G[t]; })) return;
       var hint = document.createElement('button');
@@ -159,15 +305,21 @@
       });
       function paint() {
         row.hidden = !open; if (!open) note.hidden = true;
-        hint.textContent = open ? 'Hide the words' : 'Not sure? Tap to split it into words';
+        hint.textContent = open ? 'Hide the words' : story ? 'Word by word' : 'Not sure? Tap to split it into words';
       }
       function toggle() { open = !open; paint(); }
-      span.classList.add('splittable');
-      span.addEventListener('click', toggle);
       hint.addEventListener('click', toggle);
       p.appendChild(hint);
-      p.parentNode.insertBefore(row, p.nextSibling);
-      row.parentNode.insertBefore(note, row.nextSibling);
+      if (story) {
+        // Inside a story line a tap normally shows or hides the translation; keep the word help separate.
+        p.appendChild(row); p.appendChild(note);
+        [hint, row, note].forEach(function (x) { x.addEventListener('click', function (e) { e.stopPropagation(); }); });
+      } else {
+        span.classList.add('splittable');
+        span.addEventListener('click', toggle);
+        p.parentNode.insertBefore(row, p.nextSibling);
+        row.parentNode.insertBefore(note, row.nextSibling);
+      }
       paint();
     });
   });
