@@ -77,6 +77,17 @@
   }
 
   /* ---------- top bar ---------- */
+  // The learner's choice of Arabic lettering; the extra fonts are only downloaded when chosen.
+  var FONT_CSS = { indopak: 'Lateef:wght@400;700', nastaliq: 'Noto+Nastaliq+Urdu:wght@400;700' };
+  function applyFont() {
+    var f = FONT_CSS[state.font] ? state.font : '';
+    if (f && !document.getElementById('font-' + f)) {
+      document.head.appendChild(el('link', { id: 'font-' + f, rel: 'stylesheet', href: 'https://fonts.googleapis.com/css2?family=' + FONT_CSS[f] + '&display=swap' }));
+    }
+    if (f) document.documentElement.dataset.font = f; else delete document.documentElement.dataset.font;
+  }
+  applyFont();
+
   function buildTopbar(current, hasSidebar) {
     var page = location.pathname.split('/').pop() || 'index.html';
     function link(href, label, icon) {
@@ -482,16 +493,20 @@
     var boxes = [].slice.call(root.querySelectorAll('.story'));
     if (!boxes.length) return;
     var players = [];
+    var FONTS = [['amiri', 'Arab style (Amiri)'], ['indopak', 'Indo-Pak style (Lateef)'], ['nastaliq', 'Nastaliq (Urdu style)']];
     var TOOLS = [['speak', '🔊 Hear the sentence'], ['words', '🧩 Word by word'], ['rules', '📐 Grammar rules'], ['tr', '🌐 Translation button'], ['say', '🎙 Read it aloud']];
     function paintTools() {
       var t = state.tools || {};
       TOOLS.forEach(function (x) { document.body.classList.toggle('no-tool-' + x[0], t[x[0]] === 0); });
-      [].forEach.call(root.querySelectorAll('.tools-panel input'), function (i) { i.checked = t[i.dataset.tool] !== 0; });
+      [].forEach.call(root.querySelectorAll('.tools-panel input'), function (i) {
+        if (i.dataset.font) i.checked = (state.font || 'amiri') === i.dataset.font; else if (i.dataset.tool) i.checked = t[i.dataset.tool] !== 0;
+      });
     }
     function paintHide() {
       document.body.classList.toggle('no-en', !!state.hideEn);
       boxes.forEach(function (b) {
-        b.querySelector('.tr').textContent = state.hideEn ? 'Show translation' : 'Hide translation';
+        var tr = b.querySelector('.tr'), lab = state.hideEn ? 'Show the translations' : 'Hide the translations';
+        tr.classList.toggle('on', !state.hideEn); tr.setAttribute('aria-label', lab); tr.title = lab;
         b.querySelectorAll('.s-line').forEach(function (l) { l.classList.remove('flip'); });
       });
     }
@@ -499,18 +514,22 @@
       var lines = [].slice.call(box.querySelectorAll('.s-line'));
       var audio = new Audio(); audio.preload = 'none'; audio.src = box.dataset.src;
       var bar = el('div', { class: 'dialogue-bar' },
-        '<button type="button" class="btn primary play">▶ Listen</button>' +
-        '<button type="button" class="btn tr"></button>' +
+        '<button type="button" class="btn primary play ico-btn" aria-label="Play the story">▶</button>' +
+        '<button type="button" class="btn tr ico-btn">🌐</button>' +
         '<button type="button" class="btn tools-btn" aria-expanded="false" aria-label="Settings" title="Settings">⚙</button>');
       box.prepend(bar);
       // Settings: choose which helper buttons appear on each sentence.
       var panel = el('div', { class: 'tools-panel' }, '<label class="slow"><input type="checkbox"> 🐢 Play slower</label><b>Show on each sentence</b>' + TOOLS.map(function (t) {
         return '<label><input type="checkbox" data-tool="' + t[0] + '"> ' + t[1] + '</label>';
-      }).join(''));
+      }).join('') +
+        '<b>Arabic lettering</b>' + FONTS.map(function (f) {
+          return '<label><input type="radio" name="font-' + players.length + '" data-font="' + f[0] + '"> ' + f[1] + '</label>';
+        }).join(''));
       panel.hidden = true; bar.after(panel);
       var tbtn = bar.querySelector('.tools-btn');
       tbtn.addEventListener('click', function () { panel.hidden = !panel.hidden; tbtn.setAttribute('aria-expanded', String(!panel.hidden)); });
       panel.addEventListener('change', function (e) {
+        if (e.target.dataset.font) { state.font = e.target.dataset.font; save(state); applyFont(); paintTools(); return; }
         if (!e.target.dataset.tool) return;
         state.tools = state.tools || {}; state.tools[e.target.dataset.tool] = e.target.checked ? 1 : 0; save(state); paintTools();
       });
@@ -521,10 +540,10 @@
         lines.forEach(function (l, k) { if (t >= +l.dataset.t) cur = k; });
         lines.forEach(function (l, k) { l.classList.toggle('now', k === cur && !audio.paused); });
       }
-      function label() { play.textContent = audio.paused ? (audio.currentTime > 0 && !audio.ended ? '▶ Continue' : '▶ Listen') : '❚❚ Pause'; }
+      function label() { play.textContent = audio.paused ? '▶' : '⏸'; play.setAttribute('aria-label', audio.paused ? 'Play the story' : 'Pause'); }
       audio.addEventListener('timeupdate', mark);
       ['play', 'pause', 'ended'].forEach(function (ev) { audio.addEventListener(ev, function () { label(); mark(); }); });
-      audio.addEventListener('error', function () { play.textContent = 'Audio unavailable'; });
+      audio.addEventListener('error', function () { play.textContent = '✕'; play.title = 'Audio unavailable'; });
       play.addEventListener('click', function () {
         if (!audio.paused) { audio.pause(); return; }
         players.forEach(function (a) { if (a !== audio) a.pause(); });

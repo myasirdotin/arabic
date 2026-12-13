@@ -808,3 +808,11 @@ body:has(.stepbar:not([hidden])) .site-foot { padding-bottom: 110px; }
 .no-tool-rules .s-line .rules-hint, .no-tool-tr .s-line .tr-hint, .no-tool-say .s-line .say-hint, .no-tool-say .s-line .say-out { display: none !important; }
 .tools-btn { width: 44px; height: 44px; padding: 0; border-radius: 50%; font-size: 1.2rem; }
 .tools-panel b { margin-top: 4px; }
+.story .dialogue-bar .ico-btn { width: 48px; height: 48px; padding: 0; border-radius: 50%; font-size: 1.2rem; }
+.story .dialogue-bar .tr { opacity: .55; }
+.story .dialogue-bar .tr.on { opacity: 1; background: var(--brand-soft); border-color: var(--brand); }
+html[data-font="indopak"] { --font-ar: 'Lateef', 'Amiri', serif; }
+html[data-font="nastaliq"] { --font-ar: 'Noto Nastaliq Urdu', 'Amiri', serif; }
+html[data-font="indopak"] .ar { font-size-adjust: .42; }
+html[data-font="nastaliq"] .ar { line-height: 2.6; }
+html[data-font="nastaliq"] .story .s-line .ar, html[data-font="nastaliq"] .word-chip .ar { line-height: 2.5; }
