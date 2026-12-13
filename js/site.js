@@ -707,7 +707,7 @@
   }
 
   var wordAudio = null;
-  (function () { var sc = document.createElement('script'); sc.src = 'js/word-audio.js?v=2'; sc.async = true; document.head.appendChild(sc); })();
+  (function () { var sc = document.createElement('script'); sc.src = 'js/word-audio.js?v=3'; sc.async = true; document.head.appendChild(sc); })();
   function noVoiceNote() {
     if (document.querySelector('.voice-note')) return;
     var n = document.createElement('div');
@@ -977,6 +977,13 @@
       9: 'Arabic pronouns attached and detached', 10: 'Arabic verbs past and present tense for beginners', 11: 'Arabic weak verbs types', 12: 'Arabic verb moods mansub majzum',
       13: 'Arabic nominal and verbal sentences', 14: 'Arabic question words', 15: 'Arabic negation la ma lam lan', 16: 'Arabic verb forms 1 to 10', 17: 'Arabic conditional sentences and relative pronouns' };
     var head = document.querySelector('.lesson-head');
+    var lookB = document.querySelector('.topbar .look-btn');
+    if (YT[n] && lookB) {
+      // also in the top bar, so it is there on every step of the lesson
+      var yt = el('a', { class: 'yt-top', target: '_blank', rel: 'noopener', title: 'Watch videos on this topic (opens YouTube)', 'aria-label': 'Watch videos on this topic, opens YouTube',
+        href: 'https://www.youtube.com/results?search_query=' + encodeURIComponent(YT[n]) }, '<span aria-hidden="true">▶</span><b>Videos</b>');
+      lookB.parentNode.insertBefore(yt, lookB);
+    }
     if (YT[n] && head && !head.querySelector('.yt-link')) {
       head.appendChild(el('p', { class: 'yt-line' }, '<a class="yt-link" target="_blank" rel="noopener" href="https://www.youtube.com/results?search_query=' +
         encodeURIComponent(YT[n]) + '"><span aria-hidden="true">▶</span> Watch videos on this topic <small>opens YouTube</small></a>'));

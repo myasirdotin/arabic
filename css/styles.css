@@ -1175,3 +1175,9 @@ body[data-page="assess"] .q-text .ar-say { display: block; margin: 0 0 6px auto;
 .yt-link:hover { border-color: #c4302b; color: var(--ink); }
 .yt-link span { display: grid; place-items: center; width: 26px; height: 26px; border-radius: 8px; background: #c4302b; color: #fff; font-size: .7rem; }
 .yt-link small { font-weight: 400; color: var(--ink-soft); }
+
+.yt-top { display: inline-flex; align-items: center; gap: 7px; padding: 6px 12px 6px 7px; margin-right: 4px; border-radius: 999px; border: 1px solid var(--line); background: var(--surface); color: var(--ink); text-decoration: none; font-size: .85rem; white-space: nowrap; }
+.yt-top:hover { border-color: #c4302b; color: var(--ink); }
+.yt-top span { display: grid; place-items: center; width: 24px; height: 24px; border-radius: 7px; background: #c4302b; color: #fff; font-size: .62rem; }
+@media (max-width: 420px) { .yt-top b { display: none; } .yt-top { padding: 6px 7px; } }
+.topbar nav a.yt-top { display: inline-flex; }
