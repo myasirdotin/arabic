@@ -75,7 +75,7 @@ li { margin-bottom: .35em; }
 /* ---------- Arabic text ---------- */
 .ar, [lang="ar"] {
   font-family: var(--font-ar);
-  font-size: 1.35em;
+  font-size: calc(1.35em * var(--ar-scale, 1));
   line-height: 1.9;
 }
 td.ar, th.ar { font-size: 1.4em; }
@@ -816,3 +816,10 @@ html[data-font="nastaliq"] { --font-ar: 'Noto Nastaliq Urdu', 'Amiri', serif; }
 html[data-font="indopak"] .ar { font-size-adjust: .42; }
 html[data-font="nastaliq"] .ar { line-height: 2.6; }
 html[data-font="nastaliq"] .story .s-line .ar, html[data-font="nastaliq"] .word-chip .ar { line-height: 2.5; }
+.story .s-line > .ar { font-size: calc(1.6em * var(--ar-scale, 1)); }
+.word-chip .ar, .story .s-line .word-chip .ar { font-size: calc(1.5rem * var(--ar-scale, 1)); }
+.story .s-line .say-out .say-words { font-size: calc(1.5rem * var(--ar-scale, 1)); }
+.rules-sent { font-size: calc(1.6rem * var(--ar-scale, 1)); }
+.size-row { display: flex; align-items: center; gap: 14px; }
+.size-row .btn { width: 56px; height: 44px; padding: 0; font-weight: 700; }
+.size-now { min-width: 3.2em; text-align: center; font-weight: 600; }

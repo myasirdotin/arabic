@@ -85,6 +85,7 @@
       document.head.appendChild(el('link', { id: 'font-' + f, rel: 'stylesheet', href: 'https://fonts.googleapis.com/css2?family=' + FONT_CSS[f] + '&display=swap' }));
     }
     if (f) document.documentElement.dataset.font = f; else delete document.documentElement.dataset.font;
+    document.documentElement.style.setProperty('--ar-scale', String(state.arSize || 1));
   }
   applyFont();
 
@@ -498,6 +499,7 @@
     function paintTools() {
       var t = state.tools || {};
       TOOLS.forEach(function (x) { document.body.classList.toggle('no-tool-' + x[0], t[x[0]] === 0); });
+      [].forEach.call(root.querySelectorAll('.size-now'), function (x) { x.textContent = Math.round((state.arSize || 1) * 100) + '%'; });
       [].forEach.call(root.querySelectorAll('.tools-panel input'), function (i) {
         if (i.dataset.font) i.checked = (state.font || 'amiri') === i.dataset.font; else if (i.dataset.tool) i.checked = t[i.dataset.tool] !== 0;
       });
@@ -522,12 +524,19 @@
       var panel = el('div', { class: 'tools-panel' }, '<label class="slow"><input type="checkbox"> 🐢 Play slower</label><b>Show on each sentence</b>' + TOOLS.map(function (t) {
         return '<label><input type="checkbox" data-tool="' + t[0] + '"> ' + t[1] + '</label>';
       }).join('') +
+        '<b>Arabic text size</b><div class="size-row"><button type="button" class="btn size-dn" aria-label="Smaller Arabic text">A−</button><span class="size-now"></span><button type="button" class="btn size-up" aria-label="Larger Arabic text">A+</button></div>' +
         '<b>Arabic lettering</b>' + FONTS.map(function (f) {
           return '<label><input type="radio" name="font-' + players.length + '" data-font="' + f[0] + '"> ' + f[1] + '</label>';
         }).join(''));
       panel.hidden = true; bar.after(panel);
       var tbtn = bar.querySelector('.tools-btn');
       tbtn.addEventListener('click', function () { panel.hidden = !panel.hidden; tbtn.setAttribute('aria-expanded', String(!panel.hidden)); });
+      panel.addEventListener('click', function (e) {
+        var up = e.target.closest('.size-up'), dn = e.target.closest('.size-dn');
+        if (!up && !dn) return;
+        var s = Math.round(((state.arSize || 1) + (up ? 0.1 : -0.1)) * 10) / 10;
+        state.arSize = Math.max(0.8, Math.min(1.8, s)); save(state); applyFont(); paintTools();
+      });
       panel.addEventListener('change', function (e) {
         if (e.target.dataset.font) { state.font = e.target.dataset.font; save(state); applyFont(); paintTools(); return; }
         if (!e.target.dataset.tool) return;
