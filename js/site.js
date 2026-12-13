@@ -18,7 +18,7 @@
     { n: 13, file: '13_sentence_structure.html', title: 'Sentence Structure',       ar: 'الجُمْلَة',                level: 'advanced',     desc: 'Nominal and verbal sentences and their parts.' },
     { n: 14, file: '14_questions.html',          title: 'Questions',                ar: 'الاِسْتِفْهَام',           level: 'advanced',     desc: 'Yes/no questions and the question words.' },
     { n: 15, file: '15_negation.html',           title: 'Negation',                 ar: 'النَّفْي',                 level: 'advanced',     desc: 'لا, ما, لم, لن and ليس, and when to use each.' },
-    { n: 16, file: '16_verb_doubling.html',      title: 'Verb Forms II & IV',       ar: 'فَعَّلَ وَأَفْعَلَ',        level: 'advanced',     desc: 'How doubling a letter or adding a hamzah changes a verb’s meaning.' },
+    { n: 16, file: '16_verb_doubling.html',      title: 'Verb Forms II to X',       ar: 'أَوْزَان الفِعْل',          level: 'advanced',     desc: 'How added letters change a verb’s meaning: forms II to X.' },
     { n: 17, file: '17_advanced_sentences.html', title: 'Advanced Sentences',       ar: 'الشَّرْط وَالمَوْصُول',    level: 'advanced',     desc: 'Conditionals, relative clauses, إنّ and كان.' },
     { n: 18, file: '18_reading_practice.html',   title: 'Reading Practice',         ar: 'القِرَاءَة',               level: 'practice',     desc: 'Short graded texts with vocabulary and questions.' },
     { n: 19, file: '19_writing_practice.html',   title: 'Writing Practice',         ar: 'الكِتَابَة',               level: 'practice',     desc: 'Guided exercises from single words to a paragraph.' },
