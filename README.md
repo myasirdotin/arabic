@@ -13,6 +13,7 @@ Live site: https://arabic-phi.vercel.app
 | `01_noun.html` … `20_review_test.html` | The lessons |
 | `assess.html` | Placement test that sets the starting lesson |
 | `listen.html` | Recorded conversations with questions (audio in `audio/`) |
+| `js/gloss.js` | Tap an Arabic question to split it into words; tap a word for its meaning and to add it to the vocabulary game |
 | `vocab.html` | Flip-card vocabulary game for story and lesson words not yet known (`js/vocab.js`, localStorage only) |
 | `stories.html` | Five narrated stories with a translation that can be hidden (audio `audio/s1.mp3`–`s5.mp3`) |
 | `speak.html` | Free speaking drills using the browser's speech recognition (`js/speak.js`) |
