@@ -831,3 +831,12 @@ html[data-font="nastaliq"] .story .s-line .ar, html[data-font="nastaliq"] .word-
 .q-text .split-hint.ico { font-weight: 400; }
 .q-text .q-speak + .ar { display: block; min-height: 50px; }
 .q-text .words-hint { clear: both; }
+/* Listening: Arabic and English are shown or hidden separately */
+.dialogue .text { visibility: visible; min-height: 1.6em; }
+.dialogue .text .ar, .dialogue .text .en { display: none; }
+.dialogue.show-ar .text .ar, .dialogue.show-en .text .en { display: block; }
+.dialogue .line:not(.x)::after { content: none; }
+.dialogue:not(.show-ar):not(.show-en) .text::before { content: "♪ ♪ ♪"; color: var(--ink-soft); letter-spacing: .3em; font-size: .8rem; opacity: .6; }
+.dialogue[data-transcript="never"] .text::before { content: none; }
+.dialogue[data-transcript="never"] .line::after { content: "♪ ♪ ♪"; }
+.dialogue-bar .show.on { background: var(--brand-soft); border-color: var(--brand); }

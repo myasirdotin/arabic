@@ -485,7 +485,7 @@
       var audio = new Audio(), i = -1, playing = false;
       var bar = el('div', { class: 'dialogue-bar' },
         '<button type="button" class="btn primary play">▶ Play conversation</button>' +
-        (box.dataset.transcript === 'never' ? '' : '<button type="button" class="btn show">Show transcript</button>') +
+        (box.dataset.transcript === 'never' ? '' : '<button type="button" class="btn show" data-show="ar" aria-pressed="false">Show Arabic</button><button type="button" class="btn show" data-show="en" aria-pressed="false">Show English</button>') +
         '<label class="slow"><input type="checkbox"> Slower</label>');
       box.prepend(bar);
       var play = bar.querySelector('.play'), slow = bar.querySelector('.slow input');
@@ -509,10 +509,14 @@
         if (playing) { stop(); return; }
         playing = true; i = -1; play.textContent = '■ Stop'; step();
       });
-      var show = bar.querySelector('.show');
-      if (show) show.addEventListener('click', function () {
-        var open = box.classList.toggle('open');
-        show.textContent = open ? 'Hide transcript' : 'Show transcript';
+      // Two separate switches: the Arabic text and the English can each be shown or hidden.
+      [].forEach.call(bar.querySelectorAll('.show'), function (show) {
+        var name = show.dataset.show === 'ar' ? 'Arabic' : 'English';
+        show.addEventListener('click', function () {
+          var open = box.classList.toggle('show-' + show.dataset.show);
+          show.textContent = (open ? 'Hide ' : 'Show ') + name;
+          show.classList.toggle('on', open); show.setAttribute('aria-pressed', String(open));
+        });
       });
     });
   }
