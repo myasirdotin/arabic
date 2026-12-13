@@ -809,6 +809,33 @@
     render();
   }
 
+  /* ---------- stories list page ---------- */
+  function initStoryList() {
+    var cards = [].slice.call(document.querySelectorAll('.story-card[data-story]'));
+    if (!cards.length || document.body.dataset.story) return;
+    function best(k) {
+      var b = null;
+      Object.keys(state.scores || {}).forEach(function (id) { if (id.indexOf('story-' + k + '.html:') > -1) b = state.scores[id]; });
+      return b;
+    }
+    var read = 0, next = null;
+    cards.forEach(function (c) {
+      var b = best(c.dataset.story);
+      if (b != null) {
+        read++; c.classList.add('read');
+        c.querySelector('.t').insertAdjacentHTML('beforeend', '<span class="status">✓ Read · quiz ' + b + '/5 · read again</span>');
+      } else if (!next) next = c;
+    });
+    if (next) { next.classList.add('is-next'); next.querySelector('.t').insertAdjacentHTML('beforeend', '<span class="status">' + (read ? 'Next story →' : 'Start here →') + '</span>'); }
+    var txt = document.getElementById('stories-text'), bar = document.getElementById('stories-bar'), go = document.getElementById('story-continue');
+    if (txt) txt.textContent = read + ' of ' + cards.length + ' stories read';
+    if (bar) bar.style.width = (read / cards.length * 100) + '%';
+    if (go && next && read) {
+      go.hidden = false; go.href = next.getAttribute('href');
+      go.innerHTML = '<span class="cc-label">Continue</span><b>Story ' + next.dataset.story + ' · ' + next.querySelector('b').textContent + '</b><span class="cc-go" aria-hidden="true">→</span>';
+    }
+  }
+
   /* ---------- boot ---------- */
   document.addEventListener('DOMContentLoaded', function () {
     var body = document.body;
@@ -823,6 +850,7 @@
     initSpeech(document);
     initDialogues(document);
     initStories(document);
+    initStoryList();
     var stepMain = document.querySelector('main.lesson, main[data-stepper]');
     if (stepMain) initStepper(stepMain, n ? 'l' + n : body.dataset.page);
     paintProgress();

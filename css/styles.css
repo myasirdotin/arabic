@@ -974,3 +974,19 @@ html[data-theme="dark"] .word-list li.learning { background: color-mix(in srgb, 
 .word-acts .btn.small { padding: 9px 12px; font-size: .88rem; }
 .word-list .say-btn { margin-right: -4px; }
 .split-note .word-acts .btn.act-say { flex: 0 0 48px; font-size: 1.1rem; }
+
+/* Stories list page */
+.story-stat { max-width: 520px; margin-bottom: 6px; }
+.continue-card[hidden] { display: none; }
+.story-card.big { align-items: flex-start; padding: 16px; border-radius: 18px; gap: 14px; }
+.story-card.big .num { margin-top: 4px; }
+.story-card.big .t { gap: 3px; min-width: 0; }
+.story-card.big .t > .ar { font-size: 1.6rem; line-height: 1.9; color: var(--brand-strong, var(--brand)); text-align: right; }
+.story-card.big b { font-size: 1.08rem; }
+.story-card.big .teaser { font-size: .92rem; color: var(--ink-soft); }
+.story-card.big small { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin-top: 6px; font-size: .8rem; }
+.story-card.big .status { margin-top: 8px; font-size: .88rem; font-weight: 600; color: var(--brand); }
+.story-card.is-next { background: var(--brand-soft); border-color: var(--brand); }
+.story-card.read .num { background: var(--brand); color: #fff; font-size: 0; }
+.story-card.read .num::before { content: "✓"; font-size: .95rem; }
+.bar > i { display: block; height: 100%; width: 0; background: var(--brand); border-radius: inherit; transition: width .3s; }
