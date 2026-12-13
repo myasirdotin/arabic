@@ -799,3 +799,10 @@ body:has(.stepbar:not([hidden])) .site-foot { padding-bottom: 110px; }
   .step-pick select { position: absolute; inset: 0; width: 100%; max-width: none; opacity: 0; }
   body:has(.stepbar:not([hidden])) .stepped { padding-top: 48px; }
 }
+.tools-btn { margin-left: auto; }
+.tools-panel { margin: 0 0 10px; padding: 12px 14px; border: 1px solid var(--line); border-radius: 12px; background: var(--surface-2); display: grid; gap: 8px; font-size: .95rem; }
+.tools-panel[hidden] { display: none; }
+.tools-panel label { display: flex; align-items: center; gap: 10px; min-height: 32px; cursor: pointer; }
+.tools-panel input { width: 20px; height: 20px; accent-color: var(--brand); }
+.no-tool-speak .s-line .l-speak, .no-tool-words .s-line .words-hint, .no-tool-words .s-line .word-row, .no-tool-words .s-line .split-note:not(.say-out),
+.no-tool-rules .s-line .rules-hint, .no-tool-tr .s-line .tr-hint, .no-tool-say .s-line .say-hint, .no-tool-say .s-line .say-out { display: none !important; }

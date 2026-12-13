@@ -445,8 +445,19 @@
       var bar = el('div', { class: 'dialogue-bar' },
         '<button type="button" class="btn primary play">▶ Play conversation</button>' +
         (box.dataset.transcript === 'never' ? '' : '<button type="button" class="btn show">Show transcript</button>') +
-        '<label class="slow"><input type="checkbox"> Slower</label>');
+        '<label class="slow"><input type="checkbox"> Slower</label>' +
+        '<button type="button" class="btn tools-btn" aria-expanded="false">⚙ Settings</button>');
       box.prepend(bar);
+      // Settings: choose which helper buttons appear on each sentence.
+      var panel = el('div', { class: 'tools-panel' }, '<b>Show on each sentence</b>' + TOOLS.map(function (t) {
+        return '<label><input type="checkbox" data-tool="' + t[0] + '"> ' + t[1] + '</label>';
+      }).join(''));
+      panel.hidden = true; bar.after(panel);
+      var tbtn = bar.querySelector('.tools-btn');
+      tbtn.addEventListener('click', function () { panel.hidden = !panel.hidden; tbtn.setAttribute('aria-expanded', String(!panel.hidden)); });
+      panel.addEventListener('change', function (e) {
+        state.tools = state.tools || {}; state.tools[e.target.dataset.tool] = e.target.checked ? 1 : 0; save(state); paintTools();
+      });
       var play = bar.querySelector('.play'), slow = bar.querySelector('input');
       function stop() {
         playing = false; audio.pause(); i = -1;
@@ -482,6 +493,12 @@
     var boxes = [].slice.call(root.querySelectorAll('.story'));
     if (!boxes.length) return;
     var players = [];
+    var TOOLS = [['speak', '🔊 Hear the sentence'], ['words', '🧩 Word by word'], ['rules', '📐 Grammar rules'], ['tr', '🌐 Translation button'], ['say', '🎙 Read it aloud']];
+    function paintTools() {
+      var t = state.tools || {};
+      TOOLS.forEach(function (x) { document.body.classList.toggle('no-tool-' + x[0], t[x[0]] === 0); });
+      [].forEach.call(root.querySelectorAll('.tools-panel input'), function (i) { i.checked = t[i.dataset.tool] !== 0; });
+    }
     function paintHide() {
       document.body.classList.toggle('no-en', !!state.hideEn);
       boxes.forEach(function (b) {
@@ -495,8 +512,19 @@
       var bar = el('div', { class: 'dialogue-bar' },
         '<button type="button" class="btn primary play">▶ Listen</button>' +
         '<button type="button" class="btn tr"></button>' +
-        '<label class="slow"><input type="checkbox"> Slower</label>');
+        '<label class="slow"><input type="checkbox"> Slower</label>' +
+        '<button type="button" class="btn tools-btn" aria-expanded="false">⚙ Settings</button>');
       box.prepend(bar);
+      // Settings: choose which helper buttons appear on each sentence.
+      var panel = el('div', { class: 'tools-panel' }, '<b>Show on each sentence</b>' + TOOLS.map(function (t) {
+        return '<label><input type="checkbox" data-tool="' + t[0] + '"> ' + t[1] + '</label>';
+      }).join(''));
+      panel.hidden = true; bar.after(panel);
+      var tbtn = bar.querySelector('.tools-btn');
+      tbtn.addEventListener('click', function () { panel.hidden = !panel.hidden; tbtn.setAttribute('aria-expanded', String(!panel.hidden)); });
+      panel.addEventListener('change', function (e) {
+        state.tools = state.tools || {}; state.tools[e.target.dataset.tool] = e.target.checked ? 1 : 0; save(state); paintTools();
+      });
       var play = bar.querySelector('.play'), slow = bar.querySelector('input');
       function mark() {
         if (!box.offsetParent && !audio.paused) { audio.pause(); return; } // moved on to another step
@@ -549,7 +577,7 @@
       });
       players.push(audio);
     });
-    paintHide();
+    paintHide(); paintTools();
   }
 
   window.ArabicLessons = {

@@ -402,7 +402,7 @@
         if (items.length) p.appendChild(rulesBtn);
         // A link that shows or hides this one sentence's translation, next to the other two links.
         // Under a story sentence the links are small icon buttons, to save room.
-        hint.classList.add('ico'); rulesBtn.classList.add('ico');
+        hint.classList.add('ico'); hint.classList.add('words-hint'); rulesBtn.classList.add('ico');
         rulesBtn.textContent = '📐'; rulesBtn.title = 'Rules'; rulesBtn.setAttribute('aria-label', 'Grammar rules in this sentence');
         var trBtn = document.createElement('button');
         trBtn.type = 'button'; trBtn.className = 'split-hint tr-hint ico'; trBtn.textContent = '🌐'; trBtn.title = 'Translation'; trBtn.setAttribute('aria-label', 'Show or hide the translation');
