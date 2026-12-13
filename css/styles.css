@@ -856,3 +856,17 @@ html[data-font="nastaliq"] .story .s-line .ar, html[data-font="nastaliq"] .word-
 .dialogue .text .word-chip .ar { display: block; font-size: calc(1.5rem * var(--ar-scale, 1)); text-align: center; }
 .dialogue .text .say-out .say-words { display: block; font-size: calc(1.5rem * var(--ar-scale, 1)); line-height: 2; margin: 0; text-align: right; }
 .dialogue:not(.show-ar):not(.show-en) .text::before { display: block; }
+/* One page per story */
+.story-nav a { text-decoration: none; }
+.story-pos { font-weight: 600; color: var(--ink); padding: 10px 8px; font-size: .92rem; }
+.story-page { padding-bottom: 110px; }
+.story-h { margin: 28px 0 6px; font-size: 1.5rem; }
+.story-end { display: flex; flex-wrap: wrap; gap: 14px; align-items: center; margin-top: 28px; }
+.story-cards { display: grid; gap: 10px; margin: 1.2em 0; }
+.story-card { display: flex; align-items: center; gap: 12px; padding: 14px 16px; border: 1px solid var(--line); border-radius: 14px; background: var(--surface); color: var(--ink); text-decoration: none; }
+.story-card:hover { border-color: var(--brand); }
+.story-card .num { flex: 0 0 36px; height: 36px; border-radius: 50%; display: grid; place-items: center; background: var(--brand-soft); color: var(--brand-strong, var(--brand)); font-weight: 700; }
+.story-card .t { flex: 1; display: flex; flex-direction: column; }
+.story-card small { color: var(--ink-soft); }
+.story-card .ar { font-size: 1.3em; }
+@media (max-width: 720px) { .story-page { padding-top: 48px; padding-bottom: 30px; } .story-nav .btn { text-decoration: none; } }

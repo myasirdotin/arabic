@@ -115,7 +115,7 @@
   function buildTopbar(current, hasSidebar) {
     var page = location.pathname.split('/').pop() || 'index.html';
     function link(href, label, icon) {
-      var cur = (page === href || (href === 'contents.html' && /^\d\d_/.test(page))) ? ' aria-current="page"' : '';
+      var cur = (page === href || (href === 'contents.html' && /^\d\d_/.test(page)) || (href === 'stories.html' && /^story-\d/.test(page))) ? ' aria-current="page"' : '';
       return '<a href="' + href + '"' + cur + '><span aria-hidden="true">' + icon + '</span><span class="label">' + label + '</span></a>';
     }
     var bar = el('header', { class: 'topbar' },
