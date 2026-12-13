@@ -320,6 +320,7 @@
         b.type = 'button'; b.className = 'word-chip';
         b.innerHTML = '<span class="ar" lang="ar"></span><small dir="ltr"></small>';
         b.firstChild.textContent = t;
+        if (G[t] && G[t][1]) b.dataset.lemma = G[t][1];
         b.addEventListener('click', function () {
           var g = G[t];
           [].forEach.call(row.children, function (x) { x.classList.remove('sel'); });
@@ -344,7 +345,7 @@
           function mark() {
             var w = (A.get().words || {})[g[1]];
             know.classList.toggle('on', !!(w && w.k)); learn.classList.toggle('on', !!(w && !w.k));
-            b.dataset.mark = w ? (w.k ? '★' : '?') : '';
+            paintChips();
             msg.innerHTML = !w ? '' : w.k ? 'Saved in “Words I know”.' : 'Waiting in your <a href="vocab.html">flip cards</a>.';
           }
           function set(k) {
@@ -358,7 +359,17 @@
         });
         row.appendChild(b);
       });
+      // Colour the words by what the learner has saved: green = known, yellow = waiting in the flip cards.
+      function paintChips() {
+        var words = (A && A.get().words) || {};
+        [].forEach.call(row.children, function (c) {
+          var w = c.dataset.lemma && words[c.dataset.lemma];
+          c.classList.toggle('known', !!(w && w.k)); c.classList.toggle('learning', !!(w && !w.k));
+          c.dataset.mark = w ? (w.k ? '★' : '?') : '';
+        });
+      }
       function paint() {
+        if (open) paintChips();
         row.hidden = !open; if (!open) note.hidden = true;
         hint.textContent = open ? 'Hide the words' : story ? 'Word by word' : 'Not sure? Tap to split it into words';
       }

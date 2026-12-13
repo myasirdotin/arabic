@@ -752,3 +752,6 @@ body:has(.stepbar:not([hidden])) .site-foot { padding-bottom: 110px; }
 .rules-box li > .ar:first-child { font-size: 1.3em; color: var(--brand); }
 .rules-box i { color: var(--ink-soft); }
 .story .s-line .rules-box .ar { display: inline; font-size: 1.3em; line-height: inherit; text-align: inherit; }
+.word-chip.known { background: var(--brand-soft); border-color: var(--brand); }
+.word-chip.learning { background: var(--gold-soft); border-color: var(--gold); }
+.word-chip.shown:not(.known):not(.learning) { background: var(--surface-2); border-color: var(--line); }
