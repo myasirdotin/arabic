@@ -268,6 +268,13 @@
       });
       text.insertBefore(b, text.firstChild);
     });
+    var Rec = window.SpeechRecognition || window.webkitSpeechRecognition, sayRec = null;
+    // Compare by letters only: drop vowel marks and treat the hamzah/alif and tāʾ marbūṭah spellings alike.
+    function sayNorm(s) {
+      return (s || '').replace(/[\u064B-\u065F\u0670\u06D6-\u06ED\u0640]/g, '')
+        .replace(/[أإآٱ]/g, 'ا').replace(/ى/g, 'ي').replace(/ة/g, 'ه').replace(/ؤ/g, 'و').replace(/ئ/g, 'ي')
+        .replace(/[^\u0621-\u064A\s]/g, ' ').replace(/\s+/g, ' ').trim();
+    }
     // One pop-up window shared by every "Rules" link, with a Close button at the bottom.
     var dlg = document.createElement('dialog');
     dlg.className = 'rules-dlg';
@@ -397,8 +404,47 @@
         trBtn.type = 'button'; trBtn.className = 'split-hint tr-hint'; trBtn.textContent = 'Translation';
         trBtn.addEventListener('click', function () { p.classList.toggle('flip'); });
         if (p.querySelector('.en')) p.appendChild(trBtn);
-        p.appendChild(row); p.appendChild(note);
-        [hint, row, note, rulesBtn, trBtn].forEach(function (x) { x.addEventListener('click', function (e) { e.stopPropagation(); }); });
+        // "Say it": read the sentence aloud; the browser's own (free) speech recognition marks the words it heard.
+        var sayBtn = document.createElement('button'), sayOut = document.createElement('div');
+        sayBtn.type = 'button'; sayBtn.className = 'split-hint say-hint'; sayBtn.textContent = '🎙 Say it';
+        sayOut.className = 'split-note say-out'; sayOut.hidden = true;
+        sayBtn.addEventListener('click', function () {
+          if (sayRec) { sayRec.stop(); return; }
+          [].forEach.call(document.querySelectorAll('audio'), function (a) { a.pause(); });
+          var rec = sayRec = new Rec(), got = false;
+          rec.lang = 'ar-SA'; rec.interimResults = false; rec.maxAlternatives = 3;
+          sayBtn.textContent = '● Listening… tap to stop'; sayBtn.classList.add('live');
+          function show(html) { sayOut.innerHTML = html; sayOut.hidden = false; }
+          rec.onresult = function (e) {
+            got = true;
+            var alts = [].slice.call(e.results[0]).map(function (x) { return x.transcript; }), best = null;
+            alts.forEach(function (alt) {
+              var pool = sayNorm(alt).split(' '), hits = tokens.map(function (t) {
+                var k = pool.indexOf(sayNorm(t)); if (k > -1) pool.splice(k, 1); return k > -1;
+              }), n = hits.filter(Boolean).length;
+              if (!best || n > best.n) best = { n: n, hits: hits, alt: alt };
+            });
+            var all = best.n === tokens.length;
+            show('<p class="say-words ar" lang="ar" dir="rtl">' + tokens.map(function (t, k) { return '<span class="' + (best.hits[k] ? 'ok' : 'miss') + '">' + t + '</span>'; }).join(' ') + '</p>' +
+              '<span class="why">' + (all ? '<b>أَحْسَنْتَ!</b> Every word was heard.' : best.n + ' of ' + tokens.length + ' words heard. Listen to the sentence with 🔊, then try the red words again.') + '</span>' +
+              '<span class="added">It heard: <span class="ar" lang="ar" dir="rtl">' + best.alt.replace(/[<>&]/g, '') + '</span></span>');
+          };
+          rec.onerror = function (e) {
+            got = true;
+            show('<span class="why">' + (e.error === 'not-allowed' || e.error === 'service-not-allowed' ? 'The microphone is blocked. Allow it in your browser’s site settings.'
+              : e.error === 'no-speech' ? 'No speech was heard. Tap “Say it” and speak straight away.'
+              : e.error === 'network' ? 'Speech recognition needs an internet connection.'
+              : 'Speech recognition did not work this time (' + e.error + ').') + '</span>');
+          };
+          rec.onend = function () {
+            sayRec = null; sayBtn.textContent = '🎙 Say it'; sayBtn.classList.remove('live');
+            if (!got) show('<span class="why">No speech was heard. Tap “Say it” and speak straight away.</span>');
+          };
+          try { rec.start(); } catch (err) { sayRec = null; }
+        });
+        if (Rec) p.appendChild(sayBtn);
+        p.appendChild(row); p.appendChild(note); if (Rec) p.appendChild(sayOut);
+        [hint, row, note, rulesBtn, trBtn, sayBtn, sayOut].forEach(function (x) { x.addEventListener('click', function (e) { e.stopPropagation(); }); });
       } else {
         span.classList.add('splittable');
         span.addEventListener('click', toggle);
