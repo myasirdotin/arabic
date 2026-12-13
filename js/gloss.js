@@ -292,16 +292,29 @@
           var html = '<b><span class="ar" lang="ar" dir="rtl"></span> · ' + g[0] + '</b>';
           if (g[1] && g[1] !== t) html += '<span class="base">Basic form: <span class="ar" lang="ar" dir="rtl"></span> (' + g[2] + ')</span>';
           if (W[t]) html += '<span class="why">' + W[t] + '</span>';
-          if (g[1] && A) {
-            var words = A.get().words || {};
-            if (!words[g[1]]) { words[g[1]] = { en: g[2], k: 0, s: 0 }; A.set('words', words); html += '<span class="added">Added to your <a href="vocab.html">vocabulary game</a>.</span>'; }
-            else if (words[g[1]].k) { words[g[1]].k = 0; A.set('words', words); html += '<span class="added">Moved back to “still learning” in your <a href="vocab.html">vocabulary game</a>.</span>'; }
-            else html += '<span class="added">Already waiting in your <a href="vocab.html">vocabulary game</a>.</span>';
-          }
+          var canSave = g[1] && A;
+          if (canSave) html += '<span class="word-acts"><button type="button" class="btn small act-know">★ I know it</button><button type="button" class="btn small act-learn">? Add to flip cards</button></span><span class="added"></span>';
           note.innerHTML = html;
           var ars = note.querySelectorAll('.ar');
           ars[0].textContent = t; if (ars[1]) ars[1].textContent = g[1];
           note.hidden = false;
+          if (!canSave) return;
+          // ★ marks the word as known; ? sends it to the flip cards. Nothing is saved until one is tapped.
+          var know = note.querySelector('.act-know'), learn = note.querySelector('.act-learn'), msg = note.querySelector('.added');
+          function mark() {
+            var w = (A.get().words || {})[g[1]];
+            know.classList.toggle('on', !!(w && w.k)); learn.classList.toggle('on', !!(w && !w.k));
+            b.dataset.mark = w ? (w.k ? '★' : '?') : '';
+            msg.innerHTML = !w ? '' : w.k ? 'Saved in “Words I know”.' : 'Waiting in your <a href="vocab.html">flip cards</a>.';
+          }
+          function set(k) {
+            var words = A.get().words || {};
+            if (!words[g[1]]) words[g[1]] = { en: g[2], k: k, s: 0 }; else words[g[1]].k = k;
+            A.set('words', words); mark();
+          }
+          know.addEventListener('click', function () { set(1); });
+          learn.addEventListener('click', function () { set(0); });
+          mark();
         });
         row.appendChild(b);
       });

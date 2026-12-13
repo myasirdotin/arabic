@@ -713,3 +713,10 @@ body:has(.stepbar:not([hidden])) .site-foot { padding-bottom: 110px; }
 .s-line .split-note { cursor: auto; }
 .story .s-line .split-note .ar { display: inline; font-size: 1.3em; line-height: inherit; text-align: inherit; }
 .story .s-line .word-chip .ar { font-size: 1.5rem; line-height: 1.7; text-align: center; }
+.split-note .word-acts { display: flex; gap: 8px; margin-top: 10px; }
+.split-note .word-acts .btn { flex: 1; padding: 8px 6px; font-size: .85rem; }
+.split-note .act-know.on { background: var(--brand); border-color: var(--brand); color: #fff; }
+.split-note .act-learn.on { background: var(--gold, #b7791f); border-color: var(--gold, #b7791f); color: #fff; }
+.word-chip { position: relative; }
+.word-chip[data-mark]:not([data-mark=""])::after { content: attr(data-mark); position: absolute; top: -7px; left: -7px; width: 20px; height: 20px; border-radius: 50%; background: var(--brand); color: #fff; font: 700 .72rem/20px Inter, sans-serif; text-align: center; }
+.word-chip[data-mark="?"]::after { background: var(--gold, #b7791f); }
