@@ -706,6 +706,21 @@
     paintHide(); paintTools();
   }
 
+  // Offline copy: a service worker saves the pages and recordings on this device (see sw.js).
+  if ('serviceWorker' in navigator && /^https?:$/.test(location.protocol)) {
+    window.addEventListener('load', function () {
+      navigator.serviceWorker.register('sw.js').then(function () { return navigator.serviceWorker.ready; }).then(function (reg) {
+        navigator.serviceWorker.addEventListener('message', function (e) {
+          var s = e.data && e.data.offline, line = document.querySelector('.site-foot .foot-line, .site-foot');
+          if (!s || !line || line.querySelector('.offline-state')) return;
+          var span = document.createElement('span'); span.className = 'offline-state';
+          span.textContent = s.saved >= s.total ? ' · ✓ Saved on this device, works offline' : ' · Saving for offline use: ' + s.saved + ' of ' + s.total + ' files';
+          line.appendChild(span);
+        });
+        if (reg.active) reg.active.postMessage('fill');
+      }).catch(function () {});
+    });
+  }
   var wordAudio = null;
   (function () { var sc = document.createElement('script'); sc.src = 'js/word-audio.js?v=3'; sc.async = true; document.head.appendChild(sc); })();
   function noVoiceNote() {
