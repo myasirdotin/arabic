@@ -484,15 +484,15 @@
       var lines = [].slice.call(box.querySelectorAll('.line'));
       var audio = new Audio(), i = -1, playing = false;
       var bar = el('div', { class: 'dialogue-bar' },
-        '<button type="button" class="btn primary play">▶ Play conversation</button>' +
-        (box.dataset.transcript === 'never' ? '' : '<button type="button" class="btn show" data-show="ar" aria-pressed="false">Show Arabic</button><button type="button" class="btn show" data-show="en" aria-pressed="false">Show English</button>') +
-        '<label class="slow"><input type="checkbox"> Slower</label>');
+        '<button type="button" class="btn primary play ico-btn" aria-label="Play the conversation" title="Play">▶</button>' +
+        (box.dataset.transcript === 'never' ? '' : '<button type="button" class="btn show ico-btn" data-show="ar" aria-pressed="false" aria-label="Show the Arabic text" title="Arabic text"><span class="ar" lang="ar">ع</span></button><button type="button" class="btn show ico-btn" data-show="en" aria-pressed="false" aria-label="Show the English" title="English">En</button>') +
+        '<label class="slow btn ico-btn" title="Play slower"><input type="checkbox" aria-label="Play slower"><span aria-hidden="true">🐢</span></label>');
       box.prepend(bar);
       var play = bar.querySelector('.play'), slow = bar.querySelector('.slow input');
       function stop() {
         playing = false; audio.pause(); i = -1;
         lines.forEach(function (l) { l.classList.remove('now'); });
-        play.textContent = '▶ Play again';
+        play.textContent = '▶'; play.setAttribute('aria-label', 'Play the conversation');
       }
       function step() {
         i++;
@@ -507,14 +507,14 @@
       audio.addEventListener('error', function () { if (playing) stop(); });
       play.addEventListener('click', function () {
         if (playing) { stop(); return; }
-        playing = true; i = -1; play.textContent = '■ Stop'; step();
+        playing = true; i = -1; play.textContent = '⏹'; play.setAttribute('aria-label', 'Stop'); step();
       });
       // Two separate switches: the Arabic text and the English can each be shown or hidden.
       [].forEach.call(bar.querySelectorAll('.show'), function (show) {
         var name = show.dataset.show === 'ar' ? 'Arabic' : 'English';
         show.addEventListener('click', function () {
           var open = box.classList.toggle('show-' + show.dataset.show);
-          show.textContent = (open ? 'Hide ' : 'Show ') + name;
+          show.setAttribute('aria-label', (open ? 'Hide the ' : 'Show the ') + name);
           show.classList.toggle('on', open); show.setAttribute('aria-pressed', String(open));
         });
       });

@@ -840,3 +840,10 @@ html[data-font="nastaliq"] .story .s-line .ar, html[data-font="nastaliq"] .word-
 .dialogue[data-transcript="never"] .text::before { content: none; }
 .dialogue[data-transcript="never"] .line::after { content: "♪ ♪ ♪"; }
 .dialogue-bar .show.on { background: var(--brand-soft); border-color: var(--brand); }
+.dialogue-bar .ico-btn { width: 48px; height: 48px; padding: 0; border-radius: 50%; font-size: 1.15rem; display: inline-flex; align-items: center; justify-content: center; }
+.dialogue-bar .ico-btn .ar { font-size: 1.5rem; line-height: 1; padding-bottom: 6px; }
+.dialogue-bar .show.ico-btn { font-weight: 700; font-size: .95rem; }
+.dialogue-bar label.slow.ico-btn { cursor: pointer; opacity: .6; }
+.dialogue-bar label.slow.ico-btn input { position: absolute; opacity: 0; pointer-events: none; }
+.dialogue-bar label.slow.ico-btn:has(input:checked) { opacity: 1; background: var(--brand-soft); border-color: var(--brand); }
+.dialogue-bar { gap: 14px; }
