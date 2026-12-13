@@ -101,6 +101,7 @@
   applyFont();
   var FONTS = [['amiri', 'Arab style (Amiri)'], ['indopak', 'Indo-Pak style'], ['nastaliq', 'Nastaliq (Urdu style)']];
   // Size and lettering controls, used in the top-bar settings and in each story's settings.
+  var lookPanelRef = null;
   function lookHTML(group) {
     return '<b>Arabic text size</b><div class="size-row"><button type="button" class="btn size-dn" aria-label="Smaller Arabic text">A−</button><span class="size-now"></span><button type="button" class="btn size-up" aria-label="Larger Arabic text">A+</button></div>' +
       '<b>Arabic lettering</b>' + FONTS.map(function (f) {
@@ -146,8 +147,9 @@
     var look = el('div', { class: 'tools-panel look-panel' }, lookHTML('top'));
     look.hidden = true; bar.after(look); wireLook(look);
     var lb = bar.querySelector('.look-btn');
-    lb.addEventListener('click', function (e) { e.stopPropagation(); look.hidden = !look.hidden; lb.setAttribute('aria-expanded', String(!look.hidden)); paintLook(); });
-    document.addEventListener('click', function (e) { if (!look.hidden && !look.contains(e.target)) { look.hidden = true; lb.setAttribute('aria-expanded', 'false'); } });
+    // On a story page the story's own options join this panel, so there is one gear, not two.
+    lb.addEventListener('click', function (e) { var p = lookPanelRef || look; e.stopPropagation(); p.hidden = !p.hidden; lb.setAttribute('aria-expanded', String(!p.hidden)); paintLook(); });
+    document.addEventListener('click', function (e) { var p = lookPanelRef || look; if (!p.hidden && !p.contains(e.target)) { p.hidden = true; lb.setAttribute('aria-expanded', 'false'); } });
     // On phones the same links sit in a tab bar at the bottom, within thumb reach, each with its name.
     document.body.appendChild(el('nav', { class: 'tabbar', 'aria-label': 'Main' },
       link('index.html', 'Home', '🏠') + link('contents.html', 'Lessons', '📚') + link('stories.html', 'Stories', '📖') +
@@ -641,6 +643,9 @@
       panel.hidden = true; bar.after(panel);
       var tbtn = bar.querySelector('.tools-btn');
       tbtn.addEventListener('click', function () { panel.hidden = !panel.hidden; tbtn.setAttribute('aria-expanded', String(!panel.hidden)); });
+      if (document.body.dataset.story && !lookPanelRef && document.querySelector('.topbar .look-btn')) {
+        tbtn.hidden = true; panel.classList.add('look-panel'); document.body.appendChild(panel); lookPanelRef = panel;
+      }
       panel.addEventListener('change', function (e) {
         if (!e.target.dataset.tool) return;
         state.tools = state.tools || {}; state.tools[e.target.dataset.tool] = e.target.checked ? 1 : 0; save(state); paintTools();
@@ -702,7 +707,7 @@
   }
 
   var wordAudio = null;
-  (function () { var sc = document.createElement('script'); sc.src = 'js/word-audio.js?v=1'; sc.async = true; document.head.appendChild(sc); })();
+  (function () { var sc = document.createElement('script'); sc.src = 'js/word-audio.js?v=2'; sc.async = true; document.head.appendChild(sc); })();
   function noVoiceNote() {
     if (document.querySelector('.voice-note')) return;
     var n = document.createElement('div');
@@ -965,6 +970,17 @@
     var stepMain = document.querySelector('main.lesson, main[data-stepper]');
     if (stepMain) initStepper(stepMain, n ? 'l' + n : body.dataset.page);
     paintProgress();
+
+    // A link on each grammar lesson that opens a YouTube search for the same topic.
+    var YT = { 1: 'Arabic grammar nouns ism', 2: 'Arabic grammar masculine and feminine nouns', 3: 'Arabic singular dual plural nouns', 4: 'Arabic grammar i\'rab case endings',
+      5: 'Arabic definite and indefinite nouns al tanween', 6: 'Arabic grammar adjectives sifah', 7: 'Arabic idafah possession', 8: 'Arabic demonstratives hadha hadhihi',
+      9: 'Arabic pronouns attached and detached', 10: 'Arabic verbs past and present tense for beginners', 11: 'Arabic weak verbs types', 12: 'Arabic verb moods mansub majzum',
+      13: 'Arabic nominal and verbal sentences', 14: 'Arabic question words', 15: 'Arabic negation la ma lam lan', 16: 'Arabic verb forms 1 to 10', 17: 'Arabic conditional sentences and relative pronouns' };
+    var head = document.querySelector('.lesson-head');
+    if (YT[n] && head && !head.querySelector('.yt-link')) {
+      head.appendChild(el('p', { class: 'yt-line' }, '<a class="yt-link" target="_blank" rel="noopener" href="https://www.youtube.com/results?search_query=' +
+        encodeURIComponent(YT[n]) + '"><span aria-hidden="true">▶</span> Watch videos on this topic <small>opens YouTube</small></a>'));
+    }
 
     if (!document.querySelector('.site-foot')) {
       document.body.appendChild(el('footer', { class: 'site-foot' },
