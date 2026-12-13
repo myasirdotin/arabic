@@ -779,3 +779,12 @@ body:has(.stepbar:not([hidden])) .site-foot { padding-bottom: 110px; }
 .split-hint.ico:last-of-type { margin-right: 0; }
 .story .s-line .l-speak { width: 42px; height: 42px; margin: 6px 6px 0 0; font-size: 1.05rem; }
 .q-speak { width: 46px; height: 46px; font-size: 1.15rem; }
+/* Phones: the Back / step list / Next row sits under the top bar, so only the menu is at the bottom */
+@media (max-width: 720px) {
+  .stepbar { top: var(--topbar-h); bottom: auto; padding: 6px 10px; border-top: 0; border-bottom: 1px solid var(--line); background: var(--surface); }
+  .stepbar .btn { padding: 8px 12px; font-size: .88rem; }
+  .step-pick select { padding: 6px 8px; font-size: .88rem; max-width: 44vw; }
+  body:has(.stepbar:not([hidden])) .stepped { padding-top: 62px; padding-bottom: 30px; }
+  body:has(.stepbar:not([hidden])) .site-foot { padding-bottom: 20px; }
+  body:has(.stepbar:not([hidden])) { scroll-padding-top: calc(var(--topbar-h) + 70px); }
+}
