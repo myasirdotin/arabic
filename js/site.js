@@ -514,8 +514,35 @@
       });
       slow.addEventListener('change', function () { audio.playbackRate = slow.checked ? 0.75 : 1; });
       bar.querySelector('.tr').addEventListener('click', function () { state.hideEn = !state.hideEn; save(state); paintHide(); });
-      lines.forEach(function (l) {
-        l.addEventListener('click', function (e) { if (!e.target.closest('.ar')) l.classList.toggle('flip'); });
+      // A speaker on every sentence plays just that sentence from the story recording.
+      var stopAt = null, oneBtn = null;
+      function endOne() { stopAt = null; if (oneBtn) oneBtn.classList.remove('playing'); oneBtn = null; }
+      function watch() {
+        if (stopAt === null) return;
+        if (audio.paused || audio.ended) { endOne(); return; }
+        if (audio.currentTime >= stopAt) { audio.pause(); endOne(); return; }
+        requestAnimationFrame(watch);
+      }
+      play.addEventListener('click', endOne);
+      lines.forEach(function (l, k) {
+        var sp = el('button', { type: 'button', class: 'q-speak l-speak', 'aria-label': 'Listen to this sentence' }, '🔊');
+        l.prepend(sp);
+        sp.addEventListener('click', function () {
+          if (oneBtn === sp && !audio.paused) { audio.pause(); endOne(); return; }
+          endOne();
+          players.forEach(function (a) { if (a !== audio) a.pause(); });
+          if (window.speechSynthesis) speechSynthesis.cancel();
+          function go() {
+            audio.currentTime = Math.max(0, +l.dataset.t - 0.05);
+            audio.playbackRate = slow.checked ? 0.75 : 1;
+            audio.play().then(function () {
+              stopAt = lines[k + 1] ? +lines[k + 1].dataset.t - 0.12 : Infinity;
+              oneBtn = sp; sp.classList.add('playing'); watch();
+            }).catch(function () {});
+          }
+          if (audio.readyState < 1) { audio.addEventListener('loadedmetadata', go, { once: true }); audio.load(); } else go();
+        });
+        l.addEventListener('click', function (e) { if (!e.target.closest('.ar') && !e.target.closest('button')) l.classList.toggle('flip'); });
       });
       players.push(audio);
     });

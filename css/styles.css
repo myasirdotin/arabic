@@ -744,3 +744,4 @@ body:has(.stepbar:not([hidden])) .site-foot { padding-bottom: 110px; }
   body:has(.stepbar:not([hidden])) .site-foot { padding-bottom: 90px; }
 }
 @media print { .tabbar { display: none !important; } }
+.story .s-line .l-speak { width: 36px; height: 36px; margin: 8px 10px 0 0; font-size: .95rem; }
