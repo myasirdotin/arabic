@@ -392,7 +392,7 @@
         if (open) paintChips();
         row.hidden = !open; if (!open) note.hidden = true;
         if (story) { hint.textContent = '🧩'; hint.classList.toggle('on', open); hint.setAttribute('aria-label', open ? 'Hide the words' : 'Word by word'); hint.title = 'Word by word'; }
-        else hint.textContent = open ? 'Hide the words' : 'Word by word';
+        else { hint.textContent = '🧩'; hint.classList.toggle('on', open); hint.setAttribute('aria-label', open ? 'Hide the words' : 'Word by word'); hint.title = 'Word by word'; }
       }
       function toggle() { open = !open; paint(); }
       hint.addEventListener('click', toggle);
@@ -454,15 +454,17 @@
         span.addEventListener('click', toggle);
         p.parentNode.insertBefore(row, p.nextSibling);
         row.parentNode.insertBefore(note, row.nextSibling);
+        hint.classList.add('ico'); hint.classList.add('words-hint'); rulesBtn.classList.add('ico');
+        rulesBtn.textContent = '📐'; rulesBtn.title = 'Rules'; rulesBtn.setAttribute('aria-label', 'Grammar rules in this question');
         if (items.length) p.appendChild(rulesBtn);
         // The English of the question, hidden until asked for. It is taken from the explanation line.
         var qBox = p.closest('.q'), ex = qBox && qBox.querySelector('.q-explain');
         var en = ex && /The question: “([^”]+)”/.exec(ex.textContent);
         if (en) {
           var qtBtn = document.createElement('button'), qt = document.createElement('p');
-          qtBtn.type = 'button'; qtBtn.className = 'split-hint q-tr-hint'; qtBtn.textContent = 'Translation';
+          qtBtn.type = 'button'; qtBtn.className = 'split-hint q-tr-hint ico'; qtBtn.textContent = '🌐'; qtBtn.title = 'Translation'; qtBtn.setAttribute('aria-label', 'Show or hide the translation of the question');
           qt.className = 'q-tr'; qt.textContent = en[1]; qt.hidden = true;
-          qtBtn.addEventListener('click', function () { qt.hidden = !qt.hidden; qtBtn.textContent = qt.hidden ? 'Translation' : 'Hide translation'; });
+          qtBtn.addEventListener('click', function () { qt.hidden = !qt.hidden; qtBtn.classList.toggle('on', !qt.hidden); });
           p.appendChild(qtBtn); p.parentNode.insertBefore(qt, p.nextSibling);
         }
       }
