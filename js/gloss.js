@@ -292,11 +292,15 @@
           var html = '<b><span class="ar" lang="ar" dir="rtl"></span> · ' + g[0] + '</b>';
           if (g[1] && g[1] !== t) html += '<span class="base">Basic form: <span class="ar" lang="ar" dir="rtl"></span> (' + g[2] + ')</span>';
           if (W[t]) html += '<span class="why">' + W[t] + '</span>';
+          // Where the note says "before a verb", point at the verb in this very sentence.
+          var kind = /before a (verb|noun)/.exec(W[t] || ''), ni = tokens.indexOf(t) + 1, neg = /^(لَمْ|لَا|لَنْ|مَا)$/.test(tokens[ni] || ''), nx = tokens[neg ? ni + 1 : ni];
+          if (kind && nx && G[nx]) html += '<span class="why">Here the ' + kind[1] + ' is ' + (neg ? 'after ' + tokens[ni] + ' (not)' : 'the next word') + ': <span class="ar nx" lang="ar" dir="rtl"></span> (' + G[nx][0] + ').</span>';
           var canSave = g[1] && A;
           if (canSave) html += '<span class="word-acts"><button type="button" class="btn small act-know">★ I know it</button><button type="button" class="btn small act-learn">? Add to flip cards</button></span><span class="added"></span>';
           note.innerHTML = html;
+          var nxEl = note.querySelector('.nx'); if (nxEl) nxEl.textContent = nx;
           var ars = note.querySelectorAll('.ar');
-          ars[0].textContent = t; if (ars[1]) ars[1].textContent = g[1];
+          ars[0].textContent = t; var bs = note.querySelector('.base .ar'); if (bs) bs.textContent = g[1];
           note.hidden = false;
           if (!canSave) return;
           // ★ marks the word as known; ? sends it to the flip cards. Nothing is saved until one is tapped.
