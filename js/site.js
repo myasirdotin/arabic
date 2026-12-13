@@ -369,6 +369,24 @@
 
     var m = /^#step-(\d+)$/.exec(location.hash);
     go(m ? parseInt(m[1], 10) - 1 : (state.pos[key] || 0), true);
+    // Links such as href="#step-3" inside the page jump straight to that step.
+    window.addEventListener('hashchange', function () {
+      var h = /^#step-(\d+)$/.exec(location.hash);
+      if (h && parseInt(h[1], 10) - 1 !== cur) go(parseInt(h[1], 10) - 1);
+    });
+    // Clip list on the listening page: show the best quiz score on each card.
+    function paintClips() {
+      [].forEach.call(document.querySelectorAll('.clip-card'), function (c) {
+        var best = state.scores && state.scores[location.pathname + ':' + c.dataset.quiz];
+        var total = document.querySelectorAll('.quiz')[c.dataset.quiz];
+        total = total ? total.querySelectorAll('.q').length : 0;
+        c.classList.toggle('read', best != null);
+        var small = c.querySelector('small');
+        if (best != null) small.textContent = '✓ Done · quiz ' + best + '/' + total;
+      });
+    }
+    paintClips();
+    main.addEventListener('click', function () { setTimeout(paintClips, 50); });
   }
 
   /* ---------- content enhancements ---------- */

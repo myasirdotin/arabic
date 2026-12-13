@@ -958,3 +958,11 @@ html[data-theme="dark"] .word-list li.learning { background: color-mix(in srgb, 
 .word-list .mark-btn { flex: none; width: 44px; height: 44px; padding: 0; border: 1px solid var(--line); border-radius: 50%; background: var(--surface); color: var(--ink); font-size: 1.1rem; cursor: pointer; }
 .word-list li.known .mark-btn { color: var(--ink-soft); }
 @media (max-width: 520px) { .word-list .ar { min-width: 4.2em; font-size: 1.35rem; } }
+
+/* Listening page: clip list, and fewer buttons while the text is hidden */
+.clip-card .go { flex: none; width: 40px; height: 40px; border-radius: 50%; display: grid; place-items: center; background: var(--brand); color: #fff; font-size: .9rem; padding-left: 2px; }
+.clip-card.read { border-color: var(--brand); }
+.clip-card.read small { color: var(--brand); font-weight: 600; }
+.clip-card.read .num { background: var(--brand); color: #fff; }
+.dialogue:not(.show-ar) .text .words-hint, .dialogue:not(.show-ar) .text .rules-hint, .dialogue:not(.show-ar) .text .say-hint,
+.dialogue:not(.show-ar) .text .word-row, .dialogue:not(.show-ar) .text .split-note { display: none !important; }
