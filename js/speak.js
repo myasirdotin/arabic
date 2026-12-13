@@ -25,11 +25,11 @@
       { kind: 'answer', ar: 'أَيْنَ تَسْكُنُ؟', en: 'Where do you live?', accept: ['أَسْكُنُ فِي *', 'أَنَا أَسْكُنُ فِي *'], model: 'أَسْكُنُ فِي كَشْمِيرَ', note: 'The question has تَسْكُنُ (you live); your answer needs أَسْكُنُ (I live), with the “I” prefix أَ.' },
       { kind: 'answer', ar: 'كَمْ أَخًا لَكَ؟', en: 'How many brothers do you have?', accept: ['لِي *', 'لَيْسَ لِي *'], model: 'لِي أَخٌ وَاحِدٌ', note: 'Arabic says “to me is …”: لِي أَخٌ وَاحِدٌ. For none, say لَيْسَ لِي أَخٌ.' },
       { kind: 'translate', en: 'I go to the mosque.', accept: ['أَذْهَبُ إِلَى الْمَسْجِدِ', 'أَنَا أَذْهَبُ إِلَى الْمَسْجِدِ'], note: 'أَذْهَبُ already contains “I”. After إِلَى the noun is in jarr: الْمَسْجِدِ.' },
-      { kind: 'translate', en: 'She reads the Qur’an.', accept: ['هِيَ تَقْرَأُ الْقُرْآنَ', 'تَقْرَأُ الْقُرْآنَ'], note: 'The prefix تَـ marks “she” in the present tense: تَقْرَأُ.' },
+      { kind: 'translate', en: 'She reads the newspaper.', accept: ['هِيَ تَقْرَأُ الْجَرِيدَةَ', 'تَقْرَأُ الْجَرِيدَةَ'], note: 'The prefix تَـ marks “she” in the present tense: تَقْرَأُ.' },
       { kind: 'change', ar: 'هُوَ طَالِبٌ جَدِيدٌ', en: 'Make it feminine: “He is a new student.”', accept: ['هِيَ طَالِبَةٌ جَدِيدَةٌ'], note: 'All three words change: هُوَ → هِيَ, and both the noun and its adjective take ة.' },
       { kind: 'answer', ar: 'مَاذَا تَشْرَبُ فِي الصَّبَاحِ؟', en: 'What do you drink in the morning?', accept: ['أَشْرَبُ *', 'أَنَا أَشْرَبُ *'], model: 'أَشْرَبُ الشَّايَ', note: 'Answer with أَشْرَبُ (I drink) and then the drink, for example الشَّايَ (tea) or الْمَاءَ (water).' },
       { kind: 'translate', en: 'These are my books.', accept: ['هٰذِهِ كُتُبِي'], note: 'A plural of things is treated as feminine singular, so it is هٰذِهِ كُتُبِي, not هٰؤُلَاءِ.' },
-      { kind: 'repeat', ar: 'رَبِّ زِدْنِي عِلْمًا', en: '“My Lord, increase me in knowledge.” (Qur’an 20:114)', accept: ['رَبِّ زِدْنِي عِلْمًا'], note: 'زِدْنِي is a request, “increase me”. The ـنِي ending is “me” attached to a verb.' }
+      { kind: 'repeat', ar: 'أَعْطِنِي الْكِتَابَ مِنْ فَضْلِكَ', en: 'Give me the book, please.', accept: ['أَعْطِنِي الْكِتَابَ مِنْ فَضْلِكَ'], note: 'أَعْطِنِي is a request, “give me”. The ـنِي ending is “me” attached to a verb.' }
     ],
     intermediate: [
       { kind: 'translate', en: 'I wrote the lesson yesterday.', accept: ['كَتَبْتُ الدَّرْسَ أَمْسِ'], note: 'Past tense “I” ends in ـْتُ: كَتَبْتُ. The object الدَّرْسَ is in naṣb.' },
@@ -40,7 +40,7 @@
       { kind: 'change', ar: 'يَكْتُبُ الطَّالِبُ الدَّرْسَ', en: 'Put it in the past: “The student writes the lesson.”', accept: ['كَتَبَ الطَّالِبُ الدَّرْسَ'], note: 'Drop the present prefix يَـ and use the past pattern: يَكْتُبُ → كَتَبَ.' },
       { kind: 'translate', en: 'The teacher who came is from Egypt.', accept: ['الْمُعَلِّمُ الَّذِي جَاءَ مِنْ مِصْرَ'], note: 'After a definite noun use الَّذِي (who, masculine) to join the clause.' },
       { kind: 'translate', en: 'If you study, you will succeed.', accept: ['إِنْ تَدْرُسْ تَنْجَحْ', 'إِذَا دَرَسْتَ نَجَحْتَ'], note: 'إِنْ takes two present verbs with sukūn. إِذَا is followed by past-form verbs.' },
-      { kind: 'answer', ar: 'لِمَاذَا تَتَعَلَّمُ الْعَرَبِيَّةَ؟', en: 'Why are you learning Arabic?', free: true, model: 'أَتَعَلَّمُ الْعَرَبِيَّةَ لِأَفْهَمَ الْقُرْآنَ', note: 'Give the purpose with لِـ and a present verb: لِأَفْهَمَ (in order to understand).' },
+      { kind: 'answer', ar: 'لِمَاذَا تَتَعَلَّمُ الْعَرَبِيَّةَ؟', en: 'Why are you learning Arabic?', free: true, model: 'أَتَعَلَّمُ الْعَرَبِيَّةَ لِأُسَافِرَ إِلَى مِصْرَ', note: 'Give the purpose with لِـ and a present verb: لِأُسَافِرَ (in order to travel).' },
       { kind: 'translate', en: 'We want to read this book.', accept: ['نُرِيدُ أَنْ نَقْرَأَ هٰذَا الْكِتَابَ'], note: '“Want to” is أَنْ plus a present verb for the same person: نُرِيدُ أَنْ نَقْرَأَ.' }
     ]
   };
