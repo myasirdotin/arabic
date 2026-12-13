@@ -250,11 +250,11 @@
 
     var bar = el('nav', { class: 'stepbar', 'aria-label': 'Steps' },
       '<button type="button" class="btn prev" aria-label="Previous step">← Back</button>' +
-      '<label class="step-pick"><span class="step-count"></span><select aria-label="Jump to a step"></select></label>' +
+      '<label class="step-pick"><span class="step-count"></span><span class="step-short" aria-hidden="true"></span><select aria-label="Jump to a step"></select></label>' +
       '<button type="button" class="btn primary next"></button>');
     // Say what the bar's button moves to, so it is not confused with "Next question" inside a quiz.
     var unit = main.dataset.stepName || 'part';
-    bar.querySelector('.next').textContent = 'Next ' + unit + ' →';
+    bar.querySelector('.next').innerHTML = 'Next <span class="unit">' + unit + ' </span>→';
     function tone() {
       var open = steps[cur] && steps[cur].querySelector('.quiz.paged:not(.finished)');
       bar.querySelector('.next').classList.toggle('primary', !open);
@@ -272,6 +272,9 @@
       steps.forEach(function (st, k) { st.classList.toggle('active', k === cur); });
       sel.value = cur;
       count.textContent = (cur + 1) + ' / ' + steps.length;
+      // Phones show a short name ("Story 2") that opens the full list when tapped.
+      var num = /^(\d+)\./.exec(groups[cur].title), Unit = unit.charAt(0).toUpperCase() + unit.slice(1);
+      bar.querySelector('.step-short').textContent = (num && unit !== 'part' ? Unit + ' ' + num[1] : cur === 0 && unit !== 'part' ? 'Start' : Unit + ' ' + (cur + 1) + ' of ' + steps.length) + ' ▾';
       bar.querySelector('.prev').disabled = cur === 0;
       bar.querySelector('.next').style.visibility = cur === steps.length - 1 ? 'hidden' : '';
       prog.style.width = ((cur + 1) / steps.length * 100) + '%';

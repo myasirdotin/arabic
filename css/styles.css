@@ -788,3 +788,14 @@ body:has(.stepbar:not([hidden])) .site-foot { padding-bottom: 110px; }
   body:has(.stepbar:not([hidden])) .site-foot { padding-bottom: 20px; }
   body:has(.stepbar:not([hidden])) { scroll-padding-top: calc(var(--topbar-h) + 70px); }
 }
+.step-short { display: none; }
+@media (max-width: 720px) {
+  .stepbar { padding: 0 6px; min-height: 40px; }
+  .stepbar .btn, .stepbar .btn.primary { background: none; border: 0; box-shadow: none; color: var(--brand); font-weight: 600; font-size: .92rem; padding: 10px 10px; min-width: 0; }
+  .stepbar .btn:disabled { opacity: .3; }
+  .stepbar .btn .unit { display: none; }
+  .step-pick { position: relative; flex: 0 1 auto; }
+  .step-short { display: inline; font-size: .92rem; font-weight: 600; color: var(--ink); padding: 10px 8px; }
+  .step-pick select { position: absolute; inset: 0; width: 100%; max-width: none; opacity: 0; }
+  body:has(.stepbar:not([hidden])) .stepped { padding-top: 48px; }
+}
