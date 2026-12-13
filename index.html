@@ -15,26 +15,35 @@
 <main class="page home">
 
   <section class="hero compact">
-    <p class="eyebrow">Free · 20 lessons · Beginner to advanced</p>
+    <p class="eyebrow">Free · Stories · 20 lessons</p>
     <h1>Arabic, one clear step at a time</h1>
     <p id="level-line"></p>
-    <div class="hero-progress"><span class="progress-text">0 of 20 lessons completed</span><div class="bar"><span></span></div></div>
     <a class="continue" id="continue-btn" href="01_noun.html">
       <small id="continue-label">Start here</small>
       <strong id="continue-title">Lesson 1 · Nouns</strong>
       <span aria-hidden="true">→</span>
     </a>
+    <div class="hero-progress"><span class="progress-text">0 of 20 lessons completed</span><div class="bar"><span></span></div></div>
   </section>
 
+  <div class="home-stats" id="home-stats" aria-label="Your progress"></div>
+
+  <section aria-label="Stories">
+    <div class="home-head"><h2>Stories</h2><a href="stories.html">All stories →</a></div>
+    <div class="shelf" id="home-stories"></div>
+  </section>
+
+  <div class="home-head"><h2>Practise</h2></div>
   <nav class="tiles" aria-label="Practice">
-    <a href="assess.html"><span aria-hidden="true">🧭</span><b>Level test</b><small>10 minutes</small></a>
-    <a href="stories.html"><span aria-hidden="true">📖</span><b>Stories</b><small>Read and listen</small></a>
-    <a href="vocab.html"><span aria-hidden="true">🃏</span><b>Words</b><small>Flip cards</small></a>
+    <a href="vocab.html"><span aria-hidden="true">🃏</span><b>Words</b><small id="tile-words">Flip cards</small></a>
     <a href="listen.html"><span aria-hidden="true">🎧</span><b>Listen</b><small>Conversations</small></a>
     <a href="speak.html"><span aria-hidden="true">🎙</span><b>Speak</b><small>Say it aloud</small></a>
+    <a href="assess.html"><span aria-hidden="true">🧭</span><b>Level test</b><small>10 minutes</small></a>
     <a href="quiz/index.html"><span aria-hidden="true">🎯</span><b>Verb quiz</b><small>Conjugation</small></a>
+    <a href="20_review_test.html"><span aria-hidden="true">🏁</span><b>Final test</b><small>36 questions</small></a>
   </nav>
 
+  <div class="home-head"><h2>Lessons</h2><a href="contents.html">All lessons →</a></div>
   <section aria-label="Lessons">
     <div class="tabs" id="part-tabs" role="tablist"></div>
     <p class="tab-blurb" id="part-blurb"></p>

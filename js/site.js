@@ -42,6 +42,17 @@
   }
   var state = load();
   state.done = state.done || {};
+  // Day streak: counts days in a row on which the site was opened. Kept on this device only.
+  (function () {
+    function day(d) { return d.getFullYear() + '-' + ('0' + (d.getMonth() + 1)).slice(-2) + '-' + ('0' + d.getDate()).slice(-2); }
+    var now = new Date(), today = day(now), y = new Date(now); y.setDate(y.getDate() - 1);
+    var st = state.streak || { n: 0, last: '' };
+    if (st.last !== today) {
+      st.n = st.last === day(y) ? st.n + 1 : 1; st.last = today;
+      st.best = Math.max(st.best || 0, st.n);
+      state.streak = st; save(state);
+    }
+  })();
   state.scores = state.scores || {};
 
   /* ---------- theme (runs before first paint) ---------- */
@@ -647,6 +658,42 @@
       lv.innerHTML = state.placement
         ? 'Your level: <strong>' + state.placement.label + '</strong> · <a href="assess.html">retake the test</a>'
         : 'Not sure where to begin? <a href="assess.html">Take the 10-minute level test</a>.';
+    }
+
+    // Progress strip and story shelf
+    var stats = document.getElementById('home-stats');
+    if (stats) {
+      var ws = state.words || {}, known = 0, learning = 0;
+      Object.keys(ws).forEach(function (k) { if (ws[k].k) known++; else learning++; });
+      var sn = (state.streak && state.streak.n) || 1;
+      stats.innerHTML =
+        '<div><b>🔥 ' + sn + '</b><small>day' + (sn === 1 ? '' : 's') + ' in a row</small></div>' +
+        '<a href="contents.html"><b>✓ ' + d + '<i>/' + LESSONS.length + '</i></b><small>lessons done</small></a>' +
+        '<a href="vocab.html"><b>★ ' + known + '</b><small>words known</small></a>' +
+        '<a href="vocab.html"><b>? ' + learning + '</b><small>words to learn</small></a>';
+      var wt = document.getElementById('tile-words');
+      if (wt) wt.textContent = learning ? learning + ' to review' : 'Flip cards';
+    }
+    var shelf = document.getElementById('home-stories');
+    if (shelf) {
+      var STORIES = [
+        ['The lion and the mouse', 'الْأَسَدُ وَالْفَأْرُ', 'Easy', 18], ['The thirsty crow', 'الْغُرَابُ الْعَطْشَانُ', 'Easy', 14],
+        ['The shepherd boy and the wolf', 'الرَّاعِي وَالذِّئْبُ', 'Medium', 16], ['Juha, his son and the donkey', 'جُحَا وَابْنُهُ وَالْحِمَارُ', 'Medium', 16],
+        ['Sami’s football match', 'مُبَارَاةُ سَامِي', 'Medium', 14]
+      ];
+      var readOf = function (k) {
+        var best = null;
+        Object.keys(state.scores || {}).forEach(function (id) { if (id.indexOf('story-' + k + '.html:') > -1) best = state.scores[id]; });
+        return best;
+      };
+      var firstNew = 0;
+      STORIES.some(function (x, i) { if (readOf(i + 1) == null) { firstNew = i; return true; } return false; });
+      shelf.innerHTML = STORIES.map(function (x, i) {
+        var best = readOf(i + 1);
+        return '<a class="shelf-card' + (best != null ? ' read' : i === firstNew ? ' is-next' : '') + '" href="story-' + (i + 1) + '.html">' +
+          '<span class="ar" lang="ar" dir="rtl">' + x[1] + '</span><b>' + x[0] + '</b>' +
+          '<small>' + (best != null ? '✓ Read · quiz ' + best + '/5' : x[2] + ' · ' + x[3] + ' sentences') + '</small></a>';
+      }).join('');
     }
 
     var tabs = document.getElementById('part-tabs'), rows = document.getElementById('lesson-rows'), blurb = document.getElementById('part-blurb');

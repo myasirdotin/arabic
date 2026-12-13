@@ -907,3 +907,30 @@ html[data-theme="dark"] .continue-card, html[data-theme="dark"] .continue-card:h
   .lesson-filters .btn { flex: none; padding: 9px 14px; }
   .parts .row-main small { white-space: normal; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; }
 }
+
+/* Home page: progress strip, story shelf, section heads */
+.home .hero.compact .continue { margin-bottom: 16px; }
+.home .hero-progress { margin-bottom: 0; }
+.home-stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; margin: 0 0 6px; }
+.home-stats > * { display: flex; flex-direction: column; align-items: center; gap: 2px; padding: 12px 4px; border: 1px solid var(--line); border-radius: 14px; background: var(--surface); color: var(--ink); text-decoration: none; text-align: center; }
+.home-stats a:hover { border-color: var(--brand); color: var(--ink); }
+.home-stats b { font-size: 1.15rem; white-space: nowrap; }
+.home-stats b i { font-style: normal; font-weight: 500; font-size: .8rem; color: var(--ink-soft); }
+.home-stats small { font-size: .72rem; color: var(--ink-soft); line-height: 1.25; }
+.home-head { display: flex; align-items: baseline; justify-content: space-between; gap: 10px; margin: 22px 2px 10px; }
+.home-head h2 { border: 0; margin: 0; padding: 0; font-size: 1.2rem; }
+.home-head a { font-size: .88rem; font-weight: 600; white-space: nowrap; }
+.shelf { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(200px, 1fr); gap: 10px; overflow-x: auto; scroll-snap-type: x mandatory; padding: 2px 2px 10px; scrollbar-width: none; }
+.shelf::-webkit-scrollbar { display: none; }
+.shelf-card { scroll-snap-align: start; display: flex; flex-direction: column; gap: 4px; padding: 14px 16px; border: 1px solid var(--line); border-radius: 16px; background: var(--surface); color: var(--ink); text-decoration: none; }
+.shelf-card:hover { border-color: var(--brand); color: var(--ink); }
+.shelf-card .ar { font-size: 1.45rem; line-height: 1.9; color: var(--brand-strong, var(--brand)); text-align: right; }
+.shelf-card b { font-size: .98rem; line-height: 1.3; }
+.shelf-card small { font-size: .78rem; color: var(--ink-soft); margin-top: auto; }
+.shelf-card.is-next { background: var(--brand-soft); border-color: var(--brand); }
+.shelf-card.read small { color: var(--brand); font-weight: 600; }
+.home .tiles { margin-bottom: 4px; }
+@media (max-width: 720px) {
+  .shelf { grid-auto-columns: 72%; margin: 0 -14px; padding: 2px 14px 10px; scroll-padding-left: 14px; }
+  .home .tiles small { display: block; }
+}
