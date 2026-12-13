@@ -766,3 +766,4 @@ body:has(.stepbar:not([hidden])) .site-foot { padding-bottom: 110px; }
 .story .s-line .say-out .say-words { display: block; font-size: 1.5rem; line-height: 2; margin: 0; text-align: right; }
 .say-words .ok { color: var(--brand); }
 .say-words .miss { color: var(--rose, #b42318); text-decoration: underline wavy; }
+.say-hint { text-decoration: none; font-size: 1.05rem; }

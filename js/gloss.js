@@ -406,7 +406,7 @@
         if (p.querySelector('.en')) p.appendChild(trBtn);
         // "Say it": read the sentence aloud; the browser's own (free) speech recognition marks the words it heard.
         var sayBtn = document.createElement('button'), sayOut = document.createElement('div');
-        sayBtn.type = 'button'; sayBtn.className = 'split-hint say-hint'; sayBtn.textContent = '🎙 Say it';
+        sayBtn.type = 'button'; sayBtn.className = 'split-hint say-hint'; sayBtn.textContent = '🎙'; sayBtn.setAttribute('aria-label', 'Read this sentence aloud');
         sayOut.className = 'split-note say-out'; sayOut.hidden = true;
         sayBtn.addEventListener('click', function () {
           if (sayRec) { sayRec.stop(); return; }
@@ -432,13 +432,13 @@
           rec.onerror = function (e) {
             got = true;
             show('<span class="why">' + (e.error === 'not-allowed' || e.error === 'service-not-allowed' ? 'The microphone is blocked. Allow it in your browser’s site settings.'
-              : e.error === 'no-speech' ? 'No speech was heard. Tap “Say it” and speak straight away.'
+              : e.error === 'no-speech' ? 'No speech was heard. Tap 🎙 and speak straight away.'
               : e.error === 'network' ? 'Speech recognition needs an internet connection.'
               : 'Speech recognition did not work this time (' + e.error + ').') + '</span>');
           };
           rec.onend = function () {
-            sayRec = null; sayBtn.textContent = '🎙 Say it'; sayBtn.classList.remove('live');
-            if (!got) show('<span class="why">No speech was heard. Tap “Say it” and speak straight away.</span>');
+            sayRec = null; sayBtn.textContent = '🎙'; sayBtn.classList.remove('live');
+            if (!got) show('<span class="why">No speech was heard. Tap 🎙 and speak straight away.</span>');
           };
           try { rec.start(); } catch (err) { sayRec = null; }
         });
