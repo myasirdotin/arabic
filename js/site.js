@@ -80,7 +80,7 @@
   function buildTopbar(current, hasSidebar) {
     var page = location.pathname.split('/').pop() || 'index.html';
     function link(href, label, icon) {
-      var cur = page === href ? ' aria-current="page"' : '';
+      var cur = (page === href || (href === 'contents.html' && /^\d\d_/.test(page))) ? ' aria-current="page"' : '';
       return '<a href="' + href + '"' + cur + '><span aria-hidden="true">' + icon + '</span><span class="label">' + label + '</span></a>';
     }
     var bar = el('header', { class: 'topbar' },
@@ -90,11 +90,16 @@
         link('index.html', 'Home', '🏠') +
         link('contents.html', 'Lessons', '📚') +
         link('stories.html', 'Stories', '📖') +
+        link('vocab.html', 'Words', '🃏') +
         link('listen.html', 'Listen', '🎧') +
         link('speak.html', 'Speak', '🎙') +
         '<button class="icon-btn theme-btn" type="button" aria-label="Switch between light and dark theme"></button>' +
       '</nav>');
     document.body.prepend(bar);
+    // On phones the same links sit in a tab bar at the bottom, within thumb reach, each with its name.
+    document.body.appendChild(el('nav', { class: 'tabbar', 'aria-label': 'Main' },
+      link('index.html', 'Home', '🏠') + link('contents.html', 'Lessons', '📚') + link('stories.html', 'Stories', '📖') +
+      link('vocab.html', 'Words', '🃏') + link('listen.html', 'Listen', '🎧') + link('speak.html', 'Speak', '🎙')));
 
     var tb = bar.querySelector('.theme-btn');
     function paint() { tb.textContent = document.documentElement.dataset.theme === 'dark' ? '☀️' : '🌙'; }
