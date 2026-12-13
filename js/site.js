@@ -246,7 +246,15 @@
     var bar = el('nav', { class: 'stepbar', 'aria-label': 'Steps' },
       '<button type="button" class="btn prev" aria-label="Previous step">← Back</button>' +
       '<label class="step-pick"><span class="step-count"></span><select aria-label="Jump to a step"></select></label>' +
-      '<button type="button" class="btn primary next" aria-label="Next step">Next →</button>');
+      '<button type="button" class="btn primary next"></button>');
+    // Say what the bar's button moves to, so it is not confused with "Next question" inside a quiz.
+    var unit = main.dataset.stepName || 'part';
+    bar.querySelector('.next').textContent = 'Next ' + unit + ' →';
+    function tone() {
+      var open = steps[cur] && steps[cur].querySelector('.quiz.paged:not(.finished)');
+      bar.querySelector('.next').classList.toggle('primary', !open);
+    }
+    main.addEventListener('click', function () { setTimeout(tone, 0); });
     document.body.appendChild(bar);
     var sel = bar.querySelector('select'), count = bar.querySelector('.step-count');
     sel.innerHTML = groups.map(function (gr, i) { return '<option value="' + i + '">' + (i + 1) + '. ' + gr.title.replace(/</g, '&lt;') + '</option>'; }).join('');
@@ -262,6 +270,7 @@
       bar.querySelector('.prev').disabled = cur === 0;
       bar.querySelector('.next').style.visibility = cur === steps.length - 1 ? 'hidden' : '';
       prog.style.width = ((cur + 1) / steps.length * 100) + '%';
+      tone();
       if (!quiet) {
         window.scrollTo(0, 0);
         state.pos[key] = cur; save(state);
