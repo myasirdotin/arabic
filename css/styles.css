@@ -847,3 +847,12 @@ html[data-font="nastaliq"] .story .s-line .ar, html[data-font="nastaliq"] .word-
 .dialogue-bar label.slow.ico-btn input { position: absolute; opacity: 0; pointer-events: none; }
 .dialogue-bar label.slow.ico-btn:has(input:checked) { opacity: 1; background: var(--brand-soft); border-color: var(--brand); }
 .dialogue-bar { gap: 14px; }
+/* Listening: helper buttons under each line of a conversation */
+.dialogue .line { flex-wrap: wrap; }
+.dialogue .text .split-hint.ico { margin-top: 6px; }
+.dialogue .text .word-row { margin-top: 8px; }
+.dialogue .text .split-note { margin-top: 6px; }
+.dialogue .text .word-chip .ar, .dialogue .text .split-note .ar, .dialogue .text .say-out .ar { display: inline; text-align: inherit; }
+.dialogue .text .word-chip .ar { display: block; font-size: calc(1.5rem * var(--ar-scale, 1)); text-align: center; }
+.dialogue .text .say-out .say-words { display: block; font-size: calc(1.5rem * var(--ar-scale, 1)); line-height: 2; margin: 0; text-align: right; }
+.dialogue:not(.show-ar):not(.show-en) .text::before { display: block; }
