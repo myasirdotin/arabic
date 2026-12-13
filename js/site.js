@@ -836,6 +836,28 @@
     }
   }
 
+  /* ---------- 🔊 on Arabic examples and questions (device voice) ---------- */
+  function initSayButtons() {
+    if (!window.ArabicLessons.canSay) return;
+    function btn(text) {
+      var b = el('button', { type: 'button', class: 'ar-say', 'aria-label': 'Hear it', title: 'Hear it' }, '🔊');
+      b.addEventListener('click', function (e) { e.preventDefault(); e.stopPropagation(); window.ArabicLessons.say(text); });
+      return b;
+    }
+    // lesson examples
+    document.querySelectorAll('.ex > .ar').forEach(function (a) {
+      if (a.parentNode.querySelector('.ar-say')) return;
+      a.parentNode.classList.add('has-say');
+      a.parentNode.insertBefore(btn(a.textContent), a);
+    });
+    // questions that show Arabic (stories and listening have their own buttons)
+    document.querySelectorAll('.q-text').forEach(function (q) {
+      if (q.closest('.story-page') || q.querySelector('.ar-say, .q-speak, .split-hint') || q.closest('.q').dataset.clip) return;
+      var a = q.querySelector('.ar');
+      if (a && /[\u064B-\u0652]/.test(a.textContent)) q.appendChild(btn(a.textContent.replace(/ـ+/g, ' ')));
+    });
+  }
+
   /* ---------- boot ---------- */
   document.addEventListener('DOMContentLoaded', function () {
     var body = document.body;
@@ -851,6 +873,7 @@
     initDialogues(document);
     initStories(document);
     initStoryList();
+    if (body.dataset.page !== 'listen' && body.dataset.page !== 'stories') initSayButtons();
     var stepMain = document.querySelector('main.lesson, main[data-stepper]');
     if (stepMain) initStepper(stepMain, n ? 'l' + n : body.dataset.page);
     paintProgress();

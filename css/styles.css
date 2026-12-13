@@ -990,3 +990,31 @@ html[data-theme="dark"] .word-list li.learning { background: color-mix(in srgb, 
 .story-card.read .num { background: var(--brand); color: #fff; font-size: 0; }
 .story-card.read .num::before { content: "✓"; font-size: .95rem; }
 .bar > i { display: block; height: 100%; width: 0; background: var(--brand); border-radius: inherit; transition: width .3s; }
+
+/* Level test page */
+.sec-card .num { font-size: 1.1rem; background: var(--surface-2); }
+.sec-card .sec-go { color: var(--brand); font-weight: 700; }
+.sec-card.read { border-color: var(--brand); }
+.sec-card.read small { color: var(--brand); font-weight: 600; }
+.sec-card.read .num { font-size: 1.1rem; }
+.sec-card.read .num::before { content: none; }
+.start-test { display: block; text-align: center; padding: 15px 18px; font-size: 1.05rem; border-radius: 16px; }
+.last-result { margin: 14px 0; }
+.last-result .cc-label { font-size: .78rem; font-weight: 600; text-transform: uppercase; letter-spacing: .05em; color: var(--ink-soft); margin: 0 0 .2em; }
+#pending[hidden], .last-result[hidden] { display: none; }
+.sec-next { margin: 16px 0 0; }
+.sec-next .btn { display: block; text-align: center; padding: 14px 18px; border-radius: 16px; }
+.level-scale { display: grid; grid-template-columns: repeat(4, 1fr); gap: 4px; margin: 10px 0 16px; }
+.level-scale span { padding: 7px 2px; text-align: center; font-size: .74rem; font-weight: 600; border-radius: 8px; background: var(--surface); color: var(--ink-soft); border: 1px solid var(--line); }
+.level-scale span.on { background: var(--brand); border-color: var(--brand); color: #fff; }
+body[data-page="assess"] .q-text > .ar { display: block; font-size: 1.75rem; line-height: 2; text-align: right; margin: .15em 0; color: var(--brand-strong, var(--brand)); }
+
+/* Small speaker on Arabic examples and questions */
+.ar-say { width: 40px; height: 40px; padding: 0; flex: none; border: 1px solid var(--line); border-radius: 50%; background: var(--surface); font-size: 1rem; line-height: 1; cursor: pointer; vertical-align: middle; }
+.ar-say:hover { border-color: var(--brand); }
+.ex.has-say > .ar-say { float: left; margin: 4px 10px 4px 0; }
+.q-text .ar-say { margin: 4px 0 0 8px; }
+body[data-page="assess"] .q-text .ar-say { display: block; margin: 0 0 6px auto; }
+/* In the reading section the voice would give the answer away, so it appears after you answer */
+.quiz[data-section="reading"] .q:not(.answered) .ar-say { display: none; }
+.parts .row.done .num, .rows .row.done .num { font-size: 0; }

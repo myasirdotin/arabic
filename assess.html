@@ -12,14 +12,20 @@
   <script src="js/site.js"></script>
 </head>
 <body data-page="assess">
-<main class="page narrow" data-stepper>
+<main class="page narrow" data-stepper data-step-name="section">
   <div class="section-title" style="margin-top:34px"><h1>Find your starting level</h1></div>
-  <p class="lead">This test assumes you can already read Arabic letters and vowel marks. It checks six skills, about ten minutes in all, and then picks the lesson you should start from.</p>
-  <div class="note"><p>Answer honestly and do not look anything up. If you do not know an answer, take your best guess and move on: a wrong answer simply tells the course what to teach you.</p></div>
-  <ul class="steps" id="steps">
-    <li data-s="reading">Reading</li><li data-s="vocabulary">Vocabulary</li><li data-s="verbs">Verbs</li>
-    <li data-s="structure">Sentences</li><li data-s="translation">Translation</li><li data-s="listening">Listening</li>
-  </ul>
+  <p class="lead">Six short sections, about ten minutes. At the end you get your level and the lesson to start from.</p>
+  <div class="last-result" id="last-result" hidden></div>
+  <p><a class="btn primary start-test" id="start-test" href="#step-2">Start the test →</a></p>
+  <div class="story-cards sec-cards" id="steps">
+    <a class="story-card sec-card" href="#step-2" data-s="reading"><span class="num">📖</span><span class="t"><b>1. Reading</b><small>5 questions</small></span><span class="sec-go" aria-hidden="true">→</span></a>
+    <a class="story-card sec-card" href="#step-3" data-s="vocabulary"><span class="num">🃏</span><span class="t"><b>2. Vocabulary</b><small>5 questions</small></span><span class="sec-go" aria-hidden="true">→</span></a>
+    <a class="story-card sec-card" href="#step-4" data-s="verbs"><span class="num">⚙️</span><span class="t"><b>3. Verbs</b><small>5 questions</small></span><span class="sec-go" aria-hidden="true">→</span></a>
+    <a class="story-card sec-card" href="#step-5" data-s="structure"><span class="num">🧱</span><span class="t"><b>4. Sentences</b><small>5 questions</small></span><span class="sec-go" aria-hidden="true">→</span></a>
+    <a class="story-card sec-card" href="#step-6" data-s="translation"><span class="num">🌐</span><span class="t"><b>5. Translation</b><small>5 questions</small></span><span class="sec-go" aria-hidden="true">→</span></a>
+    <a class="story-card sec-card" href="#step-7" data-s="listening"><span class="num">🎧</span><span class="t"><b>6. Listening</b><small>3 short conversations · 5 questions</small></span><span class="sec-go" aria-hidden="true">→</span></a>
+  </div>
+  <div class="note"><p>The test assumes you can already read Arabic letters and vowel marks. Answer honestly and do not look anything up. If you do not know an answer, take your best guess: a wrong answer simply tells the course what to teach you.</p></div>
 
   <h2 id="s-reading">1. Reading</h2>
   <p>Read each word or sentence to yourself first, then choose.</p>
@@ -215,7 +221,7 @@
   </section>
 
   <section class="result" id="result" hidden></section>
-  <p id="pending" class="empty">Finish all six sections to see your level. Use the step menu below to go back to any you skipped.</p>
+  <div id="pending" class="tip"><h3>Not finished yet</h3><p>Finish all six sections to see your level.</p><p id="pending-list"></p></div>
 </main>
 <script>
 document.addEventListener('DOMContentLoaded', function () {
@@ -228,12 +234,39 @@ document.addEventListener('DOMContentLoaded', function () {
     translation: 'Translation needs work: do the reading practice in lesson 18 after each part of the course.',
     listening: 'Listening needs work: use the Listen page daily and play each clip at the slower speed first.'
   };
-  var got = {}, api = window.ArabicLessons;
+  var got = {}, api = window.ArabicLessons, ORDER = Object.keys(NAMES);
+  function paintPending() {
+    var todo = ORDER.filter(function (k) { return !got[k]; });
+    document.getElementById('pending-list').innerHTML = 'Still to do: ' + todo.map(function (k) { return '<a href="#step-' + (ORDER.indexOf(k) + 2) + '">' + NAMES[k] + '</a>'; }).join(' · ');
+    var st = document.getElementById('start-test');
+    if (todo.length < 6 && todo.length) { st.textContent = 'Continue: ' + NAMES[todo[0]] + ' →'; st.setAttribute('href', '#step-' + (ORDER.indexOf(todo[0]) + 2)); }
+  }
+  paintPending();
+  // A result from an earlier visit
+  var prev = api.get().placement, lr = document.getElementById('last-result');
+  if (prev && lr) {
+    var pl = api.lessons[prev.start - 1];
+    lr.innerHTML = '<div class="result"><p class="cc-label">Your last result' + (prev.date ? ' · ' + prev.date : '') + '</p><p class="big">' + prev.label + ' · ' + prev.score + ' / ' + prev.total + '</p>' +
+      '<p>Start at <strong>lesson ' + prev.start + ': ' + pl.title + '</strong>.</p>' +
+      '<div class="lesson-actions" style="justify-content:flex-start"><a class="btn primary" href="' + pl.file + '">Go to lesson ' + prev.start + ' →</a></div></div>';
+    lr.hidden = false;
+    document.getElementById('start-test').textContent = 'Take the test again →';
+    document.getElementById('start-test').classList.remove('primary');
+  }
   document.querySelectorAll('.quiz').forEach(function (qz) {
     qz.addEventListener('quizdone', function (e) {
       got[qz.dataset.section] = e.detail;
       var li = document.querySelector('#steps [data-s="' + qz.dataset.section + '"]');
-      if (li) li.classList.add('done');
+      if (li) { li.classList.add('done', 'read'); li.querySelector('small').textContent = '✓ Done · ' + e.detail.score + '/' + e.detail.total; }
+      // Offer the next unfinished section straight under the questions.
+      var old = qz.parentNode.querySelector('.sec-next[data-for="' + qz.dataset.section + '"]'); if (old) old.remove();
+      var todo = ORDER.filter(function (k) { return !got[k]; });
+      var nxt = todo.filter(function (k) { return ORDER.indexOf(k) > ORDER.indexOf(qz.dataset.section); })[0] || todo[0];
+      var pn = document.createElement('p'); pn.className = 'sec-next'; pn.dataset.for = qz.dataset.section;
+      pn.innerHTML = nxt ? '<a class="btn primary" href="#step-' + (ORDER.indexOf(nxt) + 2) + '">Next: ' + NAMES[nxt] + ' →</a>'
+                         : '<a class="btn primary" href="#step-8">See my level →</a>';
+      qz.insertAdjacentElement('afterend', pn);
+      paintPending();
       if (Object.keys(got).length === 6) finish();
     });
   });
@@ -251,7 +284,9 @@ document.addEventListener('DOMContentLoaded', function () {
     else if (weak.indexOf('verbs') > -1) start = Math.min(start, 10);
     var lesson = api.lessons[start - 1];
     api.set('placement', { level: level, label: label, start: start, score: score, total: total, weak: weak, date: new Date().toISOString().slice(0, 10) });
+    var LV = ['Beginner', 'Elementary', 'Intermediate', 'Advanced'];
     var html = '<h2>Your result</h2><p class="big">' + label + ' · ' + score + ' / ' + total + '</p>' +
+      '<div class="level-scale">' + LV.map(function (l) { return '<span' + (l === label ? ' class="on"' : '') + '>' + l + '</span>'; }).join('') + '</div>' +
       '<p>Start at <strong>lesson ' + start + ': ' + lesson.title + '</strong>. Earlier lessons stay open as optional review.</p>';
     Object.keys(NAMES).forEach(function (s) {
       var p = Math.round(got[s].score / got[s].total * 100);
@@ -260,10 +295,12 @@ document.addEventListener('DOMContentLoaded', function () {
     if (weak.length) html += '<h3>What to work on</h3><ul>' + weak.map(function (s) { return '<li>' + ADVICE[s] + '</li>'; }).join('') + '</ul>';
     else html += '<p>No weak areas showed up. Keep all six skills moving together.</p>';
     html += '<div class="lesson-actions" style="justify-content:flex-start;margin-top:18px"><a class="btn primary" href="' + lesson.file + '">Go to lesson ' + start + ' →</a>' +
-      '<a class="btn" href="speak.html">🎙 Speaking practice</a></div>';
+      '<a class="btn" href="stories.html">📖 Read a story</a><a class="btn" href="speak.html">🎙 Speaking practice</a></div>';
     var r = document.getElementById('result');
     r.innerHTML = html; r.hidden = false;
     document.getElementById('pending').hidden = true;
+    if (lr) lr.hidden = true;
+    var st = document.getElementById('start-test'); st.textContent = 'See my level →'; st.setAttribute('href', '#step-8'); st.classList.add('primary');
     r.dispatchEvent(new CustomEvent('showstep', { bubbles: true }));
   }
 });
