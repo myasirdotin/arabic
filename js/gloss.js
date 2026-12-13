@@ -391,7 +391,8 @@
       function paint() {
         if (open) paintChips();
         row.hidden = !open; if (!open) note.hidden = true;
-        hint.textContent = open ? 'Hide the words' : story ? 'Word by word' : 'Not sure? Tap to split it into words';
+        if (story) { hint.textContent = '🧩'; hint.classList.toggle('on', open); hint.setAttribute('aria-label', open ? 'Hide the words' : 'Word by word'); hint.title = 'Word by word'; }
+        else hint.textContent = open ? 'Hide the words' : 'Not sure? Tap to split it into words';
       }
       function toggle() { open = !open; paint(); }
       hint.addEventListener('click', toggle);
@@ -400,20 +401,23 @@
         // Inside a story line a tap normally shows or hides the translation; keep the word help separate.
         if (items.length) p.appendChild(rulesBtn);
         // A link that shows or hides this one sentence's translation, next to the other two links.
+        // Under a story sentence the links are small icon buttons, to save room.
+        hint.classList.add('ico'); rulesBtn.classList.add('ico');
+        rulesBtn.textContent = '📐'; rulesBtn.title = 'Rules'; rulesBtn.setAttribute('aria-label', 'Grammar rules in this sentence');
         var trBtn = document.createElement('button');
-        trBtn.type = 'button'; trBtn.className = 'split-hint tr-hint'; trBtn.textContent = 'Translation';
+        trBtn.type = 'button'; trBtn.className = 'split-hint tr-hint ico'; trBtn.textContent = '🌐'; trBtn.title = 'Translation'; trBtn.setAttribute('aria-label', 'Show or hide the translation');
         trBtn.addEventListener('click', function () { p.classList.toggle('flip'); });
         if (p.querySelector('.en')) p.appendChild(trBtn);
         // "Say it": read the sentence aloud; the browser's own (free) speech recognition marks the words it heard.
         var sayBtn = document.createElement('button'), sayOut = document.createElement('div');
-        sayBtn.type = 'button'; sayBtn.className = 'split-hint say-hint'; sayBtn.textContent = '🎙'; sayBtn.setAttribute('aria-label', 'Read this sentence aloud');
+        sayBtn.type = 'button'; sayBtn.className = 'split-hint say-hint ico'; sayBtn.title = 'Read it aloud'; sayBtn.textContent = '🎙'; sayBtn.setAttribute('aria-label', 'Read this sentence aloud');
         sayOut.className = 'split-note say-out'; sayOut.hidden = true;
         sayBtn.addEventListener('click', function () {
           if (sayRec) { sayRec.stop(); return; }
           [].forEach.call(document.querySelectorAll('audio'), function (a) { a.pause(); });
           var rec = sayRec = new Rec(), got = false;
           rec.lang = 'ar-SA'; rec.interimResults = false; rec.maxAlternatives = 3;
-          sayBtn.textContent = '● Listening… tap to stop'; sayBtn.classList.add('live');
+          sayBtn.textContent = '⏹'; sayBtn.classList.add('live');
           function show(html) { sayOut.innerHTML = html; sayOut.hidden = false; }
           rec.onresult = function (e) {
             got = true;

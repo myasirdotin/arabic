@@ -767,3 +767,10 @@ body:has(.stepbar:not([hidden])) .site-foot { padding-bottom: 110px; }
 .say-words .ok { color: var(--brand); }
 .say-words .miss { color: var(--rose, #b42318); text-decoration: underline wavy; }
 .say-hint { text-decoration: none; font-size: 1.05rem; }
+.split-hint.ico { width: 36px; height: 36px; margin: 6px 8px 0 0; border: 1px solid var(--line); border-radius: 50%; background: var(--surface); font-size: 1rem; line-height: 1; text-decoration: none; text-align: center; vertical-align: middle; }
+.split-hint.ico.on { background: var(--brand-soft); border-color: var(--brand); }
+.split-hint.ico.live { background: var(--rose-soft, #fde8e8); border-color: var(--rose, #b42318); animation: mic-pulse 1s infinite; }
+@keyframes mic-pulse { 50% { box-shadow: 0 0 0 5px color-mix(in srgb, var(--rose, #b42318) 25%, transparent); } }
+.s-line .l-speak + .ar { min-height: 0; }
+.icon-key { font-size: .9rem; color: var(--ink-soft); }
+.story .s-line.flip { height: auto; perspective: none; }
