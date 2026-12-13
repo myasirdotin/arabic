@@ -685,3 +685,5 @@ body:has(.stepbar:not([hidden])) .site-foot { padding-bottom: 110px; }
 .btn.small { padding: 4px 10px; font-size: .8rem; }
 @media (prefers-reduced-motion: reduce) { .flip-inner { transition: none; } }
 .card-btns[hidden], .flip[hidden] { display: none; }
+.src-pick { display: flex; align-items: center; gap: 10px; margin: 0 0 10px; font-size: .95rem; color: var(--ink-soft); }
+.src-pick select { flex: 1; min-width: 0; padding: 9px 10px; border-radius: 10px; border: 1px solid var(--line); background: var(--surface); color: var(--ink); font: inherit; }

@@ -6,26 +6,32 @@
   if (!A) return;
   var words = A.get().words || {};           // { arabic: { en: 'meaning', k: 1 if known } }
   function save() { A.set('words', words); }
-  function add(ar, en) { if (!words[ar]) words[ar] = { en: en, k: 0 }; else words[ar].en = en; }
+  function add(ar, en, src) {
+    if (!words[ar]) words[ar] = { en: en, k: 0, s: src };
+    else { words[ar].en = en; if (words[ar].s === undefined) words[ar].s = src; }
+  }
   function esc(s) { return s.replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
   function arSpan(t) { return '<span class="ar" lang="ar" dir="rtl">' + esc(t) + '</span>'; }
-  function read(doc) {
-    [].forEach.call(doc.querySelectorAll('.vocab-grid .vocab'), function (v) {
+  function read(doc, src) {   // src: 0 for the stories, otherwise the lesson number
+    [].forEach.call(doc.querySelectorAll('.vocab'), function (v) {
       var a = v.querySelector('.ar'), e = v.querySelector('.en');
-      if (a && e) add(a.textContent.trim(), e.textContent.trim());
+      if (a && e) add(a.textContent.trim(), e.textContent.trim(), src);
     });
   }
 
   document.addEventListener('DOMContentLoaded', function () {
-    if (document.body.dataset.page === 'stories') ticks();
+    var lesson = parseInt(document.body.dataset.lesson, 10);
+    if (document.body.dataset.page === 'stories') ticks(0);
+    else if (lesson) ticks(lesson);
     if (document.body.dataset.page === 'vocab') game();
   });
 
   /* ----- stories page: "I know this" tick on every word ----- */
-  function ticks() {
-    read(document); save();
-    [].forEach.call(document.querySelectorAll('.vocab-grid .vocab'), function (v) {
-      var ar = v.querySelector('.ar').textContent.trim();
+  function ticks(src) {
+    read(document, src); save();
+    [].forEach.call(document.querySelectorAll('.vocab'), function (v) {
+      var a = v.querySelector('.ar'), ar = a && a.textContent.trim();
+      if (!ar || !words[ar]) return;
       var lab = document.createElement('label');
       lab.className = 'know';
       lab.innerHTML = '<input type="checkbox"> I know this';
@@ -49,8 +55,23 @@
         count = document.getElementById('counts'), learnList = document.getElementById('learn-list'),
         knownList = document.getElementById('known-list');
     var deck = [], cur = null, review = false;
+    var pick = document.getElementById('src-filter'), filter = A.get().wordsFilter || 'all';
+    function inFilter(w) { return filter === 'all' || String(words[w].s || 0) === filter; }
+    function options() {
+      var seen = {};
+      Object.keys(words).forEach(function (w) { seen[words[w].s || 0] = (seen[words[w].s || 0] || 0) + 1; });
+      var html = '<option value="all">All words (' + Object.keys(words).length + ')</option>';
+      Object.keys(seen).map(Number).sort(function (a, b) { return a - b; }).forEach(function (s) {
+        var l = A.lessons.filter(function (x) { return x.n === s; })[0];
+        html += '<option value="' + s + '">' + (s ? 'Lesson ' + s + (l ? ' · ' + l.title : '') : 'Stories') + ' (' + seen[s] + ')</option>';
+      });
+      pick.innerHTML = html;
+      if (!pick.querySelector('option[value="' + filter + '"]')) filter = 'all';
+      pick.value = filter;
+    }
+    pick.addEventListener('change', function () { filter = pick.value; A.set('wordsFilter', filter); start(false); });
 
-    function keys(k) { return Object.keys(words).filter(function (w) { return !!words[w].k === k; }); }
+    function keys(k) { return Object.keys(words).filter(function (w) { return !!words[w].k === k && inFilter(w); }); }
     function shuffle(a) { for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)), t = a[i]; a[i] = a[j]; a[j] = t; } return a; }
     function lists() {
       var l = keys(false), k = keys(true);
@@ -88,16 +109,23 @@
     knownList.addEventListener('click', function (e) {
       var b = e.target.closest('button[data-w]'); if (!b) return;
       words[b.dataset.w].k = 0; save();
-      if (!review && deck.indexOf(b.dataset.w) < 0) deck.push(b.dataset.w);
-      lists(); if (!cur) show();
+      var i = deck.indexOf(b.dataset.w);
+      if (review) { if (i >= 0) deck.splice(i, 1); } else if (i < 0) deck.push(b.dataset.w);
+      lists(); if (!cur || review) show();
     });
 
-    start(false);
-    // Pull in every story word, including stories not opened yet.
-    if (window.fetch) fetch('stories.html').then(function (r) { return r.text(); }).then(function (t) {
-      var before = Object.keys(words).length;
-      read(new DOMParser().parseFromString(t, 'text/html')); save();
-      if (Object.keys(words).length !== before) start(false);
-    }).catch(function () {});
+    options(); start(false);
+    // Pull in every word from the stories and the lessons, including pages not opened yet.
+    if (window.fetch && window.DOMParser) {
+      var pages = [{ file: 'stories.html', n: 0 }].concat(A.lessons), before = Object.keys(words).length;
+      Promise.all(pages.map(function (pg) {
+        return fetch(pg.file).then(function (r) { return r.ok ? r.text() : ''; }).then(function (t) {
+          if (t) read(new DOMParser().parseFromString(t, 'text/html'), pg.n);
+        }).catch(function () {});
+      })).then(function () {
+        save(); options();
+        if (Object.keys(words).length !== before) start(false);
+      });
+    }
   }
 })();
