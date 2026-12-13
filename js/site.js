@@ -684,13 +684,38 @@
     var input = document.getElementById('search');
     var buttons = document.querySelectorAll('.filters button');
     var level = 'all';
+    var nx = nextUp();
+    var go = document.getElementById('continue-card');
+    if (go) {
+      var d0 = doneCount();
+      go.href = nx.file;
+      go.innerHTML = '<span class="cc-label">' + (d0 === LESSONS.length ? 'All done · review' : d0 === 0 && !state.placement ? 'Start here' : d0 === 0 ? 'Your starting point' : 'Continue') + '</span>' +
+        '<b>Lesson ' + nx.n + ' · ' + nx.title + '</b><span class="cc-go" aria-hidden="true">→</span>';
+    }
+    function rowHTML(l) {
+      var done = !!state.done[l.n];
+      var tag = done ? '' : l.n === nx.n ? 'Next' : l.n < startAt() ? 'Review' : '';
+      return '<a class="row' + (l.n === nx.n ? ' is-next' : '') + '" href="' + l.file + '" data-n="' + l.n + '">' +
+        '<span class="num">' + l.n + '</span>' +
+        '<span class="row-main"><b>' + l.title + '</b><small>' + l.desc + '</small></span>' +
+        (tag ? '<span class="chip' + (tag === 'Next' ? ' beginner' : '') + '">' + tag + '</span>' : '') +
+        '<span class="row-ar ar" lang="ar" dir="rtl">' + l.ar + '</span></a>';
+    }
     function render() {
       var q = (input.value || '').trim().toLowerCase();
       var list = LESSONS.filter(function (l) {
         return (level === 'all' || l.level === level) &&
           (!q || (l.title + ' ' + l.desc + ' ' + l.ar + ' lesson ' + l.n).toLowerCase().indexOf(q) > -1);
       });
-      host.innerHTML = list.length ? list.map(cardHTML).join('') : '<p class="empty">No lessons match. Try a different word.</p>';
+      host.innerHTML = list.length ? PARTS.map(function (p) {
+        var all = LESSONS.filter(function (l) { return l.n >= p.from && l.n <= p.to; });
+        var mine = list.filter(function (l) { return l.n >= p.from && l.n <= p.to; });
+        if (!mine.length) return '';
+        var dn = all.filter(function (l) { return state.done[l.n]; }).length, name = p.name.split(' · ');
+        return '<section class="part"><div class="part-head"><h2><small>' + name[0] + '</small>' + name[1] + '</h2>' +
+          '<span class="part-count' + (dn === all.length ? ' full' : '') + '">' + dn + ' / ' + all.length + '</span></div>' +
+          '<div class="rows">' + mine.map(rowHTML).join('') + '</div></section>';
+      }).join('') : '<p class="empty">No lessons match. Try a different word.</p>';
       paintProgress();
     }
     input.addEventListener('input', render);
