@@ -1,5 +1,7 @@
 # Arabic Lessons
 
+> **Islamic guidelines come first.** Everything on this site must agree with Islamic fundamentals: no haram content in text, pictures or audio. See [CLAUDE.md](CLAUDE.md) for the full checklist used before anything is added.
+
 A free, static Arabic grammar course: 20 lessons from nouns to full sentences with a placement test, listening practice and free in-browser speaking practice.
 
 Live site: https://arabic-phi.vercel.app
@@ -16,7 +18,7 @@ Live site: https://arabic-phi.vercel.app
 | `js/gloss.js` | Tap an Arabic question to split it into words; tap a word for its meaning and to add it to the vocabulary game |
 | `vocab.html` | Flip-card vocabulary game for story and lesson words not yet known (`js/vocab.js`, localStorage only) |
 | `stories.html` | List of the stories |
-| `story-1.html`–`story-5.html` | One narrated story per page, with a translation that can be hidden, word help and questions (audio `audio/s1.mp3`–`s5.mp3`) |
+| `story-1.html`–`story-6.html` | One narrated story per page with labelled pictures, English and Urdu translations (each can be hidden), tap-a-word meanings (`js/story-words.js`: Urdu, root, pronunciation, form), Book/List/Cards/Stories views, sentence repeat and questions (audio `audio/s1.mp3`–`s6.mp3`) |
 | `speak.html` | Free speaking drills using the browser's speech recognition (`js/speak.js`) |
 | `quiz/` | Verb conjugation quiz |
 

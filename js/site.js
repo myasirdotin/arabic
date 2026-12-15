@@ -569,8 +569,9 @@
     }
     function paintHide() {
       document.body.classList.toggle('no-en', !!state.hideEn);
+      document.body.classList.toggle('no-ur', !!state.hideUr);
       [].forEach.call(document.querySelectorAll('.tools-panel input[data-show]'), function (i) {
-        i.checked = i.dataset.show === 'en' ? !state.hideEn : i.dataset.show === 'words' ? !!state.wordsOpen : state.karaoke !== 0;
+        i.checked = i.dataset.show === 'en' ? !state.hideEn : i.dataset.show === 'ur' ? !state.hideUr : i.dataset.show === 'words' ? !!state.wordsOpen : state.karaoke !== 0;
       });
       boxes.forEach(function (b) {
         var tr = b.querySelector('.tr'), lab = state.hideEn ? 'Show the translations' : 'Hide the translations';
@@ -622,7 +623,7 @@
           prevB.addEventListener('click', function () { show(spread - 1, 1); });
           document.addEventListener('keydown', function (e) {
             if (/^(INPUT|TEXTAREA|SELECT)$/.test(e.target.tagName) || !window.matchMedia('(min-width: 960px)').matches) return;
-            if (!isBook()) return;
+            if (!isBook() || reelOn) return;
             if (e.key === 'ArrowLeft') show(spread + 1, 1); else if (e.key === 'ArrowRight') show(spread - 1, 1);
           });
           var q = document.querySelector('.story-page .quiz'); if (q && !q.id) q.id = 'story-quiz';
@@ -653,7 +654,8 @@
       }
       // Settings: choose which helper buttons appear on each sentence.
       var panel = el('div', { class: 'tools-panel' }, '<label class="slow"><input type="checkbox"> 🐢 Play slower</label>' +
-        '<b>Show in the story</b><label><input type="checkbox" data-show="en"> 🌐 Translation under each sentence</label>' +
+        '<b>Show in the story</b><label><input type="checkbox" data-show="en"> 🌐 English translation</label>' +
+        (document.querySelector('.s-line .ur') ? '<label><input type="checkbox" data-show="ur"> 🇵🇰 Urdu translation (اردو)</label>' : '') +
         '<label><input type="checkbox" data-show="words"> 🧩 Every word with its meaning</label>' +
         '<label><input type="checkbox" data-show="kar"> ✨ Light up each word as it is read</label>' +
         '<small class="panel-note">Untick the first two to read the Arabic on its own. Tap any word to see what it means.</small>' +
@@ -668,18 +670,25 @@
       if (document.body.dataset.story && !lookPanelRef && document.querySelector('.topbar .look-btn')) {
         tbtn.hidden = true; panel.classList.add('look-panel'); document.body.appendChild(panel); lookPanelRef = panel;
       }
-      panel.addEventListener('change', function (e) {
+      function onPanelChange(e) {
         var sh = e.target.dataset.show;
         if (sh === 'en') { state.hideEn = !e.target.checked; save(state); paintHide(); }
+        else if (sh === 'ur') { state.hideUr = !e.target.checked; save(state); paintHide(); }
         else if (sh === 'words') { state.wordsOpen = e.target.checked ? 1 : 0; save(state); paintHide(); document.dispatchEvent(new CustomEvent('story-words', { detail: !!state.wordsOpen })); if (reelOn) { var k = reelIdx; reelIdx = -1; reelShow(k); } }
         else if (sh === 'kar') { state.karaoke = e.target.checked ? 1 : 0; save(state); paintHide(); }
         if (!e.target.dataset.tool) return;
         state.tools = state.tools || {}; state.tools[e.target.dataset.tool] = e.target.checked ? 1 : 0; save(state); paintTools();
-      });
+      }
+      panel.addEventListener('change', onPanelChange);
       var play = bar.querySelector('.play'), slow = panel.querySelector('.slow input');
+      var dockPlay = null, dockApi = null;
       // Start (or carry on) the recording from the beginning of sentence k.
+      var playReq = 0;
       function playFrom(k) {
+        var req = ++playReq;
         function go() {
+          if (req !== playReq) return; // closed or replaced before the recording was ready
+          if (repeating()) { endOne(); playLine(k, true, null, repTimes()); return; }
           audio.currentTime = Math.max(0, +lines[k].dataset.t - 0.05);
           audio.playbackRate = slow.checked ? 0.75 : 1;
           audio.play().catch(function () {});
@@ -704,8 +713,14 @@
         var k = card + d; if (k < 0 || k >= lines.length) return;
         showCard(k);
         var top = sceneOf[k] || lines[k];
-        if (top.getBoundingClientRect().top < 0 || lines[k].getBoundingClientRect().bottom > window.innerHeight) top.scrollIntoView({ block: 'start' });
-        if (!audio.paused && stopAt === null) playFrom(k);           // the whole story is playing: carry on from this card
+        // Keep the Back/Next row clear of the bars fixed to the bottom of the screen.
+        var lim = window.innerHeight;
+        [].forEach.call(document.querySelectorAll('.tabbar, .story-nav'), function (x) { var r = x.getBoundingClientRect(); if (getComputedStyle(x).position === 'fixed' && r.height && r.top > lim / 2) lim = Math.min(lim, r.top); });
+        var nb = cardNav ? cardNav.getBoundingClientRect().bottom : lines[k].getBoundingClientRect().bottom;
+        if (top.getBoundingClientRect().top < 0) top.scrollIntoView({ block: 'start' });
+        else if (nb > lim - 8) window.scrollBy(0, nb - lim + 8);
+        document.dispatchEvent(new Event('hw-hide'));
+        if ((!audio.paused || (loop && loop.whole)) && (stopAt === null || (loop && loop.whole))) playFrom(k);           // the whole story is playing: carry on from this card
         else if (state.cardAuto !== 0) sayLine(k);                    // otherwise read just this card aloud
       }
       function sayLine(k) { var b = lines[k].querySelector('.l-speak'); if (b && !(oneBtn === b && !audio.paused)) b.click(); }
@@ -735,6 +750,7 @@
         reelIdx = k;
         document.dispatchEvent(new Event('hw-hide'));
         rq.ar.innerHTML = lines[k].querySelector(':scope > .ar').innerHTML;
+        [].forEach.call(rq.ar.querySelectorAll('.hw'), function (w) { w.removeAttribute('tabindex'); w.removeAttribute('role'); w.classList.remove('on'); });
         // Word by word: every word of the sentence with its meaning underneath.
         rq.words.textContent = ''; rq.words.hidden = !state.wordsOpen;
         if (state.wordsOpen) [].forEach.call(rq.ar.querySelectorAll('.w'), function (w) {
@@ -743,6 +759,7 @@
           rq.words.appendChild(c);
         });
         rq.en.textContent = lines[k].querySelector(':scope > .en').textContent;
+        var urS = lines[k].querySelector(':scope > .ur'); rq.ur.textContent = urS ? urS.textContent : ''; rq.ur.hidden = !urS;
         rq.count.textContent = (k + 1) + ' / ' + lines.length;
         if (sceneOf[k] !== reelPic) {
           reelPic = sceneOf[k];
@@ -782,7 +799,7 @@
       function reelClose() {
         if (!reelOn) return;
         reelEndOff(); document.dispatchEvent(new Event('hw-hide'));
-        reelOn = false; audio.pause(); reel.hidden = true; document.documentElement.classList.remove('reel-lock');
+        reelOn = false; playReq++; audio.pause(); reel.hidden = true; document.documentElement.classList.remove('reel-lock');
         var o = bar.querySelector('.reel-open'); if (o) o.focus();
       }
       function reelOpen() {
@@ -792,20 +809,23 @@
             '<div class="reel-bars">' + lines.map(function () { return '<i><b></b></i>'; }).join('') + '</div>' +
             '<div class="reel-top"><span class="reel-count"></span><button type="button" class="reel-x" aria-label="Close">✕</button></div>' +
             '<div class="reel-pic s-pic"></div>' +
-            '<div class="reel-txt"><span class="ar" lang="ar" dir="rtl"></span><div class="reel-words" dir="rtl" hidden></div><span class="en"></span></div>' +
-            '<div class="reel-ctl"><button type="button" class="reel-step reel-next" aria-label="Next sentence">←</button><button type="button" class="reel-pp" aria-label="Pause">⏸</button><button type="button" class="reel-step reel-prev" aria-label="Previous sentence">→</button></div>' +
+            '<div class="reel-txt"><span class="ar" lang="ar" dir="rtl"></span><div class="reel-words" dir="rtl" hidden></div><span class="en"></span><span class="ur" lang="ur" dir="rtl" hidden></span></div>' +
+            '<div class="reel-ctl">' + (document.body.dataset.story ? '<button type="button" class="reel-step reel-rep" aria-label="Repeat each sentence" title="Repeat each sentence">🔁</button>' : '') + '<button type="button" class="reel-step reel-next" aria-label="Next sentence">←</button><button type="button" class="reel-pp" aria-label="Pause">⏸</button><button type="button" class="reel-step reel-prev" aria-label="Previous sentence">→</button>' + (document.body.dataset.story ? '<button type="button" class="reel-step reel-set" aria-label="Story settings" title="Settings">⚙</button>' : '') + '</div>' +
             '<div class="reel-end" hidden><span class="ar" lang="ar" dir="rtl">النِّهَايَةُ</span><b>The end</b><span class="reel-cnt" aria-live="polite"></span>' +
             (nextUrl ? '<a class="btn primary reel-go" href="' + nextUrl + '#stories">← Next story</a>' : '') +
             '<button type="button" class="btn reel-again">↻ Play again</button>' +
             (document.getElementById('pic-quiz') ? '<button type="button" class="btn reel-quiz">🖼 Picture quiz</button>' : '') +
             (nextUrl ? '<label class="reel-auto"><input type="checkbox"> Go on to the next story by itself</label>' : '') + '</div></div>');
           document.body.appendChild(reel);
-          rq = { ar: reel.querySelector('.reel-txt .ar'), en: reel.querySelector('.reel-txt .en'), count: reel.querySelector('.reel-count'), pic: reel.querySelector('.reel-pic'),
+          rq = { ar: reel.querySelector('.reel-txt .ar'), en: reel.querySelector('.reel-txt .en'), ur: reel.querySelector('.reel-txt .ur'), count: reel.querySelector('.reel-count'), pic: reel.querySelector('.reel-pic'),
             bg: reel.querySelector('.reel-bg'), pp: reel.querySelector('.reel-pp'), words: reel.querySelector('.reel-words'), end: reel.querySelector('.reel-end'), bars: [].slice.call(reel.querySelectorAll('.reel-bars b')) };
           reel.querySelector('.reel-x').addEventListener('click', reelClose);
           reel.querySelector('.reel-next').addEventListener('click', function () { reelGo(reelIdx + 1); });
           reel.querySelector('.reel-prev').addEventListener('click', function () { reelGo(reelIdx - 1); });
           // A tap on a word shows its meaning and holds the story; a tap anywhere else moves on (left side) or back (right side).
+          var rRep = reel.querySelector('.reel-rep'), rSet = reel.querySelector('.reel-set');
+          if (rRep) rRep.addEventListener('click', function () { if (dockApi) dockApi.rep(); });
+          if (rSet) rSet.addEventListener('click', function () { if (dockApi) dockApi.open(); });
           reel.querySelector('.reel-in').addEventListener('click', function (e) {
             if (e.target.closest('button, a, label, .reel-end')) return;
             if (e.target.closest('.hw')) { audio.pause(); return; }
@@ -821,7 +841,7 @@
           if (au) { au.checked = state.autoNext !== 0; au.addEventListener('change', function () { state.autoNext = au.checked ? 1 : 0; save(state); reelEnd(); }); }
           audio.addEventListener('ended', function () { if (reelOn) reelEnd(); });
           rq.pp.addEventListener('click', function () {
-            if (audio.ended || !rq.end.hidden) reelGo(0); else if (audio.paused) { audio.playbackRate = slow.checked ? 0.75 : 1; audio.play().catch(function () {}); } else audio.pause();
+            if (loop) { endOne(); audio.pause(); playReq++; label(); } else if (audio.ended || !rq.end.hidden) reelGo(0); else if (audio.paused && repeating()) playFrom(reelIdx); else if (audio.paused) { audio.playbackRate = slow.checked ? 0.75 : 1; audio.play().catch(function () {}); } else audio.pause();
           });
           document.addEventListener('keydown', function (e) {
             if (!reelOn) return;
@@ -835,6 +855,7 @@
         var start = 0;
         if (audio.currentTime > 0 && !audio.ended) lines.forEach(function (l, k) { if (audio.currentTime + 0.15 >= +l.dataset.t) start = k; });
         reelOn = true; reelIdx = -1; reel.hidden = false; document.documentElement.classList.add('reel-lock');
+        if (dockApi) dockApi.paint();
         reelGo(start); label(); rq.pp.focus();
       }
       if (book) {
@@ -918,14 +939,19 @@
         var t = audio.currentTime + 0.15, cur = -1;
         lines.forEach(function (l, k) { if (t >= +l.dataset.t) cur = k; });
         lines.forEach(function (l, k) { l.classList.toggle('now', k === cur && !audio.paused); });
+        if (cur >= 0 && !audio.paused && stopAt === null) lastK = cur;
         if (reelOn) { if (cur >= 0 && !audio.paused) reelShow(cur); reelBars(audio.ended ? Infinity : audio.currentTime); return; }
         if (book && cur >= 0 && !audio.paused && isBook()) book.showLine(cur);
-        if (audio.paused) { shown = -1; return; }
-        if (cur >= 0 && cur !== card && stopAt === null && state.storyView === 'cards') showCard(cur);
+        if (audio.paused) { if (!loop) shown = -1; return; }
+        var free = stopAt === null || (loop && loop.whole);
+        if (cur >= 0 && cur !== card && free && state.storyView === 'cards') showCard(cur);
         // Follow the story: when a new sentence starts outside the comfortable part of the screen, bring it to the middle.
-        if (cur >= 0 && cur !== shown && stopAt === null) {
-          shown = cur;
+        if (cur >= 0 && cur !== shown && free) {
+          var prev = shown; shown = cur;
           var r = lines[cur].getBoundingClientRect(), h = window.innerHeight;
+          // The reader scrolled away on purpose (to the questions, say): leave the page where it is.
+          var pr = prev >= 0 ? lines[prev].getBoundingClientRect() : null;
+          if (pr && pr.height && (pr.bottom < 0 || pr.top > h)) return;
           if (r.height && (r.top < h * 0.15 || r.bottom > h * 0.8)) {
             var calm = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
             window.scrollTo({ top: Math.max(0, window.pageYOffset + r.top + r.height / 2 - h / 2), behavior: calm ? 'auto' : 'smooth' });
@@ -933,14 +959,21 @@
         }
       }
       function label() {
-        play.textContent = audio.paused ? '▶' : '⏸'; play.setAttribute('aria-label', audio.paused ? 'Play the story' : 'Pause');
-        if (rq.pp) { rq.pp.textContent = audio.ended ? '↻' : audio.paused ? '▶' : '⏸'; rq.pp.setAttribute('aria-label', audio.ended ? 'Play again' : audio.paused ? 'Play' : 'Pause'); }
+        var off = audio.paused && !loop;
+        play.textContent = off ? '▶' : '⏸'; play.setAttribute('aria-label', off ? 'Play the story' : 'Pause');
+        if (dockPlay) { dockPlay.textContent = play.textContent; dockPlay.setAttribute('aria-label', play.getAttribute('aria-label')); }
+        if (rq.pp) { rq.pp.textContent = audio.ended && !loop ? '↻' : off ? '▶' : '⏸'; rq.pp.setAttribute('aria-label', audio.ended ? 'Play again' : audio.paused ? 'Play' : 'Pause'); }
       }
       audio.addEventListener('timeupdate', mark);
       ['play', 'pause', 'ended'].forEach(function (ev) { audio.addEventListener(ev, function () { label(); mark(); }); });
       audio.addEventListener('error', function () { play.textContent = '✕'; play.title = 'Audio unavailable'; });
       play.addEventListener('click', function () {
-        if (!audio.paused) { audio.pause(); return; }
+        if (loop) { endOne(); audio.pause(); playReq++; label(); return; }
+        endOne();
+        if (!audio.paused) { audio.pause(); playReq++; return; }
+        if (repeating()) { playFrom(audio.ended ? 0 : lineAt(audio.currentTime)); return; }
+        // Cards: start from the card on screen, not from where the recording last stopped.
+        if (state.storyView === 'cards' && !audio.ended) { var c = 0; lines.forEach(function (l, k) { if (audio.currentTime + 0.15 >= +l.dataset.t) c = k; }); if (c !== card) { playFrom(card); return; } }
         players.forEach(function (a) { if (a !== audio) a.pause(); });
         if (window.speechSynthesis) speechSynthesis.cancel();
         audio.playbackRate = slow.checked ? 0.75 : 1;
@@ -949,20 +982,53 @@
       slow.addEventListener('change', function () { audio.playbackRate = slow.checked ? 0.75 : 1; });
       bar.querySelector('.tr').addEventListener('click', function () { state.hideEn = !state.hideEn; save(state); paintHide(); });
       // A speaker on every sentence plays just that sentence from the story recording.
-      function endOne() { stopAt = null; if (oneBtn) oneBtn.classList.remove('playing'); oneBtn = null; }
+      function endOne() { clearTimeout(gapT); gapT = null; var was = loop; loop = null; stopAt = null; if (oneBtn) oneBtn.classList.remove('playing'); oneBtn = null; if (was) label(); }
+      // Repeat: each sentence can play several times, with time after it to say it aloud, or stop after it.
+      var loop = null, gapT = null, lastK = -1;
+      function repTimes() { var r = state.rep == null ? 1 : +state.rep; return r === 0 ? Infinity : r; }
+      function repeating() { return repTimes() !== 1 || (state.after || 'go') !== 'go'; }
+      function lineAt(t) { var c = 0; lines.forEach(function (l, k) { if (t + 0.15 >= +l.dataset.t) c = k; }); return c; }
+      function lineEnd(k) { return lines[k + 1] ? +lines[k + 1].dataset.t - 0.12 : (isFinite(audio.duration) ? audio.duration - 0.05 : Infinity); }
+      function playLine(k, whole, btn, left) {
+        clearTimeout(gapT); gapT = null;
+        players.forEach(function (a) { if (a !== audio) a.pause(); });
+        if (window.speechSynthesis) speechSynthesis.cancel();
+        loop = { k: k, whole: whole, left: left }; lastK = k; oneBtn = btn; if (btn) btn.classList.add('playing');
+        stopAt = lineEnd(k);
+        audio.currentTime = Math.max(0, +lines[k].dataset.t - 0.05);
+        audio.playbackRate = slow.checked ? 0.75 : 1;
+        audio.play().then(function () { stopAt = lineEnd(k); label(); watch(); }).catch(function () { endOne(); });
+        if (reelOn) reelShow(k);
+        if (state.storyView === 'cards' && whole) showCard(k);
+      }
+      function lineDone() {
+        audio.pause();
+        if (!loop) { endOne(); return; }
+        var k = loop.k, left = loop.left - 1, rate = audio.playbackRate || 1, after = state.after || 'go';
+        var say = after === 'gap' ? (lineEnd(k) - +lines[k].dataset.t) / rate + 0.8 : 0;  // time to say it aloud
+        if (left > 0) { gapT = setTimeout(function () { if (loop) playLine(k, loop.whole, oneBtn, left); }, (say || 0.6) * 1000); return; }
+        if (!loop.whole || k + 1 >= lines.length) {
+          var whole = loop.whole; endOne();
+          if (whole && k + 1 >= lines.length) { audio.currentTime = isFinite(audio.duration) ? audio.duration : audio.currentTime; if (reelOn) reelEnd(); }
+          label(); return;
+        }
+        if (after === 'stop') { endOne(); audio.currentTime = +lines[k + 1].dataset.t; label(); return; } // ▶ carries on with the next sentence
+        gapT = setTimeout(function () { if (loop) playLine(k + 1, true, null, repTimes()); }, (say || 0.25) * 1000);
+      }
       function watch() {
         if (stopAt === null) return;
-        if (audio.paused || audio.ended) { endOne(); return; }
-        if (audio.currentTime >= stopAt) { audio.pause(); endOne(); return; }
+        if (loop && audio.ended) { lineDone(); return; }
+        if (audio.paused || audio.ended) { endOne(); label(); return; }  // paused from elsewhere
+        if (audio.currentTime >= stopAt) { if (loop) lineDone(); else { audio.pause(); endOne(); } return; }
         requestAnimationFrame(watch);
       }
-      play.addEventListener('click', endOne);
       lines.forEach(function (l, k) {
         var sp = el('button', { type: 'button', class: 'q-speak l-speak', 'aria-label': 'Listen to this sentence' }, '🔊');
         l.prepend(sp);
         sp.addEventListener('click', function () {
-          if (oneBtn === sp && !audio.paused) { audio.pause(); endOne(); return; }
+          if (oneBtn === sp && (!audio.paused || loop)) { audio.pause(); endOne(); return; }
           endOne();
+          if (repeating()) { var go1 = function () { playLine(k, false, sp, repTimes()); }; if (audio.readyState < 1) { audio.addEventListener('loadedmetadata', go1, { once: true }); audio.load(); } else go1(); return; }
           players.forEach(function (a) { if (a !== audio) a.pause(); });
           if (window.speechSynthesis) speechSynthesis.cancel();
           function go() {
@@ -970,7 +1036,7 @@
             audio.playbackRate = slow.checked ? 0.75 : 1;
             audio.play().then(function () {
               stopAt = lines[k + 1] ? +lines[k + 1].dataset.t - 0.12 : Infinity;
-              oneBtn = sp; sp.classList.add('playing'); watch();
+              oneBtn = sp; lastK = k; sp.classList.add('playing'); watch();
             }).catch(function () {});
           }
           if (audio.readyState < 1) { audio.addEventListener('loadedmetadata', go, { once: true }); audio.load(); } else go();
@@ -980,6 +1046,91 @@
           if (state.storyView === 'cards') sp.click(); else l.classList.toggle('flip'); // a card is tapped to hear it; in a list a tap hides or shows its translation
         });
       });
+      // Controls within thumb reach: a small bar at the bottom of the screen, and a sheet with the story settings.
+      if (document.body.dataset.story && !players.length) (function () {
+        var dock = el('div', { class: 'story-dock', role: 'toolbar', 'aria-label': 'Story controls' },
+          '<button type="button" class="d-prev" aria-label="Sentence before" title="Sentence before">⏮</button>' +
+          '<button type="button" class="d-play" aria-label="Play the story">▶</button>' +
+          '<button type="button" class="d-next" aria-label="Next sentence" title="Next sentence">⏭</button>' +
+          '<button type="button" class="d-rep" aria-label="Repeat each sentence" title="Repeat each sentence">🔁</button>' +
+          '<button type="button" class="d-set" aria-label="Story settings" aria-expanded="false" title="Settings">⚙</button>');
+        var seg = function (name, items) {
+          return '<div class="seg" role="group" data-seg="' + name + '">' + items.map(function (x) { return '<button type="button" data-v="' + x[0] + '">' + x[1] + '</button>'; }).join('') + '</div>';
+        };
+        var sheet = el('div', { class: 'tools-panel story-sheet', role: 'dialog', 'aria-label': 'Story settings' },
+          '<div class="sh-head"><b>Story settings</b><button type="button" class="sh-x" aria-label="Close">✕</button></div>' +
+          '<b>Repeat each sentence</b>' + seg('rep', [['1', 'Once'], ['2', '2×'], ['3', '3×'], ['5', '5×'], ['0', '∞']]) +
+          '<b>After each sentence</b>' + seg('after', [['go', '▶ Go on'], ['gap', '🗣 Wait, I say it'], ['stop', '⏸ Stop']]) +
+          '<b>Speed</b>' + seg('speed', [['1', 'Normal'], ['0.75', '🐢 Slow']]) +
+          '<b>Show</b><label><input type="checkbox" data-show="en"> 🌐 English translation</label>' +
+          (document.querySelector('.s-line .ur') ? '<label><input type="checkbox" data-show="ur"> 🇵🇰 Urdu translation (اردو)</label>' : '') +
+          '<label><input type="checkbox" data-show="words"> 🧩 Word-by-word meanings</label>' +
+          '<label><input type="checkbox" data-show="kar"> ✨ Light up each word as it is read</label>' +
+          (book ? '<b>View</b>' + seg('view', [['list', '☰ List'], ['cards', '🃏 Cards'], ['reel', '▶ Stories']]) : ''));
+        sheet.hidden = true;
+        document.body.appendChild(sheet); document.body.appendChild(dock); document.body.classList.add('has-dock');
+        dockPlay = dock.querySelector('.d-play');
+        sheet.addEventListener('change', onPanelChange);
+        function paintSheet() {
+          var v = { rep: String(state.rep == null ? 1 : state.rep), after: state.after || 'go', speed: slow.checked ? '0.75' : '1', view: state.storyView === 'cards' ? 'cards' : 'list' };
+          [].forEach.call(sheet.querySelectorAll('.seg'), function (g) {
+            [].forEach.call(g.children, function (b) { b.setAttribute('aria-pressed', String(b.dataset.v === v[g.dataset.seg])); });
+          });
+          var on = repeating(), rp = dock.querySelector('.d-rep');
+          rp.classList.toggle('on', on); rp.setAttribute('aria-pressed', String(on));
+          rp.dataset.n = repTimes() === Infinity ? '∞' : repTimes() > 1 ? repTimes() + '×' : '';
+          var rr = document.querySelector('.reel-rep');
+          if (rr) { rr.classList.toggle('on', on); rr.setAttribute('aria-pressed', String(on)); rr.dataset.n = rp.dataset.n; }
+          paintHide();
+        }
+        sheet.addEventListener('click', function (e) {
+          if (e.target.closest('.sh-x')) { openSheet(false); return; }
+          var b = e.target.closest('.seg button'); if (!b) return;
+          var g = b.parentNode.dataset.seg, v = b.dataset.v;
+          if (g === 'rep') state.rep = +v;
+          else if (g === 'after') state.after = v;
+          else if (g === 'speed') { slow.checked = v !== '1'; slow.dispatchEvent(new Event('change')); }
+          else if (g === 'view') {
+            if (v === 'reel') { openSheet(false); var ro = bar.querySelector('.reel-open'); if (ro) ro.click(); return; }
+            var vb = bar.querySelector('[data-view="' + v + '"]'); if (vb) vb.click();
+          }
+          save(state); paintSheet();
+        });
+        function openSheet(on) {
+          sheet.hidden = !on; dock.querySelector('.d-set').setAttribute('aria-expanded', String(on));
+          sheet.classList.toggle('on-reel', on && reelOn);
+          if (on) { paintSheet(); place(); }
+        }
+        // Sit just above whatever bar is fixed to the bottom of the screen.
+        function place() {
+          var lim = window.innerHeight;
+          [].forEach.call(document.querySelectorAll('.tabbar, .story-nav'), function (x) { var r = x.getBoundingClientRect(); if (getComputedStyle(x).position === 'fixed' && r.height && r.top > lim / 2) lim = Math.min(lim, r.top); });
+          var gap = window.innerHeight - lim;
+          dock.style.bottom = (gap + 10) + 'px'; sheet.style.bottom = (gap + 66) + 'px';
+        }
+        place(); window.addEventListener('resize', place);
+        var cur = function () { return loop ? loop.k : lastK; };
+        function toggleRep() {
+            // One tap: say each sentence three times with time to repeat it; tap again to switch it off.
+            if (repeating()) { state.rep = 1; state.after = 'go'; } else { state.rep = 3; state.after = 'gap'; }
+            save(state); paintSheet();
+            if (loop) { var k = loop.k, wh = loop.whole; endOne(); if (repeating()) playLine(k, wh, null, repTimes()); else playFrom(k); }
+            else if (!audio.paused) { var k2 = lastK >= 0 ? lastK : lineAt(audio.currentTime); endOne(); playFrom(k2); } // already playing: start repeating this sentence now
+          
+        }
+        dockApi = { rep: toggleRep, open: function () { openSheet(sheet.hidden); }, paint: paintSheet };
+        dock.addEventListener('click', function (e) {
+          var b = e.target.closest('button'); if (!b) return;
+          if (b.classList.contains('d-play')) play.click();
+          else if (b.classList.contains('d-next')) { endOne(); playFrom(Math.min(lines.length - 1, cur() + 1)); }
+          else if (b.classList.contains('d-prev')) { endOne(); playFrom(Math.max(0, cur() - 1)); }
+          else if (b.classList.contains('d-rep')) toggleRep();
+          else if (b.classList.contains('d-set')) openSheet(sheet.hidden);
+        });
+        document.addEventListener('click', function (e) { if (!sheet.hidden && !sheet.contains(e.target) && !dock.contains(e.target) && !(e.target.closest && e.target.closest('.reel-set, .reel-rep'))) openSheet(false); });
+        document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !sheet.hidden) openSheet(false); });
+        paintSheet();
+      })();
       players.push(audio);
     });
     paintHide(); paintTools();
@@ -1100,7 +1251,7 @@
       var STORIES = [
         ['The lion and the mouse', 'الْأَسَدُ وَالْفَأْرُ', 'Easy', 18], ['The thirsty crow', 'الْغُرَابُ الْعَطْشَانُ', 'Easy', 14],
         ['The shepherd boy and the wolf', 'الرَّاعِي وَالذِّئْبُ', 'Medium', 16], ['Juha, his son and the donkey', 'جُحَا وَابْنُهُ وَالْحِمَارُ', 'Medium', 16],
-        ['Sami’s match', 'مُبَارَاةُ سَامِي', 'Medium', 14]
+        ['Sami’s match', 'مُبَارَاةُ سَامِي', 'Medium', 14], ['The rabbit and the tortoise', 'الْأَرْنَبُ وَالسُّلَحْفَاةُ', 'Easy', 15]
       ];
       var readOf = function (k) {
         var best = null;

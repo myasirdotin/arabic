@@ -71,7 +71,7 @@ self.addEventListener('fetch', function (e) {
     var settled = false;
     function fallback() {
       if (settled) return; settled = true;
-      caches.match(req, { ignoreSearch: true }).then(function (hit) {
+      caches.match(req).then(function (hit) { return hit || caches.match(req, { ignoreSearch: true }); }).then(function (hit) {
         if (hit) return hit;
         if (req.mode === 'navigate') return caches.match('index.html').then(function (h) { return h || Response.error(); });
         return Response.error();
