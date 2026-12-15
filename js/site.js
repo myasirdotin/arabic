@@ -576,6 +576,14 @@
     boxes.forEach(function (box) {
       var lines = [].slice.call(box.querySelectorAll('.s-line'));
       var audio = new Audio(); audio.preload = 'none'; audio.src = box.dataset.src;
+      // Pictures: a labelled picture sits in front of the sentence where its scene begins.
+      var pics = lines.map(function (l) { var f = l.previousElementSibling; return f && f.classList.contains('s-pic') ? f : null; });
+      var sceneOf = [], lastPic = null;
+      pics.forEach(function (f, k) {
+        if (f) { lastPic = f; f.addEventListener('click', function () { f.classList.toggle('flip'); }); }
+        sceneOf[k] = lastPic;
+      });
+      function isBook() { return state.storyView !== 'list' && state.storyView !== 'cards'; }
       // On a wide screen a story is an open book: three sentences a page, two pages at a time,
       // first page on the right as in an Arabic book. On a phone the pages are not shown as pages.
       var book = null;
@@ -585,6 +593,7 @@
           lines[0].before(wrap);
           lines.forEach(function (l, k) {
             if (k % PER === 0) { pages.push(el('div', { class: 'bk-page' })); wrap.appendChild(pages[pages.length - 1]); }
+            if (pics[k]) pages[pages.length - 1].appendChild(pics[k]);
             pages[pages.length - 1].appendChild(l);
           });
           if (pages.length % 2) {
@@ -608,7 +617,7 @@
           prevB.addEventListener('click', function () { show(spread - 1, 1); });
           document.addEventListener('keydown', function (e) {
             if (/^(INPUT|TEXTAREA|SELECT)$/.test(e.target.tagName) || !window.matchMedia('(min-width: 960px)').matches) return;
-            if (state.storyView === 'list') return;
+            if (!isBook()) return;
             if (e.key === 'ArrowLeft') show(spread + 1, 1); else if (e.key === 'ArrowRight') show(spread - 1, 1);
           });
           var q = document.querySelector('.story-page .quiz'); if (q && !q.id) q.id = 'story-quiz';
@@ -619,20 +628,23 @@
       var bar = el('div', { class: 'dialogue-bar' },
         '<button type="button" class="btn primary play ico-btn" aria-label="Play the story">▶</button>' +
         '<button type="button" class="btn tr ico-btn">🌐</button>' +
-        (book ? '<span class="view-switch" role="group" aria-label="How to show the story"><button type="button" class="btn small" data-view="book">📖 Book</button><button type="button" class="btn small" data-view="list">☰ List</button></span>' : '') +
+        (book ? '<span class="view-switch" role="group" aria-label="How to show the story"><button type="button" class="btn small" data-view="book">📖 Book</button><button type="button" class="btn small" data-view="list">☰ List</button><button type="button" class="btn small" data-view="cards">🃏 Cards</button></span>' +
+          '<button type="button" class="btn small reel-open" title="Play full screen, one sentence at a time">▶ Stories</button>' : '') +
         '<button type="button" class="btn tools-btn" aria-expanded="false" aria-label="Settings" title="Settings">⚙</button>');
       box.prepend(bar);
       if (book) {
         var paintView = function () {
-          var list = state.storyView === 'list';
-          box.classList.toggle('book', !list); box.classList.toggle('as-list', list);
-          [].forEach.call(bar.querySelectorAll('[data-view]'), function (b) { b.setAttribute('aria-pressed', String((b.dataset.view === 'list') === list)); });
+          var v = isBook() ? 'book' : state.storyView;
+          box.classList.toggle('book', v === 'book'); box.classList.toggle('as-list', v !== 'book'); box.classList.toggle('as-cards', v === 'cards');
+          // On a phone the book is shown as a list, so the List button stands for both.
+          var shown = v === 'book' && !window.matchMedia('(min-width: 960px)').matches ? 'list' : v;
+          [].forEach.call(bar.querySelectorAll('[data-view]'), function (b) { b.setAttribute('aria-pressed', String(b.dataset.view === shown)); });
+          if (v === 'cards') showCard(card);
         };
         bar.querySelector('.view-switch').addEventListener('click', function (e) {
           var b = e.target.closest('[data-view]'); if (!b) return;
           state.storyView = b.dataset.view; save(state); paintView();
         });
-        paintView();
       }
       // Settings: choose which helper buttons appear on each sentence.
       var panel = el('div', { class: 'tools-panel' }, '<label class="slow"><input type="checkbox"> 🐢 Play slower</label><b>Show on each sentence</b>' + TOOLS.map(function (t) {
@@ -651,14 +663,143 @@
         state.tools = state.tools || {}; state.tools[e.target.dataset.tool] = e.target.checked ? 1 : 0; save(state); paintTools();
       });
       var play = bar.querySelector('.play'), slow = panel.querySelector('.slow input');
+      // Start (or carry on) the recording from the beginning of sentence k.
+      function playFrom(k) {
+        function go() {
+          audio.currentTime = Math.max(0, +lines[k].dataset.t - 0.05);
+          audio.playbackRate = slow.checked ? 0.75 : 1;
+          audio.play().catch(function () {});
+        }
+        players.forEach(function (a) { if (a !== audio) a.pause(); });
+        if (window.speechSynthesis) speechSynthesis.cancel();
+        if (audio.readyState < 1) { audio.addEventListener('loadedmetadata', go, { once: true }); audio.load(); } else go();
+      }
+      // Cards: one sentence at a time with the picture of its scene.
+      var card = 0, cardNav = null;
+      function showCard(k) {
+        card = Math.max(0, Math.min(lines.length - 1, k));
+        lines.forEach(function (l, i) { l.classList.toggle('c-on', i === card); });
+        pics.forEach(function (f) { if (f) f.classList.toggle('c-on', f === sceneOf[card]); });
+        if (cardNav) {
+          cardNav.querySelector('.c-pos').textContent = (card + 1) + ' of ' + lines.length;
+          cardNav.querySelector('.c-next').disabled = card === lines.length - 1;
+          cardNav.querySelector('.c-prev').disabled = card === 0;
+        }
+      }
+      function stepCard(d) {
+        var k = card + d; if (k < 0 || k >= lines.length) return;
+        showCard(k);
+        var top = sceneOf[k] || lines[k];
+        if (top.getBoundingClientRect().top < 0 || lines[k].getBoundingClientRect().bottom > window.innerHeight) top.scrollIntoView({ block: 'start' });
+        if (!audio.paused && stopAt === null) playFrom(k);
+      }
+      if (book) {
+        cardNav = el('div', { class: 'card-nav' }, '<button type="button" class="btn primary c-next">← Next</button><span class="c-pos"></span><button type="button" class="btn c-prev">Back →</button>');
+        (box.querySelector('.bk-nav') || box.lastElementChild).after(cardNav);
+        cardNav.querySelector('.c-next').addEventListener('click', function () { stepCard(1); });
+        cardNav.querySelector('.c-prev').addEventListener('click', function () { stepCard(-1); });
+        document.addEventListener('keydown', function (e) {
+          if (state.storyView !== 'cards' || reelOn || /^(INPUT|TEXTAREA|SELECT)$/.test(e.target.tagName)) return;
+          if (e.key === 'ArrowLeft') stepCard(1); else if (e.key === 'ArrowRight') stepCard(-1);
+        });
+        var sx = null;
+        box.addEventListener('touchstart', function (e) { sx = state.storyView === 'cards' && e.touches.length === 1 ? e.touches[0].clientX : null; }, { passive: true });
+        box.addEventListener('touchend', function (e) {
+          if (sx === null) return;
+          var dx = e.changedTouches[0].clientX - sx; sx = null;
+          if (Math.abs(dx) > 60) stepCard(dx > 0 ? 1 : -1); // drag to the right for the next card, as when turning an Arabic page
+        }, { passive: true });
+      }
+      // Stories: a full-screen player, one sentence a screen, that moves on by itself. Arabic runs right to left, so tap the left side for the next sentence and the right for the one before.
+      var reel = null, reelOn = false, reelIdx = -1, reelPic = null, rq = {};
+      function reelShow(k) {
+        if (k === reelIdx) return;
+        reelIdx = k;
+        rq.ar.innerHTML = lines[k].querySelector(':scope > .ar').innerHTML;
+        rq.en.textContent = lines[k].querySelector(':scope > .en').textContent;
+        rq.count.textContent = (k + 1) + ' / ' + lines.length;
+        if (sceneOf[k] !== reelPic) {
+          reelPic = sceneOf[k];
+          rq.pic.innerHTML = reelPic ? reelPic.innerHTML : '';
+          var im = reelPic && reelPic.querySelector('img');
+          rq.bg.style.backgroundImage = im ? 'url("' + im.getAttribute('src') + '")' : '';
+        }
+      }
+      function reelBars(t) {
+        rq.bars.forEach(function (b, i) {
+          var a = +lines[i].dataset.t, z = lines[i + 1] ? +lines[i + 1].dataset.t : (audio.duration || a + 4);
+          b.style.width = (Math.max(0, Math.min(1, (t - a) / (z - a))) * 100) + '%';
+        });
+      }
+      function reelGo(k) {
+        if (k >= lines.length) { reelClose(); return; }
+        k = Math.max(0, k);
+        reelShow(k); reelBars(+lines[k].dataset.t); playFrom(k);
+      }
+      function reelClose() {
+        if (!reelOn) return;
+        reelOn = false; audio.pause(); reel.hidden = true; document.documentElement.classList.remove('reel-lock');
+        var o = bar.querySelector('.reel-open'); if (o) o.focus();
+      }
+      function reelOpen() {
+        if (!reel) {
+          reel = el('div', { class: 'reel', role: 'dialog', 'aria-modal': 'true', 'aria-label': 'Story player' },
+            '<div class="reel-bg"></div><div class="reel-in">' +
+            '<div class="reel-bars">' + lines.map(function () { return '<i><b></b></i>'; }).join('') + '</div>' +
+            '<div class="reel-top"><span class="reel-count"></span><button type="button" class="reel-x" aria-label="Close">✕</button></div>' +
+            '<div class="reel-pic s-pic"></div>' +
+            '<div class="reel-txt"><span class="ar" lang="ar" dir="rtl"></span><span class="en"></span></div>' +
+            '<button type="button" class="reel-zone reel-prev" aria-label="Previous sentence"></button>' +
+            '<button type="button" class="reel-zone reel-next" aria-label="Next sentence"></button>' +
+            '<div class="reel-ctl"><button type="button" class="reel-pp" aria-label="Pause">⏸</button></div></div>');
+          document.body.appendChild(reel);
+          rq = { ar: reel.querySelector('.reel-txt .ar'), en: reel.querySelector('.reel-txt .en'), count: reel.querySelector('.reel-count'), pic: reel.querySelector('.reel-pic'),
+            bg: reel.querySelector('.reel-bg'), pp: reel.querySelector('.reel-pp'), bars: [].slice.call(reel.querySelectorAll('.reel-bars b')) };
+          reel.querySelector('.reel-x').addEventListener('click', reelClose);
+          reel.querySelector('.reel-next').addEventListener('click', function () { reelGo(reelIdx + 1); });
+          reel.querySelector('.reel-prev').addEventListener('click', function () { reelGo(reelIdx - 1); });
+          rq.pp.addEventListener('click', function () {
+            if (audio.ended) reelGo(0); else if (audio.paused) { audio.playbackRate = slow.checked ? 0.75 : 1; audio.play().catch(function () {}); } else audio.pause();
+          });
+          document.addEventListener('keydown', function (e) {
+            if (!reelOn) return;
+            if (e.key === 'Escape') reelClose();
+            else if (e.key === 'ArrowLeft') reelGo(reelIdx + 1);
+            else if (e.key === 'ArrowRight') reelGo(reelIdx - 1);
+            else if (e.key === ' ') { e.preventDefault(); rq.pp.click(); }
+          });
+        }
+        endOne();
+        var start = 0;
+        if (audio.currentTime > 0 && !audio.ended) lines.forEach(function (l, k) { if (audio.currentTime + 0.15 >= +l.dataset.t) start = k; });
+        reelOn = true; reelIdx = -1; reel.hidden = false; document.documentElement.classList.add('reel-lock');
+        reelGo(start); rq.pp.focus();
+      }
+      if (book) { bar.querySelector('.reel-open').addEventListener('click', reelOpen); paintView(); }
+      var shown = -1, stopAt = null, oneBtn = null;
       function mark() {
         if (!box.offsetParent && !audio.paused) { audio.pause(); return; } // moved on to another step
         var t = audio.currentTime + 0.15, cur = -1;
         lines.forEach(function (l, k) { if (t >= +l.dataset.t) cur = k; });
         lines.forEach(function (l, k) { l.classList.toggle('now', k === cur && !audio.paused); });
-        if (book && cur >= 0 && !audio.paused && state.storyView !== 'list') book.showLine(cur);
+        if (reelOn) { if (cur >= 0 && !audio.paused) reelShow(cur); reelBars(audio.ended ? Infinity : audio.currentTime); return; }
+        if (book && cur >= 0 && !audio.paused && isBook()) book.showLine(cur);
+        if (audio.paused) { shown = -1; return; }
+        if (cur >= 0 && cur !== card && stopAt === null && state.storyView === 'cards') showCard(cur);
+        // Follow the story: when a new sentence starts outside the comfortable part of the screen, bring it to the middle.
+        if (cur >= 0 && cur !== shown && stopAt === null) {
+          shown = cur;
+          var r = lines[cur].getBoundingClientRect(), h = window.innerHeight;
+          if (r.height && (r.top < h * 0.15 || r.bottom > h * 0.8)) {
+            var calm = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+            window.scrollTo({ top: Math.max(0, window.pageYOffset + r.top + r.height / 2 - h / 2), behavior: calm ? 'auto' : 'smooth' });
+          }
+        }
       }
-      function label() { play.textContent = audio.paused ? '▶' : '⏸'; play.setAttribute('aria-label', audio.paused ? 'Play the story' : 'Pause'); }
+      function label() {
+        play.textContent = audio.paused ? '▶' : '⏸'; play.setAttribute('aria-label', audio.paused ? 'Play the story' : 'Pause');
+        if (rq.pp) { rq.pp.textContent = audio.ended ? '↻' : audio.paused ? '▶' : '⏸'; rq.pp.setAttribute('aria-label', audio.ended ? 'Play again' : audio.paused ? 'Play' : 'Pause'); }
+      }
       audio.addEventListener('timeupdate', mark);
       ['play', 'pause', 'ended'].forEach(function (ev) { audio.addEventListener(ev, function () { label(); mark(); }); });
       audio.addEventListener('error', function () { play.textContent = '✕'; play.title = 'Audio unavailable'; });
@@ -672,7 +813,6 @@
       slow.addEventListener('change', function () { audio.playbackRate = slow.checked ? 0.75 : 1; });
       bar.querySelector('.tr').addEventListener('click', function () { state.hideEn = !state.hideEn; save(state); paintHide(); });
       // A speaker on every sentence plays just that sentence from the story recording.
-      var stopAt = null, oneBtn = null;
       function endOne() { stopAt = null; if (oneBtn) oneBtn.classList.remove('playing'); oneBtn = null; }
       function watch() {
         if (stopAt === null) return;
