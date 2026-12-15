@@ -554,10 +554,12 @@
 
   /* Narrated stories: one recording per story, the current sentence is highlighted,
      and the translation can be hidden for the whole page or per sentence. */
+  var storyPlaying = function () { return false; };
   function initStories(root) {
     var boxes = [].slice.call(root.querySelectorAll('.story'));
     if (!boxes.length) return;
     var players = [];
+    storyPlaying = function () { return players.some(function (a) { return !a.paused; }); };
     var TOOLS = [['speak', '🔊 Hear the sentence'], ['words', '🧩 Word by word'], ['rules', '📐 Grammar rules'], ['tr', '🌐 Translation button'], ['say', '🎙 Read it aloud']];
     function paintTools() {
       var t = state.tools || {};
@@ -567,6 +569,9 @@
     }
     function paintHide() {
       document.body.classList.toggle('no-en', !!state.hideEn);
+      [].forEach.call(document.querySelectorAll('.tools-panel input[data-show]'), function (i) {
+        i.checked = i.dataset.show === 'en' ? !state.hideEn : i.dataset.show === 'words' ? !!state.wordsOpen : state.karaoke !== 0;
+      });
       boxes.forEach(function (b) {
         var tr = b.querySelector('.tr'), lab = state.hideEn ? 'Show the translations' : 'Hide the translations';
         tr.classList.toggle('on', !state.hideEn); tr.setAttribute('aria-label', lab); tr.title = lab;
@@ -647,7 +652,12 @@
         });
       }
       // Settings: choose which helper buttons appear on each sentence.
-      var panel = el('div', { class: 'tools-panel' }, '<label class="slow"><input type="checkbox"> 🐢 Play slower</label><b>Show on each sentence</b>' + TOOLS.map(function (t) {
+      var panel = el('div', { class: 'tools-panel' }, '<label class="slow"><input type="checkbox"> 🐢 Play slower</label>' +
+        '<b>Show in the story</b><label><input type="checkbox" data-show="en"> 🌐 Translation under each sentence</label>' +
+        '<label><input type="checkbox" data-show="words"> 🧩 Every word with its meaning</label>' +
+        '<label><input type="checkbox" data-show="kar"> ✨ Light up each word as it is read</label>' +
+        '<small class="panel-note">Untick the first two to read the Arabic on its own. Tap any word to see what it means.</small>' +
+        '<b>Buttons on each sentence</b>' + TOOLS.map(function (t) {
         return '<label><input type="checkbox" data-tool="' + t[0] + '"> ' + t[1] + '</label>';
       }).join('') +
         lookHTML('s' + players.length));
@@ -659,6 +669,10 @@
         tbtn.hidden = true; panel.classList.add('look-panel'); document.body.appendChild(panel); lookPanelRef = panel;
       }
       panel.addEventListener('change', function (e) {
+        var sh = e.target.dataset.show;
+        if (sh === 'en') { state.hideEn = !e.target.checked; save(state); paintHide(); }
+        else if (sh === 'words') { state.wordsOpen = e.target.checked ? 1 : 0; save(state); paintHide(); document.dispatchEvent(new CustomEvent('story-words', { detail: !!state.wordsOpen })); if (reelOn) { var k = reelIdx; reelIdx = -1; reelShow(k); } }
+        else if (sh === 'kar') { state.karaoke = e.target.checked ? 1 : 0; save(state); paintHide(); }
         if (!e.target.dataset.tool) return;
         state.tools = state.tools || {}; state.tools[e.target.dataset.tool] = e.target.checked ? 1 : 0; save(state); paintTools();
       });
@@ -691,10 +705,14 @@
         showCard(k);
         var top = sceneOf[k] || lines[k];
         if (top.getBoundingClientRect().top < 0 || lines[k].getBoundingClientRect().bottom > window.innerHeight) top.scrollIntoView({ block: 'start' });
-        if (!audio.paused && stopAt === null) playFrom(k);
+        if (!audio.paused && stopAt === null) playFrom(k);           // the whole story is playing: carry on from this card
+        else if (state.cardAuto !== 0) sayLine(k);                    // otherwise read just this card aloud
       }
+      function sayLine(k) { var b = lines[k].querySelector('.l-speak'); if (b && !(oneBtn === b && !audio.paused)) b.click(); }
       if (book) {
-        cardNav = el('div', { class: 'card-nav' }, '<button type="button" class="btn primary c-next">← Next</button><span class="c-pos"></span><button type="button" class="btn c-prev">Back →</button>');
+        cardNav = el('div', { class: 'card-nav' }, '<button type="button" class="btn primary c-next">← Next</button><span class="c-mid"><span class="c-pos"></span><label class="c-auto"><input type="checkbox"> Read each card aloud</label></span><button type="button" class="btn c-prev">Back →</button>');
+        var cAuto = cardNav.querySelector('.c-auto input'); cAuto.checked = state.cardAuto !== 0;
+        cAuto.addEventListener('change', function () { state.cardAuto = cAuto.checked ? 1 : 0; save(state); });
         (box.querySelector('.bk-nav') || box.lastElementChild).after(cardNav);
         cardNav.querySelector('.c-next').addEventListener('click', function () { stepCard(1); });
         cardNav.querySelector('.c-prev').addEventListener('click', function () { stepCard(-1); });
@@ -715,7 +733,15 @@
       function reelShow(k) {
         if (k === reelIdx) return;
         reelIdx = k;
+        document.dispatchEvent(new Event('hw-hide'));
         rq.ar.innerHTML = lines[k].querySelector(':scope > .ar').innerHTML;
+        // Word by word: every word of the sentence with its meaning underneath.
+        rq.words.textContent = ''; rq.words.hidden = !state.wordsOpen;
+        if (state.wordsOpen) [].forEach.call(rq.ar.querySelectorAll('.w'), function (w) {
+          var c = el('span', { class: 'reel-w' }); c.appendChild(el('span', { class: 'ar', lang: 'ar', dir: 'rtl' }, '')).textContent = w.textContent.replace(/[؟،.!:«»“”"]/g, '');
+          c.appendChild(el('span', { class: 'en' }, '')).textContent = w.dataset.tip || '';
+          rq.words.appendChild(c);
+        });
         rq.en.textContent = lines[k].querySelector(':scope > .en').textContent;
         rq.count.textContent = (k + 1) + ' / ' + lines.length;
         if (sceneOf[k] !== reelPic) {
@@ -732,12 +758,30 @@
         });
       }
       function reelGo(k) {
-        if (k >= lines.length) { reelClose(); return; }
-        k = Math.max(0, k);
+        if (k >= lines.length) { audio.pause(); reelEnd(); return; }
+        k = Math.max(0, k); reelEndOff();
         reelShow(k); reelBars(+lines[k].dataset.t); playFrom(k);
+      }
+      // The end of the story: play again, do the picture quiz, or go on to the next story (by itself after a few seconds, if wanted).
+      var endTimer = null, nextA = document.querySelector('.story-nav a.next'), nextUrl = nextA && /^story-\d+\.html$/.test(nextA.getAttribute('href')) ? nextA.getAttribute('href') : '';
+      function reelEndOff() { clearInterval(endTimer); endTimer = null; if (rq.end) rq.end.hidden = true; }
+      function reelEnd() {
+        reelBars(Infinity); document.dispatchEvent(new Event('hw-hide'));
+        rq.end.hidden = false; clearInterval(endTimer); endTimer = null;
+        var cnt = rq.end.querySelector('.reel-cnt'), left = 6;
+        cnt.textContent = '';
+        if (nextUrl && state.autoNext !== 0) {
+          cnt.textContent = 'Next story in ' + left + '…';
+          endTimer = setInterval(function () {
+            left--; cnt.textContent = 'Next story in ' + left + '…';
+            if (left <= 0) { clearInterval(endTimer); endTimer = null; location.href = nextUrl + '#stories'; }
+          }, 1000);
+        }
+        (rq.end.querySelector('.reel-go') || rq.end.querySelector('.reel-again')).focus();
       }
       function reelClose() {
         if (!reelOn) return;
+        reelEndOff(); document.dispatchEvent(new Event('hw-hide'));
         reelOn = false; audio.pause(); reel.hidden = true; document.documentElement.classList.remove('reel-lock');
         var o = bar.querySelector('.reel-open'); if (o) o.focus();
       }
@@ -748,18 +792,36 @@
             '<div class="reel-bars">' + lines.map(function () { return '<i><b></b></i>'; }).join('') + '</div>' +
             '<div class="reel-top"><span class="reel-count"></span><button type="button" class="reel-x" aria-label="Close">✕</button></div>' +
             '<div class="reel-pic s-pic"></div>' +
-            '<div class="reel-txt"><span class="ar" lang="ar" dir="rtl"></span><span class="en"></span></div>' +
-            '<button type="button" class="reel-zone reel-prev" aria-label="Previous sentence"></button>' +
-            '<button type="button" class="reel-zone reel-next" aria-label="Next sentence"></button>' +
-            '<div class="reel-ctl"><button type="button" class="reel-pp" aria-label="Pause">⏸</button></div></div>');
+            '<div class="reel-txt"><span class="ar" lang="ar" dir="rtl"></span><div class="reel-words" dir="rtl" hidden></div><span class="en"></span></div>' +
+            '<div class="reel-ctl"><button type="button" class="reel-step reel-next" aria-label="Next sentence">←</button><button type="button" class="reel-pp" aria-label="Pause">⏸</button><button type="button" class="reel-step reel-prev" aria-label="Previous sentence">→</button></div>' +
+            '<div class="reel-end" hidden><span class="ar" lang="ar" dir="rtl">النِّهَايَةُ</span><b>The end</b><span class="reel-cnt" aria-live="polite"></span>' +
+            (nextUrl ? '<a class="btn primary reel-go" href="' + nextUrl + '#stories">← Next story</a>' : '') +
+            '<button type="button" class="btn reel-again">↻ Play again</button>' +
+            (document.getElementById('pic-quiz') ? '<button type="button" class="btn reel-quiz">🖼 Picture quiz</button>' : '') +
+            (nextUrl ? '<label class="reel-auto"><input type="checkbox"> Go on to the next story by itself</label>' : '') + '</div></div>');
           document.body.appendChild(reel);
           rq = { ar: reel.querySelector('.reel-txt .ar'), en: reel.querySelector('.reel-txt .en'), count: reel.querySelector('.reel-count'), pic: reel.querySelector('.reel-pic'),
-            bg: reel.querySelector('.reel-bg'), pp: reel.querySelector('.reel-pp'), bars: [].slice.call(reel.querySelectorAll('.reel-bars b')) };
+            bg: reel.querySelector('.reel-bg'), pp: reel.querySelector('.reel-pp'), words: reel.querySelector('.reel-words'), end: reel.querySelector('.reel-end'), bars: [].slice.call(reel.querySelectorAll('.reel-bars b')) };
           reel.querySelector('.reel-x').addEventListener('click', reelClose);
           reel.querySelector('.reel-next').addEventListener('click', function () { reelGo(reelIdx + 1); });
           reel.querySelector('.reel-prev').addEventListener('click', function () { reelGo(reelIdx - 1); });
+          // A tap on a word shows its meaning and holds the story; a tap anywhere else moves on (left side) or back (right side).
+          reel.querySelector('.reel-in').addEventListener('click', function (e) {
+            if (e.target.closest('button, a, label, .reel-end')) return;
+            if (e.target.closest('.hw')) { audio.pause(); return; }
+            if (document.querySelector('.hw-pop:not([hidden])')) { document.dispatchEvent(new Event('hw-hide')); return; }
+            if (!rq.end.hidden) return;
+            var r = this.getBoundingClientRect();
+            reelGo(reelIdx + (e.clientX - r.left < r.width * 0.68 ? 1 : -1));
+          });
+          rq.end.querySelector('.reel-again').addEventListener('click', function () { reelGo(0); });
+          var qz = rq.end.querySelector('.reel-quiz');
+          if (qz) qz.addEventListener('click', function () { reelClose(); document.getElementById('pic-quiz').scrollIntoView(); });
+          var au = rq.end.querySelector('.reel-auto input');
+          if (au) { au.checked = state.autoNext !== 0; au.addEventListener('change', function () { state.autoNext = au.checked ? 1 : 0; save(state); reelEnd(); }); }
+          audio.addEventListener('ended', function () { if (reelOn) reelEnd(); });
           rq.pp.addEventListener('click', function () {
-            if (audio.ended) reelGo(0); else if (audio.paused) { audio.playbackRate = slow.checked ? 0.75 : 1; audio.play().catch(function () {}); } else audio.pause();
+            if (audio.ended || !rq.end.hidden) reelGo(0); else if (audio.paused) { audio.playbackRate = slow.checked ? 0.75 : 1; audio.play().catch(function () {}); } else audio.pause();
           });
           document.addEventListener('keydown', function (e) {
             if (!reelOn) return;
@@ -773,9 +835,83 @@
         var start = 0;
         if (audio.currentTime > 0 && !audio.ended) lines.forEach(function (l, k) { if (audio.currentTime + 0.15 >= +l.dataset.t) start = k; });
         reelOn = true; reelIdx = -1; reel.hidden = false; document.documentElement.classList.add('reel-lock');
-        reelGo(start); rq.pp.focus();
+        reelGo(start); label(); rq.pp.focus();
       }
-      if (book) { bar.querySelector('.reel-open').addEventListener('click', reelOpen); paintView(); }
+      if (book) {
+        bar.querySelector('.reel-open').addEventListener('click', reelOpen); paintView();
+        buildPicQuiz();
+        // Arriving from the end of the story before: open the player straight away. If the browser will not start sound without a tap, it waits on ▶.
+        if (location.hash === '#stories') { try { history.replaceState(null, '', location.pathname + location.search); } catch (e) {} setTimeout(reelOpen, 60); }
+      }
+      // Picture quiz: a picture with one label hidden; pick the word that belongs there.
+      function buildPicQuiz() {
+        var pins = [];
+        pics.forEach(function (f) {
+          if (f) [].forEach.call(f.querySelectorAll('.pin'), function (pn) {
+            pins.push({ src: f.querySelector('img').getAttribute('src'), x: pn.style.left, y: pn.style.top, ar: pn.querySelector('.ar').textContent, en: pn.querySelector('.en').textContent });
+          });
+        });
+        var uniq = pins.map(function (x) { return x.ar; }).filter(function (a, i, all) { return all.indexOf(a) === i; });
+        if (uniq.length < 4) return;
+        function mix(a) { a = a.slice(); for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)), t = a[i]; a[i] = a[j]; a[j] = t; } return a; }
+        var sec = el('section', { class: 'pic-quiz', id: 'pic-quiz' },
+          '<h3>Picture quiz</h3><p class="pq-ask">Which word belongs where the <b>?</b> is?</p>' +
+          '<div class="pq-body"><figure class="s-pic pq-pic"><img alt="" width="1200" height="800"><span class="pin pq-mark"></span></figure>' +
+          '<div class="pq-side"><div class="pq-opts"></div><p class="pq-say" aria-live="polite"></p><div class="pq-foot"><span class="pq-pos"></span><button type="button" class="btn primary pq-next" hidden>Next →</button></div></div></div>');
+        box.after(sec);
+        var img = sec.querySelector('img'), mark = sec.querySelector('.pq-mark'), opts = sec.querySelector('.pq-opts'), say = sec.querySelector('.pq-say'),
+            pos = sec.querySelector('.pq-pos'), next = sec.querySelector('.pq-next'), body = sec.querySelector('.pq-body'), qs = [], qi = 0, right = 0;
+        function ask() {
+          var q = qs[qi];
+          body.hidden = false; img.src = q.src; mark.style.left = q.x; mark.style.top = q.y; mark.textContent = '?'; mark.classList.remove('shown');
+          say.textContent = ''; next.hidden = true; pos.textContent = 'Picture ' + (qi + 1) + ' of ' + qs.length;
+          opts.textContent = '';
+          mix([q.ar].concat(mix(uniq.filter(function (a) { return a !== q.ar; })).slice(0, 3))).forEach(function (a) {
+            var b = el('button', { type: 'button', class: 'btn pq-opt' }, ''); b.appendChild(el('span', { class: 'ar', lang: 'ar', dir: 'rtl' }, '')).textContent = a;
+            b.addEventListener('click', function () {
+              if (!next.hidden) return;
+              var ok = a === q.ar; if (ok) right++;
+              [].forEach.call(opts.children, function (o) { o.disabled = true; if (o.textContent === q.ar) o.classList.add('correct'); });
+              if (!ok) b.classList.add('wrong');
+              mark.textContent = ''; mark.classList.add('shown');
+              mark.appendChild(el('span', { class: 'ar', lang: 'ar', dir: 'rtl' }, '')).textContent = q.ar; mark.appendChild(el('span', { class: 'en' }, '')).textContent = q.en;
+              say.textContent = (ok ? 'Yes: ' : 'It is ') + q.ar + ' — ' + q.en + '.';
+              if ((window.ArabicWordAudio || {})[q.ar] && !storyPlaying()) window.ArabicLessons.say(q.ar);
+              next.hidden = false; next.textContent = qi === qs.length - 1 ? 'See my score' : 'Next →'; next.focus();
+            });
+            opts.appendChild(b);
+          });
+        }
+        function start() { qs = mix(pins).slice(0, 8); qi = 0; right = 0; ask(); }
+        next.addEventListener('click', function () {
+          if (++qi < qs.length) { ask(); return; }
+          if (qi > qs.length) { start(); return; }
+          body.querySelector('.pq-pic').hidden = true; opts.textContent = ''; say.textContent = 'You got ' + right + ' of ' + qs.length + ' right.';
+          pos.textContent = ''; next.textContent = '↻ Try again'; next.hidden = false;
+        });
+        var startAgain = start; start = function () { body.querySelector('.pq-pic').hidden = false; startAgain(); };
+        start();
+      }
+      // Light up the word being read. The recordings carry no word timings, so each sentence's time is shared out by the length of its words.
+      var kEl = null;
+      function kClear() { if (kEl) kEl.classList.remove('say'); kEl = null; }
+      function karaoke() {
+        if (audio.paused) { kClear(); return; }
+        requestAnimationFrame(karaoke);
+        if (state.karaoke === 0) { kClear(); return; }
+        var t = audio.currentTime, k = -1;
+        lines.forEach(function (l, i) { if (t >= +l.dataset.t) k = i; });
+        if (k < 0 || (reelOn && k !== reelIdx)) { kClear(); return; }
+        var ws = (reelOn ? rq.ar : lines[k].querySelector(':scope > .ar')).querySelectorAll('.w');
+        if (!ws.length) { kClear(); return; }
+        var a = +lines[k].dataset.t, z = lines[k + 1] ? +lines[k + 1].dataset.t : (audio.duration || a + 4), len = z - a;
+        var f = (t - a) / Math.max(0.2, len - Math.min(0.55, len * 0.14)), sum = 0, acc = 0, pick = ws[ws.length - 1], wt = [];
+        [].forEach.call(ws, function (w) { var n = w.textContent.replace(/[^\u0621-\u064A]/g, '').length + 1.5 + (/[،.؟:!]/.test(w.textContent) ? 2 : 0); wt.push(n); sum += n; });
+        for (var i = 0; i < wt.length; i++) { acc += wt[i]; if (f * sum < acc) { pick = ws[i]; break; } }
+        if (f >= 1) pick = null;
+        if (pick !== kEl) { kClear(); kEl = pick; if (kEl) kEl.classList.add('say'); }
+      }
+      audio.addEventListener('play', function () { requestAnimationFrame(karaoke); });
       var shown = -1, stopAt = null, oneBtn = null;
       function mark() {
         if (!box.offsetParent && !audio.paused) { audio.pause(); return; } // moved on to another step
@@ -839,7 +975,10 @@
           }
           if (audio.readyState < 1) { audio.addEventListener('loadedmetadata', go, { once: true }); audio.load(); } else go();
         });
-        l.addEventListener('click', function (e) { if (!e.target.closest('.ar') && !e.target.closest('button')) l.classList.toggle('flip'); });
+        l.addEventListener('click', function (e) {
+          if (e.target.closest('.ar') || e.target.closest('button') || e.target.closest('.word-row') || e.target.closest('.split-note')) return;
+          if (state.storyView === 'cards') sp.click(); else l.classList.toggle('flip'); // a card is tapped to hear it; in a list a tap hides or shows its translation
+        });
       });
       players.push(audio);
     });
@@ -880,6 +1019,7 @@
     // Reads Arabic aloud with the device's own voice (free, nothing is sent by this site).
     // Android often lists no voices yet still speaks when the language is set, so always try.
     canSay: true,
+    playing: function () { return storyPlaying(); },
     say: function (text, rate) {
       if (!text) return false;
       // Recorded words first (they play on every computer); anything else uses the device voice.
