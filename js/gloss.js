@@ -298,17 +298,73 @@
       body.textContent = ''; body.appendChild(box); body.scrollTop = 0;
       if (dlg.showModal) dlg.showModal(); else dlg.setAttribute('open', '');
     }
+    // One small bubble shows the meaning of the word that was tapped; it stays inside the screen.
+    // Tapped (pinned), it also says the word and can save it to the learner's flip cards.
+    var tip = document.createElement('div'); tip.className = 'hw-pop'; tip.hidden = true;
+    document.body.appendChild(tip);
+    var tipFor = null, tipPinned = false, canHover = !!(window.matchMedia && window.matchMedia('(hover: hover)').matches);
+    function clean(x) { return x.replace(/[؟،.!:«»“”"]/g, '').trim(); }
+    function hideTip() { if (tipFor) tipFor.classList.remove('on'); tipFor = null; tipPinned = false; tip.hidden = true; }
+    function showTip(w, pin) {
+      if (tipFor) tipFor.classList.remove('on');
+      tipFor = w; tipPinned = pin; w.classList.add('on');
+      tip.textContent = ''; tip.classList.toggle('pinned', pin);
+      var word = clean(w.textContent), meaning = w.dataset.tip;
+      var a = document.createElement('span'); a.className = 'ar'; a.lang = 'ar'; a.dir = 'rtl'; a.textContent = word;
+      var m = document.createElement('span'); m.className = 'en'; m.textContent = meaning;
+      tip.appendChild(a); tip.appendChild(m);
+      if (pin && A) {
+        var acts = document.createElement('span'); acts.className = 'hw-acts';
+        var hear = document.createElement('button'); hear.type = 'button'; hear.textContent = '🔊'; hear.setAttribute('aria-label', 'Hear this word');
+        hear.addEventListener('click', function () { A.say(word); });
+        var keep = document.createElement('button'); keep.type = 'button';
+        var paintKeep = function () {
+          var ws = A.get().words || {}, on = !!(ws[word] && ws[word].m && !ws[word].k);
+          keep.textContent = on ? '★ In my words' : '☆ Add to my words'; keep.setAttribute('aria-pressed', String(on));
+        };
+        keep.addEventListener('click', function () {
+          var ws = A.get().words || {}, on = !!(ws[word] && ws[word].m && !ws[word].k);
+          if (on) ws[word].m = 0;
+          else { if (!ws[word]) ws[word] = { en: meaning, k: 0, s: 0 }; ws[word].m = 1; ws[word].k = 0; }
+          A.set('words', ws); paintKeep();
+        });
+        paintKeep(); acts.appendChild(hear); acts.appendChild(keep); tip.appendChild(acts);
+        // Say the word straight away when it has a recording and no story is being read.
+        if ((window.ArabicWordAudio || {})[word] && !(A.playing && A.playing())) A.say(word);
+      }
+      tip.hidden = false;
+      var r = w.getBoundingClientRect(), tw = tip.offsetWidth, th = tip.offsetHeight, vw = document.documentElement.clientWidth;
+      var x = Math.max(8, Math.min(vw - tw - 8, r.left + r.width / 2 - tw / 2)), y = r.top - th - 8;
+      if (y < 70) y = r.bottom + 8; // no room above (top bar): show it under the word
+      tip.style.left = (x + window.pageXOffset) + 'px'; tip.style.top = (y + window.pageYOffset) + 'px';
+    }
+    tip.addEventListener('click', function (e) { e.stopPropagation(); });
+    document.addEventListener('click', function (e) {
+      // Words inside the full-screen story player are copies, so they are handled here.
+      var w = e.target.closest && e.target.closest('.reel .hw');
+      if (w) { if (tipFor === w) hideTip(); else showTip(w, true); return; }
+      if (tipFor) hideTip();
+    });
+    document.addEventListener('hw-hide', hideTip);
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && tipFor) hideTip(); });
     [].forEach.call(document.querySelectorAll('.q-text > .ar, .s-line > .ar, .dialogue .line .text > .ar'), function (span) {
       var text = span.textContent.trim(), p = span.parentNode, open = false, talk = p.classList.contains('text'), story = talk || p.classList.contains('s-line');
       var tokens = text.split(/\s+/).map(function (t) { return t.replace(/[؟،.!:]/g, ''); }).filter(Boolean);
       if (!tokens.some(function (t) { return G[t]; })) return;
-      // With a mouse, pointing at a word in a story or conversation shows its meaning straight away.
-      if (story && window.matchMedia && window.matchMedia('(hover: hover) and (min-width: 960px)').matches && !span.children.length) {
+      // In a story or conversation, tapping a word (or pointing at it with a mouse) shows its meaning straight away.
+      if (story && !span.children.length) {
         span.textContent = '';
         text.split(/(\s+)/).forEach(function (piece) {
           var key = piece.replace(/[؟،.!:]/g, '');
-          if (!key.trim() || !G[key]) { span.appendChild(document.createTextNode(piece)); return; }
-          var w = document.createElement('span'); w.className = 'hw'; w.textContent = piece; w.dataset.tip = G[key][0];
+          if (!key.trim()) { span.appendChild(document.createTextNode(piece)); return; }
+          // Every word is its own piece (so it can light up as it is read); the ones with a known meaning can be tapped.
+          if (!G[key]) { var plain = document.createElement('span'); plain.className = 'w'; plain.textContent = piece; span.appendChild(plain); return; }
+          var w = document.createElement('span'); w.className = 'w hw'; w.textContent = piece; w.dataset.tip = G[key][0];
+          w.tabIndex = 0; w.setAttribute('role', 'button');
+          w.addEventListener('click', function (e) { e.stopPropagation(); if (tipFor === w) hideTip(); else showTip(w, true); });
+          w.addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); w.click(); } });
+          w.addEventListener('mouseenter', function () { if (canHover && !tipPinned) showTip(w, false); });
+          w.addEventListener('mouseleave', function () { if (canHover && !tipPinned && tipFor === w) hideTip(); });
           span.appendChild(w);
         });
       }
@@ -422,6 +478,11 @@
       }
       function toggle() { open = !open; paint(); }
       hint.addEventListener('click', toggle);
+      // The story setting "every word with its meaning" opens or closes all the sentences of a story at once.
+      if (p.classList.contains('s-line')) {
+        document.addEventListener('story-words', function (e) { open = !!e.detail; paint(); });
+        if (A && A.get().wordsOpen) setTimeout(function () { open = true; paint(); }, 0);
+      }
       if (talk) {
         // Hear just this line of the conversation.
         var lineEl = p.closest('.line'), one = new Audio(), spk = document.createElement('button');
