@@ -298,17 +298,42 @@
       body.textContent = ''; body.appendChild(box); body.scrollTop = 0;
       if (dlg.showModal) dlg.showModal(); else dlg.setAttribute('open', '');
     }
+    // One small bubble shows the meaning of the word that was tapped; it stays inside the screen.
+    var tip = document.createElement('div'); tip.className = 'hw-pop'; tip.hidden = true; tip.setAttribute('role', 'status');
+    document.body.appendChild(tip);
+    var tipFor = null, tipPinned = false, canHover = !!(window.matchMedia && window.matchMedia('(hover: hover)').matches);
+    function hideTip() { if (tipFor) tipFor.classList.remove('on'); tipFor = null; tipPinned = false; tip.hidden = true; }
+    function showTip(w, pin) {
+      if (tipFor) tipFor.classList.remove('on');
+      tipFor = w; tipPinned = pin; w.classList.add('on');
+      tip.textContent = '';
+      var a = document.createElement('span'); a.className = 'ar'; a.lang = 'ar'; a.dir = 'rtl'; a.textContent = w.textContent.replace(/[؟،.!:]/g, '');
+      var m = document.createElement('span'); m.className = 'en'; m.textContent = w.dataset.tip;
+      tip.appendChild(a); tip.appendChild(m);
+      tip.hidden = false;
+      var r = w.getBoundingClientRect(), tw = tip.offsetWidth, th = tip.offsetHeight, vw = document.documentElement.clientWidth;
+      var x = Math.max(8, Math.min(vw - tw - 8, r.left + r.width / 2 - tw / 2)), y = r.top - th - 8;
+      if (y < 70) y = r.bottom + 8; // no room above (top bar): show it under the word
+      tip.style.left = (x + window.pageXOffset) + 'px'; tip.style.top = (y + window.pageYOffset) + 'px';
+    }
+    document.addEventListener('click', function () { if (tipFor) hideTip(); });
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && tipFor) hideTip(); });
     [].forEach.call(document.querySelectorAll('.q-text > .ar, .s-line > .ar, .dialogue .line .text > .ar'), function (span) {
       var text = span.textContent.trim(), p = span.parentNode, open = false, talk = p.classList.contains('text'), story = talk || p.classList.contains('s-line');
       var tokens = text.split(/\s+/).map(function (t) { return t.replace(/[؟،.!:]/g, ''); }).filter(Boolean);
       if (!tokens.some(function (t) { return G[t]; })) return;
-      // With a mouse, pointing at a word in a story or conversation shows its meaning straight away.
-      if (story && window.matchMedia && window.matchMedia('(hover: hover) and (min-width: 960px)').matches && !span.children.length) {
+      // In a story or conversation, tapping a word (or pointing at it with a mouse) shows its meaning straight away.
+      if (story && !span.children.length) {
         span.textContent = '';
         text.split(/(\s+)/).forEach(function (piece) {
           var key = piece.replace(/[؟،.!:]/g, '');
           if (!key.trim() || !G[key]) { span.appendChild(document.createTextNode(piece)); return; }
           var w = document.createElement('span'); w.className = 'hw'; w.textContent = piece; w.dataset.tip = G[key][0];
+          w.tabIndex = 0; w.setAttribute('role', 'button');
+          w.addEventListener('click', function (e) { e.stopPropagation(); if (tipFor === w) hideTip(); else showTip(w, true); });
+          w.addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); w.click(); } });
+          w.addEventListener('mouseenter', function () { if (canHover && !tipPinned) showTip(w, false); });
+          w.addEventListener('mouseleave', function () { if (canHover && !tipPinned && tipFor === w) hideTip(); });
           span.appendChild(w);
         });
       }
