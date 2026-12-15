@@ -681,7 +681,7 @@
       }
       panel.addEventListener('change', onPanelChange);
       var play = bar.querySelector('.play'), slow = panel.querySelector('.slow input');
-      var dockPlay = null;
+      var dockPlay = null, dockApi = null;
       // Start (or carry on) the recording from the beginning of sentence k.
       var playReq = 0;
       function playFrom(k) {
@@ -810,7 +810,7 @@
             '<div class="reel-top"><span class="reel-count"></span><button type="button" class="reel-x" aria-label="Close">✕</button></div>' +
             '<div class="reel-pic s-pic"></div>' +
             '<div class="reel-txt"><span class="ar" lang="ar" dir="rtl"></span><div class="reel-words" dir="rtl" hidden></div><span class="en"></span><span class="ur" lang="ur" dir="rtl" hidden></span></div>' +
-            '<div class="reel-ctl"><button type="button" class="reel-step reel-next" aria-label="Next sentence">←</button><button type="button" class="reel-pp" aria-label="Pause">⏸</button><button type="button" class="reel-step reel-prev" aria-label="Previous sentence">→</button></div>' +
+            '<div class="reel-ctl">' + (document.body.dataset.story ? '<button type="button" class="reel-step reel-rep" aria-label="Repeat each sentence" title="Repeat each sentence">🔁</button>' : '') + '<button type="button" class="reel-step reel-next" aria-label="Next sentence">←</button><button type="button" class="reel-pp" aria-label="Pause">⏸</button><button type="button" class="reel-step reel-prev" aria-label="Previous sentence">→</button>' + (document.body.dataset.story ? '<button type="button" class="reel-step reel-set" aria-label="Story settings" title="Settings">⚙</button>' : '') + '</div>' +
             '<div class="reel-end" hidden><span class="ar" lang="ar" dir="rtl">النِّهَايَةُ</span><b>The end</b><span class="reel-cnt" aria-live="polite"></span>' +
             (nextUrl ? '<a class="btn primary reel-go" href="' + nextUrl + '#stories">← Next story</a>' : '') +
             '<button type="button" class="btn reel-again">↻ Play again</button>' +
@@ -823,6 +823,9 @@
           reel.querySelector('.reel-next').addEventListener('click', function () { reelGo(reelIdx + 1); });
           reel.querySelector('.reel-prev').addEventListener('click', function () { reelGo(reelIdx - 1); });
           // A tap on a word shows its meaning and holds the story; a tap anywhere else moves on (left side) or back (right side).
+          var rRep = reel.querySelector('.reel-rep'), rSet = reel.querySelector('.reel-set');
+          if (rRep) rRep.addEventListener('click', function () { if (dockApi) dockApi.rep(); });
+          if (rSet) rSet.addEventListener('click', function () { if (dockApi) dockApi.open(); });
           reel.querySelector('.reel-in').addEventListener('click', function (e) {
             if (e.target.closest('button, a, label, .reel-end')) return;
             if (e.target.closest('.hw')) { audio.pause(); return; }
@@ -852,6 +855,7 @@
         var start = 0;
         if (audio.currentTime > 0 && !audio.ended) lines.forEach(function (l, k) { if (audio.currentTime + 0.15 >= +l.dataset.t) start = k; });
         reelOn = true; reelIdx = -1; reel.hidden = false; document.documentElement.classList.add('reel-lock');
+        if (dockApi) dockApi.paint();
         reelGo(start); label(); rq.pp.focus();
       }
       if (book) {
@@ -1075,6 +1079,8 @@
           var on = repeating(), rp = dock.querySelector('.d-rep');
           rp.classList.toggle('on', on); rp.setAttribute('aria-pressed', String(on));
           rp.dataset.n = repTimes() === Infinity ? '∞' : repTimes() > 1 ? repTimes() + '×' : '';
+          var rr = document.querySelector('.reel-rep');
+          if (rr) { rr.classList.toggle('on', on); rr.setAttribute('aria-pressed', String(on)); rr.dataset.n = rp.dataset.n; }
           paintHide();
         }
         sheet.addEventListener('click', function (e) {
@@ -1092,6 +1098,7 @@
         });
         function openSheet(on) {
           sheet.hidden = !on; dock.querySelector('.d-set').setAttribute('aria-expanded', String(on));
+          sheet.classList.toggle('on-reel', on && reelOn);
           if (on) { paintSheet(); place(); }
         }
         // Sit just above whatever bar is fixed to the bottom of the screen.
@@ -1103,20 +1110,24 @@
         }
         place(); window.addEventListener('resize', place);
         var cur = function () { return loop ? loop.k : lastK; };
+        function toggleRep() {
+            // One tap: say each sentence three times with time to repeat it; tap again to switch it off.
+            if (repeating()) { state.rep = 1; state.after = 'go'; } else { state.rep = 3; state.after = 'gap'; }
+            save(state); paintSheet();
+            if (loop) { var k = loop.k, wh = loop.whole; endOne(); if (repeating()) playLine(k, wh, null, repTimes()); else playFrom(k); }
+            else if (!audio.paused) { var k2 = lastK >= 0 ? lastK : lineAt(audio.currentTime); endOne(); playFrom(k2); } // already playing: start repeating this sentence now
+          
+        }
+        dockApi = { rep: toggleRep, open: function () { openSheet(sheet.hidden); }, paint: paintSheet };
         dock.addEventListener('click', function (e) {
           var b = e.target.closest('button'); if (!b) return;
           if (b.classList.contains('d-play')) play.click();
           else if (b.classList.contains('d-next')) { endOne(); playFrom(Math.min(lines.length - 1, cur() + 1)); }
           else if (b.classList.contains('d-prev')) { endOne(); playFrom(Math.max(0, cur() - 1)); }
-          else if (b.classList.contains('d-rep')) {
-            // One tap: say each sentence three times with time to repeat it; tap again to switch it off.
-            if (repeating()) { state.rep = 1; state.after = 'go'; } else { state.rep = 3; state.after = 'gap'; }
-            save(state); paintSheet();
-            if (loop) { var k = loop.k, wh = loop.whole; endOne(); if (repeating()) playLine(k, wh, null, repTimes()); else playFrom(k); }
-          }
+          else if (b.classList.contains('d-rep')) toggleRep();
           else if (b.classList.contains('d-set')) openSheet(sheet.hidden);
         });
-        document.addEventListener('click', function (e) { if (!sheet.hidden && !sheet.contains(e.target) && !dock.contains(e.target)) openSheet(false); });
+        document.addEventListener('click', function (e) { if (!sheet.hidden && !sheet.contains(e.target) && !dock.contains(e.target) && !(e.target.closest && e.target.closest('.reel-set, .reel-rep'))) openSheet(false); });
         document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !sheet.hidden) openSheet(false); });
         paintSheet();
       })();

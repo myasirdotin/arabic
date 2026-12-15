@@ -1299,7 +1299,7 @@ body[data-page="assess"] .q-text .ar-say { display: block; margin: 0 0 6px auto;
 .reel-txt .en { font-size: min(1.05rem, 2.9vh); line-height: 1.5; color: rgba(255, 255, 255, .78); }
 .no-en .reel-txt .en { display: none; }
 .reel-in { cursor: pointer; -webkit-tap-highlight-color: transparent; }
-.reel-ctl { display: flex; justify-content: center; align-items: center; gap: 22px; }
+.reel-ctl { display: flex; justify-content: center; align-items: center; gap: clamp(8px, 4vw, 22px); }
 .reel-step { width: 44px; height: 44px; border: 0; border-radius: 50%; background: rgba(255, 255, 255, .1); color: #fff; font-size: 1.1rem; cursor: pointer; }
 .reel-words { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px; }
 .reel-words[hidden] { display: none; }
@@ -1361,7 +1361,12 @@ body[data-page="assess"] .q-text .ar-say { display: block; margin: 0 0 6px auto;
 .seg button { flex: 1 1 auto; min-height: 40px; padding: 6px 10px; border: 1px solid var(--line); border-radius: 10px; background: var(--surface-2); color: var(--ink); font: inherit; font-size: .9rem; cursor: pointer; }
 .seg button[aria-pressed="true"] { background: var(--brand); border-color: var(--brand); color: #fff; font-weight: 600; }
 body.has-dock .story-page { padding-bottom: 80px; }
-.reel-lock .story-dock, .reel-lock .story-sheet { display: none; }
+.reel-lock .story-dock { display: none; }
+.reel-lock .story-sheet:not(.on-reel) { display: none; }
+.story-sheet.on-reel { z-index: 260; bottom: 110px !important; left: 50%; right: auto; transform: translateX(-50%); }
+.reel-ctl .reel-rep.on { box-shadow: inset 0 0 0 2px #9fe3c6; background: rgba(159, 227, 198, .18); }
+.reel-ctl .reel-rep { position: relative; }
+.reel-ctl .reel-rep[data-n]:not([data-n=""])::after { content: attr(data-n); position: absolute; right: -6px; top: -6px; min-width: 18px; padding: 0 4px; border-radius: 9px; background: #9fe3c6; color: #0b1512; font-size: .66rem; font-weight: 700; line-height: 18px; }
 @media print { .story-dock, .story-sheet { display: none !important; } }
 
 /* Urdu */
