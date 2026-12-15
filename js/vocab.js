@@ -174,7 +174,7 @@
     options(); start(false);
     // Pull in every word from the stories and the lessons, including pages not opened yet.
     if (window.fetch && window.DOMParser) {
-      var pages = [1, 2, 3, 4, 5].map(function (k) { return { file: 'story-' + k + '.html', n: 0 }; }).concat(A.lessons), before = Object.keys(words).length;
+      var pages = [1, 2, 3, 4, 5, 6].map(function (k) { return { file: 'story-' + k + '.html', n: 0 }; }).concat(A.lessons), before = Object.keys(words).length;
       var listed = {};
       Promise.all(pages.map(function (pg) {
         return fetch(pg.file).then(function (r) { return r.ok ? r.text() : ''; }).then(function (t) {
