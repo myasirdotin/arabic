@@ -1,0 +1,1687 @@
+{
+ "id": 2,
+ "title": "The thirsty crow",
+ "titleAr": "الْغُرَابُ الْعَطْشَانُ",
+ "intro": "A clever bird solves a problem by thinking first.",
+ "audio": "audio/s2.mp3",
+ "lines": [
+  {
+   "t": 0,
+   "ar": "كَانَ الْيَوْمُ حَارًّا، وَكَانَ الْغُرَابُ عَطْشَانَ.",
+   "en": "The day was hot, and the crow was thirsty.",
+   "ur": "دن گرم تھا، اور کوّا پیاسا تھا۔",
+   "words": [
+    {
+     "w": "كَانَ",
+     "key": "كَانَ",
+     "en": "was",
+     "base": "كَانَ",
+     "baseEn": "he was",
+     "note": "Past-tense verb in its basic “he” form, so nothing is added. With another verb after it (كَانَ يَفْعَلُ) it means “was doing”.",
+     "ur": "تھا",
+     "root": "ك و ن",
+     "tr": "kāna",
+     "form": "past verb · he"
+    },
+    {
+     "w": "الْيَوْمُ",
+     "key": "الْيَوْمُ",
+     "en": "the day",
+     "base": "يَوْمٌ",
+     "baseEn": "day",
+     "note": "الـ (the) is added at the front. It ends in ḍammah (ـُ) because it is the one doing the action, or the thing being asked about.",
+     "ur": "دن",
+     "root": "ي و م",
+     "tr": "al-yawmu",
+     "form": "noun · subject of kāna"
+    },
+    {
+     "w": "حَارًّا،",
+     "key": "حَارًّا",
+     "en": "hot",
+     "base": "حَارٌّ",
+     "baseEn": "hot",
+     "note": "It ends in ـًا because it tells what the subject of كَانَ was. كَانَ makes this word end that way.",
+     "ur": "گرم",
+     "root": "ح ر ر",
+     "tr": "ḥārran",
+     "form": "adjective · after kāna"
+    },
+    {
+     "w": "وَكَانَ",
+     "key": "وَكَانَ",
+     "en": "and was",
+     "base": "كَانَ",
+     "baseEn": "he was",
+     "note": "وَ (and) is joined to the front of كَانَ.",
+     "ur": "اور تھا",
+     "root": "ك و ن",
+     "tr": "wa-kāna",
+     "form": "and + past verb · he"
+    },
+    {
+     "w": "الْغُرَابُ",
+     "key": "الْغُرَابُ",
+     "en": "the crow",
+     "base": "غُرَابٌ",
+     "baseEn": "crow",
+     "note": "الـ (the) is added at the front. It ends in ḍammah (ـُ) because it is the one doing the action, or the thing being asked about.",
+     "ur": "کوّا",
+     "root": "غ ر ب",
+     "tr": "al-ghurābu",
+     "form": "noun · subject"
+    },
+    {
+     "w": "عَطْشَانَ.",
+     "key": "عَطْشَانَ",
+     "en": "thirsty",
+     "base": "عَطْشَانُ",
+     "baseEn": "thirsty",
+     "note": "It tells what the subject of كَانَ was, so it takes fatḥah. Words of this pattern never take tanwīn.",
+     "ur": "پیاسا",
+     "root": "ع ط ش",
+     "tr": "ʿaṭshāna",
+     "form": "adjective · after kāna"
+    }
+   ]
+  },
+  {
+   "t": 4.347,
+   "ar": "طَارَ الْغُرَابُ فَوْقَ الْأَشْجَارِ وَالْبُيُوتِ.",
+   "en": "The crow flew over the trees and the houses.",
+   "ur": "کوّا درختوں اور گھروں کے اوپر اُڑا۔",
+   "words": [
+    {
+     "w": "طَارَ",
+     "key": "طَارَ",
+     "en": "flew",
+     "base": "طَارَ",
+     "baseEn": "he flew",
+     "note": "Past-tense verb in its basic “he” form, so nothing is added.",
+     "ur": "اُڑا",
+     "root": "ط ي ر",
+     "tr": "ṭāra",
+     "form": "past verb · he"
+    },
+    {
+     "w": "الْغُرَابُ",
+     "key": "الْغُرَابُ",
+     "en": "the crow",
+     "base": "غُرَابٌ",
+     "baseEn": "crow",
+     "note": "الـ (the) is added at the front. It ends in ḍammah (ـُ) because it is the one doing the action, or the thing being asked about.",
+     "ur": "کوّا",
+     "root": "غ ر ب",
+     "tr": "al-ghurābu",
+     "form": "noun · subject"
+    },
+    {
+     "w": "فَوْقَ",
+     "key": "فَوْقَ",
+     "en": "above, over",
+     "base": null,
+     "baseEn": null,
+     "note": "The noun after it ends in kasrah.",
+     "ur": "اوپر",
+     "root": "ف و ق",
+     "tr": "fawqa",
+     "form": "place word (above)"
+    },
+    {
+     "w": "الْأَشْجَارِ",
+     "key": "الْأَشْجَارِ",
+     "en": "the trees",
+     "base": "شَجَرَةٌ",
+     "baseEn": "tree",
+     "note": "الـ (the) is added at the front. A broken plural of شَجَرَة. It ends in kasrah because it follows فَوْقَ.",
+     "ur": "درخت (درختوں)",
+     "root": "ش ج ر",
+     "tr": "al-ʾashjāri",
+     "form": "plural noun · after fawqa"
+    },
+    {
+     "w": "وَالْبُيُوتِ.",
+     "key": "وَالْبُيُوتِ",
+     "en": "and the houses",
+     "base": "بَيْتٌ",
+     "baseEn": "house",
+     "note": "وَ (and) + الـ (the) + بُيُوت, the broken plural of بَيْت. Kasrah because it is joined to الْأَشْجَارِ.",
+     "ur": "اور گھر (گھروں)",
+     "root": "ب ي ت",
+     "tr": "wa-l-buyūti",
+     "form": "and + plural noun · joined to the word before"
+    }
+   ]
+  },
+  {
+   "t": 7.4,
+   "ar": "بَحَثَ عَنِ الْمَاءِ فِي كُلِّ مَكَانٍ.",
+   "en": "He looked for water everywhere.",
+   "ur": "اس نے ہر جگہ پانی ڈھونڈا۔",
+   "words": [
+    {
+     "w": "بَحَثَ",
+     "key": "بَحَثَ",
+     "en": "searched",
+     "base": "بَحَثَ",
+     "baseEn": "he searched",
+     "note": "Past-tense verb in its basic “he” form, so nothing is added. With عَنْ after it, it means “looked for”.",
+     "ur": "ڈھونڈا، تلاش کیا",
+     "root": "ب ح ث",
+     "tr": "baḥatha",
+     "form": "past verb · he"
+    },
+    {
+     "w": "عَنِ",
+     "key": "عَنِ",
+     "en": "for (with بَحَثَ: looked for)",
+     "base": null,
+     "baseEn": null,
+     "note": "The preposition عَنْ. Its end becomes ـِ only to join smoothly to الـ in the next word.",
+     "ur": "کو (بَحَثَ عَنْ = … کو ڈھونڈا)",
+     "root": null,
+     "tr": "ʿani",
+     "form": "preposition"
+    },
+    {
+     "w": "الْمَاءِ",
+     "key": "الْمَاءِ",
+     "en": "the water",
+     "base": "مَاءٌ",
+     "baseEn": "water",
+     "note": "الـ (the) is added at the front. It ends in kasrah (ـِ) because it comes after a preposition.",
+     "ur": "پانی",
+     "root": "م و ه",
+     "tr": "al-māʾi",
+     "form": "noun · after preposition"
+    },
+    {
+     "w": "فِي",
+     "key": "فِي",
+     "en": "in",
+     "base": null,
+     "baseEn": null,
+     "note": "Preposition. The noun after it ends in kasrah.",
+     "ur": "میں",
+     "root": null,
+     "tr": "fī",
+     "form": "preposition"
+    },
+    {
+     "w": "كُلِّ",
+     "key": "كُلِّ",
+     "en": "every",
+     "base": "كُلٌّ",
+     "baseEn": "every, all",
+     "note": "Kasrah because it follows فِي (line 3) or مَعَ (line 12). The noun after كُلّ also ends in kasrah.",
+     "ur": "ہر",
+     "root": "ك ل ل",
+     "tr": "kulli",
+     "form": "noun (every) · after fī / maʿa"
+    },
+    {
+     "w": "مَكَانٍ.",
+     "key": "مَكَانٍ",
+     "en": "place",
+     "base": "مَكَانٌ",
+     "baseEn": "place",
+     "note": "It follows كُلِّ, so it ends in ـٍ. كُلِّ مَكَانٍ = every place.",
+     "ur": "جگہ",
+     "root": "ك و ن",
+     "tr": "makānin",
+     "form": "noun · after kull"
+    }
+   ]
+  },
+  {
+   "t": 10.2,
+   "ar": "لَمْ يَجِدْ مَاءً، وَتَعِبَ كَثِيرًا.",
+   "en": "He did not find water, and he grew very tired.",
+   "ur": "اسے پانی نہ ملا، اور وہ بہت تھک گیا۔",
+   "words": [
+    {
+     "w": "لَمْ",
+     "key": "لَمْ",
+     "en": "did not (makes the past negative)",
+     "base": null,
+     "baseEn": null,
+     "note": "Comes before a present-tense verb, gives it a past negative meaning and shortens its ending.",
+     "ur": "نہیں (گزرے وقت کے لیے)",
+     "root": null,
+     "tr": "lam",
+     "form": "particle · negative"
+    },
+    {
+     "w": "يَجِدْ",
+     "key": "يَجِدْ",
+     "en": "find",
+     "base": "وَجَدَ",
+     "baseEn": "he found",
+     "note": "Present tense يَجِدُ. After لَمْ the ending becomes sukūn, and the meaning is past: “did not find”.",
+     "ur": "پاتا (لَمْ يَجِدْ = نہ پایا)",
+     "root": "و ج د",
+     "tr": "yajid",
+     "form": "present verb · he (after lam)"
+    },
+    {
+     "w": "مَاءً،",
+     "key": "مَاءً",
+     "en": "water",
+     "base": "مَاءٌ",
+     "baseEn": "water",
+     "note": "مَاء + ـً. It ends in ـً because the action is done to it (it is what he did not find) and it has no الـ.",
+     "ur": "پانی",
+     "root": "م و ه",
+     "tr": "māʾan",
+     "form": "noun · object"
+    },
+    {
+     "w": "وَتَعِبَ",
+     "key": "وَتَعِبَ",
+     "en": "and got tired",
+     "base": "تَعِبَ",
+     "baseEn": "he got tired",
+     "note": "وَ (and) is joined to the front of تَعِبَ, a past-tense verb.",
+     "ur": "اور تھک گیا",
+     "root": "ت ع ب",
+     "tr": "wa-taʿiba",
+     "form": "and + past verb · he"
+    },
+    {
+     "w": "كَثِيرًا.",
+     "key": "كَثِيرًا",
+     "en": "a lot",
+     "base": "كَثِيرٌ",
+     "baseEn": "much, many",
+     "note": "كَثِير + ـًا. The ـًا ending turns it into “a lot”.",
+     "ur": "بہت",
+     "root": "ك ث ر",
+     "tr": "kathīran",
+     "form": "adverb"
+    }
+   ]
+  },
+  {
+   "t": 13.32,
+   "ar": "ثُمَّ رَأَى جَرَّةً فِيهَا مَاءٌ قَلِيلٌ.",
+   "en": "Then he saw a jar with a little water in it.",
+   "ur": "پھر اس نے ایک گھڑا دیکھا جس میں تھوڑا سا پانی تھا۔",
+   "words": [
+    {
+     "w": "ثُمَّ",
+     "key": "ثُمَّ",
+     "en": "then",
+     "base": null,
+     "baseEn": null,
+     "note": "Joining word: “then, after that”. Its ending never changes.",
+     "ur": "پھر",
+     "root": null,
+     "tr": "thumma",
+     "form": "particle · joining word"
+    },
+    {
+     "w": "رَأَى",
+     "key": "رَأَى",
+     "en": "saw",
+     "base": "رَأَى",
+     "baseEn": "he saw",
+     "note": "Past-tense verb in its basic “he” form, so nothing is added.",
+     "ur": "دیکھا",
+     "root": "ر أ ي",
+     "tr": "raʾā",
+     "form": "past verb · he"
+    },
+    {
+     "w": "جَرَّةً",
+     "key": "جَرَّةً",
+     "en": "a jar",
+     "base": "جَرَّةٌ",
+     "baseEn": "jar",
+     "note": "It ends in ـً because the action is done to it (he saw it) and it has no الـ.",
+     "ur": "ایک گھڑا",
+     "root": "ج ر ر",
+     "tr": "jarratan",
+     "form": "noun · object"
+    },
+    {
+     "w": "فِيهَا",
+     "key": "فِيهَا",
+     "en": "in it",
+     "base": null,
+     "baseEn": null,
+     "note": "فِي (in) + ـهَا (it, feminine), referring back to the jar.",
+     "ur": "اس میں",
+     "root": null,
+     "tr": "fīhā",
+     "form": "preposition + pronoun (it, f.)"
+    },
+    {
+     "w": "مَاءٌ",
+     "key": "مَاءٌ",
+     "en": "water",
+     "base": "مَاءٌ",
+     "baseEn": "water",
+     "note": "No الـ, so it ends in tanwīn (ـٌ): “some water”.",
+     "ur": "پانی",
+     "root": "م و ه",
+     "tr": "māʾun",
+     "form": "noun · subject"
+    },
+    {
+     "w": "قَلِيلٌ.",
+     "key": "قَلِيلٌ",
+     "en": "a little",
+     "base": "قَلِيلٌ",
+     "baseEn": "little, few",
+     "note": "It describes مَاءٌ, so it comes after it and copies its ending (ـٌ).",
+     "ur": "تھوڑا",
+     "root": "ق ل ل",
+     "tr": "qalīlun",
+     "form": "adjective"
+    }
+   ]
+  },
+  {
+   "t": 16.44,
+   "ar": "فَرِحَ الْغُرَابُ وَنَزَلَ إِلَى الْجَرَّةِ.",
+   "en": "The crow was glad and came down to the jar.",
+   "ur": "کوّا خوش ہوا اور گھڑے کے پاس اُتر آیا۔",
+   "words": [
+    {
+     "w": "فَرِحَ",
+     "key": "فَرِحَ",
+     "en": "was glad",
+     "base": "فَرِحَ",
+     "baseEn": "he was glad",
+     "note": "Past-tense verb in its basic “he” form, so nothing is added.",
+     "ur": "خوش ہوا",
+     "root": "ف ر ح",
+     "tr": "fariḥa",
+     "form": "past verb · he"
+    },
+    {
+     "w": "الْغُرَابُ",
+     "key": "الْغُرَابُ",
+     "en": "the crow",
+     "base": "غُرَابٌ",
+     "baseEn": "crow",
+     "note": "الـ (the) is added at the front. It ends in ḍammah (ـُ) because it is the one doing the action, or the thing being asked about.",
+     "ur": "کوّا",
+     "root": "غ ر ب",
+     "tr": "al-ghurābu",
+     "form": "noun · subject"
+    },
+    {
+     "w": "وَنَزَلَ",
+     "key": "وَنَزَلَ",
+     "en": "and came down",
+     "base": "نَزَلَ",
+     "baseEn": "he came down",
+     "note": "وَ (and) is joined to the front of نَزَلَ, a past-tense verb.",
+     "ur": "اور اُترا",
+     "root": "ن ز ل",
+     "tr": "wa-nazala",
+     "form": "and + past verb · he"
+    },
+    {
+     "w": "إِلَى",
+     "key": "إِلَى",
+     "en": "to",
+     "base": null,
+     "baseEn": null,
+     "note": "Preposition. The noun after it ends in kasrah.",
+     "ur": "کی طرف، تک",
+     "root": null,
+     "tr": "ilā",
+     "form": "preposition"
+    },
+    {
+     "w": "الْجَرَّةِ.",
+     "key": "الْجَرَّةِ",
+     "en": "the jar",
+     "base": "جَرَّةٌ",
+     "baseEn": "jar",
+     "note": "الـ (the) is added at the front. It ends in kasrah (ـِ) because it comes after a preposition.",
+     "ur": "گھڑا (گھڑے)",
+     "root": "ج ر ر",
+     "tr": "al-jarrati",
+     "form": "noun · after preposition"
+    }
+   ]
+  },
+  {
+   "t": 19.08,
+   "ar": "لٰكِنَّ الْمَاءَ كَانَ بَعِيدًا عَنْ مِنْقَارِهِ.",
+   "en": "But the water was far from his beak.",
+   "ur": "لیکن پانی اس کی چونچ سے دور تھا۔",
+   "words": [
+    {
+     "w": "لٰكِنَّ",
+     "key": "لٰكِنَّ",
+     "en": "but",
+     "base": null,
+     "baseEn": null,
+     "note": "The noun right after لٰكِنَّ ends in fatḥah (here الْمَاءَ).",
+     "ur": "لیکن",
+     "root": null,
+     "tr": "lākinna",
+     "form": "particle"
+    },
+    {
+     "w": "الْمَاءَ",
+     "key": "الْمَاءَ",
+     "en": "the water",
+     "base": "مَاءٌ",
+     "baseEn": "water",
+     "note": "الـ (the) is added at the front. It ends in fatḥah (ـَ) because it comes right after لٰكِنَّ.",
+     "ur": "پانی",
+     "root": "م و ه",
+     "tr": "al-māʾa",
+     "form": "noun · after lākinna"
+    },
+    {
+     "w": "كَانَ",
+     "key": "كَانَ",
+     "en": "was",
+     "base": "كَانَ",
+     "baseEn": "he was",
+     "note": "Past-tense verb in its basic “he” form, so nothing is added. With another verb after it (كَانَ يَفْعَلُ) it means “was doing”.",
+     "ur": "تھا",
+     "root": "ك و ن",
+     "tr": "kāna",
+     "form": "past verb · he"
+    },
+    {
+     "w": "بَعِيدًا",
+     "key": "بَعِيدًا",
+     "en": "far",
+     "base": "بَعِيدٌ",
+     "baseEn": "far",
+     "note": "It ends in ـًا because it tells what the subject of كَانَ was. كَانَ makes this word end that way.",
+     "ur": "دور",
+     "root": "ب ع د",
+     "tr": "baʿīdan",
+     "form": "adjective · after kāna"
+    },
+    {
+     "w": "عَنْ",
+     "key": "عَنْ",
+     "en": "from, away from",
+     "base": null,
+     "baseEn": null,
+     "note": "Preposition. The noun after it ends in kasrah.",
+     "ur": "سے",
+     "root": null,
+     "tr": "ʿan",
+     "form": "preposition"
+    },
+    {
+     "w": "مِنْقَارِهِ.",
+     "key": "مِنْقَارِهِ",
+     "en": "his beak",
+     "base": "مِنْقَارٌ",
+     "baseEn": "beak",
+     "note": "مِنْقَار (beak) + ـهِ (his). It ends in kasrah because it follows عَنْ.",
+     "ur": "اس کی چونچ",
+     "root": "ن ق ر",
+     "tr": "minqārihi",
+     "form": "noun · after preposition + his"
+    }
+   ]
+  },
+  {
+   "t": 22.2,
+   "ar": "حَاوَلَ مَرَّةً بَعْدَ مَرَّةٍ، وَلَمْ يَصِلْ إِلَى الْمَاءِ.",
+   "en": "He tried time after time, and did not reach the water.",
+   "ur": "اس نے بار بار کوشش کی، اور وہ پانی تک نہ پہنچ سکا۔",
+   "words": [
+    {
+     "w": "حَاوَلَ",
+     "key": "حَاوَلَ",
+     "en": "tried",
+     "base": "حَاوَلَ",
+     "baseEn": "he tried",
+     "note": "Past-tense verb in its basic “he” form, so nothing is added.",
+     "ur": "کوشش کی",
+     "root": "ح و ل",
+     "tr": "ḥāwala",
+     "form": "past verb · he"
+    },
+    {
+     "w": "مَرَّةً",
+     "key": "مَرَّةً",
+     "en": "time, once",
+     "base": "مَرَّةٌ",
+     "baseEn": "one time, once",
+     "note": "مَرَّة + ـً. This ending is used when counting times: after كَمْ (how many times?), or in مَرَّةً ثَانِيَةً (a second time).",
+     "ur": "ایک بار",
+     "root": "م ر ر",
+     "tr": "marratan",
+     "form": "noun · counting times"
+    },
+    {
+     "w": "بَعْدَ",
+     "key": "بَعْدَ",
+     "en": "after",
+     "base": null,
+     "baseEn": null,
+     "note": "A time word. The noun after it ends in kasrah.",
+     "ur": "کے بعد",
+     "root": "ب ع د",
+     "tr": "baʿda",
+     "form": "time word (after)"
+    },
+    {
+     "w": "مَرَّةٍ،",
+     "key": "مَرَّةٍ",
+     "en": "time, once",
+     "base": "مَرَّةٌ",
+     "baseEn": "one time",
+     "note": "It ends in kasrah (ـٍ) because it follows بَعْدَ. مَرَّةً بَعْدَ مَرَّةٍ = time after time.",
+     "ur": "بار، دفعہ",
+     "root": "م ر ر",
+     "tr": "marratin",
+     "form": "noun · after baʿda"
+    },
+    {
+     "w": "وَلَمْ",
+     "key": "وَلَمْ",
+     "en": "and did not",
+     "base": null,
+     "baseEn": null,
+     "note": "وَ (and) + لَمْ. لَمْ comes before a present-tense verb, gives it a past negative meaning and shortens its ending.",
+     "ur": "اور نہیں",
+     "root": null,
+     "tr": "wa-lam",
+     "form": "and + negative particle"
+    },
+    {
+     "w": "يَصِلْ",
+     "key": "يَصِلْ",
+     "en": "reach",
+     "base": "وَصَلَ",
+     "baseEn": "he arrived, reached",
+     "note": "Present tense يَصِلُ. After لَمْ the ending becomes sukūn, and the meaning is past: “did not reach”.",
+     "ur": "پہنچتا (لَمْ يَصِلْ = نہ پہنچا)",
+     "root": "و ص ل",
+     "tr": "yaṣil",
+     "form": "present verb · he (after lam)"
+    },
+    {
+     "w": "إِلَى",
+     "key": "إِلَى",
+     "en": "to",
+     "base": null,
+     "baseEn": null,
+     "note": "Preposition. The noun after it ends in kasrah.",
+     "ur": "کی طرف، تک",
+     "root": null,
+     "tr": "ilā",
+     "form": "preposition"
+    },
+    {
+     "w": "الْمَاءِ.",
+     "key": "الْمَاءِ",
+     "en": "the water",
+     "base": "مَاءٌ",
+     "baseEn": "water",
+     "note": "الـ (the) is added at the front. It ends in kasrah (ـِ) because it comes after a preposition.",
+     "ur": "پانی",
+     "root": "م و ه",
+     "tr": "al-māʾi",
+     "form": "noun · after preposition"
+    }
+   ]
+  },
+  {
+   "t": 26.08,
+   "ar": "لَمْ يَغْضَبِ الْغُرَابُ، وَلَمْ يَتْرُكِ الْجَرَّةَ.",
+   "en": "The crow did not get angry, and he did not leave the jar.",
+   "ur": "کوّے کو غصہ نہ آیا، اور اس نے گھڑے کو نہ چھوڑا۔",
+   "words": [
+    {
+     "w": "لَمْ",
+     "key": "لَمْ",
+     "en": "did not (makes the past negative)",
+     "base": null,
+     "baseEn": null,
+     "note": "Comes before a present-tense verb, gives it a past negative meaning and shortens its ending.",
+     "ur": "نہیں (گزرے وقت کے لیے)",
+     "root": null,
+     "tr": "lam",
+     "form": "particle · negative"
+    },
+    {
+     "w": "يَغْضَبِ",
+     "key": "يَغْضَبِ",
+     "en": "get angry",
+     "base": "غَضِبَ",
+     "baseEn": "he got angry",
+     "note": "Present tense يَغْضَبُ. After لَمْ the ending becomes sukūn (يَغْضَبْ); the kasrah here only joins it to الـ in the next word.",
+     "ur": "غصہ ہوتا (لَمْ يَغْضَبْ = غصہ نہ ہوا)",
+     "root": "غ ض ب",
+     "tr": "yaghḍabi",
+     "form": "present verb · he (after lam)"
+    },
+    {
+     "w": "الْغُرَابُ،",
+     "key": "الْغُرَابُ",
+     "en": "the crow",
+     "base": "غُرَابٌ",
+     "baseEn": "crow",
+     "note": "الـ (the) is added at the front. It ends in ḍammah (ـُ) because it is the one doing the action, or the thing being asked about.",
+     "ur": "کوّا",
+     "root": "غ ر ب",
+     "tr": "al-ghurābu",
+     "form": "noun · subject"
+    },
+    {
+     "w": "وَلَمْ",
+     "key": "وَلَمْ",
+     "en": "and did not",
+     "base": null,
+     "baseEn": null,
+     "note": "وَ (and) + لَمْ. لَمْ comes before a present-tense verb, gives it a past negative meaning and shortens its ending.",
+     "ur": "اور نہیں",
+     "root": null,
+     "tr": "wa-lam",
+     "form": "and + negative particle"
+    },
+    {
+     "w": "يَتْرُكِ",
+     "key": "يَتْرُكِ",
+     "en": "leave",
+     "base": "تَرَكَ",
+     "baseEn": "he left",
+     "note": "Present tense يَتْرُكُ. After لَمْ the ending becomes sukūn (يَتْرُكْ); the kasrah here only joins it to الـ in the next word.",
+     "ur": "چھوڑتا (لَمْ يَتْرُكْ = نہ چھوڑا)",
+     "root": "ت ر ك",
+     "tr": "yatruki",
+     "form": "present verb · he (after lam)"
+    },
+    {
+     "w": "الْجَرَّةَ.",
+     "key": "الْجَرَّةَ",
+     "en": "the jar",
+     "base": "جَرَّةٌ",
+     "baseEn": "jar",
+     "note": "الـ (the) is added at the front. It ends in fatḥah (ـَ) because the action is done to it (it is the object).",
+     "ur": "گھڑا (گھڑے کو)",
+     "root": "ج ر ر",
+     "tr": "al-jarrata",
+     "form": "noun · object"
+    }
+   ]
+  },
+  {
+   "t": 29,
+   "ar": "فَكَّرَ الْغُرَابُ قَلِيلًا، ثُمَّ جَمَعَ حِجَارَةً صَغِيرَةً.",
+   "en": "The crow thought for a while, then gathered small stones.",
+   "ur": "کوّے نے تھوڑی دیر سوچا، پھر چھوٹے چھوٹے پتھر جمع کیے۔",
+   "words": [
+    {
+     "w": "فَكَّرَ",
+     "key": "فَكَّرَ",
+     "en": "thought",
+     "base": "فَكَّرَ",
+     "baseEn": "he thought",
+     "note": "Past tense, “he” form. The doubled middle letter (ـكَّـ) belongs to this verb pattern.",
+     "ur": "سوچا",
+     "root": "ف ك ر",
+     "tr": "fakkara",
+     "form": "past verb · he"
+    },
+    {
+     "w": "الْغُرَابُ",
+     "key": "الْغُرَابُ",
+     "en": "the crow",
+     "base": "غُرَابٌ",
+     "baseEn": "crow",
+     "note": "الـ (the) is added at the front. It ends in ḍammah (ـُ) because it is the one doing the action, or the thing being asked about.",
+     "ur": "کوّا",
+     "root": "غ ر ب",
+     "tr": "al-ghurābu",
+     "form": "noun · subject"
+    },
+    {
+     "w": "قَلِيلًا،",
+     "key": "قَلِيلًا",
+     "en": "a little, for a while",
+     "base": "قَلِيلٌ",
+     "baseEn": "little, few",
+     "note": "قَلِيل + ـًا. The ـًا ending turns it into “a little (while)”.",
+     "ur": "تھوڑا سا، تھوڑی دیر",
+     "root": "ق ل ل",
+     "tr": "qalīlan",
+     "form": "adverb"
+    },
+    {
+     "w": "ثُمَّ",
+     "key": "ثُمَّ",
+     "en": "then",
+     "base": null,
+     "baseEn": null,
+     "note": "Joining word: “then, after that”. Its ending never changes.",
+     "ur": "پھر",
+     "root": null,
+     "tr": "thumma",
+     "form": "particle · joining word"
+    },
+    {
+     "w": "جَمَعَ",
+     "key": "جَمَعَ",
+     "en": "gathered",
+     "base": "جَمَعَ",
+     "baseEn": "he gathered",
+     "note": "Past-tense verb in its basic “he” form, so nothing is added.",
+     "ur": "جمع کیا، اکٹھا کیا",
+     "root": "ج م ع",
+     "tr": "jamaʿa",
+     "form": "past verb · he"
+    },
+    {
+     "w": "حِجَارَةً",
+     "key": "حِجَارَةً",
+     "en": "stones",
+     "base": "حَجَرٌ",
+     "baseEn": "stone",
+     "note": "Plural of حَجَر (stone). It ends in ـً because it is the thing gathered (the object) and has no الـ.",
+     "ur": "پتھر (کئی)",
+     "root": "ح ج ر",
+     "tr": "ḥijāratan",
+     "form": "plural noun · object"
+    },
+    {
+     "w": "صَغِيرَةً.",
+     "key": "صَغِيرَةً",
+     "en": "small",
+     "base": "صَغِيرٌ",
+     "baseEn": "small",
+     "note": "Feminine form (with ة) because it describes the plural حِجَارَة, and it copies its ـً ending.",
+     "ur": "چھوٹے",
+     "root": "ص غ ر",
+     "tr": "ṣaghīratan",
+     "form": "adjective · feminine"
+    }
+   ]
+  },
+  {
+   "t": 33.04,
+   "ar": "وَضَعَ الْحِجَارَةَ فِي الْجَرَّةِ حَجَرًا بَعْدَ حَجَرٍ.",
+   "en": "He put the stones into the jar, one stone after another.",
+   "ur": "اس نے پتھر ایک ایک کر کے گھڑے میں ڈالے۔",
+   "words": [
+    {
+     "w": "وَضَعَ",
+     "key": "وَضَعَ",
+     "en": "put",
+     "base": "وَضَعَ",
+     "baseEn": "he put",
+     "note": "Past-tense verb in its basic “he” form, so nothing is added.",
+     "ur": "رکھا، ڈالا",
+     "root": "و ض ع",
+     "tr": "waḍaʿa",
+     "form": "past verb · he"
+    },
+    {
+     "w": "الْحِجَارَةَ",
+     "key": "الْحِجَارَةَ",
+     "en": "the stones",
+     "base": "حَجَرٌ",
+     "baseEn": "stone",
+     "note": "الـ + حِجَارَة, the plural of حَجَر (stone). It ends in fatḥah (ـَ) because the action is done to it (it is the object).",
+     "ur": "پتھر (کئی)",
+     "root": "ح ج ر",
+     "tr": "al-ḥijārata",
+     "form": "plural noun · object"
+    },
+    {
+     "w": "فِي",
+     "key": "فِي",
+     "en": "in",
+     "base": null,
+     "baseEn": null,
+     "note": "Preposition. The noun after it ends in kasrah.",
+     "ur": "میں",
+     "root": null,
+     "tr": "fī",
+     "form": "preposition"
+    },
+    {
+     "w": "الْجَرَّةِ",
+     "key": "الْجَرَّةِ",
+     "en": "the jar",
+     "base": "جَرَّةٌ",
+     "baseEn": "jar",
+     "note": "الـ (the) is added at the front. It ends in kasrah (ـِ) because it comes after a preposition.",
+     "ur": "گھڑا (گھڑے)",
+     "root": "ج ر ر",
+     "tr": "al-jarrati",
+     "form": "noun · after preposition"
+    },
+    {
+     "w": "حَجَرًا",
+     "key": "حَجَرًا",
+     "en": "one stone",
+     "base": "حَجَرٌ",
+     "baseEn": "stone",
+     "note": "حَجَر (stone) + ـًا. The ـًا ending here shows the manner: one stone at a time.",
+     "ur": "ایک پتھر",
+     "root": "ح ج ر",
+     "tr": "ḥajaran",
+     "form": "noun · shows manner"
+    },
+    {
+     "w": "بَعْدَ",
+     "key": "بَعْدَ",
+     "en": "after",
+     "base": null,
+     "baseEn": null,
+     "note": "A time word. The noun after it ends in kasrah.",
+     "ur": "کے بعد",
+     "root": "ب ع د",
+     "tr": "baʿda",
+     "form": "time word (after)"
+    },
+    {
+     "w": "حَجَرٍ.",
+     "key": "حَجَرٍ",
+     "en": "a stone",
+     "base": "حَجَرٌ",
+     "baseEn": "stone",
+     "note": "حَجَر (stone) + ـٍ. It ends in kasrah with tanwīn because it comes after بَعْدَ (line 11) or كُلِّ (line 12) and has no الـ.",
+     "ur": "پتھر",
+     "root": "ح ج ر",
+     "tr": "ḥajarin",
+     "form": "noun · after baʿda / kull"
+    }
+   ]
+  },
+  {
+   "t": 36.68,
+   "ar": "مَعَ كُلِّ حَجَرٍ كَانَ الْمَاءُ يَقْتَرِبُ مِنْهُ.",
+   "en": "With every stone the water came closer to him.",
+   "ur": "ہر پتھر کے ساتھ پانی اس کے قریب آتا جاتا تھا۔",
+   "words": [
+    {
+     "w": "مَعَ",
+     "key": "مَعَ",
+     "en": "with",
+     "base": null,
+     "baseEn": null,
+     "note": "The noun after it ends in kasrah.",
+     "ur": "کے ساتھ",
+     "root": null,
+     "tr": "maʿa",
+     "form": "word of togetherness (with)"
+    },
+    {
+     "w": "كُلِّ",
+     "key": "كُلِّ",
+     "en": "every",
+     "base": "كُلٌّ",
+     "baseEn": "every, all",
+     "note": "Kasrah because it follows فِي (line 3) or مَعَ (line 12). The noun after كُلّ also ends in kasrah.",
+     "ur": "ہر",
+     "root": "ك ل ل",
+     "tr": "kulli",
+     "form": "noun (every) · after fī / maʿa"
+    },
+    {
+     "w": "حَجَرٍ",
+     "key": "حَجَرٍ",
+     "en": "a stone",
+     "base": "حَجَرٌ",
+     "baseEn": "stone",
+     "note": "حَجَر (stone) + ـٍ. It ends in kasrah with tanwīn because it comes after بَعْدَ (line 11) or كُلِّ (line 12) and has no الـ.",
+     "ur": "پتھر",
+     "root": "ح ج ر",
+     "tr": "ḥajarin",
+     "form": "noun · after baʿda / kull"
+    },
+    {
+     "w": "كَانَ",
+     "key": "كَانَ",
+     "en": "was",
+     "base": "كَانَ",
+     "baseEn": "he was",
+     "note": "Past-tense verb in its basic “he” form, so nothing is added. With another verb after it (كَانَ يَفْعَلُ) it means “was doing”.",
+     "ur": "تھا",
+     "root": "ك و ن",
+     "tr": "kāna",
+     "form": "past verb · he"
+    },
+    {
+     "w": "الْمَاءُ",
+     "key": "الْمَاءُ",
+     "en": "the water",
+     "base": "مَاءٌ",
+     "baseEn": "water",
+     "note": "الـ (the) is added at the front. It ends in ḍammah (ـُ) because it is the one doing the action, or the thing being asked about.",
+     "ur": "پانی",
+     "root": "م و ه",
+     "tr": "al-māʾu",
+     "form": "noun · subject"
+    },
+    {
+     "w": "يَقْتَرِبُ",
+     "key": "يَقْتَرِبُ",
+     "en": "comes closer",
+     "base": "اِقْتَرَبَ",
+     "baseEn": "he came closer",
+     "note": "Present tense. With كَانَ before it, it means “was coming closer”.",
+     "ur": "قریب آتا ہے",
+     "root": "ق ر ب",
+     "tr": "yaqtaribu",
+     "form": "present verb · he"
+    },
+    {
+     "w": "مِنْهُ.",
+     "key": "مِنْهُ",
+     "en": "to him, from him",
+     "base": null,
+     "baseEn": null,
+     "note": "مِنْ (from) + ـهُ (him). يَقْتَرِبُ مِنْ = comes close to.",
+     "ur": "اس سے، اس کے (قریب)",
+     "root": null,
+     "tr": "minhu",
+     "form": "preposition + pronoun (him)"
+    }
+   ]
+  },
+  {
+   "t": 40,
+   "ar": "اِرْتَفَعَ الْمَاءُ، فَشَرِبَ الْغُرَابُ وَطَارَ سَعِيدًا.",
+   "en": "The water rose, so the crow drank and flew away happy.",
+   "ur": "پانی اوپر آ گیا، تو کوّے نے پانی پیا اور خوش خوش اُڑ گیا۔",
+   "words": [
+    {
+     "w": "اِرْتَفَعَ",
+     "key": "اِرْتَفَعَ",
+     "en": "rose",
+     "base": "اِرْتَفَعَ",
+     "baseEn": "it rose",
+     "note": "Past-tense verb in its basic “he” form, so nothing is added.",
+     "ur": "اوپر اٹھا، بلند ہوا",
+     "root": "ر ف ع",
+     "tr": "irtafaʿa",
+     "form": "past verb · he"
+    },
+    {
+     "w": "الْمَاءُ،",
+     "key": "الْمَاءُ",
+     "en": "the water",
+     "base": "مَاءٌ",
+     "baseEn": "water",
+     "note": "الـ (the) is added at the front. It ends in ḍammah (ـُ) because it is the one doing the action, or the thing being asked about.",
+     "ur": "پانی",
+     "root": "م و ه",
+     "tr": "al-māʾu",
+     "form": "noun · subject"
+    },
+    {
+     "w": "فَشَرِبَ",
+     "key": "فَشَرِبَ",
+     "en": "so he drank",
+     "base": "شَرِبَ",
+     "baseEn": "he drank",
+     "note": "فَـ (so, then) is joined to the front of شَرِبَ.",
+     "ur": "تو اس نے پیا",
+     "root": "ش ر ب",
+     "tr": "fa-shariba",
+     "form": "so + past verb · he"
+    },
+    {
+     "w": "الْغُرَابُ",
+     "key": "الْغُرَابُ",
+     "en": "the crow",
+     "base": "غُرَابٌ",
+     "baseEn": "crow",
+     "note": "الـ (the) is added at the front. It ends in ḍammah (ـُ) because it is the one doing the action, or the thing being asked about.",
+     "ur": "کوّا",
+     "root": "غ ر ب",
+     "tr": "al-ghurābu",
+     "form": "noun · subject"
+    },
+    {
+     "w": "وَطَارَ",
+     "key": "وَطَارَ",
+     "en": "and flew",
+     "base": "طَارَ",
+     "baseEn": "he flew",
+     "note": "وَ (and) is joined to the front of طَارَ.",
+     "ur": "اور اُڑ گیا",
+     "root": "ط ي ر",
+     "tr": "wa-ṭāra",
+     "form": "and + past verb · he"
+    },
+    {
+     "w": "سَعِيدًا.",
+     "key": "سَعِيدًا",
+     "en": "happy",
+     "base": "سَعِيدٌ",
+     "baseEn": "happy",
+     "note": "It ends in ـًا because it describes the state someone was in when the action happened.",
+     "ur": "خوش",
+     "root": "س ع د",
+     "tr": "saʿīdan",
+     "form": "adjective · state"
+    }
+   ]
+  },
+  {
+   "t": 44,
+   "ar": "قَالَ الْغُرَابُ فِي نَفْسِهِ: مَنْ يُفَكِّرُ يَجِدُ الْحَلَّ.",
+   "en": "The crow said to himself, “Whoever thinks finds the solution.”",
+   "ur": "کوّے نے اپنے دل میں کہا: جو سوچتا ہے وہ حل پا لیتا ہے۔",
+   "words": [
+    {
+     "w": "قَالَ",
+     "key": "قَالَ",
+     "en": "said",
+     "base": "قَالَ",
+     "baseEn": "he said",
+     "note": "Past-tense verb in its basic “he” form, so nothing is added.",
+     "ur": "کہا",
+     "root": "ق و ل",
+     "tr": "qāla",
+     "form": "past verb · he"
+    },
+    {
+     "w": "الْغُرَابُ",
+     "key": "الْغُرَابُ",
+     "en": "the crow",
+     "base": "غُرَابٌ",
+     "baseEn": "crow",
+     "note": "الـ (the) is added at the front. It ends in ḍammah (ـُ) because it is the one doing the action, or the thing being asked about.",
+     "ur": "کوّا",
+     "root": "غ ر ب",
+     "tr": "al-ghurābu",
+     "form": "noun · subject"
+    },
+    {
+     "w": "فِي",
+     "key": "فِي",
+     "en": "in",
+     "base": null,
+     "baseEn": null,
+     "note": "Preposition. The noun after it ends in kasrah.",
+     "ur": "میں",
+     "root": null,
+     "tr": "fī",
+     "form": "preposition"
+    },
+    {
+     "w": "نَفْسِهِ:",
+     "key": "نَفْسِهِ",
+     "en": "himself",
+     "base": "نَفْسٌ",
+     "baseEn": "self",
+     "note": "نَفْس (self) + ـهِ (his). فِي نَفْسِهِ = to himself, in his mind.",
+     "ur": "اپنا دل، اپنا آپ (فِي نَفْسِهِ = اپنے دل میں)",
+     "root": "ن ف س",
+     "tr": "nafsihi",
+     "form": "noun · after preposition + his"
+    },
+    {
+     "w": "مَنْ",
+     "key": "مَنْ",
+     "en": "whoever, the one who",
+     "base": null,
+     "baseEn": null,
+     "note": "Here it is not a question: it means “whoever”. In a question the same word means “who?”.",
+     "ur": "جو، جو کوئی",
+     "root": null,
+     "tr": "man",
+     "form": "pronoun · whoever (not a question here)"
+    },
+    {
+     "w": "يُفَكِّرُ",
+     "key": "يُفَكِّرُ",
+     "en": "thinks",
+     "base": "فَكَّرَ",
+     "baseEn": "he thought",
+     "note": "Present tense. يُـ at the front means “he”.",
+     "ur": "سوچتا ہے",
+     "root": "ف ك ر",
+     "tr": "yufakkiru",
+     "form": "present verb · he"
+    },
+    {
+     "w": "يَجِدُ",
+     "key": "يَجِدُ",
+     "en": "finds",
+     "base": "وَجَدَ",
+     "baseEn": "he found",
+     "note": "Present tense. يَـ at the front means “he”. The و of وَجَدَ drops out in the present.",
+     "ur": "پاتا ہے",
+     "root": "و ج د",
+     "tr": "yajidu",
+     "form": "present verb · he"
+    },
+    {
+     "w": "الْحَلَّ.",
+     "key": "الْحَلَّ",
+     "en": "the solution",
+     "base": "حَلٌّ",
+     "baseEn": "solution",
+     "note": "الـ (the) is added at the front. It ends in fatḥah (ـَ) because the action is done to it (it is the object).",
+     "ur": "حل",
+     "root": "ح ل ل",
+     "tr": "al-ḥalla",
+     "form": "noun · object"
+    }
+   ]
+  }
+ ],
+ "scenes": [
+  {
+   "image": "img/s2-1.webp",
+   "alt": "A thirsty crow flying over trees and houses",
+   "width": 1200,
+   "height": 800,
+   "pins": [
+    {
+     "x": 36,
+     "y": 58,
+     "ar": "غُرَابٌ",
+     "en": "crow"
+    },
+    {
+     "x": 60,
+     "y": 12,
+     "ar": "شَمْسٌ",
+     "en": "sun"
+    },
+    {
+     "x": 84,
+     "y": 62,
+     "ar": "بَيْتٌ",
+     "en": "house"
+    },
+    {
+     "x": 14,
+     "y": 56,
+     "ar": "شَجَرَةٌ",
+     "en": "tree"
+    }
+   ],
+   "fromLine": 0
+  },
+  {
+   "image": "img/s2-2.webp",
+   "alt": "The crow beside a jar with a little water",
+   "width": 1200,
+   "height": 800,
+   "pins": [
+    {
+     "x": 22,
+     "y": 26,
+     "ar": "غُرَابٌ",
+     "en": "crow"
+    },
+    {
+     "x": 76,
+     "y": 12,
+     "ar": "مِنْقَارٌ",
+     "en": "beak"
+    },
+    {
+     "x": 84,
+     "y": 56,
+     "ar": "جَرَّةٌ",
+     "en": "jar"
+    },
+    {
+     "x": 59,
+     "y": 72,
+     "ar": "مَاءٌ",
+     "en": "water"
+    }
+   ],
+   "fromLine": 4
+  },
+  {
+   "image": "img/s2-3.webp",
+   "alt": "The crow dropping stones into the jar",
+   "width": 1200,
+   "height": 800,
+   "pins": [
+    {
+     "x": 76,
+     "y": 16,
+     "ar": "حَجَرٌ",
+     "en": "stone"
+    },
+    {
+     "x": 60,
+     "y": 42,
+     "ar": "مَاءٌ",
+     "en": "water"
+    },
+    {
+     "x": 20,
+     "y": 74,
+     "ar": "حِجَارَةٌ",
+     "en": "stones"
+    },
+    {
+     "x": 86,
+     "y": 74,
+     "ar": "جَرَّةٌ",
+     "en": "jar"
+    }
+   ],
+   "fromLine": 9
+  }
+ ],
+ "vocab": [
+  {
+   "ar": "غُرَابٌ",
+   "en": "crow"
+  },
+  {
+   "ar": "عَطْشَانُ",
+   "en": "thirsty"
+  },
+  {
+   "ar": "جَرَّةٌ",
+   "en": "jar"
+  },
+  {
+   "ar": "مِنْقَارٌ",
+   "en": "beak"
+  },
+  {
+   "ar": "حَجَرٌ / حِجَارَةٌ",
+   "en": "stone / stones"
+  },
+  {
+   "ar": "اِرْتَفَعَ",
+   "en": "it rose"
+  },
+  {
+   "ar": "طَارَ",
+   "en": "he flew"
+  },
+  {
+   "ar": "بَحَثَ عَنْ",
+   "en": "he looked for"
+  },
+  {
+   "ar": "تَعِبَ",
+   "en": "he grew tired"
+  },
+  {
+   "ar": "حَاوَلَ",
+   "en": "he tried"
+  },
+  {
+   "ar": "فَكَّرَ",
+   "en": "he thought"
+  },
+  {
+   "ar": "حَلٌّ",
+   "en": "solution"
+  }
+ ],
+ "questions": [
+  {
+   "ar": "أَيْنَ كَانَ الْمَاءُ؟",
+   "words": [
+    {
+     "w": "أَيْنَ",
+     "key": "أَيْنَ",
+     "en": "where?",
+     "base": null,
+     "baseEn": null,
+     "note": "Question word. Its ending never changes.",
+     "ur": "کہاں؟",
+     "root": null,
+     "tr": "ayna",
+     "form": "question word"
+    },
+    {
+     "w": "كَانَ",
+     "key": "كَانَ",
+     "en": "was",
+     "base": "كَانَ",
+     "baseEn": "he was",
+     "note": "Past-tense verb in its basic “he” form, so nothing is added. With another verb after it (كَانَ يَفْعَلُ) it means “was doing”.",
+     "ur": "تھا",
+     "root": "ك و ن",
+     "tr": "kāna",
+     "form": "past verb · he"
+    },
+    {
+     "w": "الْمَاءُ؟",
+     "key": "الْمَاءُ",
+     "en": "the water",
+     "base": "مَاءٌ",
+     "baseEn": "water",
+     "note": "الـ (the) is added at the front. It ends in ḍammah (ـُ) because it is the one doing the action, or the thing being asked about.",
+     "ur": "پانی",
+     "root": "م و ه",
+     "tr": "al-māʾu",
+     "form": "noun · subject"
+    }
+   ],
+   "clip": "audio/q-s2.mp3",
+   "from": 0,
+   "to": 1.55,
+   "options": [
+    "فِي نَهْرٍ",
+    "فِي بِئْرٍ",
+    "فِي جَرَّةٍ",
+    "فِي بَيْتٍ"
+   ],
+   "answer": 2,
+   "explain": "The question: “Where was the water?” رَأَى جَرَّةً فِيهَا مَاءٌ قَلِيلٌ: he saw a jar with a little water in it."
+  },
+  {
+   "ar": "مَاذَا وَضَعَ الْغُرَابُ فِي الْجَرَّةِ؟",
+   "words": [
+    {
+     "w": "مَاذَا",
+     "key": "مَاذَا",
+     "en": "what? (before a verb)",
+     "base": null,
+     "baseEn": null,
+     "note": "Question word, used before a verb.",
+     "ur": "کیا؟",
+     "root": null,
+     "tr": "mādhā",
+     "form": "question word"
+    },
+    {
+     "w": "وَضَعَ",
+     "key": "وَضَعَ",
+     "en": "put",
+     "base": "وَضَعَ",
+     "baseEn": "he put",
+     "note": "Past-tense verb in its basic “he” form, so nothing is added.",
+     "ur": "رکھا، ڈالا",
+     "root": "و ض ع",
+     "tr": "waḍaʿa",
+     "form": "past verb · he"
+    },
+    {
+     "w": "الْغُرَابُ",
+     "key": "الْغُرَابُ",
+     "en": "the crow",
+     "base": "غُرَابٌ",
+     "baseEn": "crow",
+     "note": "الـ (the) is added at the front. It ends in ḍammah (ـُ) because it is the one doing the action, or the thing being asked about.",
+     "ur": "کوّا",
+     "root": "غ ر ب",
+     "tr": "al-ghurābu",
+     "form": "noun · subject"
+    },
+    {
+     "w": "فِي",
+     "key": "فِي",
+     "en": "in",
+     "base": null,
+     "baseEn": null,
+     "note": "Preposition. The noun after it ends in kasrah.",
+     "ur": "میں",
+     "root": null,
+     "tr": "fī",
+     "form": "preposition"
+    },
+    {
+     "w": "الْجَرَّةِ؟",
+     "key": "الْجَرَّةِ",
+     "en": "the jar",
+     "base": "جَرَّةٌ",
+     "baseEn": "jar",
+     "note": "الـ (the) is added at the front. It ends in kasrah (ـِ) because it comes after a preposition.",
+     "ur": "گھڑا (گھڑے)",
+     "root": "ج ر ر",
+     "tr": "al-jarrati",
+     "form": "noun · after preposition"
+    }
+   ],
+   "clip": "audio/q-s2.mp3",
+   "from": 1.573,
+   "to": 3.78,
+   "options": [
+    "وَرَقًا",
+    "حِجَارَةً صَغِيرَةً",
+    "تُرَابًا",
+    "مَاءً كَثِيرًا"
+   ],
+   "answer": 1,
+   "explain": "The question: “What did the crow put in the jar?” جَمَعَ حِجَارَةً صَغِيرَةً: he gathered small stones."
+  },
+  {
+   "ar": "كَيْفَ كَانَ الْيَوْمُ؟",
+   "words": [
+    {
+     "w": "كَيْفَ",
+     "key": "كَيْفَ",
+     "en": "how?",
+     "base": null,
+     "baseEn": null,
+     "note": "Question word. Its ending never changes.",
+     "ur": "کیسا؟ کیسے؟",
+     "root": null,
+     "tr": "kayfa",
+     "form": "question word"
+    },
+    {
+     "w": "كَانَ",
+     "key": "كَانَ",
+     "en": "was",
+     "base": "كَانَ",
+     "baseEn": "he was",
+     "note": "Past-tense verb in its basic “he” form, so nothing is added. With another verb after it (كَانَ يَفْعَلُ) it means “was doing”.",
+     "ur": "تھا",
+     "root": "ك و ن",
+     "tr": "kāna",
+     "form": "past verb · he"
+    },
+    {
+     "w": "الْيَوْمُ؟",
+     "key": "الْيَوْمُ",
+     "en": "the day",
+     "base": "يَوْمٌ",
+     "baseEn": "day",
+     "note": "الـ (the) is added at the front. It ends in ḍammah (ـُ) because it is the one doing the action, or the thing being asked about.",
+     "ur": "دن",
+     "root": "ي و م",
+     "tr": "al-yawmu",
+     "form": "noun · subject of kāna"
+    }
+   ],
+   "clip": "audio/q-s2.mp3",
+   "from": 3.8,
+   "to": 5.31,
+   "options": [
+    "بَارِدًا",
+    "حَارًّا",
+    "جَمِيلًا",
+    "قَصِيرًا"
+   ],
+   "answer": 1,
+   "explain": "The question: “How was the day?” كَانَ الْيَوْمُ حَارًّا: the day was hot."
+  },
+  {
+   "ar": "لِمَاذَا لَمْ يَشْرَبِ الْغُرَابُ مِنَ الْجَرَّةِ أَوَّلًا؟",
+   "words": [
+    {
+     "w": "لِمَاذَا",
+     "key": "لِمَاذَا",
+     "en": "why?",
+     "base": null,
+     "baseEn": null,
+     "note": "لِـ (for) + مَاذَا (what) = “for what?”, that is, “why?”.",
+     "ur": "کیوں؟",
+     "root": null,
+     "tr": "limādhā",
+     "form": "question word"
+    },
+    {
+     "w": "لَمْ",
+     "key": "لَمْ",
+     "en": "did not (makes the past negative)",
+     "base": null,
+     "baseEn": null,
+     "note": "Comes before a present-tense verb, gives it a past negative meaning and shortens its ending.",
+     "ur": "نہیں (گزرے وقت کے لیے)",
+     "root": null,
+     "tr": "lam",
+     "form": "particle · negative"
+    },
+    {
+     "w": "يَشْرَبِ",
+     "key": "يَشْرَبِ",
+     "en": "drink (short form after لَمْ)",
+     "base": "شَرِبَ",
+     "baseEn": "he drank",
+     "note": "Present tense يَشْرَبُ (“he drinks”). After لَمْ the ending becomes sukūn (يَشْرَبْ); the kasrah here only joins it to الـ in the next word.",
+     "ur": "پیتا (لَمْ يَشْرَبْ = نہ پیا)",
+     "root": "ش ر ب",
+     "tr": "yashrabi",
+     "form": "present verb · he (after lam)"
+    },
+    {
+     "w": "الْغُرَابُ",
+     "key": "الْغُرَابُ",
+     "en": "the crow",
+     "base": "غُرَابٌ",
+     "baseEn": "crow",
+     "note": "الـ (the) is added at the front. It ends in ḍammah (ـُ) because it is the one doing the action, or the thing being asked about.",
+     "ur": "کوّا",
+     "root": "غ ر ب",
+     "tr": "al-ghurābu",
+     "form": "noun · subject"
+    },
+    {
+     "w": "مِنَ",
+     "key": "مِنَ",
+     "en": "from",
+     "base": null,
+     "baseEn": null,
+     "note": "The preposition مِنْ. Its end becomes ـَ only to join smoothly to الـ in the next word.",
+     "ur": "سے",
+     "root": null,
+     "tr": "mina",
+     "form": "preposition"
+    },
+    {
+     "w": "الْجَرَّةِ",
+     "key": "الْجَرَّةِ",
+     "en": "the jar",
+     "base": "جَرَّةٌ",
+     "baseEn": "jar",
+     "note": "الـ (the) is added at the front. It ends in kasrah (ـِ) because it comes after a preposition.",
+     "ur": "گھڑا (گھڑے)",
+     "root": "ج ر ر",
+     "tr": "al-jarrati",
+     "form": "noun · after preposition"
+    },
+    {
+     "w": "أَوَّلًا؟",
+     "key": "أَوَّلًا",
+     "en": "first, at first",
+     "base": null,
+     "baseEn": null,
+     "note": "أَوَّل (first) + ـًا. The ـًا ending turns it into “firstly, at first”.",
+     "ur": "پہلے، شروع میں",
+     "root": "أ و ل",
+     "tr": "awwalan",
+     "form": "adverb"
+    }
+   ],
+   "clip": "audio/q-s2.mp3",
+   "from": 5.333,
+   "to": 8.5,
+   "options": [
+    "لِأَنَّ الْمَاءَ بَعِيدٌ عَنْ مِنْقَارِهِ",
+    "لِأَنَّ الْمَاءَ حَارٌّ",
+    "لِأَنَّ الْجَرَّةَ صَغِيرَةٌ",
+    "لِأَنَّهُ لَيْسَ عَطْشَانَ"
+   ],
+   "answer": 0,
+   "explain": "The question: “Why did the crow not drink from the jar at first?” الْمَاءَ كَانَ بَعِيدًا عَنْ مِنْقَارِهِ: the water was far from his beak."
+  },
+  {
+   "ar": "مَاذَا حَدَثَ لِلْمَاءِ بَعْدَ ذٰلِكَ؟",
+   "words": [
+    {
+     "w": "مَاذَا",
+     "key": "مَاذَا",
+     "en": "what? (before a verb)",
+     "base": null,
+     "baseEn": null,
+     "note": "Question word, used before a verb.",
+     "ur": "کیا؟",
+     "root": null,
+     "tr": "mādhā",
+     "form": "question word"
+    },
+    {
+     "w": "حَدَثَ",
+     "key": "حَدَثَ",
+     "en": "happened",
+     "base": "حَدَثَ",
+     "baseEn": "it happened",
+     "note": "Past-tense verb in its basic “he” form, so nothing is added.",
+     "ur": "ہوا، پیش آیا",
+     "root": "ح د ث",
+     "tr": "ḥadatha",
+     "form": "past verb · he"
+    },
+    {
+     "w": "لِلْمَاءِ",
+     "key": "لِلْمَاءِ",
+     "en": "to the water",
+     "base": "مَاءٌ",
+     "baseEn": "water",
+     "note": "لِـ (to, for) + الْمَاء (the water). The alif of الـ is dropped in writing, and the word ends in kasrah because of لِـ.",
+     "ur": "پانی کو، پانی کے ساتھ",
+     "root": "م و ه",
+     "tr": "li-l-māʾi",
+     "form": "preposition + noun"
+    },
+    {
+     "w": "بَعْدَ",
+     "key": "بَعْدَ",
+     "en": "after",
+     "base": null,
+     "baseEn": null,
+     "note": "A time word. The noun after it ends in kasrah.",
+     "ur": "کے بعد",
+     "root": "ب ع د",
+     "tr": "baʿda",
+     "form": "time word (after)"
+    },
+    {
+     "w": "ذٰلِكَ؟",
+     "key": "ذٰلِكَ",
+     "en": "that",
+     "base": null,
+     "baseEn": null,
+     "note": "Pointing word for something far or already mentioned.",
+     "ur": "وہ، اُس",
+     "root": null,
+     "tr": "dhālika",
+     "form": "pointing word (that)"
+    }
+   ],
+   "clip": "audio/q-s2.mp3",
+   "from": 8.52,
+   "to": 10.64,
+   "options": [
+    "نَزَلَ",
+    "خَرَجَ مِنَ الْجَرَّةِ",
+    "اِرْتَفَعَ",
+    "صَارَ حَارًّا"
+   ],
+   "answer": 2,
+   "explain": "The question: “What happened to the water after that?” اِرْتَفَعَ الْمَاءُ: the water rose."
+  }
+ ],
+ "sayIt": "Answer aloud: لِمَاذَا وَضَعَ الْغُرَابُ الْحِجَارَةَ فِي الْجَرَّةِ؟"
+}

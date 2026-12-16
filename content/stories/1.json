@@ -1,0 +1,1947 @@
+{
+ "id": 1,
+ "title": "The lion and the mouse",
+ "titleAr": "الْأَسَدُ وَالْفَأْرُ",
+ "intro": "A small favour comes back when it is needed most. Mostly past-tense verbs.",
+ "audio": "audio/s1.mp3",
+ "lines": [
+  {
+   "t": 0,
+   "ar": "كَانَ أَسَدٌ نَائِمًا فِي الْغَابَةِ.",
+   "en": "A lion was sleeping in the forest.",
+   "ur": "ایک شیر جنگل میں سو رہا تھا۔",
+   "words": [
+    {
+     "w": "كَانَ",
+     "key": "كَانَ",
+     "en": "was",
+     "base": "كَانَ",
+     "baseEn": "he was",
+     "note": "Past-tense verb in its basic “he” form, so nothing is added. With another verb after it (كَانَ يَفْعَلُ) it means “was doing”.",
+     "ur": "تھا",
+     "root": "ك و ن",
+     "tr": "kāna",
+     "form": "past verb · he"
+    },
+    {
+     "w": "أَسَدٌ",
+     "key": "أَسَدٌ",
+     "en": "a lion",
+     "base": "أَسَدٌ",
+     "baseEn": "lion",
+     "note": "It has no الـ, so it ends in tanwīn (ـٌ) and means “a …”. It is the subject of كَانَ.",
+     "ur": "ایک شیر",
+     "root": "ء س د",
+     "tr": "asadun",
+     "form": "noun · subject of kāna"
+    },
+    {
+     "w": "نَائِمًا",
+     "key": "نَائِمًا",
+     "en": "sleeping",
+     "base": "نَائِمٌ",
+     "baseEn": "sleeping",
+     "note": "It ends in ـًا because it tells what the subject of كَانَ was. كَانَ makes this word end that way.",
+     "ur": "سویا ہوا، سو رہا",
+     "root": "ن و م",
+     "tr": "nāʾiman",
+     "form": "adjective · after kāna"
+    },
+    {
+     "w": "فِي",
+     "key": "فِي",
+     "en": "in",
+     "base": null,
+     "baseEn": null,
+     "note": "Preposition. The noun after it ends in kasrah.",
+     "ur": "میں",
+     "root": null,
+     "tr": "fī",
+     "form": "preposition"
+    },
+    {
+     "w": "الْغَابَةِ.",
+     "key": "الْغَابَةِ",
+     "en": "the forest",
+     "base": "غَابَةٌ",
+     "baseEn": "forest",
+     "note": "الـ (the) is added at the front. It ends in kasrah (ـِ) because it comes after a preposition.",
+     "ur": "جنگل",
+     "root": "غ ي ب",
+     "tr": "al-ghābati",
+     "form": "noun · after preposition"
+    }
+   ]
+  },
+  {
+   "t": 2.667,
+   "ar": "كَانَ الْيَوْمُ حَارًّا، وَكَانَتِ الْغَابَةُ هَادِئَةً.",
+   "en": "The day was hot, and the forest was quiet.",
+   "ur": "دن گرم تھا، اور جنگل خاموش تھا۔",
+   "words": [
+    {
+     "w": "كَانَ",
+     "key": "كَانَ",
+     "en": "was",
+     "base": "كَانَ",
+     "baseEn": "he was",
+     "note": "Past-tense verb in its basic “he” form, so nothing is added. With another verb after it (كَانَ يَفْعَلُ) it means “was doing”.",
+     "ur": "تھا",
+     "root": "ك و ن",
+     "tr": "kāna",
+     "form": "past verb · he"
+    },
+    {
+     "w": "الْيَوْمُ",
+     "key": "الْيَوْمُ",
+     "en": "the day",
+     "base": "يَوْمٌ",
+     "baseEn": "day",
+     "note": "الـ (the) is added at the front. It ends in ḍammah (ـُ) because it is the subject of كَانَ.",
+     "ur": "دن",
+     "root": "ي و م",
+     "tr": "al-yawmu",
+     "form": "noun · subject of kāna"
+    },
+    {
+     "w": "حَارًّا،",
+     "key": "حَارًّا",
+     "en": "hot",
+     "base": "حَارٌّ",
+     "baseEn": "hot",
+     "note": "It ends in ـًا because it tells what the subject of كَانَ was. كَانَ makes this word end that way.",
+     "ur": "گرم",
+     "root": "ح ر ر",
+     "tr": "ḥārran",
+     "form": "adjective · after kāna"
+    },
+    {
+     "w": "وَكَانَتِ",
+     "key": "وَكَانَتِ",
+     "en": "and (it) was",
+     "base": "كَانَ",
+     "baseEn": "he was",
+     "note": "وَ (and) + كَانَتْ, the “she” form of كَانَ, used because the next noun is feminine. The kasrah at the end only joins it to الـ in the next word.",
+     "ur": "اور (وہ) تھی / تھا",
+     "root": "ك و ن",
+     "tr": "wa-kānati",
+     "form": "and + past verb · she"
+    },
+    {
+     "w": "الْغَابَةُ",
+     "key": "الْغَابَةُ",
+     "en": "the forest",
+     "base": "غَابَةٌ",
+     "baseEn": "forest",
+     "note": "الـ (the) is added at the front. It ends in ḍammah (ـُ) because it is the subject of كَانَتْ.",
+     "ur": "جنگل",
+     "root": "غ ي ب",
+     "tr": "al-ghābatu",
+     "form": "noun · subject of kāna"
+    },
+    {
+     "w": "هَادِئَةً.",
+     "key": "هَادِئَةً",
+     "en": "quiet",
+     "base": "هَادِئٌ",
+     "baseEn": "quiet",
+     "note": "Feminine (ـَة) to match الْغَابَة. It ends in ـً because it tells what the subject of كَانَتْ was.",
+     "ur": "خاموش، پُرسکون",
+     "root": "ه د ء",
+     "tr": "hādiʾatan",
+     "form": "adjective (f.) · after kāna"
+    }
+   ]
+  },
+  {
+   "t": 6.64,
+   "ar": "جَاءَ فَأْرٌ صَغِيرٌ وَلَعِبَ عَلَى ظَهْرِهِ.",
+   "en": "A little mouse came and played on his back.",
+   "ur": "ایک چھوٹا چوہا آیا اور اس کی پیٹھ پر کھیلا۔",
+   "words": [
+    {
+     "w": "جَاءَ",
+     "key": "جَاءَ",
+     "en": "came",
+     "base": "جَاءَ",
+     "baseEn": "he came",
+     "note": "Past-tense verb in its basic “he” form, so nothing is added.",
+     "ur": "آیا",
+     "root": "ج ي ء",
+     "tr": "jāʾa",
+     "form": "past verb · he"
+    },
+    {
+     "w": "فَأْرٌ",
+     "key": "فَأْرٌ",
+     "en": "a mouse",
+     "base": "فَأْرٌ",
+     "baseEn": "mouse",
+     "note": "It has no الـ, so it ends in tanwīn (ـٌ) and means “a …”. It is the one doing the action.",
+     "ur": "ایک چوہا",
+     "root": "ف ء ر",
+     "tr": "faʾrun",
+     "form": "noun · subject"
+    },
+    {
+     "w": "صَغِيرٌ",
+     "key": "صَغِيرٌ",
+     "en": "small",
+     "base": "صَغِيرٌ",
+     "baseEn": "small",
+     "note": "It describes فَأْرٌ, so it comes after it and copies its ending (ـٌ).",
+     "ur": "چھوٹا",
+     "root": "ص غ ر",
+     "tr": "ṣaghīrun",
+     "form": "adjective"
+    },
+    {
+     "w": "وَلَعِبَ",
+     "key": "وَلَعِبَ",
+     "en": "and played",
+     "base": "لَعِبَ",
+     "baseEn": "he played",
+     "note": "وَ (and) is joined to the front of لَعِبَ.",
+     "ur": "اور کھیلا",
+     "root": "ل ع ب",
+     "tr": "wa-laʿiba",
+     "form": "and + past verb · he"
+    },
+    {
+     "w": "عَلَى",
+     "key": "عَلَى",
+     "en": "on",
+     "base": null,
+     "baseEn": null,
+     "note": "Preposition. The noun after it ends in kasrah.",
+     "ur": "پر",
+     "root": null,
+     "tr": "ʿalā",
+     "form": "preposition"
+    },
+    {
+     "w": "ظَهْرِهِ.",
+     "key": "ظَهْرِهِ",
+     "en": "his back",
+     "base": "ظَهْرٌ",
+     "baseEn": "back",
+     "note": "ظَهْر (back) + ـهِ (his). It ends in kasrah because it follows عَلَى.",
+     "ur": "اس کی پیٹھ",
+     "root": "ظ ه ر",
+     "tr": "ẓahrihi",
+     "form": "noun + his · after preposition"
+    }
+   ]
+  },
+  {
+   "t": 9.8,
+   "ar": "اِسْتَيْقَظَ الْأَسَدُ غَاضِبًا وَأَمْسَكَ الْفَأْرَ.",
+   "en": "The lion woke up angry and seized the mouse.",
+   "ur": "شیر غصے میں جاگ اٹھا اور اس نے چوہے کو پکڑ لیا۔",
+   "words": [
+    {
+     "w": "اِسْتَيْقَظَ",
+     "key": "اِسْتَيْقَظَ",
+     "en": "woke up",
+     "base": "اِسْتَيْقَظَ",
+     "baseEn": "he woke up",
+     "note": "Past-tense verb in its basic “he” form, so nothing is added.",
+     "ur": "جاگ اٹھا",
+     "root": "ي ق ظ",
+     "tr": "istayqaẓa",
+     "form": "past verb · he"
+    },
+    {
+     "w": "الْأَسَدُ",
+     "key": "الْأَسَدُ",
+     "en": "the lion",
+     "base": "أَسَدٌ",
+     "baseEn": "lion",
+     "note": "الـ (the) is added at the front. It ends in ḍammah (ـُ) because it is the one doing the action, or the thing being asked about.",
+     "ur": "شیر",
+     "root": "ء س د",
+     "tr": "al-ʾasadu",
+     "form": "noun · subject"
+    },
+    {
+     "w": "غَاضِبًا",
+     "key": "غَاضِبًا",
+     "en": "angry",
+     "base": "غَاضِبٌ",
+     "baseEn": "angry",
+     "note": "It ends in ـًا because it describes the state someone was in when the action happened.",
+     "ur": "غصے میں، ناراض",
+     "root": "غ ض ب",
+     "tr": "ghāḍiban",
+     "form": "adjective · state (ḥāl)"
+    },
+    {
+     "w": "وَأَمْسَكَ",
+     "key": "وَأَمْسَكَ",
+     "en": "and seized",
+     "base": "أَمْسَكَ",
+     "baseEn": "he seized, held",
+     "note": "وَ (and) is joined to the front of أَمْسَكَ.",
+     "ur": "اور پکڑ لیا",
+     "root": "م س ك",
+     "tr": "wa-ʾamsaka",
+     "form": "and + past verb · he"
+    },
+    {
+     "w": "الْفَأْرَ.",
+     "key": "الْفَأْرَ",
+     "en": "the mouse",
+     "base": "فَأْرٌ",
+     "baseEn": "mouse",
+     "note": "الـ (the) is added at the front. It ends in fatḥah (ـَ) because the action is done to it (it is the object).",
+     "ur": "چوہے کو",
+     "root": "ف ء ر",
+     "tr": "al-faʾra",
+     "form": "noun · object"
+    }
+   ]
+  },
+  {
+   "t": 13.36,
+   "ar": "خَافَ الْفَأْرُ كَثِيرًا وَبَكَى.",
+   "en": "The mouse was very afraid and cried.",
+   "ur": "چوہا بہت ڈر گیا اور رو پڑا۔",
+   "words": [
+    {
+     "w": "خَافَ",
+     "key": "خَافَ",
+     "en": "was afraid",
+     "base": "خَافَ",
+     "baseEn": "he was afraid",
+     "note": "Past-tense verb in its basic “he” form, so nothing is added.",
+     "ur": "ڈر گیا",
+     "root": "خ و ف",
+     "tr": "khāfa",
+     "form": "past verb · he"
+    },
+    {
+     "w": "الْفَأْرُ",
+     "key": "الْفَأْرُ",
+     "en": "the mouse",
+     "base": "فَأْرٌ",
+     "baseEn": "mouse",
+     "note": "الـ (the) is added at the front. It ends in ḍammah (ـُ) because it is the one doing the action, or the thing being asked about.",
+     "ur": "چوہا",
+     "root": "ف ء ر",
+     "tr": "al-faʾru",
+     "form": "noun · subject"
+    },
+    {
+     "w": "كَثِيرًا",
+     "key": "كَثِيرًا",
+     "en": "a lot",
+     "base": "كَثِيرٌ",
+     "baseEn": "much, many",
+     "note": "كَثِير + ـًا. The ـًا ending turns it into “a lot”.",
+     "ur": "بہت",
+     "root": "ك ث ر",
+     "tr": "kathīran",
+     "form": "adverb"
+    },
+    {
+     "w": "وَبَكَى.",
+     "key": "وَبَكَى",
+     "en": "and cried",
+     "base": "بَكَى",
+     "baseEn": "he cried",
+     "note": "وَ (and) is joined to the front of بَكَى, a past-tense verb.",
+     "ur": "اور رویا",
+     "root": "ب ك ي",
+     "tr": "wa-bakā",
+     "form": "and + past verb · he"
+    }
+   ]
+  },
+  {
+   "t": 15.947,
+   "ar": "قَالَ الْفَأْرُ: اُتْرُكْنِي، وَسَأُسَاعِدُكَ يَوْمًا.",
+   "en": "The mouse said, “Let me go, and one day I will help you.”",
+   "ur": "چوہے نے کہا: مجھے چھوڑ دو، اور میں کسی دن تمہاری مدد کروں گا۔",
+   "words": [
+    {
+     "w": "قَالَ",
+     "key": "قَالَ",
+     "en": "said",
+     "base": "قَالَ",
+     "baseEn": "he said",
+     "note": "Past-tense verb in its basic “he” form, so nothing is added.",
+     "ur": "کہا",
+     "root": "ق و ل",
+     "tr": "qāla",
+     "form": "past verb · he"
+    },
+    {
+     "w": "الْفَأْرُ:",
+     "key": "الْفَأْرُ",
+     "en": "the mouse",
+     "base": "فَأْرٌ",
+     "baseEn": "mouse",
+     "note": "الـ (the) is added at the front. It ends in ḍammah (ـُ) because it is the one doing the action, or the thing being asked about.",
+     "ur": "چوہا",
+     "root": "ف ء ر",
+     "tr": "al-faʾru",
+     "form": "noun · subject"
+    },
+    {
+     "w": "اُتْرُكْنِي،",
+     "key": "اُتْرُكْنِي",
+     "en": "let me go",
+     "base": "تَرَكَ",
+     "baseEn": "he left, let go",
+     "note": "Command form of تَرَكَ: اُتْرُكْ (leave!) + ـنِي (me).",
+     "ur": "مجھے چھوڑ دو",
+     "root": "ت ر ك",
+     "tr": "utruknī",
+     "form": "command · you (m.) + me"
+    },
+    {
+     "w": "وَسَأُسَاعِدُكَ",
+     "key": "وَسَأُسَاعِدُكَ",
+     "en": "and I will help you",
+     "base": "سَاعَدَ",
+     "baseEn": "he helped",
+     "note": "Four parts: وَ (and) + سَـ (will) + أُسَاعِدُ (I help) + ـكَ (you).",
+     "ur": "اور میں تمہاری مدد کروں گا",
+     "root": "س ع د",
+     "tr": "wa-sa-ʾusāʿiduka",
+     "form": "and + future verb · I + you"
+    },
+    {
+     "w": "يَوْمًا.",
+     "key": "يَوْمًا",
+     "en": "one day, some day",
+     "base": "يَوْمٌ",
+     "baseEn": "day",
+     "note": "يَوْم + ـًا. This ending makes it a time expression: “some day”.",
+     "ur": "کسی دن",
+     "root": "ي و م",
+     "tr": "yawman",
+     "form": "noun · time expression"
+    }
+   ]
+  },
+  {
+   "t": 19.64,
+   "ar": "قَالَ الْأَسَدُ: أَنْتَ صَغِيرٌ جِدًّا، فَكَيْفَ تُسَاعِدُنِي؟",
+   "en": "The lion said, “You are very small, so how will you help me?”",
+   "ur": "شیر نے کہا: تم بہت چھوٹے ہو، تو تم میری مدد کیسے کرو گے؟",
+   "words": [
+    {
+     "w": "قَالَ",
+     "key": "قَالَ",
+     "en": "said",
+     "base": "قَالَ",
+     "baseEn": "he said",
+     "note": "Past-tense verb in its basic “he” form, so nothing is added.",
+     "ur": "کہا",
+     "root": "ق و ل",
+     "tr": "qāla",
+     "form": "past verb · he"
+    },
+    {
+     "w": "الْأَسَدُ:",
+     "key": "الْأَسَدُ",
+     "en": "the lion",
+     "base": "أَسَدٌ",
+     "baseEn": "lion",
+     "note": "الـ (the) is added at the front. It ends in ḍammah (ـُ) because it is the one doing the action, or the thing being asked about.",
+     "ur": "شیر",
+     "root": "ء س د",
+     "tr": "al-ʾasadu",
+     "form": "noun · subject"
+    },
+    {
+     "w": "أَنْتَ",
+     "key": "أَنْتَ",
+     "en": "you (to a man)",
+     "base": null,
+     "baseEn": null,
+     "note": "The pronoun “you” for one male.",
+     "ur": "تم (مرد سے)",
+     "root": null,
+     "tr": "anta",
+     "form": "pronoun"
+    },
+    {
+     "w": "صَغِيرٌ",
+     "key": "صَغِيرٌ",
+     "en": "small",
+     "base": "صَغِيرٌ",
+     "baseEn": "small",
+     "note": "It describes فَأْرٌ, so it comes after it and copies its ending (ـٌ).",
+     "ur": "چھوٹا",
+     "root": "ص غ ر",
+     "tr": "ṣaghīrun",
+     "form": "adjective"
+    },
+    {
+     "w": "جِدًّا،",
+     "key": "جِدًّا",
+     "en": "very",
+     "base": null,
+     "baseEn": null,
+     "note": "Comes after the word it strengthens: صَغِيرٌ جِدًّا = very small.",
+     "ur": "بہت",
+     "root": "ج د د",
+     "tr": "jiddan",
+     "form": "adverb"
+    },
+    {
+     "w": "فَكَيْفَ",
+     "key": "فَكَيْفَ",
+     "en": "so how?",
+     "base": null,
+     "baseEn": null,
+     "note": "فَـ (so) + كَيْفَ (how).",
+     "ur": "تو کیسے؟",
+     "root": null,
+     "tr": "fa-kayfa",
+     "form": "so + question word"
+    },
+    {
+     "w": "تُسَاعِدُنِي؟",
+     "key": "تُسَاعِدُنِي",
+     "en": "you help me",
+     "base": "سَاعَدَ",
+     "baseEn": "he helped",
+     "note": "تُسَاعِدُ (you help) + ـنِي (me). تُـ at the front means “you”.",
+     "ur": "تم میری مدد کرتے ہو / کرو گے",
+     "root": "س ع د",
+     "tr": "tusāʿidunī",
+     "form": "present verb · you (m.) + me"
+    }
+   ]
+  },
+  {
+   "t": 23.84,
+   "ar": "ضَحِكَ الْأَسَدُ وَتَرَكَهُ.",
+   "en": "The lion laughed and let him go.",
+   "ur": "شیر ہنسا اور اس نے اسے چھوڑ دیا۔",
+   "words": [
+    {
+     "w": "ضَحِكَ",
+     "key": "ضَحِكَ",
+     "en": "laughed",
+     "base": "ضَحِكَ",
+     "baseEn": "he laughed",
+     "note": "Past-tense verb in its basic “he” form, so nothing is added.",
+     "ur": "ہنسا",
+     "root": "ض ح ك",
+     "tr": "ḍaḥika",
+     "form": "past verb · he"
+    },
+    {
+     "w": "الْأَسَدُ",
+     "key": "الْأَسَدُ",
+     "en": "the lion",
+     "base": "أَسَدٌ",
+     "baseEn": "lion",
+     "note": "الـ (the) is added at the front. It ends in ḍammah (ـُ) because it is the one doing the action, or the thing being asked about.",
+     "ur": "شیر",
+     "root": "ء س د",
+     "tr": "al-ʾasadu",
+     "form": "noun · subject"
+    },
+    {
+     "w": "وَتَرَكَهُ.",
+     "key": "وَتَرَكَهُ",
+     "en": "and let him go",
+     "base": "تَرَكَ",
+     "baseEn": "he left, let go",
+     "note": "Three parts: وَ (and) + تَرَكَ (left) + ـهُ (him).",
+     "ur": "اور اسے چھوڑ دیا",
+     "root": "ت ر ك",
+     "tr": "wa-tarakahu",
+     "form": "and + past verb · he + him"
+    }
+   ]
+  },
+  {
+   "t": 26.08,
+   "ar": "شَكَرَ الْفَأْرُ الْأَسَدَ وَرَجَعَ إِلَى بَيْتِهِ.",
+   "en": "The mouse thanked the lion and went back to his home.",
+   "ur": "چوہے نے شیر کا شکریہ ادا کیا اور وہ اپنے گھر لوٹ گیا۔",
+   "words": [
+    {
+     "w": "شَكَرَ",
+     "key": "شَكَرَ",
+     "en": "thanked",
+     "base": "شَكَرَ",
+     "baseEn": "he thanked",
+     "note": "Past-tense verb in its basic “he” form, so nothing is added.",
+     "ur": "شکریہ ادا کیا",
+     "root": "ش ك ر",
+     "tr": "shakara",
+     "form": "past verb · he"
+    },
+    {
+     "w": "الْفَأْرُ",
+     "key": "الْفَأْرُ",
+     "en": "the mouse",
+     "base": "فَأْرٌ",
+     "baseEn": "mouse",
+     "note": "الـ (the) is added at the front. It ends in ḍammah (ـُ) because it is the one doing the action, or the thing being asked about.",
+     "ur": "چوہا",
+     "root": "ف ء ر",
+     "tr": "al-faʾru",
+     "form": "noun · subject"
+    },
+    {
+     "w": "الْأَسَدَ",
+     "key": "الْأَسَدَ",
+     "en": "the lion",
+     "base": "أَسَدٌ",
+     "baseEn": "lion",
+     "note": "الـ (the) is added at the front. It ends in fatḥah (ـَ) because the action is done to it (it is the object).",
+     "ur": "شیر کو",
+     "root": "ء س د",
+     "tr": "al-ʾasada",
+     "form": "noun · object"
+    },
+    {
+     "w": "وَرَجَعَ",
+     "key": "وَرَجَعَ",
+     "en": "and returned",
+     "base": "رَجَعَ",
+     "baseEn": "he returned",
+     "note": "وَ (and) is joined to the front of رَجَعَ, a past-tense verb.",
+     "ur": "اور لوٹ گیا، واپس گیا",
+     "root": "ر ج ع",
+     "tr": "wa-rajaʿa",
+     "form": "and + past verb · he"
+    },
+    {
+     "w": "إِلَى",
+     "key": "إِلَى",
+     "en": "to",
+     "base": null,
+     "baseEn": null,
+     "note": "Preposition. The noun after it ends in kasrah.",
+     "ur": "کی طرف، تک",
+     "root": null,
+     "tr": "ilā",
+     "form": "preposition"
+    },
+    {
+     "w": "بَيْتِهِ.",
+     "key": "بَيْتِهِ",
+     "en": "his home",
+     "base": "بَيْتٌ",
+     "baseEn": "house",
+     "note": "بَيْت (house) + ـهِ (his). Kasrah because it comes after a preposition.",
+     "ur": "اس کا گھر",
+     "root": "ب ي ت",
+     "tr": "baytihi",
+     "form": "noun + his · after preposition"
+    }
+   ]
+  },
+  {
+   "t": 29.24,
+   "ar": "بَعْدَ أَيَّامٍ وَقَعَ الْأَسَدُ فِي شَبَكَةِ صَيَّادٍ.",
+   "en": "Some days later the lion fell into a hunter’s net.",
+   "ur": "کچھ دنوں کے بعد شیر ایک شکاری کے جال میں جا گرا۔",
+   "words": [
+    {
+     "w": "بَعْدَ",
+     "key": "بَعْدَ",
+     "en": "after",
+     "base": null,
+     "baseEn": null,
+     "note": "A time word. The noun after it ends in kasrah.",
+     "ur": "کے بعد",
+     "root": "ب ع د",
+     "tr": "baʿda",
+     "form": "time word (after)"
+    },
+    {
+     "w": "أَيَّامٍ",
+     "key": "أَيَّامٍ",
+     "en": "days",
+     "base": "يَوْمٌ",
+     "baseEn": "day",
+     "note": "Plural of يَوْم (day). It ends in ـٍ because it comes after بَعْدَ and has no الـ.",
+     "ur": "کچھ دن",
+     "root": "ي و م",
+     "tr": "ayyāmin",
+     "form": "noun (plural) · after baʿda"
+    },
+    {
+     "w": "وَقَعَ",
+     "key": "وَقَعَ",
+     "en": "fell",
+     "base": "وَقَعَ",
+     "baseEn": "he fell",
+     "note": "Past-tense verb in its basic “he” form, so nothing is added.",
+     "ur": "گرا، گر پڑا",
+     "root": "و ق ع",
+     "tr": "waqaʿa",
+     "form": "past verb · he"
+    },
+    {
+     "w": "الْأَسَدُ",
+     "key": "الْأَسَدُ",
+     "en": "the lion",
+     "base": "أَسَدٌ",
+     "baseEn": "lion",
+     "note": "الـ (the) is added at the front. It ends in ḍammah (ـُ) because it is the one doing the action, or the thing being asked about.",
+     "ur": "شیر",
+     "root": "ء س د",
+     "tr": "al-ʾasadu",
+     "form": "noun · subject"
+    },
+    {
+     "w": "فِي",
+     "key": "فِي",
+     "en": "in",
+     "base": null,
+     "baseEn": null,
+     "note": "Preposition. The noun after it ends in kasrah.",
+     "ur": "میں",
+     "root": null,
+     "tr": "fī",
+     "form": "preposition"
+    },
+    {
+     "w": "شَبَكَةِ",
+     "key": "شَبَكَةِ",
+     "en": "a net of",
+     "base": "شَبَكَةٌ",
+     "baseEn": "net",
+     "note": "Kasrah because it follows فِي. No tanwīn because it is the first word of a possessive pair: شَبَكَةِ صَيَّادٍ = a hunter’s net.",
+     "ur": "(کسی کا) جال",
+     "root": "ش ب ك",
+     "tr": "shabakati",
+     "form": "noun · after preposition, first of a possessive pair"
+    },
+    {
+     "w": "صَيَّادٍ.",
+     "key": "صَيَّادٍ",
+     "en": "a hunter",
+     "base": "صَيَّادٌ",
+     "baseEn": "hunter",
+     "note": "Second word of a possessive pair, so it ends in ـٍ.",
+     "ur": "ایک شکاری (کا)",
+     "root": "ص ي د",
+     "tr": "ṣayyādin",
+     "form": "noun · owner in a possessive pair"
+    }
+   ]
+  },
+  {
+   "t": 32.88,
+   "ar": "كَانَتِ الشَّبَكَةُ قَوِيَّةً، وَلَمْ يَسْتَطِعِ الْأَسَدُ أَنْ يَخْرُجَ.",
+   "en": "The net was strong, and the lion could not get out.",
+   "ur": "جال مضبوط تھا، اور شیر باہر نہ نکل سکا۔",
+   "words": [
+    {
+     "w": "كَانَتِ",
+     "key": "كَانَتِ",
+     "en": "(it) was",
+     "base": "كَانَ",
+     "baseEn": "he was",
+     "note": "كَانَتْ is the “she” form of كَانَ, used because the next noun is feminine. The kasrah at the end only joins it to الـ in the next word.",
+     "ur": "(وہ) تھی / تھا",
+     "root": "ك و ن",
+     "tr": "kānati",
+     "form": "past verb · she"
+    },
+    {
+     "w": "الشَّبَكَةُ",
+     "key": "الشَّبَكَةُ",
+     "en": "the net",
+     "base": "شَبَكَةٌ",
+     "baseEn": "net",
+     "note": "الـ (the) is added at the front. It ends in ḍammah (ـُ) because it is the subject of كَانَتْ.",
+     "ur": "جال",
+     "root": "ش ب ك",
+     "tr": "ash-shabakatu",
+     "form": "noun · subject of kāna"
+    },
+    {
+     "w": "قَوِيَّةً،",
+     "key": "قَوِيَّةً",
+     "en": "strong",
+     "base": "قَوِيٌّ",
+     "baseEn": "strong",
+     "note": "Feminine (ـَة) to match الشَّبَكَة. It ends in ـً because it tells what the subject of كَانَتْ was.",
+     "ur": "مضبوط",
+     "root": "ق و ي",
+     "tr": "qawiyyatan",
+     "form": "adjective (f.) · after kāna"
+    },
+    {
+     "w": "وَلَمْ",
+     "key": "وَلَمْ",
+     "en": "and did not",
+     "base": null,
+     "baseEn": null,
+     "note": "وَ (and) + لَمْ. لَمْ comes before a present-tense verb, gives it a past negative meaning and shortens its ending.",
+     "ur": "اور نہیں (ماضی میں)",
+     "root": null,
+     "tr": "wa-lam",
+     "form": "and + negative particle"
+    },
+    {
+     "w": "يَسْتَطِعِ",
+     "key": "يَسْتَطِعِ",
+     "en": "could",
+     "base": "اِسْتَطَاعَ",
+     "baseEn": "he was able",
+     "note": "Present tense يَسْتَطِيعُ (“he can”). After لَمْ it is shortened to يَسْتَطِعْ; the kasrah here only joins it to الـ in the next word.",
+     "ur": "کر سکا",
+     "root": "ط و ع",
+     "tr": "yastaṭiʿi",
+     "form": "present verb · he, shortened after lam"
+    },
+    {
+     "w": "الْأَسَدُ",
+     "key": "الْأَسَدُ",
+     "en": "the lion",
+     "base": "أَسَدٌ",
+     "baseEn": "lion",
+     "note": "الـ (the) is added at the front. It ends in ḍammah (ـُ) because it is the one doing the action, or the thing being asked about.",
+     "ur": "شیر",
+     "root": "ء س د",
+     "tr": "al-ʾasadu",
+     "form": "noun · subject"
+    },
+    {
+     "w": "أَنْ",
+     "key": "أَنْ",
+     "en": "that (links to a verb)",
+     "base": null,
+     "baseEn": null,
+     "note": "Links two parts of a sentence: بَعْدَ أَنْ خَرَجَ = “after he came out”.",
+     "ur": "کہ (فعل سے جوڑتا ہے)",
+     "root": null,
+     "tr": "an",
+     "form": "particle"
+    },
+    {
+     "w": "يَخْرُجَ.",
+     "key": "يَخْرُجَ",
+     "en": "get out",
+     "base": "خَرَجَ",
+     "baseEn": "he went out",
+     "note": "Present tense يَخْرُجُ. It ends in fatḥah because it follows أَنْ.",
+     "ur": "(کہ وہ) باہر نکلے",
+     "root": "خ ر ج",
+     "tr": "yakhruja",
+     "form": "present verb · he, after an"
+    }
+   ]
+  },
+  {
+   "t": 37.08,
+   "ar": "صَاحَ الْأَسَدُ بِصَوْتٍ عَالٍ.",
+   "en": "The lion cried out in a loud voice.",
+   "ur": "شیر اونچی آواز سے چلّایا۔",
+   "words": [
+    {
+     "w": "صَاحَ",
+     "key": "صَاحَ",
+     "en": "shouted",
+     "base": "صَاحَ",
+     "baseEn": "he shouted",
+     "note": "Past-tense verb in its basic “he” form, so nothing is added.",
+     "ur": "چلّایا، چیخا",
+     "root": "ص ي ح",
+     "tr": "ṣāḥa",
+     "form": "past verb · he"
+    },
+    {
+     "w": "الْأَسَدُ",
+     "key": "الْأَسَدُ",
+     "en": "the lion",
+     "base": "أَسَدٌ",
+     "baseEn": "lion",
+     "note": "الـ (the) is added at the front. It ends in ḍammah (ـُ) because it is the one doing the action, or the thing being asked about.",
+     "ur": "شیر",
+     "root": "ء س د",
+     "tr": "al-ʾasadu",
+     "form": "noun · subject"
+    },
+    {
+     "w": "بِصَوْتٍ",
+     "key": "بِصَوْتٍ",
+     "en": "in a voice",
+     "base": "صَوْتٌ",
+     "baseEn": "voice, sound",
+     "note": "بِـ (with) + صَوْت. Kasrah (ـٍ) because it follows بِـ.",
+     "ur": "آواز سے",
+     "root": "ص و ت",
+     "tr": "bi-ṣawtin",
+     "form": "preposition + noun"
+    },
+    {
+     "w": "عَالٍ.",
+     "key": "عَالٍ",
+     "en": "loud, high",
+     "base": "عَالٍ",
+     "baseEn": "high, loud",
+     "note": "An adjective for صَوْتٍ. Its full form is الْعَالِي; without الـ the final ي drops out and the word ends in ـٍ.",
+     "ur": "اونچی، بلند",
+     "root": "ع ل و",
+     "tr": "ʿālin",
+     "form": "adjective"
+    }
+   ]
+  },
+  {
+   "t": 39.52,
+   "ar": "سَمِعَتِ الْحَيَوَانَاتُ صَوْتَهُ، وَلٰكِنَّهَا خَافَتْ وَلَمْ تَأْتِ.",
+   "en": "The animals heard his voice, but they were afraid and did not come.",
+   "ur": "جانوروں نے اس کی آواز سنی، لیکن وہ ڈر گئے اور نہ آئے۔",
+   "words": [
+    {
+     "w": "سَمِعَتِ",
+     "key": "سَمِعَتِ",
+     "en": "heard",
+     "base": "سَمِعَ",
+     "baseEn": "he heard",
+     "note": "سَمِعَتْ is the “she” form, used because the doer الْحَيَوَانَات is a plural of animals. The kasrah at the end only joins it to الـ in the next word.",
+     "ur": "سنا",
+     "root": "س م ع",
+     "tr": "samiʿati",
+     "form": "past verb · she (for a plural of animals)"
+    },
+    {
+     "w": "الْحَيَوَانَاتُ",
+     "key": "الْحَيَوَانَاتُ",
+     "en": "the animals",
+     "base": "حَيَوَانٌ",
+     "baseEn": "animal",
+     "note": "الـ (the) is added at the front. Plural made with ـَات. It ends in ḍammah because it is the one doing the action.",
+     "ur": "جانور (جمع)",
+     "root": "ح ي ي",
+     "tr": "al-ḥayawānātu",
+     "form": "noun (plural) · subject"
+    },
+    {
+     "w": "صَوْتَهُ،",
+     "key": "صَوْتَهُ",
+     "en": "his voice",
+     "base": "صَوْتٌ",
+     "baseEn": "voice, sound",
+     "note": "صَوْت (voice) + ـهُ (his). Fatḥah on the ت because it is the thing heard (the object).",
+     "ur": "اس کی آواز",
+     "root": "ص و ت",
+     "tr": "ṣawtahu",
+     "form": "noun + his · object"
+    },
+    {
+     "w": "وَلٰكِنَّهَا",
+     "key": "وَلٰكِنَّهَا",
+     "en": "but they",
+     "base": null,
+     "baseEn": null,
+     "note": "وَ (and) + لٰكِنَّ (but) + ـهَا (she / they, for a plural of animals).",
+     "ur": "لیکن وہ",
+     "root": null,
+     "tr": "wa-lākinnahā",
+     "form": "and + particle (but) + pronoun"
+    },
+    {
+     "w": "خَافَتْ",
+     "key": "خَافَتْ",
+     "en": "were afraid",
+     "base": "خَافَ",
+     "baseEn": "he was afraid",
+     "note": "The ending ـَتْ is the “she” form, used here for a plural of animals.",
+     "ur": "ڈر گئے (ڈر گئی)",
+     "root": "خ و ف",
+     "tr": "khāfat",
+     "form": "past verb · she (for a plural of animals)"
+    },
+    {
+     "w": "وَلَمْ",
+     "key": "وَلَمْ",
+     "en": "and did not",
+     "base": null,
+     "baseEn": null,
+     "note": "وَ (and) + لَمْ. لَمْ comes before a present-tense verb, gives it a past negative meaning and shortens its ending.",
+     "ur": "اور نہیں (ماضی میں)",
+     "root": null,
+     "tr": "wa-lam",
+     "form": "and + negative particle"
+    },
+    {
+     "w": "تَأْتِ.",
+     "key": "تَأْتِ",
+     "en": "come",
+     "base": "أَتَى",
+     "baseEn": "he came",
+     "note": "Present tense تَأْتِي. After لَمْ the long ي at the end drops out.",
+     "ur": "آئے (آئی)",
+     "root": "ء ت ي",
+     "tr": "taʾti",
+     "form": "present verb · she, shortened after lam"
+    }
+   ]
+  },
+  {
+   "t": 43.92,
+   "ar": "سَمِعَ الْفَأْرُ صَوْتَهُ، فَجَاءَ وَقَطَعَ الشَّبَكَةَ بِأَسْنَانِهِ.",
+   "en": "The mouse heard his voice, so he came and cut the net with his teeth.",
+   "ur": "چوہے نے اس کی آواز سنی، تو وہ آیا اور اس نے اپنے دانتوں سے جال کاٹ دیا۔",
+   "words": [
+    {
+     "w": "سَمِعَ",
+     "key": "سَمِعَ",
+     "en": "heard",
+     "base": "سَمِعَ",
+     "baseEn": "he heard",
+     "note": "Past-tense verb in its basic “he” form, so nothing is added.",
+     "ur": "سنا",
+     "root": "س م ع",
+     "tr": "samiʿa",
+     "form": "past verb · he"
+    },
+    {
+     "w": "الْفَأْرُ",
+     "key": "الْفَأْرُ",
+     "en": "the mouse",
+     "base": "فَأْرٌ",
+     "baseEn": "mouse",
+     "note": "الـ (the) is added at the front. It ends in ḍammah (ـُ) because it is the one doing the action, or the thing being asked about.",
+     "ur": "چوہا",
+     "root": "ف ء ر",
+     "tr": "al-faʾru",
+     "form": "noun · subject"
+    },
+    {
+     "w": "صَوْتَهُ،",
+     "key": "صَوْتَهُ",
+     "en": "his voice",
+     "base": "صَوْتٌ",
+     "baseEn": "voice, sound",
+     "note": "صَوْت (voice) + ـهُ (his). Fatḥah on the ت because it is the thing heard (the object).",
+     "ur": "اس کی آواز",
+     "root": "ص و ت",
+     "tr": "ṣawtahu",
+     "form": "noun + his · object"
+    },
+    {
+     "w": "فَجَاءَ",
+     "key": "فَجَاءَ",
+     "en": "so he came",
+     "base": "جَاءَ",
+     "baseEn": "he came",
+     "note": "فَـ (so, then) is joined to the front of جَاءَ.",
+     "ur": "تو وہ آیا",
+     "root": "ج ي ء",
+     "tr": "fa-jāʾa",
+     "form": "so + past verb · he"
+    },
+    {
+     "w": "وَقَطَعَ",
+     "key": "وَقَطَعَ",
+     "en": "and cut",
+     "base": "قَطَعَ",
+     "baseEn": "he cut",
+     "note": "وَ (and) is joined to the front of قَطَعَ.",
+     "ur": "اور کاٹ دیا",
+     "root": "ق ط ع",
+     "tr": "wa-qaṭaʿa",
+     "form": "and + past verb · he"
+    },
+    {
+     "w": "الشَّبَكَةَ",
+     "key": "الشَّبَكَةَ",
+     "en": "the net",
+     "base": "شَبَكَةٌ",
+     "baseEn": "net",
+     "note": "الـ (the) is added at the front. It ends in fatḥah (ـَ) because the action is done to it (it is the object).",
+     "ur": "جال کو",
+     "root": "ش ب ك",
+     "tr": "ash-shabakata",
+     "form": "noun · object"
+    },
+    {
+     "w": "بِأَسْنَانِهِ.",
+     "key": "بِأَسْنَانِهِ",
+     "en": "with his teeth",
+     "base": "سِنٌّ",
+     "baseEn": "tooth",
+     "note": "Three parts: بِـ (with) + أَسْنَان (teeth, the plural of سِنّ) + ـهِ (his).",
+     "ur": "اپنے دانتوں سے",
+     "root": "س ن ن",
+     "tr": "bi-ʾasnānihi",
+     "form": "preposition + noun (plural) + his"
+    }
+   ]
+  },
+  {
+   "t": 48.24,
+   "ar": "خَرَجَ الْأَسَدُ مِنَ الشَّبَكَةِ قَبْلَ أَنْ يَرْجِعَ الصَّيَّادُ.",
+   "en": "The lion got out of the net before the hunter came back.",
+   "ur": "شکاری کے واپس آنے سے پہلے شیر جال سے نکل آیا۔",
+   "words": [
+    {
+     "w": "خَرَجَ",
+     "key": "خَرَجَ",
+     "en": "came out",
+     "base": "خَرَجَ",
+     "baseEn": "he went out",
+     "note": "Past-tense verb in its basic “he” form, so nothing is added.",
+     "ur": "باہر نکلا",
+     "root": "خ ر ج",
+     "tr": "kharaja",
+     "form": "past verb · he"
+    },
+    {
+     "w": "الْأَسَدُ",
+     "key": "الْأَسَدُ",
+     "en": "the lion",
+     "base": "أَسَدٌ",
+     "baseEn": "lion",
+     "note": "الـ (the) is added at the front. It ends in ḍammah (ـُ) because it is the one doing the action, or the thing being asked about.",
+     "ur": "شیر",
+     "root": "ء س د",
+     "tr": "al-ʾasadu",
+     "form": "noun · subject"
+    },
+    {
+     "w": "مِنَ",
+     "key": "مِنَ",
+     "en": "from",
+     "base": null,
+     "baseEn": null,
+     "note": "The preposition مِنْ. Its end becomes ـَ only to join smoothly to الـ in the next word.",
+     "ur": "سے",
+     "root": null,
+     "tr": "mina",
+     "form": "preposition"
+    },
+    {
+     "w": "الشَّبَكَةِ",
+     "key": "الشَّبَكَةِ",
+     "en": "the net",
+     "base": "شَبَكَةٌ",
+     "baseEn": "net",
+     "note": "الـ (the) is added at the front. It ends in kasrah (ـِ) because it comes after a preposition.",
+     "ur": "جال",
+     "root": "ش ب ك",
+     "tr": "ash-shabakati",
+     "form": "noun · after preposition"
+    },
+    {
+     "w": "قَبْلَ",
+     "key": "قَبْلَ",
+     "en": "before",
+     "base": null,
+     "baseEn": null,
+     "note": "The noun after it ends in kasrah.",
+     "ur": "سے پہلے",
+     "root": "ق ب ل",
+     "tr": "qabla",
+     "form": "time word (before)"
+    },
+    {
+     "w": "أَنْ",
+     "key": "أَنْ",
+     "en": "that (links to a verb)",
+     "base": null,
+     "baseEn": null,
+     "note": "Links two parts of a sentence: بَعْدَ أَنْ خَرَجَ = “after he came out”.",
+     "ur": "کہ (فعل سے جوڑتا ہے)",
+     "root": null,
+     "tr": "an",
+     "form": "particle"
+    },
+    {
+     "w": "يَرْجِعَ",
+     "key": "يَرْجِعَ",
+     "en": "returns",
+     "base": "رَجَعَ",
+     "baseEn": "he returned",
+     "note": "Present tense يَرْجِعُ. It ends in fatḥah because it follows أَنْ.",
+     "ur": "(کہ وہ) واپس آئے",
+     "root": "ر ج ع",
+     "tr": "yarjiʿa",
+     "form": "present verb · he, after an"
+    },
+    {
+     "w": "الصَّيَّادُ.",
+     "key": "الصَّيَّادُ",
+     "en": "the hunter",
+     "base": "صَيَّادٌ",
+     "baseEn": "hunter",
+     "note": "الـ (the) is added at the front. It ends in ḍammah (ـُ) because it is the one doing the action.",
+     "ur": "شکاری",
+     "root": "ص ي د",
+     "tr": "aṣ-ṣayyādu",
+     "form": "noun · subject"
+    }
+   ]
+  },
+  {
+   "t": 51.84,
+   "ar": "قَالَ الْأَسَدُ: شُكْرًا لَكَ يَا صَدِيقِي الصَّغِيرَ.",
+   "en": "The lion said, “Thank you, my little friend.”",
+   "ur": "شیر نے کہا: اے میرے چھوٹے دوست، تمہارا شکریہ۔",
+   "words": [
+    {
+     "w": "قَالَ",
+     "key": "قَالَ",
+     "en": "said",
+     "base": "قَالَ",
+     "baseEn": "he said",
+     "note": "Past-tense verb in its basic “he” form, so nothing is added.",
+     "ur": "کہا",
+     "root": "ق و ل",
+     "tr": "qāla",
+     "form": "past verb · he"
+    },
+    {
+     "w": "الْأَسَدُ:",
+     "key": "الْأَسَدُ",
+     "en": "the lion",
+     "base": "أَسَدٌ",
+     "baseEn": "lion",
+     "note": "الـ (the) is added at the front. It ends in ḍammah (ـُ) because it is the one doing the action, or the thing being asked about.",
+     "ur": "شیر",
+     "root": "ء س د",
+     "tr": "al-ʾasadu",
+     "form": "noun · subject"
+    },
+    {
+     "w": "شُكْرًا",
+     "key": "شُكْرًا",
+     "en": "thank you",
+     "base": "شُكْرٌ",
+     "baseEn": "thanks",
+     "note": "A fixed expression. It is always said with ـًا.",
+     "ur": "شکریہ",
+     "root": "ش ك ر",
+     "tr": "shukran",
+     "form": "noun · fixed expression"
+    },
+    {
+     "w": "لَكَ",
+     "key": "لَكَ",
+     "en": "to you",
+     "base": null,
+     "baseEn": null,
+     "note": "لِـ (to) + ـكَ (you, speaking to a male).",
+     "ur": "تمہارے لیے",
+     "root": null,
+     "tr": "laka",
+     "form": "preposition + you (m.)"
+    },
+    {
+     "w": "يَا",
+     "key": "يَا",
+     "en": "O … (calling someone)",
+     "base": null,
+     "baseEn": null,
+     "note": "Calling word placed before the person you are speaking to.",
+     "ur": "اے",
+     "root": null,
+     "tr": "yā",
+     "form": "calling particle"
+    },
+    {
+     "w": "صَدِيقِي",
+     "key": "صَدِيقِي",
+     "en": "my friend",
+     "base": "صَدِيقٌ",
+     "baseEn": "friend",
+     "note": "صَدِيق (friend) + ـِي (my).",
+     "ur": "میرے دوست",
+     "root": "ص د ق",
+     "tr": "ṣadīqī",
+     "form": "noun + my · person called"
+    },
+    {
+     "w": "الصَّغِيرَ.",
+     "key": "الصَّغِيرَ",
+     "en": "the little",
+     "base": "صَغِيرٌ",
+     "baseEn": "small",
+     "note": "الـ + صَغِير. It describes صَدِيقِي. It ends in fatḥah because a person called with يَا and “my” is treated like an object.",
+     "ur": "چھوٹے",
+     "root": "ص غ ر",
+     "tr": "aṣ-ṣaghīra",
+     "form": "adjective"
+    }
+   ]
+  },
+  {
+   "t": 55.2,
+   "ar": "قَالَ الْفَأْرُ: الصَّدِيقُ الصَّغِيرُ يَنْفَعُ أَيْضًا.",
+   "en": "The mouse said, “A small friend is useful too.”",
+   "ur": "چوہے نے کہا: چھوٹا دوست بھی کام آتا ہے۔",
+   "words": [
+    {
+     "w": "قَالَ",
+     "key": "قَالَ",
+     "en": "said",
+     "base": "قَالَ",
+     "baseEn": "he said",
+     "note": "Past-tense verb in its basic “he” form, so nothing is added.",
+     "ur": "کہا",
+     "root": "ق و ل",
+     "tr": "qāla",
+     "form": "past verb · he"
+    },
+    {
+     "w": "الْفَأْرُ:",
+     "key": "الْفَأْرُ",
+     "en": "the mouse",
+     "base": "فَأْرٌ",
+     "baseEn": "mouse",
+     "note": "الـ (the) is added at the front. It ends in ḍammah (ـُ) because it is the one doing the action, or the thing being asked about.",
+     "ur": "چوہا",
+     "root": "ف ء ر",
+     "tr": "al-faʾru",
+     "form": "noun · subject"
+    },
+    {
+     "w": "الصَّدِيقُ",
+     "key": "الصَّدِيقُ",
+     "en": "the friend",
+     "base": "صَدِيقٌ",
+     "baseEn": "friend",
+     "note": "الـ (the) is added at the front. It ends in ḍammah (ـُ) because it is the thing being talked about.",
+     "ur": "دوست",
+     "root": "ص د ق",
+     "tr": "aṣ-ṣadīqu",
+     "form": "noun · subject"
+    },
+    {
+     "w": "الصَّغِيرُ",
+     "key": "الصَّغِيرُ",
+     "en": "the little",
+     "base": "صَغِيرٌ",
+     "baseEn": "small",
+     "note": "It describes الصَّدِيقُ, so it copies its الـ and its ḍammah.",
+     "ur": "چھوٹا",
+     "root": "ص غ ر",
+     "tr": "aṣ-ṣaghīru",
+     "form": "adjective"
+    },
+    {
+     "w": "يَنْفَعُ",
+     "key": "يَنْفَعُ",
+     "en": "is useful, helps",
+     "base": "نَفَعَ",
+     "baseEn": "he was useful",
+     "note": "Present tense. يَـ at the front means “he”.",
+     "ur": "فائدہ دیتا ہے، کام آتا ہے",
+     "root": "ن ف ع",
+     "tr": "yanfaʿu",
+     "form": "present verb · he"
+    },
+    {
+     "w": "أَيْضًا.",
+     "key": "أَيْضًا",
+     "en": "also, too",
+     "base": null,
+     "baseEn": null,
+     "note": "A fixed word; it always ends in ـًا.",
+     "ur": "بھی",
+     "root": "ء ي ض",
+     "tr": "ayḍan",
+     "form": "adverb"
+    }
+   ]
+  },
+  {
+   "t": 58.747,
+   "ar": "مُنْذُ ذٰلِكَ الْيَوْمِ صَارَ الْأَسَدُ وَالْفَأْرُ صَدِيقَيْنِ.",
+   "en": "From that day on, the lion and the mouse became friends.",
+   "ur": "اس دن سے شیر اور چوہا دوست بن گئے۔",
+   "words": [
+    {
+     "w": "مُنْذُ",
+     "key": "مُنْذُ",
+     "en": "since, from",
+     "base": null,
+     "baseEn": null,
+     "note": "The noun after it ends in kasrah.",
+     "ur": "سے (وقت)",
+     "root": null,
+     "tr": "mundhu",
+     "form": "preposition"
+    },
+    {
+     "w": "ذٰلِكَ",
+     "key": "ذٰلِكَ",
+     "en": "that",
+     "base": null,
+     "baseEn": null,
+     "note": "Pointing word for something far or already mentioned.",
+     "ur": "اُس، وہ",
+     "root": null,
+     "tr": "dhālika",
+     "form": "pointing word (that)"
+    },
+    {
+     "w": "الْيَوْمِ",
+     "key": "الْيَوْمِ",
+     "en": "the day",
+     "base": "يَوْمٌ",
+     "baseEn": "day",
+     "note": "الـ (the) is added at the front. It ends in kasrah (ـِ) because it goes with ذٰلِكَ, which comes after مُنْذُ.",
+     "ur": "دن",
+     "root": "ي و م",
+     "tr": "al-yawmi",
+     "form": "noun · after mundhu dhālika"
+    },
+    {
+     "w": "صَارَ",
+     "key": "صَارَ",
+     "en": "became",
+     "base": "صَارَ",
+     "baseEn": "he became",
+     "note": "Past-tense verb. Like كَانَ, the word that says what the subject became ends in the “a” form.",
+     "ur": "بن گیا، ہو گیا",
+     "root": "ص ي ر",
+     "tr": "ṣāra",
+     "form": "past verb · he"
+    },
+    {
+     "w": "الْأَسَدُ",
+     "key": "الْأَسَدُ",
+     "en": "the lion",
+     "base": "أَسَدٌ",
+     "baseEn": "lion",
+     "note": "الـ (the) is added at the front. It ends in ḍammah (ـُ) because it is the one doing the action, or the thing being asked about.",
+     "ur": "شیر",
+     "root": "ء س د",
+     "tr": "al-ʾasadu",
+     "form": "noun · subject"
+    },
+    {
+     "w": "وَالْفَأْرُ",
+     "key": "وَالْفَأْرُ",
+     "en": "and the mouse",
+     "base": "فَأْرٌ",
+     "baseEn": "mouse",
+     "note": "وَ (and) + الـ (the) + فَأْر. Ḍammah because it is joined to الْأَسَدُ, the subject.",
+     "ur": "اور چوہا",
+     "root": "ف ء ر",
+     "tr": "wa-l-faʾru",
+     "form": "and + noun · subject"
+    },
+    {
+     "w": "صَدِيقَيْنِ.",
+     "key": "صَدِيقَيْنِ",
+     "en": "two friends",
+     "base": "صَدِيقٌ",
+     "baseEn": "friend",
+     "note": "صَدِيق + ـَيْنِ, the ending that means “two” after صَارَ.",
+     "ur": "دو دوست",
+     "root": "ص د ق",
+     "tr": "ṣadīqayni",
+     "form": "noun (dual) · after ṣāra"
+    }
+   ]
+  }
+ ],
+ "scenes": [
+  {
+   "image": "img/s1-1.webp",
+   "alt": "A lion sleeping in the forest with a mouse on his back",
+   "width": 1200,
+   "height": 800,
+   "pins": [
+    {
+     "x": 62,
+     "y": 62,
+     "ar": "أَسَدٌ",
+     "en": "lion"
+    },
+    {
+     "x": 54,
+     "y": 24,
+     "ar": "فَأْرٌ",
+     "en": "mouse"
+    },
+    {
+     "x": 82,
+     "y": 34,
+     "ar": "غَابَةٌ",
+     "en": "forest"
+    }
+   ],
+   "fromLine": 0
+  },
+  {
+   "image": "img/s1-2.webp",
+   "alt": "The lion caught in a net, roaring",
+   "width": 1200,
+   "height": 800,
+   "pins": [
+    {
+     "x": 20,
+     "y": 52,
+     "ar": "شَبَكَةٌ",
+     "en": "net"
+    },
+    {
+     "x": 48,
+     "y": 30,
+     "ar": "أَسَدٌ",
+     "en": "lion"
+    },
+    {
+     "x": 86,
+     "y": 30,
+     "ar": "صَوْتٌ",
+     "en": "voice, sound"
+    }
+   ],
+   "fromLine": 9
+  },
+  {
+   "image": "img/s1-3.webp",
+   "alt": "The mouse cutting the net with his teeth",
+   "width": 1200,
+   "height": 800,
+   "pins": [
+    {
+     "x": 88,
+     "y": 42,
+     "ar": "فَأْرٌ",
+     "en": "mouse"
+    },
+    {
+     "x": 66,
+     "y": 72,
+     "ar": "أَسْنَانٌ",
+     "en": "teeth"
+    },
+    {
+     "x": 24,
+     "y": 12,
+     "ar": "شَبَكَةٌ",
+     "en": "net"
+    },
+    {
+     "x": 30,
+     "y": 60,
+     "ar": "صَدِيقٌ",
+     "en": "friend"
+    }
+   ],
+   "fromLine": 13
+  }
+ ],
+ "vocab": [
+  {
+   "ar": "أَسَدٌ",
+   "en": "lion"
+  },
+  {
+   "ar": "فَأْرٌ",
+   "en": "mouse"
+  },
+  {
+   "ar": "غَابَةٌ",
+   "en": "forest"
+  },
+  {
+   "ar": "شَبَكَةٌ",
+   "en": "net"
+  },
+  {
+   "ar": "صَيَّادٌ",
+   "en": "hunter"
+  },
+  {
+   "ar": "أَسْنَانٌ",
+   "en": "teeth"
+  },
+  {
+   "ar": "صَوْتٌ",
+   "en": "voice, sound"
+  },
+  {
+   "ar": "حَيَوَانٌ",
+   "en": "animal"
+  },
+  {
+   "ar": "صَدِيقٌ",
+   "en": "friend"
+  },
+  {
+   "ar": "قَوِيٌّ",
+   "en": "strong"
+  },
+  {
+   "ar": "هَادِئٌ",
+   "en": "quiet"
+  },
+  {
+   "ar": "بَيْتٌ",
+   "en": "house, home"
+  }
+ ],
+ "questions": [
+  {
+   "ar": "أَيْنَ لَعِبَ الْفَأْرُ؟",
+   "words": [
+    {
+     "w": "أَيْنَ",
+     "key": "أَيْنَ",
+     "en": "where?",
+     "base": null,
+     "baseEn": null,
+     "note": "Question word. Its ending never changes.",
+     "ur": "کہاں؟",
+     "root": null,
+     "tr": "ayna",
+     "form": "question word"
+    },
+    {
+     "w": "لَعِبَ",
+     "key": "لَعِبَ",
+     "en": "played",
+     "base": "لَعِبَ",
+     "baseEn": "he played",
+     "note": "Past-tense verb in its basic “he” form, so nothing is added.",
+     "ur": "کھیلا",
+     "root": "ل ع ب",
+     "tr": "laʿiba",
+     "form": "past verb · he"
+    },
+    {
+     "w": "الْفَأْرُ؟",
+     "key": "الْفَأْرُ",
+     "en": "the mouse",
+     "base": "فَأْرٌ",
+     "baseEn": "mouse",
+     "note": "الـ (the) is added at the front. It ends in ḍammah (ـُ) because it is the one doing the action, or the thing being asked about.",
+     "ur": "چوہا",
+     "root": "ف ء ر",
+     "tr": "al-faʾru",
+     "form": "noun · subject"
+    }
+   ],
+   "clip": "audio/q-s1.mp3",
+   "from": 0,
+   "to": 1.36,
+   "options": [
+    "عَلَى ظَهْرِ الْأَسَدِ",
+    "فِي شَبَكَةِ الصَّيَّادِ",
+    "تَحْتَ شَجَرَةٍ",
+    "فِي النَّهْرِ"
+   ],
+   "answer": 0,
+   "explain": "The question: “Where did the mouse play?” لَعِبَ عَلَى ظَهْرِهِ: he played on his back."
+  },
+  {
+   "ar": "كَيْفَ سَاعَدَ الْفَأْرُ الْأَسَدَ؟",
+   "words": [
+    {
+     "w": "كَيْفَ",
+     "key": "كَيْفَ",
+     "en": "how?",
+     "base": null,
+     "baseEn": null,
+     "note": "Question word. Its ending never changes.",
+     "ur": "کیسے؟",
+     "root": null,
+     "tr": "kayfa",
+     "form": "question word"
+    },
+    {
+     "w": "سَاعَدَ",
+     "key": "سَاعَدَ",
+     "en": "helped",
+     "base": "سَاعَدَ",
+     "baseEn": "he helped",
+     "note": "Past-tense verb in its basic “he” form, so nothing is added.",
+     "ur": "مدد کی",
+     "root": "س ع د",
+     "tr": "sāʿada",
+     "form": "past verb · he"
+    },
+    {
+     "w": "الْفَأْرُ",
+     "key": "الْفَأْرُ",
+     "en": "the mouse",
+     "base": "فَأْرٌ",
+     "baseEn": "mouse",
+     "note": "الـ (the) is added at the front. It ends in ḍammah (ـُ) because it is the one doing the action, or the thing being asked about.",
+     "ur": "چوہا",
+     "root": "ف ء ر",
+     "tr": "al-faʾru",
+     "form": "noun · subject"
+    },
+    {
+     "w": "الْأَسَدَ؟",
+     "key": "الْأَسَدَ",
+     "en": "the lion",
+     "base": "أَسَدٌ",
+     "baseEn": "lion",
+     "note": "الـ (the) is added at the front. It ends in fatḥah (ـَ) because the action is done to it (it is the object).",
+     "ur": "شیر کو",
+     "root": "ء س د",
+     "tr": "al-ʾasada",
+     "form": "noun · object"
+    }
+   ],
+   "clip": "audio/q-s1.mp3",
+   "from": 1.4,
+   "to": 3.72,
+   "options": [
+    "نَادَى الصَّيَّادَ",
+    "قَطَعَ الشَّبَكَةَ بِأَسْنَانِهِ",
+    "حَمَلَ الشَّبَكَةَ",
+    "جَاءَ بِأُسُودٍ أُخْرَى"
+   ],
+   "answer": 1,
+   "explain": "The question: “How did the mouse help the lion?” قَطَعَ الشَّبَكَةَ بِأَسْنَانِهِ: he cut the net with his teeth."
+  },
+  {
+   "ar": "مَاذَا كَانَ الْأَسَدُ يَفْعَلُ فِي الْغَابَةِ؟",
+   "words": [
+    {
+     "w": "مَاذَا",
+     "key": "مَاذَا",
+     "en": "what? (before a verb)",
+     "base": null,
+     "baseEn": null,
+     "note": "Question word, used before a verb.",
+     "ur": "کیا؟",
+     "root": null,
+     "tr": "mādhā",
+     "form": "question word"
+    },
+    {
+     "w": "كَانَ",
+     "key": "كَانَ",
+     "en": "was",
+     "base": "كَانَ",
+     "baseEn": "he was",
+     "note": "Past-tense verb in its basic “he” form, so nothing is added. With another verb after it (كَانَ يَفْعَلُ) it means “was doing”.",
+     "ur": "تھا",
+     "root": "ك و ن",
+     "tr": "kāna",
+     "form": "past verb · he"
+    },
+    {
+     "w": "الْأَسَدُ",
+     "key": "الْأَسَدُ",
+     "en": "the lion",
+     "base": "أَسَدٌ",
+     "baseEn": "lion",
+     "note": "الـ (the) is added at the front. It ends in ḍammah (ـُ) because it is the one doing the action, or the thing being asked about.",
+     "ur": "شیر",
+     "root": "ء س د",
+     "tr": "al-ʾasadu",
+     "form": "noun · subject"
+    },
+    {
+     "w": "يَفْعَلُ",
+     "key": "يَفْعَلُ",
+     "en": "does, is doing",
+     "base": "فَعَلَ",
+     "baseEn": "he did",
+     "note": "Present tense of فَعَلَ. The يَـ at the front means “he”.",
+     "ur": "کرتا ہے، کر رہا ہے",
+     "root": "ف ع ل",
+     "tr": "yafʿalu",
+     "form": "present verb · he"
+    },
+    {
+     "w": "فِي",
+     "key": "فِي",
+     "en": "in",
+     "base": null,
+     "baseEn": null,
+     "note": "Preposition. The noun after it ends in kasrah.",
+     "ur": "میں",
+     "root": null,
+     "tr": "fī",
+     "form": "preposition"
+    },
+    {
+     "w": "الْغَابَةِ؟",
+     "key": "الْغَابَةِ",
+     "en": "the forest",
+     "base": "غَابَةٌ",
+     "baseEn": "forest",
+     "note": "الـ (the) is added at the front. It ends in kasrah (ـِ) because it comes after a preposition.",
+     "ur": "جنگل",
+     "root": "غ ي ب",
+     "tr": "al-ghābati",
+     "form": "noun · after preposition"
+    }
+   ],
+   "clip": "audio/q-s1.mp3",
+   "from": 3.76,
+   "to": 6.44,
+   "options": [
+    "كَانَ نَائِمًا",
+    "كَانَ يَأْكُلُ",
+    "كَانَ يَلْعَبُ",
+    "كَانَ يَشْرَبُ"
+   ],
+   "answer": 0,
+   "explain": "The question: “What was the lion doing in the forest?” كَانَ أَسَدٌ نَائِمًا: a lion was sleeping."
+  },
+  {
+   "ar": "مَاذَا فَعَلَ الْأَسَدُ عِنْدَمَا اسْتَيْقَظَ؟",
+   "words": [
+    {
+     "w": "مَاذَا",
+     "key": "مَاذَا",
+     "en": "what? (before a verb)",
+     "base": null,
+     "baseEn": null,
+     "note": "Question word, used before a verb.",
+     "ur": "کیا؟",
+     "root": null,
+     "tr": "mādhā",
+     "form": "question word"
+    },
+    {
+     "w": "فَعَلَ",
+     "key": "فَعَلَ",
+     "en": "did",
+     "base": "فَعَلَ",
+     "baseEn": "he did",
+     "note": "Past-tense verb in its basic “he” form, so nothing is added.",
+     "ur": "کیا (کام کیا)",
+     "root": "ف ع ل",
+     "tr": "faʿala",
+     "form": "past verb · he"
+    },
+    {
+     "w": "الْأَسَدُ",
+     "key": "الْأَسَدُ",
+     "en": "the lion",
+     "base": "أَسَدٌ",
+     "baseEn": "lion",
+     "note": "الـ (the) is added at the front. It ends in ḍammah (ـُ) because it is the one doing the action, or the thing being asked about.",
+     "ur": "شیر",
+     "root": "ء س د",
+     "tr": "al-ʾasadu",
+     "form": "noun · subject"
+    },
+    {
+     "w": "عِنْدَمَا",
+     "key": "عِنْدَمَا",
+     "en": "when (at the time that)",
+     "base": null,
+     "baseEn": null,
+     "note": "عِنْدَ (at) + مَا = “at the time when”. A verb follows it.",
+     "ur": "جب",
+     "root": null,
+     "tr": "ʿindamā",
+     "form": "time word (when)"
+    },
+    {
+     "w": "اسْتَيْقَظَ؟",
+     "key": "اسْتَيْقَظَ",
+     "en": "woke up",
+     "base": "اِسْتَيْقَظَ",
+     "baseEn": "he woke up",
+     "note": "Past-tense verb in its basic “he” form, so nothing is added. The first alif is not pronounced when a word comes before it.",
+     "ur": "جاگ اٹھا",
+     "root": "ي ق ظ",
+     "tr": "istayqaẓa",
+     "form": "past verb · he"
+    }
+   ],
+   "clip": "audio/q-s1.mp3",
+   "from": 6.48,
+   "to": 9.16,
+   "options": [
+    "ضَحِكَ",
+    "أَمْسَكَ الْفَأْرَ",
+    "خَرَجَ مِنَ الْغَابَةِ",
+    "نَامَ مَرَّةً ثَانِيَةً"
+   ],
+   "answer": 1,
+   "explain": "The question: “What did the lion do when he woke up?” اِسْتَيْقَظَ الْأَسَدُ غَاضِبًا وَأَمْسَكَ الْفَأْرَ: he woke up angry and seized the mouse."
+  },
+  {
+   "ar": "أَيْنَ وَقَعَ الْأَسَدُ بَعْدَ أَيَّامٍ؟",
+   "words": [
+    {
+     "w": "أَيْنَ",
+     "key": "أَيْنَ",
+     "en": "where?",
+     "base": null,
+     "baseEn": null,
+     "note": "Question word. Its ending never changes.",
+     "ur": "کہاں؟",
+     "root": null,
+     "tr": "ayna",
+     "form": "question word"
+    },
+    {
+     "w": "وَقَعَ",
+     "key": "وَقَعَ",
+     "en": "fell",
+     "base": "وَقَعَ",
+     "baseEn": "he fell",
+     "note": "Past-tense verb in its basic “he” form, so nothing is added.",
+     "ur": "گرا، گر پڑا",
+     "root": "و ق ع",
+     "tr": "waqaʿa",
+     "form": "past verb · he"
+    },
+    {
+     "w": "الْأَسَدُ",
+     "key": "الْأَسَدُ",
+     "en": "the lion",
+     "base": "أَسَدٌ",
+     "baseEn": "lion",
+     "note": "الـ (the) is added at the front. It ends in ḍammah (ـُ) because it is the one doing the action, or the thing being asked about.",
+     "ur": "شیر",
+     "root": "ء س د",
+     "tr": "al-ʾasadu",
+     "form": "noun · subject"
+    },
+    {
+     "w": "بَعْدَ",
+     "key": "بَعْدَ",
+     "en": "after",
+     "base": null,
+     "baseEn": null,
+     "note": "A time word. The noun after it ends in kasrah.",
+     "ur": "کے بعد",
+     "root": "ب ع د",
+     "tr": "baʿda",
+     "form": "time word (after)"
+    },
+    {
+     "w": "أَيَّامٍ؟",
+     "key": "أَيَّامٍ",
+     "en": "days",
+     "base": "يَوْمٌ",
+     "baseEn": "day",
+     "note": "Plural of يَوْم (day). It ends in ـٍ because it comes after بَعْدَ and has no الـ.",
+     "ur": "کچھ دن",
+     "root": "ي و م",
+     "tr": "ayyāmin",
+     "form": "noun (plural) · after baʿda"
+    }
+   ],
+   "clip": "audio/q-s1.mp3",
+   "from": 9.2,
+   "to": 11.44,
+   "options": [
+    "فِي بِئْرٍ",
+    "فِي النَّهْرِ",
+    "فِي شَبَكَةِ صَيَّادٍ",
+    "فِي بَيْتٍ"
+   ],
+   "answer": 2,
+   "explain": "The question: “Where did the lion fall some days later?” وَقَعَ الْأَسَدُ فِي شَبَكَةِ صَيَّادٍ: the lion fell into a hunter’s net."
+  }
+ ],
+ "sayIt": "Tell the story again in three sentences, starting with كَانَ أَسَدٌ…"
+}

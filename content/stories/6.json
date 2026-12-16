@@ -1,0 +1,1965 @@
+{
+ "id": 6,
+ "title": "The rabbit and the tortoise",
+ "titleAr": "الْأَرْنَبُ وَالسُّلَحْفَاةُ",
+ "intro": "A story for children: a fast rabbit, a slow tortoise and a race. Listen to how the voices change: laughing, angry, afraid, sorry.",
+ "audio": "audio/s6.mp3",
+ "lines": [
+  {
+   "t": 0,
+   "ar": "كَانَ فِي الْغَابَةِ أَرْنَبٌ سَرِيعٌ جِدًّا.",
+   "en": "In the forest there was a very fast rabbit.",
+   "ur": "جنگل میں ایک بہت تیز خرگوش تھا۔",
+   "words": [
+    {
+     "w": "كَانَ",
+     "key": "كَانَ",
+     "en": "was",
+     "base": "كَانَ",
+     "baseEn": "he was",
+     "note": "Past-tense verb in its basic “he” form, so nothing is added. With another verb after it (كَانَ يَفْعَلُ) it means “was doing”.",
+     "ur": "تھا",
+     "root": "ك و ن",
+     "tr": "kāna",
+     "form": "past verb · he"
+    },
+    {
+     "w": "فِي",
+     "key": "فِي",
+     "en": "in",
+     "base": null,
+     "baseEn": null,
+     "note": "Preposition. The noun after it ends in kasrah.",
+     "ur": "میں",
+     "root": null,
+     "tr": "fī",
+     "form": "preposition"
+    },
+    {
+     "w": "الْغَابَةِ",
+     "key": "الْغَابَةِ",
+     "en": "the forest",
+     "base": "غَابَةٌ",
+     "baseEn": "forest",
+     "note": "الـ (the) is added at the front. It ends in kasrah (ـِ) because it comes after a preposition.",
+     "ur": "جنگل",
+     "root": "غ ي ب",
+     "tr": "al-ghābati",
+     "form": "noun · after preposition"
+    },
+    {
+     "w": "أَرْنَبٌ",
+     "key": "أَرْنَبٌ",
+     "en": "a rabbit",
+     "base": "أَرْنَبٌ",
+     "baseEn": "rabbit",
+     "note": "It has no الـ, so it ends in tanwīn (ـٌ) and means “a rabbit”. Ḍammah because it is the subject of كَانَ (the one that “was”).",
+     "ur": "ایک خرگوش",
+     "root": null,
+     "tr": "arnabun",
+     "form": "noun · subject"
+    },
+    {
+     "w": "سَرِيعٌ",
+     "key": "سَرِيعٌ",
+     "en": "fast",
+     "base": "سَرِيعٌ",
+     "baseEn": "fast",
+     "note": "An adjective. It comes after its noun and copies its ending (ـٌ).",
+     "ur": "تیز",
+     "root": "س ر ع",
+     "tr": "sarīʿun",
+     "form": "adjective"
+    },
+    {
+     "w": "جِدًّا.",
+     "key": "جِدًّا",
+     "en": "very",
+     "base": null,
+     "baseEn": null,
+     "note": "Comes after the word it strengthens: صَغِيرٌ جِدًّا = very small.",
+     "ur": "بہت",
+     "root": "ج د د",
+     "tr": "jiddan",
+     "form": "adverb"
+    }
+   ]
+  },
+  {
+   "t": 3.28,
+   "ar": "كَانَ الْأَرْنَبُ يَضْحَكُ دَائِمًا مِنَ السُّلَحْفَاةِ الْبَطِيئَةِ.",
+   "en": "The rabbit always laughed at the slow tortoise.",
+   "ur": "خرگوش ہمیشہ سست کچھوے پر ہنستا تھا۔",
+   "words": [
+    {
+     "w": "كَانَ",
+     "key": "كَانَ",
+     "en": "was",
+     "base": "كَانَ",
+     "baseEn": "he was",
+     "note": "Past-tense verb in its basic “he” form, so nothing is added. With another verb after it (كَانَ يَفْعَلُ) it means “was doing”.",
+     "ur": "تھا",
+     "root": "ك و ن",
+     "tr": "kāna",
+     "form": "past verb · he"
+    },
+    {
+     "w": "الْأَرْنَبُ",
+     "key": "الْأَرْنَبُ",
+     "en": "the rabbit",
+     "base": "أَرْنَبٌ",
+     "baseEn": "rabbit",
+     "note": "الـ (the) is added at the front. It ends in ḍammah (ـُ) because it is the one doing the action.",
+     "ur": "خرگوش",
+     "root": null,
+     "tr": "al-arnabu",
+     "form": "noun · subject"
+    },
+    {
+     "w": "يَضْحَكُ",
+     "key": "يَضْحَكُ",
+     "en": "laughs",
+     "base": "ضَحِكَ",
+     "baseEn": "he laughed",
+     "note": "Present tense. With كَانَ before it, it means “used to laugh”. يَضْحَكُ مِنْ = laughs at.",
+     "ur": "ہنستا ہے",
+     "root": "ض ح ك",
+     "tr": "yaḍḥaku",
+     "form": "present verb · he"
+    },
+    {
+     "w": "دَائِمًا",
+     "key": "دَائِمًا",
+     "en": "always",
+     "base": "دَائِمٌ",
+     "baseEn": "lasting, constant",
+     "note": "دَائِم + ـًا. The ـًا ending turns it into “always”.",
+     "ur": "ہمیشہ",
+     "root": "د و م",
+     "tr": "dāʾiman",
+     "form": "adverb"
+    },
+    {
+     "w": "مِنَ",
+     "key": "مِنَ",
+     "en": "at (lit. from)",
+     "base": null,
+     "baseEn": null,
+     "note": "The preposition مِنْ. Its end becomes ـَ only to join smoothly to الـ in the next word.",
+     "ur": "پر (لفظی: سے)",
+     "root": null,
+     "tr": "mina",
+     "form": "preposition"
+    },
+    {
+     "w": "السُّلَحْفَاةِ",
+     "key": "السُّلَحْفَاةِ",
+     "en": "the tortoise",
+     "base": "سُلَحْفَاةٌ",
+     "baseEn": "tortoise",
+     "note": "الـ (the) is added at the front. It ends in kasrah (ـِ) because it comes after a preposition. سُلَحْفَاة is a feminine word.",
+     "ur": "کچھوا",
+     "root": "س ل ح ف",
+     "tr": "as-sulaḥfāti",
+     "form": "noun · after preposition"
+    },
+    {
+     "w": "الْبَطِيئَةِ.",
+     "key": "الْبَطِيئَةِ",
+     "en": "the slow",
+     "base": "بَطِيءٌ",
+     "baseEn": "slow",
+     "note": "An adjective. It copies its noun السُّلَحْفَاةِ: feminine (ـَة), with الـ, and ending in kasrah.",
+     "ur": "سست، آہستہ چلنے والا",
+     "root": "ب ط ء",
+     "tr": "al-baṭīʾati",
+     "form": "adjective"
+    }
+   ]
+  },
+  {
+   "t": 6.72,
+   "ar": "قَالَ الْأَرْنَبُ: هَا هَا هَا! أَنْتِ بَطِيئَةٌ جِدًّا يَا سُلَحْفَاةُ!",
+   "en": "The rabbit said, “Ha ha ha! You are very slow, tortoise!”",
+   "ur": "خرگوش نے کہا: ہا ہا ہا! اے کچھوے، تم بہت سست ہو!",
+   "words": [
+    {
+     "w": "قَالَ",
+     "key": "قَالَ",
+     "en": "said",
+     "base": "قَالَ",
+     "baseEn": "he said",
+     "note": "Past-tense verb in its basic “he” form, so nothing is added.",
+     "ur": "کہا",
+     "root": "ق و ل",
+     "tr": "qāla",
+     "form": "past verb · he"
+    },
+    {
+     "w": "الْأَرْنَبُ:",
+     "key": "الْأَرْنَبُ",
+     "en": "the rabbit",
+     "base": "أَرْنَبٌ",
+     "baseEn": "rabbit",
+     "note": "الـ (the) is added at the front. It ends in ḍammah (ـُ) because it is the one doing the action.",
+     "ur": "خرگوش",
+     "root": null,
+     "tr": "al-arnabu",
+     "form": "noun · subject"
+    },
+    {
+     "w": "هَا",
+     "key": "هَا",
+     "en": "ha! (the sound of laughing)",
+     "base": null,
+     "baseEn": null,
+     "note": "Not a real word, only the sound of laughing. Its ending never changes.",
+     "ur": "ہا (ہنسنے کی آواز)",
+     "root": null,
+     "tr": "hā",
+     "form": "sound word"
+    },
+    {
+     "w": "هَا",
+     "key": "هَا",
+     "en": "ha! (the sound of laughing)",
+     "base": null,
+     "baseEn": null,
+     "note": "Not a real word, only the sound of laughing. Its ending never changes.",
+     "ur": "ہا (ہنسنے کی آواز)",
+     "root": null,
+     "tr": "hā",
+     "form": "sound word"
+    },
+    {
+     "w": "هَا!",
+     "key": "هَا",
+     "en": "ha! (the sound of laughing)",
+     "base": null,
+     "baseEn": null,
+     "note": "Not a real word, only the sound of laughing. Its ending never changes.",
+     "ur": "ہا (ہنسنے کی آواز)",
+     "root": null,
+     "tr": "hā",
+     "form": "sound word"
+    },
+    {
+     "w": "أَنْتِ",
+     "key": "أَنْتِ",
+     "en": "you (to one female)",
+     "base": null,
+     "baseEn": null,
+     "note": "The pronoun “you” for one female. For one male it is أَنْتَ. The tortoise is a feminine word, so أَنْتِ is used.",
+     "ur": "تم (مؤنث)",
+     "root": null,
+     "tr": "anti",
+     "form": "pronoun"
+    },
+    {
+     "w": "بَطِيئَةٌ",
+     "key": "بَطِيئَةٌ",
+     "en": "slow",
+     "base": "بَطِيءٌ",
+     "baseEn": "slow",
+     "note": "Feminine (ـَة) to match أَنْتِ. It has no الـ and ends in tanwīn (ـٌ) because it is what is being said about “you”.",
+     "ur": "سست",
+     "root": "ب ط ء",
+     "tr": "baṭīʾatun",
+     "form": "adjective · predicate"
+    },
+    {
+     "w": "جِدًّا",
+     "key": "جِدًّا",
+     "en": "very",
+     "base": null,
+     "baseEn": null,
+     "note": "Comes after the word it strengthens: صَغِيرٌ جِدًّا = very small.",
+     "ur": "بہت",
+     "root": "ج د د",
+     "tr": "jiddan",
+     "form": "adverb"
+    },
+    {
+     "w": "يَا",
+     "key": "يَا",
+     "en": "O … (calling someone)",
+     "base": null,
+     "baseEn": null,
+     "note": "Calling word placed before the person you are speaking to.",
+     "ur": "اے",
+     "root": null,
+     "tr": "yā",
+     "form": "particle"
+    },
+    {
+     "w": "سُلَحْفَاةُ!",
+     "key": "سُلَحْفَاةُ",
+     "en": "tortoise!",
+     "base": "سُلَحْفَاةٌ",
+     "baseEn": "tortoise",
+     "note": "After يَا, when you call one particular person, the word has one ḍammah (ـُ) and no tanwīn.",
+     "ur": "کچھوے!",
+     "root": "س ل ح ف",
+     "tr": "sulaḥfātu",
+     "form": "noun · called"
+    }
+   ]
+  },
+  {
+   "t": 11.44,
+   "ar": "غَضِبَتِ السُّلَحْفَاةُ وَقَالَتْ: هَيَّا نَتَسَابَقْ غَدًا!",
+   "en": "The tortoise got angry and said, “Come on, let us race tomorrow!”",
+   "ur": "کچھوے کو غصہ آیا اور اس نے کہا: چلو، کل دوڑ کا مقابلہ کرتے ہیں!",
+   "words": [
+    {
+     "w": "غَضِبَتِ",
+     "key": "غَضِبَتِ",
+     "en": "got angry",
+     "base": "غَضِبَ",
+     "baseEn": "he got angry",
+     "note": "Past tense. The ending ـَتْ means “she”. The kasrah at the end only joins it to الـ in the next word.",
+     "ur": "غصے ہوئی، غصہ آیا",
+     "root": "غ ض ب",
+     "tr": "ghaḍibati",
+     "form": "past verb · she"
+    },
+    {
+     "w": "السُّلَحْفَاةُ",
+     "key": "السُّلَحْفَاةُ",
+     "en": "the tortoise",
+     "base": "سُلَحْفَاةٌ",
+     "baseEn": "tortoise",
+     "note": "الـ (the) is added at the front. It ends in ḍammah (ـُ) because it is the one doing the action, or the thing being talked about.",
+     "ur": "کچھوا",
+     "root": "س ل ح ف",
+     "tr": "as-sulaḥfātu",
+     "form": "noun · subject"
+    },
+    {
+     "w": "وَقَالَتْ:",
+     "key": "وَقَالَتْ",
+     "en": "and she said",
+     "base": "قَالَ",
+     "baseEn": "he said",
+     "note": "وَ (and) + قَالَتْ. The ending ـَتْ means “she”.",
+     "ur": "اور اس نے کہا",
+     "root": "ق و ل",
+     "tr": "wa-qālat",
+     "form": "past verb · she"
+    },
+    {
+     "w": "هَيَّا",
+     "key": "هَيَّا",
+     "en": "come on!",
+     "base": null,
+     "baseEn": null,
+     "note": "A word used to urge someone to do something. Its ending never changes.",
+     "ur": "چلو، آؤ",
+     "root": null,
+     "tr": "hayyā",
+     "form": "particle"
+    },
+    {
+     "w": "نَتَسَابَقْ",
+     "key": "نَتَسَابَقْ",
+     "en": "let us race",
+     "base": "تَسَابَقَ",
+     "baseEn": "he raced (with someone)",
+     "note": "Present tense نَتَسَابَقُ. نَـ at the front means “we”. After the urging word هَيَّا the ending becomes sukūn: “let us race”.",
+     "ur": "ہم دوڑ کا مقابلہ کریں",
+     "root": "س ب ق",
+     "tr": "natasābaq",
+     "form": "present verb · we"
+    },
+    {
+     "w": "غَدًا!",
+     "key": "غَدًا",
+     "en": "tomorrow",
+     "base": "غَدٌ",
+     "baseEn": "tomorrow, the next day",
+     "note": "غَد + ـًا. The ـًا ending shows when something happens.",
+     "ur": "کل (آنے والا)",
+     "root": "غ د و",
+     "tr": "ghadan",
+     "form": "adverb · time"
+    }
+   ]
+  },
+  {
+   "t": 15.1,
+   "ar": "فِي الصَّبَاحِ جَاءَتْ كُلُّ الْحَيَوَانَاتِ لِتَرَى السِّبَاقَ.",
+   "en": "In the morning all the animals came to see the race.",
+   "ur": "صبح کے وقت سب جانور دوڑ دیکھنے آئے۔",
+   "words": [
+    {
+     "w": "فِي",
+     "key": "فِي",
+     "en": "in",
+     "base": null,
+     "baseEn": null,
+     "note": "Preposition. The noun after it ends in kasrah.",
+     "ur": "میں",
+     "root": null,
+     "tr": "fī",
+     "form": "preposition"
+    },
+    {
+     "w": "الصَّبَاحِ",
+     "key": "الصَّبَاحِ",
+     "en": "the morning",
+     "base": "صَبَاحٌ",
+     "baseEn": "morning",
+     "note": "الـ (the) is added at the front. It ends in kasrah (ـِ) because it comes after a preposition.",
+     "ur": "صبح",
+     "root": "ص ب ح",
+     "tr": "aṣ-ṣabāḥi",
+     "form": "noun · after preposition"
+    },
+    {
+     "w": "جَاءَتْ",
+     "key": "جَاءَتْ",
+     "en": "came",
+     "base": "جَاءَ",
+     "baseEn": "he came",
+     "note": "Past tense. The ending ـَتْ means “she”. The “she” form is used here because the doers are animals (a plural that is not people).",
+     "ur": "آئی، آئے",
+     "root": "ج ي ء",
+     "tr": "jāʾat",
+     "form": "past verb · she"
+    },
+    {
+     "w": "كُلُّ",
+     "key": "كُلُّ",
+     "en": "all (of)",
+     "base": "كُلٌّ",
+     "baseEn": "all, every",
+     "note": "Ḍammah because it is the one doing the action. No tanwīn because it is the first word of a pair with the next noun.",
+     "ur": "سب، تمام",
+     "root": "ك ل ل",
+     "tr": "kullu",
+     "form": "noun · subject"
+    },
+    {
+     "w": "الْحَيَوَانَاتِ",
+     "key": "الْحَيَوَانَاتِ",
+     "en": "the animals",
+     "base": "حَيَوَانٌ",
+     "baseEn": "animal",
+     "note": "الـ (the) is added at the front. Plural made with ـَات. Kasrah because it is the second word of a pair after كُلُّ (all of the animals).",
+     "ur": "جانور (جمع)",
+     "root": "ح ي ي",
+     "tr": "al-ḥayawānāti",
+     "form": "noun · plural · after كُلّ"
+    },
+    {
+     "w": "لِتَرَى",
+     "key": "لِتَرَى",
+     "en": "to see",
+     "base": "رَأَى",
+     "baseEn": "he saw",
+     "note": "لِـ (in order to) + تَرَى (she sees). The present tense of رَأَى loses its hamzah. The “she” form is used because the doers are animals.",
+     "ur": "تاکہ دیکھے، دیکھنے کے لیے",
+     "root": "ر ء ي",
+     "tr": "li-tarā",
+     "form": "present verb · she (after لِـ)"
+    },
+    {
+     "w": "السِّبَاقَ.",
+     "key": "السِّبَاقَ",
+     "en": "the race",
+     "base": "سِبَاقٌ",
+     "baseEn": "race",
+     "note": "الـ (the) is added at the front. It ends in fatḥah (ـَ) because the action is done to it (it is the object).",
+     "ur": "دوڑ کا مقابلہ",
+     "root": "س ب ق",
+     "tr": "as-sibāqa",
+     "form": "noun · object"
+    }
+   ]
+  },
+  {
+   "t": 18.64,
+   "ar": "صَاحَ الْقِرْدُ: وَاحِدٌ، اِثْنَانِ، ثَلَاثَةٌ، اِنْطَلِقَا!",
+   "en": "The monkey shouted, “One, two, three, go!”",
+   "ur": "بندر چلّایا: ایک، دو، تین، دوڑو!",
+   "words": [
+    {
+     "w": "صَاحَ",
+     "key": "صَاحَ",
+     "en": "shouted",
+     "base": "صَاحَ",
+     "baseEn": "he shouted",
+     "note": "Past-tense verb in its basic “he” form, so nothing is added.",
+     "ur": "چلّایا، زور سے کہا",
+     "root": "ص ي ح",
+     "tr": "ṣāḥa",
+     "form": "past verb · he"
+    },
+    {
+     "w": "الْقِرْدُ:",
+     "key": "الْقِرْدُ",
+     "en": "the monkey",
+     "base": "قِرْدٌ",
+     "baseEn": "monkey",
+     "note": "الـ (the) is added at the front. It ends in ḍammah (ـُ) because it is the one doing the action.",
+     "ur": "بندر",
+     "root": "ق ر د",
+     "tr": "al-qirdu",
+     "form": "noun · subject"
+    },
+    {
+     "w": "وَاحِدٌ،",
+     "key": "وَاحِدٌ",
+     "en": "one",
+     "base": "وَاحِدٌ",
+     "baseEn": "one",
+     "note": "The number one, said on its own when counting, so it ends in tanwīn (ـٌ). After a noun it works like an adjective and copies the noun’s ending.",
+     "ur": "ایک",
+     "root": "و ح د",
+     "tr": "wāḥidun",
+     "form": "number"
+    },
+    {
+     "w": "اِثْنَانِ،",
+     "key": "اِثْنَانِ",
+     "en": "two",
+     "base": "اِثْنَانِ",
+     "baseEn": "two",
+     "note": "The number two. The ending ـَانِ is the ending for “two” of anything.",
+     "ur": "دو",
+     "root": "ث ن ي",
+     "tr": "ithnāni",
+     "form": "number"
+    },
+    {
+     "w": "ثَلَاثَةٌ،",
+     "key": "ثَلَاثَةٌ",
+     "en": "three",
+     "base": "ثَلَاثَةٌ",
+     "baseEn": "three",
+     "note": "The number three, said on its own when counting, so it ends in tanwīn (ـٌ).",
+     "ur": "تین",
+     "root": "ث ل ث",
+     "tr": "thalāthatun",
+     "form": "number"
+    },
+    {
+     "w": "اِنْطَلِقَا!",
+     "key": "اِنْطَلِقَا",
+     "en": "go! set off! (you two)",
+     "base": "اِنْطَلَقَ",
+     "baseEn": "he set off",
+     "note": "A command. The ending ـَا means it is said to two (the rabbit and the tortoise). To one male it is اِنْطَلِقْ.",
+     "ur": "(تم دونوں) چل پڑو، دوڑو",
+     "root": "ط ل ق",
+     "tr": "inṭaliqā",
+     "form": "command · you two"
+    }
+   ]
+  },
+  {
+   "t": 22.64,
+   "ar": "جَرَى الْأَرْنَبُ بِسُرْعَةٍ، وَمَشَتِ السُّلَحْفَاةُ بِبُطْءٍ.",
+   "en": "The rabbit ran fast, and the tortoise walked slowly.",
+   "ur": "خرگوش تیزی سے دوڑا، اور کچھوا آہستہ آہستہ چلا۔",
+   "words": [
+    {
+     "w": "جَرَى",
+     "key": "جَرَى",
+     "en": "ran",
+     "base": "جَرَى",
+     "baseEn": "he ran",
+     "note": "Past-tense verb in its basic “he” form, so nothing is added.",
+     "ur": "دوڑا",
+     "root": "ج ر ي",
+     "tr": "jarā",
+     "form": "past verb · he"
+    },
+    {
+     "w": "الْأَرْنَبُ",
+     "key": "الْأَرْنَبُ",
+     "en": "the rabbit",
+     "base": "أَرْنَبٌ",
+     "baseEn": "rabbit",
+     "note": "الـ (the) is added at the front. It ends in ḍammah (ـُ) because it is the one doing the action.",
+     "ur": "خرگوش",
+     "root": null,
+     "tr": "al-arnabu",
+     "form": "noun · subject"
+    },
+    {
+     "w": "بِسُرْعَةٍ،",
+     "key": "بِسُرْعَةٍ",
+     "en": "fast, quickly (with speed)",
+     "base": "سُرْعَةٌ",
+     "baseEn": "speed",
+     "note": "بِـ (with) + سُرْعَة. Kasrah (ـٍ) because it follows بِـ.",
+     "ur": "تیزی سے",
+     "root": "س ر ع",
+     "tr": "bi-surʿatin",
+     "form": "preposition + noun"
+    },
+    {
+     "w": "وَمَشَتِ",
+     "key": "وَمَشَتِ",
+     "en": "and walked",
+     "base": "مَشَى",
+     "baseEn": "he walked",
+     "note": "وَ (and) + مَشَتْ, the “she” form of مَشَى (the ى drops out). The kasrah at the end only joins it to الـ in the next word.",
+     "ur": "اور چلی، اور چلا",
+     "root": "م ش ي",
+     "tr": "wa-mashati",
+     "form": "past verb · she"
+    },
+    {
+     "w": "السُّلَحْفَاةُ",
+     "key": "السُّلَحْفَاةُ",
+     "en": "the tortoise",
+     "base": "سُلَحْفَاةٌ",
+     "baseEn": "tortoise",
+     "note": "الـ (the) is added at the front. It ends in ḍammah (ـُ) because it is the one doing the action, or the thing being talked about.",
+     "ur": "کچھوا",
+     "root": "س ل ح ف",
+     "tr": "as-sulaḥfātu",
+     "form": "noun · subject"
+    },
+    {
+     "w": "بِبُطْءٍ.",
+     "key": "بِبُطْءٍ",
+     "en": "slowly (with slowness)",
+     "base": "بُطْءٌ",
+     "baseEn": "slowness",
+     "note": "بِـ (with) + بُطْء. Kasrah (ـٍ) because it follows بِـ.",
+     "ur": "آہستہ آہستہ",
+     "root": "ب ط ء",
+     "tr": "bi-buṭʾin",
+     "form": "preposition + noun"
+    }
+   ]
+  },
+  {
+   "t": 27.36,
+   "ar": "نَظَرَ الْأَرْنَبُ خَلْفَهُ وَقَالَ: السُّلَحْفَاةُ بَعِيدَةٌ، سَأَنَامُ قَلِيلًا.",
+   "en": "The rabbit looked behind him and said, “The tortoise is far away. I will sleep a little.”",
+   "ur": "خرگوش نے اپنے پیچھے دیکھا اور کہا: کچھوا دور ہے، میں تھوڑی دیر سو لوں گا۔",
+   "words": [
+    {
+     "w": "نَظَرَ",
+     "key": "نَظَرَ",
+     "en": "looked",
+     "base": "نَظَرَ",
+     "baseEn": "he looked",
+     "note": "Past-tense verb in its basic “he” form, so nothing is added.",
+     "ur": "دیکھا",
+     "root": "ن ظ ر",
+     "tr": "naẓara",
+     "form": "past verb · he"
+    },
+    {
+     "w": "الْأَرْنَبُ",
+     "key": "الْأَرْنَبُ",
+     "en": "the rabbit",
+     "base": "أَرْنَبٌ",
+     "baseEn": "rabbit",
+     "note": "الـ (the) is added at the front. It ends in ḍammah (ـُ) because it is the one doing the action.",
+     "ur": "خرگوش",
+     "root": null,
+     "tr": "al-arnabu",
+     "form": "noun · subject"
+    },
+    {
+     "w": "خَلْفَهُ",
+     "key": "خَلْفَهُ",
+     "en": "behind him",
+     "base": null,
+     "baseEn": null,
+     "note": "خَلْفَ (behind) + ـهُ (him).",
+     "ur": "اپنے پیچھے",
+     "root": "خ ل ف",
+     "tr": "khalfahu",
+     "form": "place word + pronoun"
+    },
+    {
+     "w": "وَقَالَ:",
+     "key": "وَقَالَ",
+     "en": "and said",
+     "base": "قَالَ",
+     "baseEn": "he said",
+     "note": "وَ (and) is joined to the front of قَالَ.",
+     "ur": "اور کہا",
+     "root": "ق و ل",
+     "tr": "wa-qāla",
+     "form": "past verb · he"
+    },
+    {
+     "w": "السُّلَحْفَاةُ",
+     "key": "السُّلَحْفَاةُ",
+     "en": "the tortoise",
+     "base": "سُلَحْفَاةٌ",
+     "baseEn": "tortoise",
+     "note": "الـ (the) is added at the front. It ends in ḍammah (ـُ) because it is the one doing the action, or the thing being talked about.",
+     "ur": "کچھوا",
+     "root": "س ل ح ف",
+     "tr": "as-sulaḥfātu",
+     "form": "noun · subject"
+    },
+    {
+     "w": "بَعِيدَةٌ،",
+     "key": "بَعِيدَةٌ",
+     "en": "far away",
+     "base": "بَعِيدٌ",
+     "baseEn": "far",
+     "note": "Feminine (ـَة) to match السُّلَحْفَاة. It has no الـ and ends in tanwīn (ـٌ) because it is what is being said about the tortoise.",
+     "ur": "دور",
+     "root": "ب ع د",
+     "tr": "baʿīdatun",
+     "form": "adjective · predicate"
+    },
+    {
+     "w": "سَأَنَامُ",
+     "key": "سَأَنَامُ",
+     "en": "I will sleep",
+     "base": "نَامَ",
+     "baseEn": "he slept",
+     "note": "سَـ (will) + أَنَامُ (I sleep). أَ at the front means “I”.",
+     "ur": "میں سوؤں گا",
+     "root": "ن و م",
+     "tr": "sa-anāmu",
+     "form": "future verb · I"
+    },
+    {
+     "w": "قَلِيلًا.",
+     "key": "قَلِيلًا",
+     "en": "a little, for a while",
+     "base": "قَلِيلٌ",
+     "baseEn": "little, few",
+     "note": "قَلِيل + ـًا. The ـًا ending turns it into “a little (while)”.",
+     "ur": "تھوڑا سا، تھوڑی دیر",
+     "root": "ق ل ل",
+     "tr": "qalīlan",
+     "form": "adverb"
+    }
+   ]
+  },
+  {
+   "t": 32.88,
+   "ar": "نَامَ الْأَرْنَبُ تَحْتَ شَجَرَةٍ كَبِيرَةٍ.",
+   "en": "The rabbit slept under a big tree.",
+   "ur": "خرگوش ایک بڑے درخت کے نیچے سو گیا۔",
+   "words": [
+    {
+     "w": "نَامَ",
+     "key": "نَامَ",
+     "en": "slept",
+     "base": "نَامَ",
+     "baseEn": "he slept",
+     "note": "Past-tense verb in its basic “he” form, so nothing is added.",
+     "ur": "سو گیا",
+     "root": "ن و م",
+     "tr": "nāma",
+     "form": "past verb · he"
+    },
+    {
+     "w": "الْأَرْنَبُ",
+     "key": "الْأَرْنَبُ",
+     "en": "the rabbit",
+     "base": "أَرْنَبٌ",
+     "baseEn": "rabbit",
+     "note": "الـ (the) is added at the front. It ends in ḍammah (ـُ) because it is the one doing the action.",
+     "ur": "خرگوش",
+     "root": null,
+     "tr": "al-arnabu",
+     "form": "noun · subject"
+    },
+    {
+     "w": "تَحْتَ",
+     "key": "تَحْتَ",
+     "en": "under",
+     "base": null,
+     "baseEn": null,
+     "note": "The noun after it ends in kasrah.",
+     "ur": "نیچے",
+     "root": null,
+     "tr": "taḥta",
+     "form": "place word"
+    },
+    {
+     "w": "شَجَرَةٍ",
+     "key": "شَجَرَةٍ",
+     "en": "a tree",
+     "base": "شَجَرَةٌ",
+     "baseEn": "tree",
+     "note": "No الـ, so it has tanwīn. Kasrah (ـٍ) because it follows تَحْتَ.",
+     "ur": "ایک درخت",
+     "root": "ش ج ر",
+     "tr": "shajaratin",
+     "form": "noun · after تَحْتَ"
+    },
+    {
+     "w": "كَبِيرَةٍ.",
+     "key": "كَبِيرَةٍ",
+     "en": "big",
+     "base": "كَبِيرٌ",
+     "baseEn": "big",
+     "note": "An adjective. Feminine (ـَة) to match شَجَرَة, and it copies its ending (ـٍ).",
+     "ur": "بڑا",
+     "root": "ك ب ر",
+     "tr": "kabīratin",
+     "form": "adjective"
+    }
+   ]
+  },
+  {
+   "t": 35.92,
+   "ar": "وَلٰكِنَّ السُّلَحْفَاةَ لَمْ تَتَوَقَّفْ، وَمَشَتْ خُطْوَةً بَعْدَ خُطْوَةٍ.",
+   "en": "But the tortoise did not stop, and walked step after step.",
+   "ur": "لیکن کچھوا نہیں رکا، اور ایک ایک قدم چلتا رہا۔",
+   "words": [
+    {
+     "w": "وَلٰكِنَّ",
+     "key": "وَلٰكِنَّ",
+     "en": "but",
+     "base": null,
+     "baseEn": null,
+     "note": "وَ (and) + لٰكِنَّ (but). The noun right after لٰكِنَّ ends in fatḥah. The small alif on the ل shows a long ā.",
+     "ur": "لیکن",
+     "root": null,
+     "tr": "wa-lākinna",
+     "form": "particle"
+    },
+    {
+     "w": "السُّلَحْفَاةَ",
+     "key": "السُّلَحْفَاةَ",
+     "en": "the tortoise",
+     "base": "سُلَحْفَاةٌ",
+     "baseEn": "tortoise",
+     "note": "الـ (the) is added at the front. It ends in fatḥah (ـَ) because it comes right after لٰكِنَّ.",
+     "ur": "کچھوا",
+     "root": "س ل ح ف",
+     "tr": "as-sulaḥfāta",
+     "form": "noun · after لٰكِنَّ"
+    },
+    {
+     "w": "لَمْ",
+     "key": "لَمْ",
+     "en": "did not (makes the past negative)",
+     "base": null,
+     "baseEn": null,
+     "note": "Comes before a present-tense verb, gives it a past negative meaning and shortens its ending.",
+     "ur": "نہیں (ماضی کی نفی)",
+     "root": null,
+     "tr": "lam",
+     "form": "particle"
+    },
+    {
+     "w": "تَتَوَقَّفْ،",
+     "key": "تَتَوَقَّفْ",
+     "en": "stop",
+     "base": "تَوَقَّفَ",
+     "baseEn": "he stopped",
+     "note": "Present tense تَتَوَقَّفُ. The first تَـ means “she”. After لَمْ the ending becomes sukūn, and the meaning is past: “did not stop”.",
+     "ur": "رکی، رکا (لَمْ کے ساتھ: نہیں رکا)",
+     "root": "و ق ف",
+     "tr": "tatawaqqaf",
+     "form": "present verb · she (after لَمْ)"
+    },
+    {
+     "w": "وَمَشَتْ",
+     "key": "وَمَشَتْ",
+     "en": "and walked",
+     "base": "مَشَى",
+     "baseEn": "he walked",
+     "note": "وَ (and) + مَشَتْ, the “she” form of مَشَى. The ى drops out before ـَتْ.",
+     "ur": "اور چلتی رہی، اور چلا",
+     "root": "م ش ي",
+     "tr": "wa-mashat",
+     "form": "past verb · she"
+    },
+    {
+     "w": "خُطْوَةً",
+     "key": "خُطْوَةً",
+     "en": "a step",
+     "base": "خُطْوَةٌ",
+     "baseEn": "step",
+     "note": "It ends in ـً because it tells how she walked. خُطْوَةً بَعْدَ خُطْوَةٍ = step after step.",
+     "ur": "ایک قدم",
+     "root": "خ ط و",
+     "tr": "khuṭwatan",
+     "form": "noun · how she walked"
+    },
+    {
+     "w": "بَعْدَ",
+     "key": "بَعْدَ",
+     "en": "after",
+     "base": null,
+     "baseEn": null,
+     "note": "A time word. The noun after it ends in kasrah.",
+     "ur": "کے بعد",
+     "root": "ب ع د",
+     "tr": "baʿda",
+     "form": "time word"
+    },
+    {
+     "w": "خُطْوَةٍ.",
+     "key": "خُطْوَةٍ",
+     "en": "a step",
+     "base": "خُطْوَةٌ",
+     "baseEn": "step",
+     "note": "It ends in kasrah (ـٍ) because it follows بَعْدَ.",
+     "ur": "قدم",
+     "root": "خ ط و",
+     "tr": "khuṭwatin",
+     "form": "noun · after بَعْدَ"
+    }
+   ]
+  },
+  {
+   "t": 40.96,
+   "ar": "اِسْتَيْقَظَ الْأَرْنَبُ خَائِفًا وَصَاحَ: يَا إِلٰهِي! أَيْنَ السُّلَحْفَاةُ؟",
+   "en": "The rabbit woke up afraid and cried, “O my God! Where is the tortoise?”",
+   "ur": "خرگوش ڈرا ہوا جاگا اور چلّایا: اے میرے اللہ! کچھوا کہاں ہے؟",
+   "words": [
+    {
+     "w": "اِسْتَيْقَظَ",
+     "key": "اِسْتَيْقَظَ",
+     "en": "woke up",
+     "base": "اِسْتَيْقَظَ",
+     "baseEn": "he woke up",
+     "note": "Past-tense verb in its basic “he” form, so nothing is added.",
+     "ur": "جاگا",
+     "root": "ي ق ظ",
+     "tr": "istayqaẓa",
+     "form": "past verb · he"
+    },
+    {
+     "w": "الْأَرْنَبُ",
+     "key": "الْأَرْنَبُ",
+     "en": "the rabbit",
+     "base": "أَرْنَبٌ",
+     "baseEn": "rabbit",
+     "note": "الـ (the) is added at the front. It ends in ḍammah (ـُ) because it is the one doing the action.",
+     "ur": "خرگوش",
+     "root": null,
+     "tr": "al-arnabu",
+     "form": "noun · subject"
+    },
+    {
+     "w": "خَائِفًا",
+     "key": "خَائِفًا",
+     "en": "afraid",
+     "base": "خَائِفٌ",
+     "baseEn": "afraid",
+     "note": "It ends in ـًا because it describes the state someone was in when the action happened.",
+     "ur": "ڈرا ہوا",
+     "root": "خ و ف",
+     "tr": "khāʾifan",
+     "form": "adjective · state"
+    },
+    {
+     "w": "وَصَاحَ:",
+     "key": "وَصَاحَ",
+     "en": "and shouted",
+     "base": "صَاحَ",
+     "baseEn": "he shouted",
+     "note": "وَ (and) is joined to the front of صَاحَ, a past-tense verb.",
+     "ur": "اور چلّایا",
+     "root": "ص ي ح",
+     "tr": "wa-ṣāḥa",
+     "form": "past verb · he"
+    },
+    {
+     "w": "يَا",
+     "key": "يَا",
+     "en": "O … (calling someone)",
+     "base": null,
+     "baseEn": null,
+     "note": "Calling word placed before the person you are speaking to.",
+     "ur": "اے",
+     "root": null,
+     "tr": "yā",
+     "form": "particle"
+    },
+    {
+     "w": "إِلٰهِي!",
+     "key": "إِلٰهِي",
+     "en": "my God",
+     "base": "إِلٰهٌ",
+     "baseEn": "god; the One who is worshipped",
+     "note": "إِلٰه + ـي (my). يَا إِلٰهِي is a call to Allah. The small alif on the ل shows a long ā.",
+     "ur": "میرے معبود، میرے اللہ",
+     "root": "ء ل ه",
+     "tr": "ilāhī",
+     "form": "noun + my"
+    },
+    {
+     "w": "أَيْنَ",
+     "key": "أَيْنَ",
+     "en": "where?",
+     "base": null,
+     "baseEn": null,
+     "note": "Question word. Its ending never changes.",
+     "ur": "کہاں",
+     "root": null,
+     "tr": "ayna",
+     "form": "question word"
+    },
+    {
+     "w": "السُّلَحْفَاةُ؟",
+     "key": "السُّلَحْفَاةُ",
+     "en": "the tortoise",
+     "base": "سُلَحْفَاةٌ",
+     "baseEn": "tortoise",
+     "note": "الـ (the) is added at the front. It ends in ḍammah (ـُ) because it is the one doing the action, or the thing being talked about.",
+     "ur": "کچھوا",
+     "root": "س ل ح ف",
+     "tr": "as-sulaḥfātu",
+     "form": "noun · subject"
+    }
+   ]
+  },
+  {
+   "t": 45.36,
+   "ar": "جَرَى الْأَرْنَبُ بِكُلِّ قُوَّتِهِ، وَلٰكِنَّ السُّلَحْفَاةَ وَصَلَتْ أَوَّلًا.",
+   "en": "The rabbit ran with all his strength, but the tortoise arrived first.",
+   "ur": "خرگوش اپنی پوری طاقت سے دوڑا، لیکن کچھوا پہلے پہنچ گیا۔",
+   "words": [
+    {
+     "w": "جَرَى",
+     "key": "جَرَى",
+     "en": "ran",
+     "base": "جَرَى",
+     "baseEn": "he ran",
+     "note": "Past-tense verb in its basic “he” form, so nothing is added.",
+     "ur": "دوڑا",
+     "root": "ج ر ي",
+     "tr": "jarā",
+     "form": "past verb · he"
+    },
+    {
+     "w": "الْأَرْنَبُ",
+     "key": "الْأَرْنَبُ",
+     "en": "the rabbit",
+     "base": "أَرْنَبٌ",
+     "baseEn": "rabbit",
+     "note": "الـ (the) is added at the front. It ends in ḍammah (ـُ) because it is the one doing the action.",
+     "ur": "خرگوش",
+     "root": null,
+     "tr": "al-arnabu",
+     "form": "noun · subject"
+    },
+    {
+     "w": "بِكُلِّ",
+     "key": "بِكُلِّ",
+     "en": "with all (of)",
+     "base": "كُلٌّ",
+     "baseEn": "all, every",
+     "note": "بِـ (with) + كُلّ (all). Kasrah because it follows بِـ. No tanwīn because it is the first word of a pair with the next noun.",
+     "ur": "پوری ... سے، سارے ... کے ساتھ",
+     "root": "ك ل ل",
+     "tr": "bi-kulli",
+     "form": "preposition + noun"
+    },
+    {
+     "w": "قُوَّتِهِ،",
+     "key": "قُوَّتِهِ",
+     "en": "his strength",
+     "base": "قُوَّةٌ",
+     "baseEn": "strength",
+     "note": "قُوَّة + ـهِ (his). Kasrah because it is the second word of a pair after كُلِّ. After a kasrah, ـهُ is said ـهِ.",
+     "ur": "اس کی طاقت",
+     "root": "ق و ي",
+     "tr": "quwwatihi",
+     "form": "noun + his"
+    },
+    {
+     "w": "وَلٰكِنَّ",
+     "key": "وَلٰكِنَّ",
+     "en": "but",
+     "base": null,
+     "baseEn": null,
+     "note": "وَ (and) + لٰكِنَّ (but). The noun right after لٰكِنَّ ends in fatḥah. The small alif on the ل shows a long ā.",
+     "ur": "لیکن",
+     "root": null,
+     "tr": "wa-lākinna",
+     "form": "particle"
+    },
+    {
+     "w": "السُّلَحْفَاةَ",
+     "key": "السُّلَحْفَاةَ",
+     "en": "the tortoise",
+     "base": "سُلَحْفَاةٌ",
+     "baseEn": "tortoise",
+     "note": "الـ (the) is added at the front. It ends in fatḥah (ـَ) because it comes right after لٰكِنَّ.",
+     "ur": "کچھوا",
+     "root": "س ل ح ف",
+     "tr": "as-sulaḥfāta",
+     "form": "noun · after لٰكِنَّ"
+    },
+    {
+     "w": "وَصَلَتْ",
+     "key": "وَصَلَتْ",
+     "en": "arrived",
+     "base": "وَصَلَ",
+     "baseEn": "he arrived, reached",
+     "note": "Past tense. The ending ـَتْ means “she”. The و here is part of the word, not “and”.",
+     "ur": "پہنچ گئی، پہنچ گیا",
+     "root": "و ص ل",
+     "tr": "waṣalat",
+     "form": "past verb · she"
+    },
+    {
+     "w": "أَوَّلًا.",
+     "key": "أَوَّلًا",
+     "en": "first, at first",
+     "base": null,
+     "baseEn": null,
+     "note": "أَوَّل (first) + ـًا. The ـًا ending turns it into “firstly, at first”.",
+     "ur": "پہلے، سب سے پہلے",
+     "root": "ء و ل",
+     "tr": "awwalan",
+     "form": "adverb"
+    }
+   ]
+  },
+  {
+   "t": 49.68,
+   "ar": "فَرِحَتِ الْحَيَوَانَاتُ وَصَاحَتْ: فَازَتِ السُّلَحْفَاةُ! فَازَتِ السُّلَحْفَاةُ!",
+   "en": "The animals were happy and shouted, “The tortoise has won! The tortoise has won!”",
+   "ur": "جانور خوش ہوئے اور چلّائے: کچھوا جیت گیا! کچھوا جیت گیا!",
+   "words": [
+    {
+     "w": "فَرِحَتِ",
+     "key": "فَرِحَتِ",
+     "en": "were glad",
+     "base": "فَرِحَ",
+     "baseEn": "he was glad",
+     "note": "Past tense with ـَتْ (“she”), used because the doers are animals. The kasrah at the end only joins it to الـ in the next word.",
+     "ur": "خوش ہوئی، خوش ہوئے",
+     "root": "ف ر ح",
+     "tr": "fariḥati",
+     "form": "past verb · she"
+    },
+    {
+     "w": "الْحَيَوَانَاتُ",
+     "key": "الْحَيَوَانَاتُ",
+     "en": "the animals",
+     "base": "حَيَوَانٌ",
+     "baseEn": "animal",
+     "note": "الـ (the) is added at the front. Plural made with ـَات. It ends in ḍammah because it is the one doing the action.",
+     "ur": "جانور (جمع)",
+     "root": "ح ي ي",
+     "tr": "al-ḥayawānātu",
+     "form": "noun · plural · subject"
+    },
+    {
+     "w": "وَصَاحَتْ:",
+     "key": "وَصَاحَتْ",
+     "en": "and shouted",
+     "base": "صَاحَ",
+     "baseEn": "he shouted",
+     "note": "وَ (and) + صَاحَتْ. The ending ـَتْ (“she”) is used because the doers are animals.",
+     "ur": "اور چلّائی، اور چلّائے",
+     "root": "ص ي ح",
+     "tr": "wa-ṣāḥat",
+     "form": "past verb · she"
+    },
+    {
+     "w": "فَازَتِ",
+     "key": "فَازَتِ",
+     "en": "won",
+     "base": "فَازَ",
+     "baseEn": "he won",
+     "note": "Past tense. The ending ـَتْ means “she”. The kasrah at the end only joins it to الـ in the next word.",
+     "ur": "جیت گئی، جیت گیا",
+     "root": "ف و ز",
+     "tr": "fāzati",
+     "form": "past verb · she"
+    },
+    {
+     "w": "السُّلَحْفَاةُ!",
+     "key": "السُّلَحْفَاةُ",
+     "en": "the tortoise",
+     "base": "سُلَحْفَاةٌ",
+     "baseEn": "tortoise",
+     "note": "الـ (the) is added at the front. It ends in ḍammah (ـُ) because it is the one doing the action, or the thing being talked about.",
+     "ur": "کچھوا",
+     "root": "س ل ح ف",
+     "tr": "as-sulaḥfātu",
+     "form": "noun · subject"
+    },
+    {
+     "w": "فَازَتِ",
+     "key": "فَازَتِ",
+     "en": "won",
+     "base": "فَازَ",
+     "baseEn": "he won",
+     "note": "Past tense. The ending ـَتْ means “she”. The kasrah at the end only joins it to الـ in the next word.",
+     "ur": "جیت گئی، جیت گیا",
+     "root": "ف و ز",
+     "tr": "fāzati",
+     "form": "past verb · she"
+    },
+    {
+     "w": "السُّلَحْفَاةُ!",
+     "key": "السُّلَحْفَاةُ",
+     "en": "the tortoise",
+     "base": "سُلَحْفَاةٌ",
+     "baseEn": "tortoise",
+     "note": "الـ (the) is added at the front. It ends in ḍammah (ـُ) because it is the one doing the action, or the thing being talked about.",
+     "ur": "کچھوا",
+     "root": "س ل ح ف",
+     "tr": "as-sulaḥfātu",
+     "form": "noun · subject"
+    }
+   ]
+  },
+  {
+   "t": 54.667,
+   "ar": "خَجِلَ الْأَرْنَبُ وَقَالَ: أَنَا آسِفٌ يَا صَدِيقَتِي، لَنْ أَضْحَكَ مِنْ أَحَدٍ بَعْدَ الْيَوْمِ.",
+   "en": "The rabbit was ashamed and said, “I am sorry, my friend. I will not laugh at anyone after today.”",
+   "ur": "خرگوش شرمندہ ہوا اور بولا: میرے دوست، مجھے افسوس ہے، آج کے بعد میں کسی پر نہیں ہنسوں گا۔",
+   "words": [
+    {
+     "w": "خَجِلَ",
+     "key": "خَجِلَ",
+     "en": "was embarrassed",
+     "base": "خَجِلَ",
+     "baseEn": "he was embarrassed",
+     "note": "Past-tense verb in its basic “he” form, so nothing is added.",
+     "ur": "شرمندہ ہوا",
+     "root": "خ ج ل",
+     "tr": "khajila",
+     "form": "past verb · he"
+    },
+    {
+     "w": "الْأَرْنَبُ",
+     "key": "الْأَرْنَبُ",
+     "en": "the rabbit",
+     "base": "أَرْنَبٌ",
+     "baseEn": "rabbit",
+     "note": "الـ (the) is added at the front. It ends in ḍammah (ـُ) because it is the one doing the action.",
+     "ur": "خرگوش",
+     "root": null,
+     "tr": "al-arnabu",
+     "form": "noun · subject"
+    },
+    {
+     "w": "وَقَالَ:",
+     "key": "وَقَالَ",
+     "en": "and said",
+     "base": "قَالَ",
+     "baseEn": "he said",
+     "note": "وَ (and) is joined to the front of قَالَ.",
+     "ur": "اور کہا",
+     "root": "ق و ل",
+     "tr": "wa-qāla",
+     "form": "past verb · he"
+    },
+    {
+     "w": "أَنَا",
+     "key": "أَنَا",
+     "en": "I",
+     "base": null,
+     "baseEn": null,
+     "note": "Pronoun. Its ending never changes.",
+     "ur": "میں",
+     "root": null,
+     "tr": "anā",
+     "form": "pronoun"
+    },
+    {
+     "w": "آسِفٌ",
+     "key": "آسِفٌ",
+     "en": "sorry",
+     "base": "آسِفٌ",
+     "baseEn": "sorry",
+     "note": "It has no الـ and ends in tanwīn (ـٌ) because it is what is being said about “I”. A girl says آسِفَةٌ.",
+     "ur": "افسوس کرنے والا، شرمندہ (مجھے افسوس ہے)",
+     "root": "ء س ف",
+     "tr": "āsifun",
+     "form": "adjective · predicate"
+    },
+    {
+     "w": "يَا",
+     "key": "يَا",
+     "en": "O … (calling someone)",
+     "base": null,
+     "baseEn": null,
+     "note": "Calling word placed before the person you are speaking to.",
+     "ur": "اے",
+     "root": null,
+     "tr": "yā",
+     "form": "particle"
+    },
+    {
+     "w": "صَدِيقَتِي،",
+     "key": "صَدِيقَتِي",
+     "en": "my friend (female)",
+     "base": "صَدِيقَةٌ",
+     "baseEn": "friend (female)",
+     "note": "صَدِيقَة (a female friend) + ـي (my). The ة opens into ت when an ending is added.",
+     "ur": "میری دوست، میری سہیلی",
+     "root": "ص د ق",
+     "tr": "ṣadīqatī",
+     "form": "noun + my · called"
+    },
+    {
+     "w": "لَنْ",
+     "key": "لَنْ",
+     "en": "will not",
+     "base": null,
+     "baseEn": null,
+     "note": "Comes before a present-tense verb, gives it a future negative meaning and changes its ending to fatḥah.",
+     "ur": "ہرگز نہیں (آئندہ کی نفی)",
+     "root": null,
+     "tr": "lan",
+     "form": "particle"
+    },
+    {
+     "w": "أَضْحَكَ",
+     "key": "أَضْحَكَ",
+     "en": "laugh",
+     "base": "ضَحِكَ",
+     "baseEn": "he laughed",
+     "note": "Present tense أَضْحَكُ. أَ at the front means “I”. After لَنْ the ending becomes fatḥah: “I will not laugh”.",
+     "ur": "میں ہنسوں",
+     "root": "ض ح ك",
+     "tr": "aḍḥaka",
+     "form": "present verb · I (after لَنْ)"
+    },
+    {
+     "w": "مِنْ",
+     "key": "مِنْ",
+     "en": "at (lit. from)",
+     "base": null,
+     "baseEn": null,
+     "note": "Preposition. The noun after it ends in kasrah.",
+     "ur": "پر (لفظی: سے)",
+     "root": null,
+     "tr": "min",
+     "form": "preposition"
+    },
+    {
+     "w": "أَحَدٍ",
+     "key": "أَحَدٍ",
+     "en": "anyone",
+     "base": "أَحَدٌ",
+     "baseEn": "one, anyone",
+     "note": "No الـ, so it has tanwīn. Kasrah (ـٍ) because it comes after a preposition.",
+     "ur": "کوئی، کسی",
+     "root": "ء ح د",
+     "tr": "aḥadin",
+     "form": "noun · after preposition"
+    },
+    {
+     "w": "بَعْدَ",
+     "key": "بَعْدَ",
+     "en": "after",
+     "base": null,
+     "baseEn": null,
+     "note": "A time word. The noun after it ends in kasrah.",
+     "ur": "کے بعد",
+     "root": "ب ع د",
+     "tr": "baʿda",
+     "form": "time word"
+    },
+    {
+     "w": "الْيَوْمِ.",
+     "key": "الْيَوْمِ",
+     "en": "today",
+     "base": "يَوْمٌ",
+     "baseEn": "day",
+     "note": "الـ (the) is added at the front; الْيَوْم means “today”. It ends in kasrah (ـِ) because it follows بَعْدَ.",
+     "ur": "آج، آج کا دن",
+     "root": "ي و م",
+     "tr": "al-yawmi",
+     "form": "noun · after بَعْدَ"
+    }
+   ]
+  },
+  {
+   "t": 60.8,
+   "ar": "اِبْتَسَمَتِ السُّلَحْفَاةُ وَقَالَتْ: مَنْ يَمْشِ بِصَبْرٍ يَصِلْ.",
+   "en": "The tortoise smiled and said, “Whoever walks with patience arrives.”",
+   "ur": "کچھوا مسکرایا اور بولا: جو صبر سے چلتا ہے وہ پہنچ جاتا ہے۔",
+   "words": [
+    {
+     "w": "اِبْتَسَمَتِ",
+     "key": "اِبْتَسَمَتِ",
+     "en": "smiled",
+     "base": "اِبْتَسَمَ",
+     "baseEn": "he smiled",
+     "note": "Past tense. The ending ـَتْ means “she”. The kasrah at the end only joins it to الـ in the next word.",
+     "ur": "مسکرائی، مسکرایا",
+     "root": "ب س م",
+     "tr": "ibtasamati",
+     "form": "past verb · she"
+    },
+    {
+     "w": "السُّلَحْفَاةُ",
+     "key": "السُّلَحْفَاةُ",
+     "en": "the tortoise",
+     "base": "سُلَحْفَاةٌ",
+     "baseEn": "tortoise",
+     "note": "الـ (the) is added at the front. It ends in ḍammah (ـُ) because it is the one doing the action, or the thing being talked about.",
+     "ur": "کچھوا",
+     "root": "س ل ح ف",
+     "tr": "as-sulaḥfātu",
+     "form": "noun · subject"
+    },
+    {
+     "w": "وَقَالَتْ:",
+     "key": "وَقَالَتْ",
+     "en": "and she said",
+     "base": "قَالَ",
+     "baseEn": "he said",
+     "note": "وَ (and) + قَالَتْ. The ending ـَتْ means “she”.",
+     "ur": "اور اس نے کہا",
+     "root": "ق و ل",
+     "tr": "wa-qālat",
+     "form": "past verb · she"
+    },
+    {
+     "w": "مَنْ",
+     "key": "مَنْ",
+     "en": "who?",
+     "base": null,
+     "baseEn": null,
+     "note": "Question word for people (“who?”). At the start of a saying it can also mean “whoever”.",
+     "ur": "جو، جو کوئی؛ (سوال میں) کون",
+     "root": null,
+     "tr": "man",
+     "form": "question word / whoever"
+    },
+    {
+     "w": "يَمْشِ",
+     "key": "يَمْشِ",
+     "en": "walks",
+     "base": "مَشَى",
+     "baseEn": "he walked",
+     "note": "Present tense يَمْشِي. After مَنْ (“whoever”) the verb is shortened, so the long ي drops out and only the kasrah is left.",
+     "ur": "چلتا ہے",
+     "root": "م ش ي",
+     "tr": "yamshi",
+     "form": "present verb · he (shortened)"
+    },
+    {
+     "w": "بِصَبْرٍ",
+     "key": "بِصَبْرٍ",
+     "en": "with patience",
+     "base": "صَبْرٌ",
+     "baseEn": "patience",
+     "note": "بِـ (with) + صَبْر. Kasrah (ـٍ) because it follows بِـ.",
+     "ur": "صبر سے، صبر کے ساتھ",
+     "root": "ص ب ر",
+     "tr": "bi-ṣabrin",
+     "form": "preposition + noun"
+    },
+    {
+     "w": "يَصِلْ.",
+     "key": "يَصِلْ",
+     "en": "arrives",
+     "base": "وَصَلَ",
+     "baseEn": "he arrived, reached",
+     "note": "Present tense يَصِلُ (from وَصَلَ; the و drops out in the present). It is the second verb after مَنْ (“whoever”), so its ending becomes sukūn: whoever walks … arrives.",
+     "ur": "پہنچ جاتا ہے",
+     "root": "و ص ل",
+     "tr": "yaṣil",
+     "form": "present verb · he (shortened)"
+    }
+   ]
+  }
+ ],
+ "scenes": [
+  {
+   "image": "img/s6-1.webp",
+   "alt": "The rabbit laughing at the slow tortoise in the forest",
+   "width": 1024,
+   "height": 682,
+   "pins": [
+    {
+     "x": 35,
+     "y": 52,
+     "ar": "أَرْنَبٌ",
+     "en": "rabbit"
+    },
+    {
+     "x": 70,
+     "y": 50,
+     "ar": "سُلَحْفَاةٌ",
+     "en": "tortoise"
+    },
+    {
+     "x": 52,
+     "y": 14,
+     "ar": "غَابَةٌ",
+     "en": "forest"
+    }
+   ],
+   "fromLine": 0
+  },
+  {
+   "image": "img/s6-2.webp",
+   "alt": "The rabbit asleep under a big tree while the tortoise keeps walking",
+   "width": 1024,
+   "height": 682,
+   "pins": [
+    {
+     "x": 30,
+     "y": 24,
+     "ar": "شَجَرَةٌ",
+     "en": "tree"
+    },
+    {
+     "x": 60,
+     "y": 9,
+     "ar": "قِرْدٌ",
+     "en": "monkey"
+    },
+    {
+     "x": 22,
+     "y": 74,
+     "ar": "نَائِمٌ",
+     "en": "asleep"
+    },
+    {
+     "x": 80,
+     "y": 82,
+     "ar": "خُطْوَةٌ",
+     "en": "step"
+    }
+   ],
+   "fromLine": 6
+  },
+  {
+   "image": "img/s6-3.webp",
+   "alt": "The tortoise reaches the finish line first and the animals cheer",
+   "width": 1024,
+   "height": 682,
+   "pins": [
+    {
+     "x": 40,
+     "y": 70,
+     "ar": "سِبَاقٌ",
+     "en": "race"
+    },
+    {
+     "x": 67,
+     "y": 24,
+     "ar": "أَوَّلًا",
+     "en": "first"
+    },
+    {
+     "x": 8,
+     "y": 62,
+     "ar": "فَرْحَانُ",
+     "en": "happy"
+    },
+    {
+     "x": 88,
+     "y": 58,
+     "ar": "يَجْرِي",
+     "en": "he runs"
+    }
+   ],
+   "fromLine": 11
+  }
+ ],
+ "vocab": [
+  {
+   "ar": "أَرْنَبٌ",
+   "en": "rabbit"
+  },
+  {
+   "ar": "سُلَحْفَاةٌ",
+   "en": "tortoise"
+  },
+  {
+   "ar": "قِرْدٌ",
+   "en": "monkey"
+  },
+  {
+   "ar": "سِبَاقٌ",
+   "en": "race"
+  },
+  {
+   "ar": "سَرِيعٌ",
+   "en": "fast"
+  },
+  {
+   "ar": "بَطِيءٌ",
+   "en": "slow"
+  },
+  {
+   "ar": "جَرَى",
+   "en": "he ran"
+  },
+  {
+   "ar": "نَامَ",
+   "en": "he slept"
+  },
+  {
+   "ar": "وَصَلَ",
+   "en": "he arrived"
+  },
+  {
+   "ar": "ضَحِكَ",
+   "en": "he laughed"
+  },
+  {
+   "ar": "خُطْوَةٌ",
+   "en": "step"
+  },
+  {
+   "ar": "صَبْرٌ",
+   "en": "patience"
+  }
+ ],
+ "questions": [
+  {
+   "ar": "مَنْ كَانَ يَضْحَكُ مِنَ السُّلَحْفَاةِ؟",
+   "words": [
+    {
+     "w": "مَنْ",
+     "key": "مَنْ",
+     "en": "who?",
+     "base": null,
+     "baseEn": null,
+     "note": "Question word for people (“who?”). At the start of a saying it can also mean “whoever”.",
+     "ur": "جو، جو کوئی؛ (سوال میں) کون",
+     "root": null,
+     "tr": "man",
+     "form": "question word / whoever"
+    },
+    {
+     "w": "كَانَ",
+     "key": "كَانَ",
+     "en": "was",
+     "base": "كَانَ",
+     "baseEn": "he was",
+     "note": "Past-tense verb in its basic “he” form, so nothing is added. With another verb after it (كَانَ يَفْعَلُ) it means “was doing”.",
+     "ur": "تھا",
+     "root": "ك و ن",
+     "tr": "kāna",
+     "form": "past verb · he"
+    },
+    {
+     "w": "يَضْحَكُ",
+     "key": "يَضْحَكُ",
+     "en": "laughs",
+     "base": "ضَحِكَ",
+     "baseEn": "he laughed",
+     "note": "Present tense. With كَانَ before it, it means “used to laugh”. يَضْحَكُ مِنْ = laughs at.",
+     "ur": "ہنستا ہے",
+     "root": "ض ح ك",
+     "tr": "yaḍḥaku",
+     "form": "present verb · he"
+    },
+    {
+     "w": "مِنَ",
+     "key": "مِنَ",
+     "en": "at (lit. from)",
+     "base": null,
+     "baseEn": null,
+     "note": "The preposition مِنْ. Its end becomes ـَ only to join smoothly to الـ in the next word.",
+     "ur": "پر (لفظی: سے)",
+     "root": null,
+     "tr": "mina",
+     "form": "preposition"
+    },
+    {
+     "w": "السُّلَحْفَاةِ؟",
+     "key": "السُّلَحْفَاةِ",
+     "en": "the tortoise",
+     "base": "سُلَحْفَاةٌ",
+     "baseEn": "tortoise",
+     "note": "الـ (the) is added at the front. It ends in kasrah (ـِ) because it comes after a preposition. سُلَحْفَاة is a feminine word.",
+     "ur": "کچھوا",
+     "root": "س ل ح ف",
+     "tr": "as-sulaḥfāti",
+     "form": "noun · after preposition"
+    }
+   ],
+   "clip": "audio/q-s6.mp3",
+   "from": 0.75,
+   "to": 3.5,
+   "options": [
+    "الْأَرْنَبُ",
+    "الْقِرْدُ",
+    "الْأَسَدُ",
+    "الْفَأْرُ"
+   ],
+   "answer": 0,
+   "explain": "The question: “Who used to laugh at the tortoise?” كَانَ الْأَرْنَبُ يَضْحَكُ مِنَ السُّلَحْفَاةِ: the rabbit used to laugh at the tortoise."
+  },
+  {
+   "ar": "مَتَى جَاءَتِ الْحَيَوَانَاتُ لِتَرَى السِّبَاقَ؟",
+   "words": [
+    {
+     "w": "مَتَى",
+     "key": "مَتَى",
+     "en": "when?",
+     "base": null,
+     "baseEn": null,
+     "note": "Question word for time.",
+     "ur": "کب",
+     "root": null,
+     "tr": "matā",
+     "form": "question word"
+    },
+    {
+     "w": "جَاءَتِ",
+     "key": "جَاءَتِ",
+     "en": "came",
+     "base": "جَاءَ",
+     "baseEn": "he came",
+     "note": "Past tense with ـَتْ (“she”), used because the doers are animals. The kasrah at the end only joins it to الـ in the next word.",
+     "ur": "آئی، آئے",
+     "root": "ج ي ء",
+     "tr": "jāʾati",
+     "form": "past verb · she"
+    },
+    {
+     "w": "الْحَيَوَانَاتُ",
+     "key": "الْحَيَوَانَاتُ",
+     "en": "the animals",
+     "base": "حَيَوَانٌ",
+     "baseEn": "animal",
+     "note": "الـ (the) is added at the front. Plural made with ـَات. It ends in ḍammah because it is the one doing the action.",
+     "ur": "جانور (جمع)",
+     "root": "ح ي ي",
+     "tr": "al-ḥayawānātu",
+     "form": "noun · plural · subject"
+    },
+    {
+     "w": "لِتَرَى",
+     "key": "لِتَرَى",
+     "en": "to see",
+     "base": "رَأَى",
+     "baseEn": "he saw",
+     "note": "لِـ (in order to) + تَرَى (she sees). The present tense of رَأَى loses its hamzah. The “she” form is used because the doers are animals.",
+     "ur": "تاکہ دیکھے، دیکھنے کے لیے",
+     "root": "ر ء ي",
+     "tr": "li-tarā",
+     "form": "present verb · she (after لِـ)"
+    },
+    {
+     "w": "السِّبَاقَ؟",
+     "key": "السِّبَاقَ",
+     "en": "the race",
+     "base": "سِبَاقٌ",
+     "baseEn": "race",
+     "note": "الـ (the) is added at the front. It ends in fatḥah (ـَ) because the action is done to it (it is the object).",
+     "ur": "دوڑ کا مقابلہ",
+     "root": "س ب ق",
+     "tr": "as-sibāqa",
+     "form": "noun · object"
+    }
+   ],
+   "clip": "audio/q-s6.mp3",
+   "from": 3.62,
+   "to": 7,
+   "options": [
+    "فِي اللَّيْلِ",
+    "فِي الصَّبَاحِ",
+    "فِي الْمَسَاءِ",
+    "بَعْدَ الْمَدْرَسَةِ"
+   ],
+   "answer": 1,
+   "explain": "The question: “When did the animals come to see the race?” فِي الصَّبَاحِ: in the morning."
+  },
+  {
+   "ar": "أَيْنَ نَامَ الْأَرْنَبُ؟",
+   "words": [
+    {
+     "w": "أَيْنَ",
+     "key": "أَيْنَ",
+     "en": "where?",
+     "base": null,
+     "baseEn": null,
+     "note": "Question word. Its ending never changes.",
+     "ur": "کہاں",
+     "root": null,
+     "tr": "ayna",
+     "form": "question word"
+    },
+    {
+     "w": "نَامَ",
+     "key": "نَامَ",
+     "en": "slept",
+     "base": "نَامَ",
+     "baseEn": "he slept",
+     "note": "Past-tense verb in its basic “he” form, so nothing is added.",
+     "ur": "سو گیا",
+     "root": "ن و م",
+     "tr": "nāma",
+     "form": "past verb · he"
+    },
+    {
+     "w": "الْأَرْنَبُ؟",
+     "key": "الْأَرْنَبُ",
+     "en": "the rabbit",
+     "base": "أَرْنَبٌ",
+     "baseEn": "rabbit",
+     "note": "الـ (the) is added at the front. It ends in ḍammah (ـُ) because it is the one doing the action.",
+     "ur": "خرگوش",
+     "root": null,
+     "tr": "al-arnabu",
+     "form": "noun · subject"
+    }
+   ],
+   "clip": "audio/q-s6.mp3",
+   "from": 7.12,
+   "to": 9.15,
+   "options": [
+    "فِي بَيْتِهِ",
+    "فِي الْمَدْرَسَةِ",
+    "تَحْتَ شَجَرَةٍ كَبِيرَةٍ",
+    "فِي السُّوقِ"
+   ],
+   "answer": 2,
+   "explain": "The question: “Where did the rabbit sleep?” تَحْتَ شَجَرَةٍ كَبِيرَةٍ: under a big tree."
+  },
+  {
+   "ar": "مَنْ وَصَلَ أَوَّلًا؟",
+   "words": [
+    {
+     "w": "مَنْ",
+     "key": "مَنْ",
+     "en": "who?",
+     "base": null,
+     "baseEn": null,
+     "note": "Question word for people (“who?”). At the start of a saying it can also mean “whoever”.",
+     "ur": "جو، جو کوئی؛ (سوال میں) کون",
+     "root": null,
+     "tr": "man",
+     "form": "question word / whoever"
+    },
+    {
+     "w": "وَصَلَ",
+     "key": "وَصَلَ",
+     "en": "arrived",
+     "base": "وَصَلَ",
+     "baseEn": "he arrived, reached",
+     "note": "Past-tense verb in its basic “he” form, so nothing is added.",
+     "ur": "پہنچا",
+     "root": "و ص ل",
+     "tr": "waṣala",
+     "form": "past verb · he"
+    },
+    {
+     "w": "أَوَّلًا؟",
+     "key": "أَوَّلًا",
+     "en": "first, at first",
+     "base": null,
+     "baseEn": null,
+     "note": "أَوَّل (first) + ـًا. The ـًا ending turns it into “firstly, at first”.",
+     "ur": "پہلے، سب سے پہلے",
+     "root": "ء و ل",
+     "tr": "awwalan",
+     "form": "adverb"
+    }
+   ],
+   "clip": "audio/q-s6.mp3",
+   "from": 9.17,
+   "to": 11.15,
+   "options": [
+    "الْأَرْنَبُ",
+    "السُّلَحْفَاةُ",
+    "الْقِرْدُ",
+    "الذِّئْبُ"
+   ],
+   "answer": 1,
+   "explain": "The question: “Who arrived first?” وَصَلَتِ السُّلَحْفَاةُ أَوَّلًا: the tortoise arrived first."
+  },
+  {
+   "ar": "مَاذَا قَالَ الْأَرْنَبُ فِي آخِرِ الْقِصَّةِ؟",
+   "words": [
+    {
+     "w": "مَاذَا",
+     "key": "مَاذَا",
+     "en": "what? (before a verb)",
+     "base": null,
+     "baseEn": null,
+     "note": "Question word, used before a verb.",
+     "ur": "کیا",
+     "root": null,
+     "tr": "mādhā",
+     "form": "question word"
+    },
+    {
+     "w": "قَالَ",
+     "key": "قَالَ",
+     "en": "said",
+     "base": "قَالَ",
+     "baseEn": "he said",
+     "note": "Past-tense verb in its basic “he” form, so nothing is added.",
+     "ur": "کہا",
+     "root": "ق و ل",
+     "tr": "qāla",
+     "form": "past verb · he"
+    },
+    {
+     "w": "الْأَرْنَبُ",
+     "key": "الْأَرْنَبُ",
+     "en": "the rabbit",
+     "base": "أَرْنَبٌ",
+     "baseEn": "rabbit",
+     "note": "الـ (the) is added at the front. It ends in ḍammah (ـُ) because it is the one doing the action.",
+     "ur": "خرگوش",
+     "root": null,
+     "tr": "al-arnabu",
+     "form": "noun · subject"
+    },
+    {
+     "w": "فِي",
+     "key": "فِي",
+     "en": "in",
+     "base": null,
+     "baseEn": null,
+     "note": "Preposition. The noun after it ends in kasrah.",
+     "ur": "میں",
+     "root": null,
+     "tr": "fī",
+     "form": "preposition"
+    },
+    {
+     "w": "آخِرِ",
+     "key": "آخِرِ",
+     "en": "the end of",
+     "base": "آخِرٌ",
+     "baseEn": "end, last",
+     "note": "Kasrah because it follows فِي. No tanwīn because it is the first word of a pair: آخِرِ الْقِصَّةِ = the end of the story.",
+     "ur": "آخر، اختتام",
+     "root": "ء خ ر",
+     "tr": "ākhiri",
+     "form": "noun · after preposition"
+    },
+    {
+     "w": "الْقِصَّةِ؟",
+     "key": "الْقِصَّةِ",
+     "en": "the story",
+     "base": "قِصَّةٌ",
+     "baseEn": "story",
+     "note": "الـ (the) is added at the front. It ends in kasrah because it is the second word of a possessive pair (the end of the story).",
+     "ur": "کہانی",
+     "root": "ق ص ص",
+     "tr": "al-qiṣṣati",
+     "form": "noun · second of a pair"
+    }
+   ],
+   "clip": "audio/q-s6.mp3",
+   "from": 11.17,
+   "to": 13.92,
+   "options": [
+    "أَنَا سَرِيعٌ",
+    "أَنَا تَعْبَانُ",
+    "أَنَا جَائِعٌ",
+    "أَنَا آسِفٌ"
+   ],
+   "answer": 3,
+   "explain": "The question: “What did the rabbit say at the end of the story?” أَنَا آسِفٌ يَا صَدِيقَتِي: I am sorry, my friend."
+  }
+ ],
+ "sayIt": "Answer aloud: مَنْ أَسْرَعُ: الْأَرْنَبُ أَمِ السُّلَحْفَاةُ؟ (Who is faster: the rabbit or the tortoise?)"
+}
