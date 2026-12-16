@@ -655,6 +655,9 @@ body:has(.stepbar:not([hidden])) .site-foot { padding-bottom: 110px; }
 .story { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 16px 18px; margin: 1em 0; box-shadow: var(--shadow); }
 .story .s-line { margin: 0; padding: 10px 12px; border-radius: 10px; border-right: 3px solid transparent; cursor: pointer; }
 .story .s-line + .s-line { border-top: 1px dashed var(--line); }
+/* Download the story as a video (video/sN.mp4, built by tools/make-videos.mjs). */
+.s-video { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px; margin: 1em 0; }
+.s-video small { color: var(--ink-soft); flex: 1 1 200px; }
 .story .s-line.now { background: var(--brand-soft); border-right-color: var(--brand); }
 /* Urdu voice is reading this sentence: the Urdu line stands out (and shows even when Urdu text is hidden). */
 .story .s-line.ur-now .ur { display: block; color: var(--brand); font-weight: 600; }
