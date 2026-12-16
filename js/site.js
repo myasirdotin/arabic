@@ -688,7 +688,7 @@
         var req = ++playReq;
         function go() {
           if (req !== playReq) return; // closed or replaced before the recording was ready
-          if (repeating()) { endOne(); playLine(k, true, null, repTimes()); return; }
+          if (stepping()) { endOne(); playLine(k, true, null, repTimes()); return; }
           audio.currentTime = Math.max(0, +lines[k].dataset.t - 0.05);
           audio.playbackRate = slow.checked ? 0.75 : 1;
           audio.play().catch(function () {});
@@ -841,7 +841,7 @@
           if (au) { au.checked = state.autoNext !== 0; au.addEventListener('change', function () { state.autoNext = au.checked ? 1 : 0; save(state); reelEnd(); }); }
           audio.addEventListener('ended', function () { if (reelOn) reelEnd(); });
           rq.pp.addEventListener('click', function () {
-            if (loop) { endOne(); audio.pause(); playReq++; label(); } else if (audio.ended || !rq.end.hidden) reelGo(0); else if (audio.paused && repeating()) playFrom(reelIdx); else if (audio.paused) { audio.playbackRate = slow.checked ? 0.75 : 1; audio.play().catch(function () {}); } else audio.pause();
+            if (loop) { var pk = loop.k, pu = urOn(); endOne(); audio.pause(); if (pu) audio.currentTime = +lines[pk].dataset.t; playReq++; label(); } else if (audio.ended || !rq.end.hidden) reelGo(0); else if (audio.paused && stepping()) playFrom(reelIdx); else if (audio.paused) { audio.playbackRate = slow.checked ? 0.75 : 1; audio.play().catch(function () {}); } else audio.pause();
           });
           document.addEventListener('keydown', function (e) {
             if (!reelOn) return;
@@ -938,7 +938,7 @@
         if (!box.offsetParent && !audio.paused) { audio.pause(); return; } // moved on to another step
         var t = audio.currentTime + 0.15, cur = -1;
         lines.forEach(function (l, k) { if (t >= +l.dataset.t) cur = k; });
-        lines.forEach(function (l, k) { l.classList.toggle('now', k === cur && !audio.paused); });
+        lines.forEach(function (l, k) { l.classList.toggle('now', (k === cur && !audio.paused) || k === urK); });
         if (cur >= 0 && !audio.paused && stopAt === null) lastK = cur;
         if (reelOn) { if (cur >= 0 && !audio.paused) reelShow(cur); reelBars(audio.ended ? Infinity : audio.currentTime); return; }
         if (book && cur >= 0 && !audio.paused && isBook()) book.showLine(cur);
@@ -968,10 +968,10 @@
       ['play', 'pause', 'ended'].forEach(function (ev) { audio.addEventListener(ev, function () { label(); mark(); }); });
       audio.addEventListener('error', function () { play.textContent = '✕'; play.title = 'Audio unavailable'; });
       play.addEventListener('click', function () {
-        if (loop) { endOne(); audio.pause(); playReq++; label(); return; }
+        if (loop) { var pk = loop.k, pu = urOn(); endOne(); audio.pause(); if (pu) audio.currentTime = +lines[pk].dataset.t; playReq++; label(); return; } // with the Urdu voice, ▶ starts this sentence again
         endOne();
         if (!audio.paused) { audio.pause(); playReq++; return; }
-        if (repeating()) { playFrom(audio.ended ? 0 : lineAt(audio.currentTime)); return; }
+        if (stepping()) { playFrom(audio.ended ? 0 : lineAt(audio.currentTime)); return; }
         // Cards: start from the card on screen, not from where the recording last stopped.
         if (state.storyView === 'cards' && !audio.ended) { var c = 0; lines.forEach(function (l, k) { if (audio.currentTime + 0.15 >= +l.dataset.t) c = k; }); if (c !== card) { playFrom(card); return; } }
         players.forEach(function (a) { if (a !== audio) a.pause(); });
@@ -982,11 +982,32 @@
       slow.addEventListener('change', function () { audio.playbackRate = slow.checked ? 0.75 : 1; });
       bar.querySelector('.tr').addEventListener('click', function () { state.hideEn = !state.hideEn; save(state); paintHide(); });
       // A speaker on every sentence plays just that sentence from the story recording.
-      function endOne() { clearTimeout(gapT); gapT = null; var was = loop; loop = null; stopAt = null; if (oneBtn) oneBtn.classList.remove('playing'); oneBtn = null; if (was) label(); }
+      function endOne() { clearTimeout(gapT); gapT = null; stopUr(); var was = loop; loop = null; stopAt = null; if (oneBtn) oneBtn.classList.remove('playing'); oneBtn = null; if (was) label(); }
       // Repeat: each sentence can play several times, with time after it to say it aloud, or stop after it.
       var loop = null, gapT = null, lastK = -1;
       function repTimes() { var r = state.rep == null ? 1 : +state.rep; return r === 0 ? Infinity : r; }
       function repeating() { return repTimes() !== 1 || (state.after || 'go') !== 'go'; }
+      // Urdu voice: after each Arabic sentence its Urdu meaning is read from a second recording (data-ur-src, with one start time per sentence in data-ur-t).
+      var urT = (box.dataset.urT || '').split(',').map(Number), urAudio = null, urRaf = 0, urK = -1;
+      function urOn() { return !!(state.urVoice && box.dataset.urSrc && urT.length === lines.length); }
+      function stepping() { return repeating() || urOn(); }
+      function stopUr() { cancelAnimationFrame(urRaf); if (urAudio) urAudio.pause(); if (urK >= 0) { lines[urK].classList.remove('now', 'ur-now'); urK = -1; } }
+      function playUr(k, done) {
+        if (!urAudio) { urAudio = new Audio(); urAudio.preload = 'auto'; urAudio.src = box.dataset.urSrc; }
+        var to = k + 1 < urT.length ? urT[k + 1] - 0.1 : Infinity;
+        function tick() {
+          if (urK !== k) return;
+          if (urAudio.ended || urAudio.currentTime >= to) { stopUr(); done(); return; }
+          if (urAudio.paused) { endOne(); label(); return; } // paused from elsewhere
+          urRaf = requestAnimationFrame(tick);
+        }
+        function go() {
+          if (!loop || loop.k !== k) return;
+          urAudio.currentTime = urT[k]; urK = k; lines[k].classList.add('now', 'ur-now');
+          urAudio.play().then(tick).catch(function () { stopUr(); done(); });
+        }
+        if (urAudio.readyState < 1) { urAudio.addEventListener('loadedmetadata', go, { once: true }); urAudio.addEventListener('error', done, { once: true }); urAudio.load(); } else go();
+      }
       function lineAt(t) { var c = 0; lines.forEach(function (l, k) { if (t + 0.15 >= +l.dataset.t) c = k; }); return c; }
       function lineEnd(k) { return lines[k + 1] ? +lines[k + 1].dataset.t - 0.12 : (isFinite(audio.duration) ? audio.duration - 0.05 : Infinity); }
       function playLine(k, whole, btn, left) {
@@ -1007,6 +1028,12 @@
         var k = loop.k, left = loop.left - 1, rate = audio.playbackRate || 1, after = state.after || 'go';
         var say = after === 'gap' ? (lineEnd(k) - +lines[k].dataset.t) / rate + 0.8 : 0;  // time to say it aloud
         if (left > 0) { gapT = setTimeout(function () { if (loop) playLine(k, loop.whole, oneBtn, left); }, (say || 0.6) * 1000); return; }
+        if (urOn()) { gapT = setTimeout(function () { if (loop && loop.k === k) playUr(k, function () { if (loop && loop.k === k) lineAfter(k, 0); }); }, (say || 0.3) * 1000); return; }
+        lineAfter(k, say);
+      }
+      // The sentence (and its Urdu, when that is on) is finished: go on, stop, or end.
+      function lineAfter(k, say) {
+        var after = state.after || 'go';
         if (!loop.whole || k + 1 >= lines.length) {
           var whole = loop.whole; endOne();
           if (whole && k + 1 >= lines.length) { audio.currentTime = isFinite(audio.duration) ? audio.duration : audio.currentTime; if (reelOn) reelEnd(); }
@@ -1028,7 +1055,7 @@
         sp.addEventListener('click', function () {
           if (oneBtn === sp && (!audio.paused || loop)) { audio.pause(); endOne(); return; }
           endOne();
-          if (repeating()) { var go1 = function () { playLine(k, false, sp, repTimes()); }; if (audio.readyState < 1) { audio.addEventListener('loadedmetadata', go1, { once: true }); audio.load(); } else go1(); return; }
+          if (stepping()) { var go1 = function () { playLine(k, false, sp, repTimes()); }; if (audio.readyState < 1) { audio.addEventListener('loadedmetadata', go1, { once: true }); audio.load(); } else go1(); return; }
           players.forEach(function (a) { if (a !== audio) a.pause(); });
           if (window.speechSynthesis) speechSynthesis.cancel();
           function go() {
@@ -1066,6 +1093,7 @@
           '<b>Repeat each sentence</b>' + seg('rep', [['1', 'Once'], ['2', '2×'], ['3', '3×'], ['5', '5×'], ['0', '∞']]) +
           '<b>After each sentence</b>' + seg('after', [['go', '▶ Go on'], ['gap', '🗣 Wait, I say it'], ['stop', '⏸ Stop']]) +
           '<b>Speed</b>' + seg('speed', [['1', 'Normal'], ['0.75', '🐢 Slow']]) +
+          (box.dataset.urSrc ? '<b>Urdu voice (اردو آواز)</b>' + seg('urv', [['0', 'Off'], ['1', '🔊 After each sentence']]) : '') +
           '<b>Show</b><label><input type="checkbox" data-show="en"> 🌐 English translation</label>' +
           (document.querySelector('.s-line .ur') ? '<label><input type="checkbox" data-show="ur"> 🇵🇰 Urdu translation (اردو)</label>' : '') +
           '<label><input type="checkbox" data-show="words"> 🧩 Word-by-word meanings</label>' +
@@ -1076,7 +1104,7 @@
         dockPlay = dock.querySelector('.d-play');
         sheet.addEventListener('change', onPanelChange);
         function paintSheet() {
-          var v = { rep: String(state.rep == null ? 1 : state.rep), after: state.after || 'go', speed: slow.checked ? '0.75' : '1', view: state.storyView === 'cards' ? 'cards' : 'list' };
+          var v = { urv: state.urVoice ? '1' : '0', rep: String(state.rep == null ? 1 : state.rep), after: state.after || 'go', speed: slow.checked ? '0.75' : '1', view: state.storyView === 'cards' ? 'cards' : 'list' };
           [].forEach.call(sheet.querySelectorAll('.seg'), function (g) {
             [].forEach.call(g.children, function (b) { b.setAttribute('aria-pressed', String(b.dataset.v === v[g.dataset.seg])); });
           });
@@ -1093,6 +1121,12 @@
           var g = b.parentNode.dataset.seg, v = b.dataset.v;
           if (g === 'rep') state.rep = +v;
           else if (g === 'after') state.after = v;
+          else if (g === 'urv') {
+            state.urVoice = v === '1' ? 1 : 0;
+            // Already playing: carry on from this sentence in the new way.
+            if (loop) { var uk = loop.k, uw = loop.whole; endOne(); if (stepping()) playLine(uk, uw, null, repTimes()); else playFrom(uk); }
+            else if (!audio.paused) { var uk2 = lastK >= 0 ? lastK : lineAt(audio.currentTime); endOne(); playFrom(uk2); }
+          }
           else if (g === 'speed') { slow.checked = v !== '1'; slow.dispatchEvent(new Event('change')); }
           else if (g === 'view') {
             if (v === 'reel') { openSheet(false); var ro = bar.querySelector('.reel-open'); if (ro) ro.click(); return; }
@@ -1118,7 +1152,7 @@
             // One tap: say each sentence three times with time to repeat it; tap again to switch it off.
             if (repeating()) { state.rep = 1; state.after = 'go'; } else { state.rep = 3; state.after = 'gap'; }
             save(state); paintSheet();
-            if (loop) { var k = loop.k, wh = loop.whole; endOne(); if (repeating()) playLine(k, wh, null, repTimes()); else playFrom(k); }
+            if (loop) { var k = loop.k, wh = loop.whole; endOne(); if (stepping()) playLine(k, wh, null, repTimes()); else playFrom(k); }
             else if (!audio.paused) { var k2 = lastK >= 0 ? lastK : lineAt(audio.currentTime); endOne(); playFrom(k2); } // already playing: start repeating this sentence now
           
         }

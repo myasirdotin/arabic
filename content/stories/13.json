@@ -4,6 +4,26 @@
  "titleAr": "الْهَاتِفُ وَالنُّقُودُ",
  "intro": "Yusuf buys a SIM card and changes money. Listen for شَرِيحَة (a SIM card), أُغَيِّرُ النُّقُودَ (I change money) and مَعِي (I have with me).",
  "audio": "audio/s13.mp3",
+ "audioUr": "audio/u13.mp3",
+ "urTimes": [
+  0,
+  2.76,
+  7.81,
+  11.29,
+  16.88,
+  22.05,
+  25.08,
+  28.61,
+  32.62,
+  35.89,
+  40.42,
+  44.97,
+  48.04,
+  51.29,
+  54.28,
+  57.5,
+  60.51
+ ],
  "lines": [
   {
    "t": 0,

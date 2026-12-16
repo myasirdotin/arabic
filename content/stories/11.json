@@ -4,6 +4,25 @@
  "titleAr": "فِي الْفُنْدُقِ",
  "intro": "Yusuf and his father take their room. Listen for حَجْز (a booking), الْمِفْتَاح (the key) and لَا يَعْمَلُ (it is not working).",
  "audio": "audio/s11.mp3",
+ "audioUr": "audio/u11.mp3",
+ "urTimes": [
+  0,
+  3.31,
+  8.89,
+  15.09,
+  18.1,
+  21.84,
+  24.25,
+  27.83,
+  30.34,
+  34.97,
+  37.93,
+  42.08,
+  46.66,
+  53.21,
+  57.21,
+  60.11
+ ],
  "lines": [
   {
    "t": 0,

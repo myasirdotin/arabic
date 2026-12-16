@@ -60,12 +60,15 @@ function story(n) {
     return { ar: q, words: q.split(/\s+/).filter(Boolean).map(word), clip: m[1].split('?')[0], from: +m[2], to: +m[3], options, answer: +m[4] - 1, explain };
   });
   const audio = one(/<div class="story" data-src="([^"?]+)/);
+  // Urdu voice: a second recording with one start time per sentence.
+  const audioUr = (h.match(/data-ur-src="([^"?]+)/) || [])[1] || null;
+  const urTimes = ((h.match(/data-ur-t="([^"]+)/) || [])[1] || '').split(',').filter(Boolean).map(Number);
   return {
     id: n,
     title: text(one(/<h1 class="story-h">([\s\S]*?)<\/h1>/)),
     titleAr: text(one(/<p class="ar-title">([\s\S]*?)<\/p>/)),
     intro: text(one(/<\/p>\s*<p>([\s\S]*?)<\/p>\s*<div class="story"/)),
-    audio, lines, scenes, vocab, questions,
+    audio, audioUr, urTimes, lines, scenes, vocab, questions,
     sayIt: text(one(/<div class="tip"><h3>Say it<\/h3><p>([\s\S]*?)<\/p>/)),
   };
 }
@@ -83,7 +86,7 @@ for (const [, num, teaser, level] of cards) {
     id: s.id, title: s.title, titleAr: s.titleAr, teaser: text(teaser), level,
     lines: s.lines.length, questions: s.questions.length, seconds: Math.round(s.lines.at(-1).t + 4),
     cover: s.scenes[0]?.image || null, free: s.id <= 2,
-    files: [`content/stories/${num}.json`, s.audio, ...new Set(s.questions.map((q) => q.clip)), ...s.scenes.map((x) => x.image)],
+    files: [`content/stories/${num}.json`, s.audio, ...(s.audioUr ? [s.audioUr] : []), ...new Set(s.questions.map((q) => q.clip)), ...s.scenes.map((x) => x.image)],
   });
   console.log(`story ${num}: ${s.lines.length} lines, ${s.scenes.length} pictures, ${s.questions.length} questions, ${s.vocab.length} words, words without meaning: ${missing.length ? missing.join(' ') : 'none'}`);
 }

@@ -4,6 +4,26 @@
  "titleAr": "أَيْنَ أَبِي؟",
  "intro": "Yusuf loses his father in the crowd and asks for help. Listen for سَاعِدْنِي (help me), لَا أَجِدُ (I cannot find) and صَيْدَلِيَّة (a pharmacy).",
  "audio": "audio/s12.mp3",
+ "audioUr": "audio/u12.mp3",
+ "urTimes": [
+  0,
+  3.3,
+  7.22,
+  13.21,
+  17.78,
+  23.37,
+  26.64,
+  30.6,
+  36.06,
+  40.2,
+  44.23,
+  50.49,
+  56.82,
+  61.76,
+  66.55,
+  72.92,
+  76.52
+ ],
  "lines": [
   {
    "t": 0,

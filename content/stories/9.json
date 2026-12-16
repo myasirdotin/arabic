@@ -4,6 +4,26 @@
  "titleAr": "الْغَدَاءُ فِي الْمَطْعَمِ",
  "intro": "Yusuf and his father look for cheap food. Listen for أَيْنَ أَجِدُ (where can I find), عِنْدَنَا (we have) and الْحِسَاب (the bill).",
  "audio": "audio/s9.mp3",
+ "audioUr": "audio/u9.mp3",
+ "urTimes": [
+  0,
+  4.91,
+  9.55,
+  14.37,
+  19.32,
+  22.25,
+  25.97,
+  28.69,
+  33.65,
+  38.43,
+  41.25,
+  44.74,
+  49.47,
+  52.87,
+  55.7,
+  59.27,
+  63.92
+ ],
  "lines": [
   {
    "t": 0,

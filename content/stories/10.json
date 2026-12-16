@@ -4,6 +4,26 @@
  "titleAr": "فِي الْمَطَارِ",
  "intro": "Yusuf and his father land at Jeddah. Listen for جَوَازُ السَّفَرِ (the passport), الْحَقِيبَة (the bag) and الْحَافِلَة (the bus).",
  "audio": "audio/s10.mp3",
+ "audioUr": "audio/u10.mp3",
+ "urTimes": [
+  0,
+  4.1,
+  6.67,
+  12.5,
+  15.33,
+  19.6,
+  23.73,
+  28.24,
+  32.1,
+  36.34,
+  41.91,
+  45.35,
+  47.31,
+  50.74,
+  54.89,
+  58.03,
+  61.2
+ ],
  "lines": [
   {
    "t": 0,

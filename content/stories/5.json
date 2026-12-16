@@ -4,6 +4,23 @@
  "titleAr": "مُبَارَاةُ سَامِي",
  "intro": "A boy, his team and an important match. Listen for the commands: لَا تَحْزَنْ and اِلْعَبْ.",
  "audio": "audio/s5.mp3",
+ "audioUr": "audio/u5.mp3",
+ "urTimes": [
+  0,
+  2.34,
+  6.18,
+  10.72,
+  13.36,
+  17.04,
+  20.28,
+  25.16,
+  31.98,
+  34.02,
+  38.99,
+  41.18,
+  44.3,
+  47.12
+ ],
  "lines": [
   {
    "t": 0,
