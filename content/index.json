@@ -139,6 +139,40 @@
     "audio/s7.mp3",
     "audio/q-s7.mp3"
    ]
+  },
+  {
+   "id": 8,
+   "title": "A visit to Madinah",
+   "titleAr": "زِيَارَةُ الْمَدِينَةِ",
+   "teaser": "For pilgrims: hiring a car, Masjid Quba, Mount Uhud, agreeing the price and saying where you do not want to go.",
+   "level": "Medium",
+   "lines": 19,
+   "questions": 5,
+   "seconds": 81,
+   "cover": null,
+   "free": false,
+   "files": [
+    "content/stories/8.json",
+    "audio/s8.mp3",
+    "audio/q-s8.mp3"
+   ]
+  },
+  {
+   "id": 9,
+   "title": "Lunch at the restaurant",
+   "titleAr": "الْغَدَاءُ فِي الْمَطْعَمِ",
+   "teaser": "For pilgrims: finding cheap food, ordering a meal and drinks, and asking for the bill.",
+   "level": "Easy",
+   "lines": 17,
+   "questions": 5,
+   "seconds": 72,
+   "cover": null,
+   "free": false,
+   "files": [
+    "content/stories/9.json",
+    "audio/s9.mp3",
+    "audio/q-s9.mp3"
+   ]
   }
  ]
 }
