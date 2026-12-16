@@ -2,7 +2,7 @@
  "id": 12,
  "title": "Where is my father?",
  "titleAr": "أَيْنَ أَبِي؟",
- "intro": "Yusuf loses his father in the crowd and asks for help. Listen for سَاعِدْنِي (help me), لَا أَجِدُ (I cannot find) and صَيْدَلِيَّة (a pharmacy). The recording for this story is being added; until it is here, the play buttons stay silent.",
+ "intro": "Yusuf loses his father in the crowd and asks for help. Listen for سَاعِدْنِي (help me), لَا أَجِدُ (I cannot find) and صَيْدَلِيَّة (a pharmacy).",
  "audio": "audio/s12.mp3",
  "lines": [
   {
@@ -1678,7 +1678,89 @@
    ]
   }
  ],
- "scenes": [],
+ "scenes": [
+  {
+   "image": "img/s12-1.webp",
+   "alt": "Yusuf asking a policeman for help in a crowded street at night",
+   "width": 1200,
+   "height": 800,
+   "pins": [
+    {
+     "x": 13,
+     "y": 22,
+     "ar": "مُزْدَحِمٌ",
+     "en": "crowded"
+    },
+    {
+     "x": 68,
+     "y": 46,
+     "ar": "شُرْطِيٌّ",
+     "en": "policeman"
+    },
+    {
+     "x": 32,
+     "y": 72,
+     "ar": "سَاعِدْنِي",
+     "en": "help me"
+    }
+   ],
+   "fromLine": 0
+  },
+  {
+   "image": "img/s12-2.webp",
+   "alt": "The pharmacy in the street, beside the restaurant",
+   "width": 1200,
+   "height": 800,
+   "pins": [
+    {
+     "x": 17,
+     "y": 34,
+     "ar": "صَيْدَلِيَّةٌ",
+     "en": "pharmacy"
+    },
+    {
+     "x": 57,
+     "y": 30,
+     "ar": "مَطْعَمٌ",
+     "en": "restaurant"
+    },
+    {
+     "x": 60,
+     "y": 88,
+     "ar": "شَارِعٌ",
+     "en": "street"
+    }
+   ],
+   "fromLine": 11
+  },
+  {
+   "image": "img/s12-3.webp",
+   "alt": "The pharmacist holding out the medicine, with a bottle of water on the counter",
+   "width": 1200,
+   "height": 800,
+   "pins": [
+    {
+     "x": 37,
+     "y": 45,
+     "ar": "صَيْدَلِيٌّ",
+     "en": "pharmacist"
+    },
+    {
+     "x": 36,
+     "y": 74,
+     "ar": "دَوَاءٌ",
+     "en": "medicine"
+    },
+    {
+     "x": 86,
+     "y": 56,
+     "ar": "مَاءٌ",
+     "en": "water"
+    }
+   ],
+   "fromLine": 13
+  }
+ ],
  "vocab": [
   {
    "ar": "مُزْدَحِمٌ",

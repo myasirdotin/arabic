@@ -132,12 +132,15 @@
    "lines": 22,
    "questions": 5,
    "seconds": 105,
-   "cover": null,
+   "cover": "img/s7-1.webp",
    "free": false,
    "files": [
     "content/stories/7.json",
     "audio/s7.mp3",
-    "audio/q-s7.mp3"
+    "audio/q-s7.mp3",
+    "img/s7-1.webp",
+    "img/s7-2.webp",
+    "img/s7-3.webp"
    ]
   },
   {
@@ -149,12 +152,15 @@
    "lines": 19,
    "questions": 5,
    "seconds": 81,
-   "cover": null,
+   "cover": "img/s8-1.webp",
    "free": false,
    "files": [
     "content/stories/8.json",
     "audio/s8.mp3",
-    "audio/q-s8.mp3"
+    "audio/q-s8.mp3",
+    "img/s8-1.webp",
+    "img/s8-2.webp",
+    "img/s8-3.webp"
    ]
   },
   {
@@ -166,12 +172,15 @@
    "lines": 17,
    "questions": 5,
    "seconds": 72,
-   "cover": null,
+   "cover": "img/s9-1.webp",
    "free": false,
    "files": [
     "content/stories/9.json",
     "audio/s9.mp3",
-    "audio/q-s9.mp3"
+    "audio/q-s9.mp3",
+    "img/s9-1.webp",
+    "img/s9-2.webp",
+    "img/s9-3.webp"
    ]
   },
   {
@@ -183,12 +192,15 @@
    "lines": 17,
    "questions": 5,
    "seconds": 68,
-   "cover": null,
+   "cover": "img/s10-1.webp",
    "free": false,
    "files": [
     "content/stories/10.json",
     "audio/s10.mp3",
-    "audio/q-s10-13.mp3"
+    "audio/q-s10-13.mp3",
+    "img/s10-1.webp",
+    "img/s10-2.webp",
+    "img/s10-3.webp"
    ]
   },
   {
@@ -200,12 +212,15 @@
    "lines": 16,
    "questions": 5,
    "seconds": 70,
-   "cover": null,
+   "cover": "img/s11-1.webp",
    "free": false,
    "files": [
     "content/stories/11.json",
     "audio/s11.mp3",
-    "audio/q-s10-13.mp3"
+    "audio/q-s10-13.mp3",
+    "img/s11-1.webp",
+    "img/s11-2.webp",
+    "img/s11-3.webp"
    ]
   },
   {
@@ -217,12 +232,15 @@
    "lines": 17,
    "questions": 5,
    "seconds": 72,
-   "cover": null,
+   "cover": "img/s12-1.webp",
    "free": false,
    "files": [
     "content/stories/12.json",
     "audio/s12.mp3",
-    "audio/q-s10-13.mp3"
+    "audio/q-s10-13.mp3",
+    "img/s12-1.webp",
+    "img/s12-2.webp",
+    "img/s12-3.webp"
    ]
   },
   {
@@ -234,12 +252,15 @@
    "lines": 17,
    "questions": 5,
    "seconds": 62,
-   "cover": null,
+   "cover": "img/s13-1.webp",
    "free": false,
    "files": [
     "content/stories/13.json",
     "audio/s13.mp3",
-    "audio/q-s10-13.mp3"
+    "audio/q-s10-13.mp3",
+    "img/s13-1.webp",
+    "img/s13-2.webp",
+    "img/s13-3.webp"
    ]
   }
  ]

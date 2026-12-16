@@ -2,7 +2,7 @@
  "id": 11,
  "title": "At the hotel",
  "titleAr": "فِي الْفُنْدُقِ",
- "intro": "Yusuf and his father take their room. Listen for حَجْز (a booking), الْمِفْتَاح (the key) and لَا يَعْمَلُ (it is not working). The recording for this story is being added; until it is here, the play buttons stay silent.",
+ "intro": "Yusuf and his father take their room. Listen for حَجْز (a booking), الْمِفْتَاح (the key) and لَا يَعْمَلُ (it is not working).",
  "audio": "audio/s11.mp3",
  "lines": [
   {
@@ -1526,7 +1526,95 @@
    ]
   }
  ],
- "scenes": [],
+ "scenes": [
+  {
+   "image": "img/s11-1.webp",
+   "alt": "The hotel clerk at the desk holding out the room key",
+   "width": 1200,
+   "height": 800,
+   "pins": [
+    {
+     "x": 85,
+     "y": 18,
+     "ar": "فُنْدُقٌ",
+     "en": "hotel"
+    },
+    {
+     "x": 47,
+     "y": 47,
+     "ar": "مُوَظَّفٌ",
+     "en": "clerk"
+    },
+    {
+     "x": 23,
+     "y": 34,
+     "ar": "مِفْتَاحٌ",
+     "en": "key"
+    },
+    {
+     "x": 20,
+     "y": 74,
+     "ar": "حَجْزٌ",
+     "en": "booking"
+    }
+   ],
+   "fromLine": 0
+  },
+  {
+   "image": "img/s11-2.webp",
+   "alt": "The lift beside the stairs in the hotel",
+   "width": 1200,
+   "height": 800,
+   "pins": [
+    {
+     "x": 19,
+     "y": 36,
+     "ar": "مِصْعَدٌ",
+     "en": "lift"
+    },
+    {
+     "x": 72,
+     "y": 46,
+     "ar": "دَرَجٌ",
+     "en": "stairs"
+    },
+    {
+     "x": 84,
+     "y": 11,
+     "ar": "طَابَقٌ",
+     "en": "floor"
+    }
+   ],
+   "fromLine": 5
+  },
+  {
+   "image": "img/s11-3.webp",
+   "alt": "The hotel room with the air conditioner over the window and two towels on the bed",
+   "width": 1200,
+   "height": 800,
+   "pins": [
+    {
+     "x": 30,
+     "y": 24,
+     "ar": "غُرْفَةٌ",
+     "en": "room"
+    },
+    {
+     "x": 70,
+     "y": 14,
+     "ar": "مُكَيِّفٌ",
+     "en": "air conditioner"
+    },
+    {
+     "x": 28,
+     "y": 84,
+     "ar": "مِنْشَفَةٌ",
+     "en": "towel"
+    }
+   ],
+   "fromLine": 11
+  }
+ ],
  "vocab": [
   {
    "ar": "حَجْزٌ",

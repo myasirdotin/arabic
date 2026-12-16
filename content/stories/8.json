@@ -2,7 +2,7 @@
  "id": 8,
  "title": "A visit to Madinah",
  "titleAr": "زِيَارَةُ الْمَدِينَةِ",
- "intro": "Yusuf and his father hire a car in Madinah. Listen for أُرِيدُ أَنْ أَذْهَبَ إِلَى (I want to go to) and لَا أُرِيدُ (I do not want). The recording for this story is being added; until it is here, the play buttons stay silent.",
+ "intro": "Yusuf and his father hire a car in Madinah. Listen for أُرِيدُ أَنْ أَذْهَبَ إِلَى (I want to go to) and لَا أُرِيدُ (I do not want).",
  "audio": "audio/s8.mp3",
  "lines": [
   {
@@ -1946,7 +1946,83 @@
    ]
   }
  ],
- "scenes": [],
+ "scenes": [
+  {
+   "image": "img/s8-1.webp",
+   "alt": "A fast train crossing the desert",
+   "width": 1200,
+   "height": 800,
+   "pins": [
+    {
+     "x": 38,
+     "y": 43,
+     "ar": "قِطَارٌ",
+     "en": "train"
+    },
+    {
+     "x": 68,
+     "y": 78,
+     "ar": "مِنْ مَكَّةَ إِلَى الْمَدِينَةِ",
+     "en": "from Makkah to Madinah"
+    }
+   ],
+   "fromLine": 0
+  },
+  {
+   "image": "img/s8-2.webp",
+   "alt": "Cars and a driver waiting at the door of the hotel",
+   "width": 1200,
+   "height": 800,
+   "pins": [
+    {
+     "x": 50,
+     "y": 12,
+     "ar": "فُنْدُقٌ",
+     "en": "hotel"
+    },
+    {
+     "x": 58,
+     "y": 32,
+     "ar": "بَابٌ",
+     "en": "door"
+    },
+    {
+     "x": 40,
+     "y": 60,
+     "ar": "سَائِقٌ",
+     "en": "driver"
+    },
+    {
+     "x": 82,
+     "y": 72,
+     "ar": "سَيَّارَةٌ",
+     "en": "car"
+    }
+   ],
+   "fromLine": 2
+  },
+  {
+   "image": "img/s8-3.webp",
+   "alt": "A car on a long road with mountains ahead",
+   "width": 1200,
+   "height": 800,
+   "pins": [
+    {
+     "x": 56,
+     "y": 28,
+     "ar": "جَبَلٌ",
+     "en": "mountain"
+    },
+    {
+     "x": 50,
+     "y": 88,
+     "ar": "طَرِيقٌ طَوِيلٌ",
+     "en": "a long road"
+    }
+   ],
+   "fromLine": 10
+  }
+ ],
  "vocab": [
   {
    "ar": "زِيَارَةٌ",

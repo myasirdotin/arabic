@@ -18,7 +18,7 @@ Live site: https://arabic-phi.vercel.app
 | `js/gloss.js` | Tap an Arabic question to split it into words; tap a word for its meaning and to add it to the vocabulary game |
 | `vocab.html` | Flip-card vocabulary game for story and lesson words not yet known (`js/vocab.js`, localStorage only) |
 | `stories.html` | List of the stories |
-| `story-1.html`–`story-13.html` | One narrated story per page with labelled pictures (stories 7 to 13, the conversations for pilgrims, have none yet), English and Urdu translations (each can be hidden), tap-a-word meanings (`js/story-words.js`: Urdu, root, pronunciation, form), Book/List/Cards/Stories views, sentence repeat and questions (audio `audio/s1.mp3`–`s13.mp3`) |
+| `story-1.html`–`story-13.html` | One narrated story per page with labelled pictures (stories 7 to 13, the conversations for pilgrims, show everyday scenes only, never the holy places), English and Urdu translations (each can be hidden), tap-a-word meanings (`js/story-words.js`: Urdu, root, pronunciation, form), Book/List/Cards/Stories views, sentence repeat and questions (audio `audio/s1.mp3`–`s13.mp3`) |
 | `speak.html` | Free speaking drills using the browser's speech recognition (`js/speak.js`) |
 | `quiz/` | Verb conjugation quiz |
 
