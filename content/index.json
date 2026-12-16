@@ -122,6 +122,23 @@
     "img/s6-2.webp",
     "img/s6-3.webp"
    ]
+  },
+  {
+   "id": 7,
+   "title": "Yusuf’s Umrah",
+   "titleAr": "عُمْرَةُ يُوسُفَ",
+   "teaser": "For pilgrims: asking the way, prices, a taxi to Masjid Aisha, the washrooms and the barber.",
+   "level": "Medium",
+   "lines": 22,
+   "questions": 5,
+   "seconds": 105,
+   "cover": null,
+   "free": false,
+   "files": [
+    "content/stories/7.json",
+    "audio/s7.mp3",
+    "audio/q-s7.mp3"
+   ]
   }
  ]
 }
