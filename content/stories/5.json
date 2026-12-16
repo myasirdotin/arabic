@@ -1,0 +1,1777 @@
+{
+ "id": 5,
+ "title": "Sami’s match",
+ "titleAr": "مُبَارَاةُ سَامِي",
+ "intro": "A boy, his team and an important match. Listen for the commands: لَا تَحْزَنْ and اِلْعَبْ.",
+ "audio": "audio/s5.mp3",
+ "lines": [
+  {
+   "t": 0,
+   "ar": "يُحِبُّ سَامِي كُرَةَ الْقَدَمِ كَثِيرًا.",
+   "en": "Sami loves football very much.",
+   "ur": "سامی کو فٹ بال بہت پسند ہے۔",
+   "words": [
+    {
+     "w": "يُحِبُّ",
+     "key": "يُحِبُّ",
+     "en": "loves",
+     "base": "أَحَبَّ",
+     "baseEn": "he loved",
+     "note": "Present tense of أَحَبَّ. The يُـ at the front means “he”.",
+     "ur": "پسند کرتا ہے، محبت کرتا ہے",
+     "root": "ح ب ب",
+     "tr": "yuḥibbu",
+     "form": "present verb · he"
+    },
+    {
+     "w": "سَامِي",
+     "key": "سَامِي",
+     "en": "Sami (a name)",
+     "base": null,
+     "baseEn": null,
+     "note": "A name. It ends in ي, so its ending does not show a vowel.",
+     "ur": "سامی (نام)",
+     "root": null,
+     "tr": "Sāmī",
+     "form": "name · subject"
+    },
+    {
+     "w": "كُرَةَ",
+     "key": "كُرَةَ",
+     "en": "the ball of",
+     "base": "كُرَةٌ",
+     "baseEn": "ball",
+     "note": "Fatḥah because it is the thing loved (the object). No tanwīn because it is the first word of a pair: كُرَةَ الْقَدَمِ = “the ball of the foot”, football.",
+     "ur": "(کی) گیند",
+     "root": "ك ر و",
+     "tr": "kurata",
+     "form": "noun · object, first of a pair"
+    },
+    {
+     "w": "الْقَدَمِ",
+     "key": "الْقَدَمِ",
+     "en": "the foot",
+     "base": "قَدَمٌ",
+     "baseEn": "foot",
+     "note": "الـ (the) is added at the front. It ends in kasrah because it is the second word of a possessive pair.",
+     "ur": "پاؤں",
+     "root": "ق د م",
+     "tr": "al-qadami",
+     "form": "noun · second of a pair"
+    },
+    {
+     "w": "كَثِيرًا.",
+     "key": "كَثِيرًا",
+     "en": "a lot",
+     "base": "كَثِيرٌ",
+     "baseEn": "much, many",
+     "note": "كَثِير + ـًا. The ـًا ending turns it into “a lot”.",
+     "ur": "بہت، زیادہ",
+     "root": "ك ث ر",
+     "tr": "kathīran",
+     "form": "adverb"
+    }
+   ]
+  },
+  {
+   "t": 2.96,
+   "ar": "كُلَّ يَوْمٍ يَلْعَبُ مَعَ أَصْدِقَائِهِ بَعْدَ الْمَدْرَسَةِ.",
+   "en": "Every day he plays with his friends after school.",
+   "ur": "وہ ہر روز اسکول کے بعد اپنے دوستوں کے ساتھ کھیلتا ہے۔",
+   "words": [
+    {
+     "w": "كُلَّ",
+     "key": "كُلَّ",
+     "en": "every",
+     "base": "كُلٌّ",
+     "baseEn": "every, all",
+     "note": "Fatḥah because كُلَّ يَوْمٍ (“every day”) tells when something happens. The noun after كُلّ ends in kasrah.",
+     "ur": "ہر",
+     "root": "ك ل ل",
+     "tr": "kulla",
+     "form": "noun · time word, first of a pair"
+    },
+    {
+     "w": "يَوْمٍ",
+     "key": "يَوْمٍ",
+     "en": "day",
+     "base": "يَوْمٌ",
+     "baseEn": "day",
+     "note": "It ends in ـٍ because it follows ذَاتَ (one day) or كُلَّ (every day).",
+     "ur": "دن",
+     "root": "ي و م",
+     "tr": "yawmin",
+     "form": "noun · second of a pair"
+    },
+    {
+     "w": "يَلْعَبُ",
+     "key": "يَلْعَبُ",
+     "en": "plays",
+     "base": "لَعِبَ",
+     "baseEn": "he played",
+     "note": "Present tense of لَعِبَ. The يَـ at the front means “he”.",
+     "ur": "کھیلتا ہے",
+     "root": "ل ع ب",
+     "tr": "yalʿabu",
+     "form": "present verb · he"
+    },
+    {
+     "w": "مَعَ",
+     "key": "مَعَ",
+     "en": "with",
+     "base": null,
+     "baseEn": null,
+     "note": "The noun after it ends in kasrah.",
+     "ur": "کے ساتھ",
+     "root": null,
+     "tr": "maʿa",
+     "form": "preposition-like word"
+    },
+    {
+     "w": "أَصْدِقَائِهِ",
+     "key": "أَصْدِقَائِهِ",
+     "en": "his friends",
+     "base": "صَدِيقٌ",
+     "baseEn": "friend",
+     "note": "أَصْدِقَاء (friends, the plural of صَدِيق) + ـهِ (his). Kasrah because it follows مَعَ.",
+     "ur": "اس کے دوست (دوستوں)",
+     "root": "ص د ق",
+     "tr": "aṣdiqāʾihi",
+     "form": "plural noun + his · after مَعَ"
+    },
+    {
+     "w": "بَعْدَ",
+     "key": "بَعْدَ",
+     "en": "after",
+     "base": null,
+     "baseEn": null,
+     "note": "A time word. The noun after it ends in kasrah.",
+     "ur": "کے بعد",
+     "root": "ب ع د",
+     "tr": "baʿda",
+     "form": "time word"
+    },
+    {
+     "w": "الْمَدْرَسَةِ.",
+     "key": "الْمَدْرَسَةِ",
+     "en": "the school",
+     "base": "مَدْرَسَةٌ",
+     "baseEn": "school",
+     "note": "الـ (the) is added at the front. It ends in kasrah because it comes after بَعْدَ.",
+     "ur": "اسکول",
+     "root": "د ر س",
+     "tr": "al-madrasati",
+     "form": "noun · after بَعْدَ"
+    }
+   ]
+  },
+  {
+   "t": 6.587,
+   "ar": "هُوَ لَاعِبٌ سَرِيعٌ، وَلٰكِنَّهُ لَا يُمَرِّرُ الْكُرَةَ كَثِيرًا.",
+   "en": "He is a fast player, but he does not pass the ball much.",
+   "ur": "وہ ایک تیز کھلاڑی ہے، لیکن وہ گیند زیادہ پاس نہیں کرتا۔",
+   "words": [
+    {
+     "w": "هُوَ",
+     "key": "هُوَ",
+     "en": "he",
+     "base": null,
+     "baseEn": null,
+     "note": "The pronoun “he”.",
+     "ur": "وہ",
+     "root": null,
+     "tr": "huwa",
+     "form": "pronoun"
+    },
+    {
+     "w": "لَاعِبٌ",
+     "key": "لَاعِبٌ",
+     "en": "a player",
+     "base": "لَاعِبٌ",
+     "baseEn": "player",
+     "note": "It has no الـ, so it ends in tanwīn (ـٌ) and means “a player”.",
+     "ur": "ایک کھلاڑی",
+     "root": "ل ع ب",
+     "tr": "lāʿibun",
+     "form": "noun · predicate"
+    },
+    {
+     "w": "سَرِيعٌ،",
+     "key": "سَرِيعٌ",
+     "en": "fast",
+     "base": "سَرِيعٌ",
+     "baseEn": "fast",
+     "note": "An adjective. It comes after its noun and copies its ending (ـٌ).",
+     "ur": "تیز",
+     "root": "س ر ع",
+     "tr": "sarīʿun",
+     "form": "adjective"
+    },
+    {
+     "w": "وَلٰكِنَّهُ",
+     "key": "وَلٰكِنَّهُ",
+     "en": "but he",
+     "base": null,
+     "baseEn": null,
+     "note": "وَ (and) + لٰكِنَّ (but) + ـهُ (he).",
+     "ur": "اور لیکن وہ",
+     "root": null,
+     "tr": "wa-lākinnahu",
+     "form": "particle + pronoun"
+    },
+    {
+     "w": "لَا",
+     "key": "لَا",
+     "en": "not; don’t",
+     "base": null,
+     "baseEn": null,
+     "note": "Before a present-tense verb it means “does not” or “cannot” (لَا يُمَرِّرُ). When telling someone not to do something it means “don’t”, and the verb then ends in sukūn (لَا تَحْزَنْ).",
+     "ur": "نہیں، نہ",
+     "root": null,
+     "tr": "lā",
+     "form": "particle"
+    },
+    {
+     "w": "يُمَرِّرُ",
+     "key": "يُمَرِّرُ",
+     "en": "passes",
+     "base": "مَرَّرَ",
+     "baseEn": "he passed (something)",
+     "note": "Present tense. يُـ at the front means “he”.",
+     "ur": "پاس کرتا ہے، آگے دیتا ہے",
+     "root": "م ر ر",
+     "tr": "yumarriru",
+     "form": "present verb · he"
+    },
+    {
+     "w": "الْكُرَةَ",
+     "key": "الْكُرَةَ",
+     "en": "the ball",
+     "base": "كُرَةٌ",
+     "baseEn": "ball",
+     "note": "الـ (the) is added at the front. It ends in fatḥah (ـَ) because the action is done to it (it is the object).",
+     "ur": "گیند",
+     "root": "ك ر و",
+     "tr": "al-kurata",
+     "form": "noun · object"
+    },
+    {
+     "w": "كَثِيرًا.",
+     "key": "كَثِيرًا",
+     "en": "a lot",
+     "base": "كَثِيرٌ",
+     "baseEn": "much, many",
+     "note": "كَثِير + ـًا. The ـًا ending turns it into “a lot”.",
+     "ur": "بہت، زیادہ",
+     "root": "ك ث ر",
+     "tr": "kathīran",
+     "form": "adverb"
+    }
+   ]
+  },
+  {
+   "t": 11,
+   "ar": "يَوْمَ السَّبْتِ كَانَتْ عِنْدَهُمْ مُبَارَاةٌ مُهِمَّةٌ.",
+   "en": "On Saturday they had an important match.",
+   "ur": "ہفتے کے دن ان کا ایک اہم میچ تھا۔",
+   "words": [
+    {
+     "w": "يَوْمَ",
+     "key": "يَوْمَ",
+     "en": "on the day of",
+     "base": "يَوْمٌ",
+     "baseEn": "day",
+     "note": "Fatḥah because it tells when: يَوْمَ السَّبْتِ = on Saturday.",
+     "ur": "(کے) دن",
+     "root": "ي و م",
+     "tr": "yawma",
+     "form": "noun · time word, first of a pair"
+    },
+    {
+     "w": "السَّبْتِ",
+     "key": "السَّبْتِ",
+     "en": "Saturday",
+     "base": "السَّبْتُ",
+     "baseEn": "Saturday",
+     "note": "It ends in kasrah because it is the second word of the pair يَوْمَ السَّبْتِ (“the day of Saturday”).",
+     "ur": "ہفتہ (سنیچر)",
+     "root": "س ب ت",
+     "tr": "as-sabti",
+     "form": "noun · second of a pair"
+    },
+    {
+     "w": "كَانَتْ",
+     "key": "كَانَتْ",
+     "en": "was",
+     "base": "كَانَ",
+     "baseEn": "he was",
+     "note": "كَانَ + ـَتْ. The ending shows the subject is feminine (مُبَارَاةٌ).",
+     "ur": "تھی، تھا",
+     "root": "ك و ن",
+     "tr": "kānat",
+     "form": "past verb · she"
+    },
+    {
+     "w": "عِنْدَهُمْ",
+     "key": "عِنْدَهُمْ",
+     "en": "they had",
+     "base": null,
+     "baseEn": null,
+     "note": "عِنْدَ (at, with) + ـهُمْ (them). “With them was…” is how Arabic says “they had”.",
+     "ur": "ان کے پاس، ان کا",
+     "root": null,
+     "tr": "ʿindahum",
+     "form": "place word + pronoun"
+    },
+    {
+     "w": "مُبَارَاةٌ",
+     "key": "مُبَارَاةٌ",
+     "en": "a match",
+     "base": "مُبَارَاةٌ",
+     "baseEn": "match",
+     "note": "It has no الـ, so it ends in tanwīn (ـٌ): “a match”.",
+     "ur": "ایک میچ، مقابلہ",
+     "root": "ب ر ي",
+     "tr": "mubārātun",
+     "form": "noun · subject"
+    },
+    {
+     "w": "مُهِمَّةٌ.",
+     "key": "مُهِمَّةٌ",
+     "en": "important",
+     "base": "مُهِمٌّ",
+     "baseEn": "important",
+     "note": "Feminine (with ة) because it describes مُبَارَاةٌ, and it copies its ending (ـٌ).",
+     "ur": "اہم",
+     "root": "ه م م",
+     "tr": "muhimmatun",
+     "form": "adjective · feminine"
+    }
+   ]
+  },
+  {
+   "t": 14.44,
+   "ar": "جَاءَ أَبُوهُ وَأُمُّهُ إِلَى الْمَلْعَبِ لِيُشَاهِدَا الْمُبَارَاةَ.",
+   "en": "His father and mother came to the ground to watch the match.",
+   "ur": "اس کے ابو اور امی میچ دیکھنے کے لیے میدان میں آئے۔",
+   "words": [
+    {
+     "w": "جَاءَ",
+     "key": "جَاءَ",
+     "en": "came",
+     "base": "جَاءَ",
+     "baseEn": "he came",
+     "note": "Past-tense verb in its basic “he” form, so nothing is added.",
+     "ur": "آیا",
+     "root": "ج ي أ",
+     "tr": "jāʾa",
+     "form": "past verb · he"
+    },
+    {
+     "w": "أَبُوهُ",
+     "key": "أَبُوهُ",
+     "en": "his father",
+     "base": "أَبٌ",
+     "baseEn": "father",
+     "note": "أَب + ـهُ (his). أَب takes a long و before an ending when it is the doer.",
+     "ur": "اس کے ابو، اس کا باپ",
+     "root": "أ ب و",
+     "tr": "abūhu",
+     "form": "noun + his · subject"
+    },
+    {
+     "w": "وَأُمُّهُ",
+     "key": "وَأُمُّهُ",
+     "en": "and his mother",
+     "base": "أُمٌّ",
+     "baseEn": "mother",
+     "note": "وَ (and) + أُمّ (mother) + ـهُ (his).",
+     "ur": "اور اس کی امی، اس کی ماں",
+     "root": "أ م م",
+     "tr": "wa-ʾummuhu",
+     "form": "and + noun + his · subject"
+    },
+    {
+     "w": "إِلَى",
+     "key": "إِلَى",
+     "en": "to",
+     "base": null,
+     "baseEn": null,
+     "note": "Preposition. The noun after it ends in kasrah.",
+     "ur": "کی طرف، تک، میں",
+     "root": null,
+     "tr": "ilā",
+     "form": "preposition"
+    },
+    {
+     "w": "الْمَلْعَبِ",
+     "key": "الْمَلْعَبِ",
+     "en": "the ground, the stadium",
+     "base": "مَلْعَبٌ",
+     "baseEn": "playing ground",
+     "note": "الـ (the) is added at the front. It ends in kasrah (ـِ) because it comes after a preposition.",
+     "ur": "کھیل کا میدان",
+     "root": "ل ع ب",
+     "tr": "al-malʿabi",
+     "form": "noun · after preposition"
+    },
+    {
+     "w": "لِيُشَاهِدَا",
+     "key": "لِيُشَاهِدَا",
+     "en": "to watch (the two of them)",
+     "base": "شَاهَدَ",
+     "baseEn": "he watched",
+     "note": "لِـ (in order to) + يُشَاهِدَا. The ending ـَا means “the two of them”.",
+     "ur": "تاکہ وہ دونوں دیکھیں",
+     "root": "ش ه د",
+     "tr": "li-yushāhidā",
+     "form": "لِـ + present verb · they two"
+    },
+    {
+     "w": "الْمُبَارَاةَ.",
+     "key": "الْمُبَارَاةَ",
+     "en": "the match",
+     "base": "مُبَارَاةٌ",
+     "baseEn": "match",
+     "note": "الـ (the) is added at the front. It ends in fatḥah (ـَ) because the action is done to it (it is the object).",
+     "ur": "میچ",
+     "root": "ب ر ي",
+     "tr": "al-mubārāta",
+     "form": "noun · object"
+    }
+   ]
+  },
+  {
+   "t": 18.507,
+   "ar": "فِي أَوَّلِ الْمُبَارَاةِ سَجَّلَ الْفَرِيقُ الْآخَرُ هَدَفًا.",
+   "en": "At the start of the match the other team scored a goal.",
+   "ur": "میچ کے شروع میں دوسری ٹیم نے ایک گول کر دیا۔",
+   "words": [
+    {
+     "w": "فِي",
+     "key": "فِي",
+     "en": "in",
+     "base": null,
+     "baseEn": null,
+     "note": "Preposition. The noun after it ends in kasrah.",
+     "ur": "میں",
+     "root": null,
+     "tr": "fī",
+     "form": "preposition"
+    },
+    {
+     "w": "أَوَّلِ",
+     "key": "أَوَّلِ",
+     "en": "the beginning of",
+     "base": "أَوَّلُ",
+     "baseEn": "first, beginning",
+     "note": "Kasrah because it follows فِي. No الـ because it is the first word of a pair: أَوَّلِ الْمُبَارَاةِ = the start of the match.",
+     "ur": "(کے) شروع، پہلا حصہ",
+     "root": "أ و ل",
+     "tr": "awwali",
+     "form": "noun · after preposition, first of a pair"
+    },
+    {
+     "w": "الْمُبَارَاةِ",
+     "key": "الْمُبَارَاةِ",
+     "en": "the match",
+     "base": "مُبَارَاةٌ",
+     "baseEn": "match",
+     "note": "الـ (the) is added at the front. It ends in kasrah because it follows فِي or is the second word of a possessive pair.",
+     "ur": "میچ",
+     "root": "ب ر ي",
+     "tr": "al-mubārāti",
+     "form": "noun · second of a pair"
+    },
+    {
+     "w": "سَجَّلَ",
+     "key": "سَجَّلَ",
+     "en": "scored",
+     "base": "سَجَّلَ",
+     "baseEn": "he scored",
+     "note": "Past tense, “he” form. The doubled middle letter (ـجَّـ) belongs to this verb pattern.",
+     "ur": "(گول) کیا",
+     "root": "س ج ل",
+     "tr": "sajjala",
+     "form": "past verb · he"
+    },
+    {
+     "w": "الْفَرِيقُ",
+     "key": "الْفَرِيقُ",
+     "en": "the team",
+     "base": "فَرِيقٌ",
+     "baseEn": "team",
+     "note": "الـ (the) is added at the front. It ends in ḍammah (ـُ) because it is the one doing the action, or the thing being talked about.",
+     "ur": "ٹیم",
+     "root": "ف ر ق",
+     "tr": "al-farīqu",
+     "form": "noun · subject"
+    },
+    {
+     "w": "الْآخَرُ",
+     "key": "الْآخَرُ",
+     "en": "the other",
+     "base": "آخَرُ",
+     "baseEn": "other",
+     "note": "It describes الْفَرِيقُ, so it copies its الـ and its ḍammah.",
+     "ur": "دوسری، دوسرا",
+     "root": "أ خ ر",
+     "tr": "al-ʾākharu",
+     "form": "adjective"
+    },
+    {
+     "w": "هَدَفًا.",
+     "key": "هَدَفًا",
+     "en": "a goal",
+     "base": "هَدَفٌ",
+     "baseEn": "goal",
+     "note": "It ends in ـًا because the action is done to it and it has no الـ.",
+     "ur": "ایک گول",
+     "root": "ه د ف",
+     "tr": "hadafan",
+     "form": "noun · object"
+    }
+   ]
+  },
+  {
+   "t": 22.12,
+   "ar": "أَخَذَ سَامِي الْكُرَةَ وَجَرَى وَحْدَهُ، وَلٰكِنَّهُ أَضَاعَهَا.",
+   "en": "Sami took the ball and ran on his own, but he lost it.",
+   "ur": "سامی نے گیند لی اور اکیلا ہی دوڑا، لیکن اس نے گیند گنوا دی۔",
+   "words": [
+    {
+     "w": "أَخَذَ",
+     "key": "أَخَذَ",
+     "en": "took",
+     "base": "أَخَذَ",
+     "baseEn": "he took",
+     "note": "Past-tense verb in its basic “he” form, so nothing is added.",
+     "ur": "لیا",
+     "root": "أ خ ذ",
+     "tr": "akhadha",
+     "form": "past verb · he"
+    },
+    {
+     "w": "سَامِي",
+     "key": "سَامِي",
+     "en": "Sami (a name)",
+     "base": null,
+     "baseEn": null,
+     "note": "A name. It ends in ي, so its ending does not show a vowel.",
+     "ur": "سامی (نام)",
+     "root": null,
+     "tr": "Sāmī",
+     "form": "name · subject"
+    },
+    {
+     "w": "الْكُرَةَ",
+     "key": "الْكُرَةَ",
+     "en": "the ball",
+     "base": "كُرَةٌ",
+     "baseEn": "ball",
+     "note": "الـ (the) is added at the front. It ends in fatḥah (ـَ) because the action is done to it (it is the object).",
+     "ur": "گیند",
+     "root": "ك ر و",
+     "tr": "al-kurata",
+     "form": "noun · object"
+    },
+    {
+     "w": "وَجَرَى",
+     "key": "وَجَرَى",
+     "en": "and ran",
+     "base": "جَرَى",
+     "baseEn": "he ran",
+     "note": "وَ (and) is joined to the front of جَرَى, a past-tense verb.",
+     "ur": "اور دوڑا",
+     "root": "ج ر ي",
+     "tr": "wa-jarā",
+     "form": "and + past verb · he"
+    },
+    {
+     "w": "وَحْدَهُ،",
+     "key": "وَحْدَهُ",
+     "en": "alone, on his own",
+     "base": null,
+     "baseEn": null,
+     "note": "وَحْدَ (alone) + ـهُ (him). It always ends in fatḥah.",
+     "ur": "اکیلا، تنہا",
+     "root": "و ح د",
+     "tr": "waḥdahu",
+     "form": "state word + pronoun"
+    },
+    {
+     "w": "وَلٰكِنَّهُ",
+     "key": "وَلٰكِنَّهُ",
+     "en": "but he",
+     "base": null,
+     "baseEn": null,
+     "note": "وَ (and) + لٰكِنَّ (but) + ـهُ (he).",
+     "ur": "اور لیکن وہ",
+     "root": null,
+     "tr": "wa-lākinnahu",
+     "form": "particle + pronoun"
+    },
+    {
+     "w": "أَضَاعَهَا.",
+     "key": "أَضَاعَهَا",
+     "en": "lost it",
+     "base": "أَضَاعَ",
+     "baseEn": "he lost",
+     "note": "أَضَاعَ (he lost) + ـهَا (it, for the feminine word الْكُرَة).",
+     "ur": "اسے گنوا دیا، کھو دیا",
+     "root": "ض ي ع",
+     "tr": "aḍāʿahā",
+     "form": "past verb · he + it"
+    }
+   ]
+  },
+  {
+   "t": 26.453,
+   "ar": "حَزِنَ سَامِي، لٰكِنَّ الْمُدَرِّبَ قَالَ لَهُ: لَا تَحْزَنْ، اِلْعَبْ مَعَ فَرِيقِكَ.",
+   "en": "Sami was sad, but the coach said to him, “Don’t be sad. Play with your team.”",
+   "ur": "سامی اداس ہو گیا، لیکن کوچ نے اس سے کہا: اداس نہ ہو، اپنی ٹیم کے ساتھ مل کر کھیلو۔",
+   "words": [
+    {
+     "w": "حَزِنَ",
+     "key": "حَزِنَ",
+     "en": "became sad",
+     "base": "حَزِنَ",
+     "baseEn": "he was sad",
+     "note": "Past-tense verb in its basic “he” form, so nothing is added.",
+     "ur": "اداس ہوا، غمگین ہوا",
+     "root": "ح ز ن",
+     "tr": "ḥazina",
+     "form": "past verb · he"
+    },
+    {
+     "w": "سَامِي،",
+     "key": "سَامِي",
+     "en": "Sami (a name)",
+     "base": null,
+     "baseEn": null,
+     "note": "A name. It ends in ي, so its ending does not show a vowel.",
+     "ur": "سامی (نام)",
+     "root": null,
+     "tr": "Sāmī",
+     "form": "name · subject"
+    },
+    {
+     "w": "لٰكِنَّ",
+     "key": "لٰكِنَّ",
+     "en": "but",
+     "base": null,
+     "baseEn": null,
+     "note": "The noun right after لٰكِنَّ ends in fatḥah.",
+     "ur": "لیکن",
+     "root": null,
+     "tr": "lākinna",
+     "form": "particle"
+    },
+    {
+     "w": "الْمُدَرِّبَ",
+     "key": "الْمُدَرِّبَ",
+     "en": "the coach",
+     "base": "مُدَرِّبٌ",
+     "baseEn": "coach",
+     "note": "الـ (the) is added at the front. It ends in fatḥah because it comes right after لٰكِنَّ.",
+     "ur": "کوچ، سکھانے والا",
+     "root": "د ر ب",
+     "tr": "al-mudarriba",
+     "form": "noun · after لٰكِنَّ"
+    },
+    {
+     "w": "قَالَ",
+     "key": "قَالَ",
+     "en": "said",
+     "base": "قَالَ",
+     "baseEn": "he said",
+     "note": "Past-tense verb in its basic “he” form, so nothing is added.",
+     "ur": "کہا",
+     "root": "ق و ل",
+     "tr": "qāla",
+     "form": "past verb · he"
+    },
+    {
+     "w": "لَهُ:",
+     "key": "لَهُ",
+     "en": "to him, for him; he has",
+     "base": null,
+     "baseEn": null,
+     "note": "لِـ (for, to) + ـهُ (him). In لَهُ أَخٌ, “for him is a brother” means “he has a brother”.",
+     "ur": "اس سے، اس کے لیے",
+     "root": null,
+     "tr": "lahu",
+     "form": "preposition + pronoun"
+    },
+    {
+     "w": "لَا",
+     "key": "لَا",
+     "en": "not; don’t",
+     "base": null,
+     "baseEn": null,
+     "note": "Before a present-tense verb it means “does not” or “cannot” (لَا يُمَرِّرُ). When telling someone not to do something it means “don’t”, and the verb then ends in sukūn (لَا تَحْزَنْ).",
+     "ur": "نہیں، نہ",
+     "root": null,
+     "tr": "lā",
+     "form": "particle"
+    },
+    {
+     "w": "تَحْزَنْ،",
+     "key": "تَحْزَنْ",
+     "en": "be sad (after لَا: don’t be sad)",
+     "base": "حَزِنَ",
+     "baseEn": "he was sad",
+     "note": "Present tense تَحْزَنُ (“you are sad”). After لَا of forbidding, the ending becomes sukūn: لَا تَحْزَنْ = don’t be sad.",
+     "ur": "اداس ہو (لَا کے بعد: اداس نہ ہو)",
+     "root": "ح ز ن",
+     "tr": "taḥzan",
+     "form": "present verb after لَا · you (m.)"
+    },
+    {
+     "w": "اِلْعَبْ",
+     "key": "اِلْعَبْ",
+     "en": "play!",
+     "base": "لَعِبَ",
+     "baseEn": "he played",
+     "note": "Command form of لَعِبَ, said to one male.",
+     "ur": "کھیلو!",
+     "root": "ل ع ب",
+     "tr": "ilʿab",
+     "form": "command · you (m.)"
+    },
+    {
+     "w": "مَعَ",
+     "key": "مَعَ",
+     "en": "with",
+     "base": null,
+     "baseEn": null,
+     "note": "The noun after it ends in kasrah.",
+     "ur": "کے ساتھ",
+     "root": null,
+     "tr": "maʿa",
+     "form": "preposition-like word"
+    },
+    {
+     "w": "فَرِيقِكَ.",
+     "key": "فَرِيقِكَ",
+     "en": "your team",
+     "base": "فَرِيقٌ",
+     "baseEn": "team",
+     "note": "فَرِيق (team) + ـكَ (your). Kasrah because it follows مَعَ.",
+     "ur": "تمہاری ٹیم",
+     "root": "ف ر ق",
+     "tr": "farīqika",
+     "form": "noun + your · after مَعَ"
+    }
+   ]
+  },
+  {
+   "t": 31.88,
+   "ar": "فَهِمَ سَامِي كَلَامَ الْمُدَرِّبِ.",
+   "en": "Sami understood the coach’s words.",
+   "ur": "سامی کوچ کی بات سمجھ گیا۔",
+   "words": [
+    {
+     "w": "فَهِمَ",
+     "key": "فَهِمَ",
+     "en": "understood",
+     "base": "فَهِمَ",
+     "baseEn": "he understood",
+     "note": "Past-tense verb in its basic “he” form, so nothing is added.",
+     "ur": "سمجھا، سمجھ گیا",
+     "root": "ف ه م",
+     "tr": "fahima",
+     "form": "past verb · he"
+    },
+    {
+     "w": "سَامِي",
+     "key": "سَامِي",
+     "en": "Sami (a name)",
+     "base": null,
+     "baseEn": null,
+     "note": "A name. It ends in ي, so its ending does not show a vowel.",
+     "ur": "سامی (نام)",
+     "root": null,
+     "tr": "Sāmī",
+     "form": "name · subject"
+    },
+    {
+     "w": "كَلَامَ",
+     "key": "كَلَامَ",
+     "en": "the words of",
+     "base": "كَلَامٌ",
+     "baseEn": "speech, words",
+     "note": "Fatḥah because it is the object. No tanwīn because it is the first word of a pair with the next noun.",
+     "ur": "(کی) بات",
+     "root": "ك ل م",
+     "tr": "kalāma",
+     "form": "noun · object, first of a pair"
+    },
+    {
+     "w": "الْمُدَرِّبِ.",
+     "key": "الْمُدَرِّبِ",
+     "en": "the coach",
+     "base": "مُدَرِّبٌ",
+     "baseEn": "coach",
+     "note": "الـ (the) is added at the front. Kasrah because it is the second word of a possessive pair (the coach’s words).",
+     "ur": "کوچ",
+     "root": "د ر ب",
+     "tr": "al-mudarribi",
+     "form": "noun · second of a pair"
+    }
+   ]
+  },
+  {
+   "t": 34.04,
+   "ar": "فَمَرَّرَ سَامِي الْكُرَةَ إِلَى صَدِيقِهِ، فَسَجَّلَ صَدِيقُهُ هَدَفًا.",
+   "en": "So Sami passed the ball to his friend, and his friend scored a goal.",
+   "ur": "پھر سامی نے گیند اپنے دوست کو پاس کی، تو اس کے دوست نے ایک گول کر دیا۔",
+   "words": [
+    {
+     "w": "فَمَرَّرَ",
+     "key": "فَمَرَّرَ",
+     "en": "so he passed",
+     "base": "مَرَّرَ",
+     "baseEn": "he passed (something)",
+     "note": "فَـ (so, then) is joined to the front of مَرَّرَ.",
+     "ur": "تو اس نے پاس کیا",
+     "root": "م ر ر",
+     "tr": "fa-marrara",
+     "form": "فَـ + past verb · he"
+    },
+    {
+     "w": "سَامِي",
+     "key": "سَامِي",
+     "en": "Sami (a name)",
+     "base": null,
+     "baseEn": null,
+     "note": "A name. It ends in ي, so its ending does not show a vowel.",
+     "ur": "سامی (نام)",
+     "root": null,
+     "tr": "Sāmī",
+     "form": "name · subject"
+    },
+    {
+     "w": "الْكُرَةَ",
+     "key": "الْكُرَةَ",
+     "en": "the ball",
+     "base": "كُرَةٌ",
+     "baseEn": "ball",
+     "note": "الـ (the) is added at the front. It ends in fatḥah (ـَ) because the action is done to it (it is the object).",
+     "ur": "گیند",
+     "root": "ك ر و",
+     "tr": "al-kurata",
+     "form": "noun · object"
+    },
+    {
+     "w": "إِلَى",
+     "key": "إِلَى",
+     "en": "to",
+     "base": null,
+     "baseEn": null,
+     "note": "Preposition. The noun after it ends in kasrah.",
+     "ur": "کی طرف، تک، میں",
+     "root": null,
+     "tr": "ilā",
+     "form": "preposition"
+    },
+    {
+     "w": "صَدِيقِهِ،",
+     "key": "صَدِيقِهِ",
+     "en": "his friend",
+     "base": "صَدِيقٌ",
+     "baseEn": "friend",
+     "note": "صَدِيق (friend) + ـهِ (his). Kasrah because it follows إِلَى.",
+     "ur": "اس کا دوست",
+     "root": "ص د ق",
+     "tr": "ṣadīqihi",
+     "form": "noun + his · after preposition"
+    },
+    {
+     "w": "فَسَجَّلَ",
+     "key": "فَسَجَّلَ",
+     "en": "so he scored",
+     "base": "سَجَّلَ",
+     "baseEn": "he scored",
+     "note": "فَـ (so, then) is joined to the front of سَجَّلَ.",
+     "ur": "تو اس نے (گول) کیا",
+     "root": "س ج ل",
+     "tr": "fa-sajjala",
+     "form": "فَـ + past verb · he"
+    },
+    {
+     "w": "صَدِيقُهُ",
+     "key": "صَدِيقُهُ",
+     "en": "his friend",
+     "base": "صَدِيقٌ",
+     "baseEn": "friend",
+     "note": "صَدِيق (friend) + ـهُ (his). Ḍammah because he is the one doing the action.",
+     "ur": "اس کا دوست",
+     "root": "ص د ق",
+     "tr": "ṣadīquhu",
+     "form": "noun + his · subject"
+    },
+    {
+     "w": "هَدَفًا.",
+     "key": "هَدَفًا",
+     "en": "a goal",
+     "base": "هَدَفٌ",
+     "baseEn": "goal",
+     "note": "It ends in ـًا because the action is done to it and it has no الـ.",
+     "ur": "ایک گول",
+     "root": "ه د ف",
+     "tr": "hadafan",
+     "form": "noun · object"
+    }
+   ]
+  },
+  {
+   "t": 38.693,
+   "ar": "تَعَادَلَ الْفَرِيقَانِ.",
+   "en": "The two teams were level.",
+   "ur": "دونوں ٹیمیں برابر ہو گئیں۔",
+   "words": [
+    {
+     "w": "تَعَادَلَ",
+     "key": "تَعَادَلَ",
+     "en": "drew level",
+     "base": "تَعَادَلَ",
+     "baseEn": "he drew level",
+     "note": "Past-tense verb. The verb stays singular even though the doer after it is two teams.",
+     "ur": "برابر ہو گئے",
+     "root": "ع د ل",
+     "tr": "taʿādala",
+     "form": "past verb · he"
+    },
+    {
+     "w": "الْفَرِيقَانِ.",
+     "key": "الْفَرِيقَانِ",
+     "en": "the two teams",
+     "base": "فَرِيقٌ",
+     "baseEn": "team",
+     "note": "الـ (the) is added at the front. The ending ـَانِ means “two”.",
+     "ur": "دونوں ٹیمیں",
+     "root": "ف ر ق",
+     "tr": "al-farīqāni",
+     "form": "dual noun · subject"
+    }
+   ]
+  },
+  {
+   "t": 40.32,
+   "ar": "ثُمَّ سَجَّلَ سَامِي الْهَدَفَ الثَّانِيَ فِي آخِرِ دَقِيقَةٍ.",
+   "en": "Then Sami scored the second goal in the last minute.",
+   "ur": "پھر سامی نے آخری منٹ میں دوسرا گول کیا۔",
+   "words": [
+    {
+     "w": "ثُمَّ",
+     "key": "ثُمَّ",
+     "en": "then",
+     "base": null,
+     "baseEn": null,
+     "note": "Joining word: “then, after that”. Its ending never changes.",
+     "ur": "پھر، اس کے بعد",
+     "root": null,
+     "tr": "thumma",
+     "form": "particle"
+    },
+    {
+     "w": "سَجَّلَ",
+     "key": "سَجَّلَ",
+     "en": "scored",
+     "base": "سَجَّلَ",
+     "baseEn": "he scored",
+     "note": "Past tense, “he” form. The doubled middle letter (ـجَّـ) belongs to this verb pattern.",
+     "ur": "(گول) کیا",
+     "root": "س ج ل",
+     "tr": "sajjala",
+     "form": "past verb · he"
+    },
+    {
+     "w": "سَامِي",
+     "key": "سَامِي",
+     "en": "Sami (a name)",
+     "base": null,
+     "baseEn": null,
+     "note": "A name. It ends in ي, so its ending does not show a vowel.",
+     "ur": "سامی (نام)",
+     "root": null,
+     "tr": "Sāmī",
+     "form": "name · subject"
+    },
+    {
+     "w": "الْهَدَفَ",
+     "key": "الْهَدَفَ",
+     "en": "the goal",
+     "base": "هَدَفٌ",
+     "baseEn": "goal",
+     "note": "الـ (the) is added at the front. It ends in fatḥah (ـَ) because the action is done to it (it is the object).",
+     "ur": "گول",
+     "root": "ه د ف",
+     "tr": "al-hadafa",
+     "form": "noun · object"
+    },
+    {
+     "w": "الثَّانِيَ",
+     "key": "الثَّانِيَ",
+     "en": "the second",
+     "base": "ثَانٍ",
+     "baseEn": "second",
+     "note": "It describes الْهَدَفَ, so it copies its الـ and its fatḥah.",
+     "ur": "دوسرا",
+     "root": "ث ن ي",
+     "tr": "ath-thāniya",
+     "form": "adjective"
+    },
+    {
+     "w": "فِي",
+     "key": "فِي",
+     "en": "in",
+     "base": null,
+     "baseEn": null,
+     "note": "Preposition. The noun after it ends in kasrah.",
+     "ur": "میں",
+     "root": null,
+     "tr": "fī",
+     "form": "preposition"
+    },
+    {
+     "w": "آخِرِ",
+     "key": "آخِرِ",
+     "en": "the last … of",
+     "base": "آخِرٌ",
+     "baseEn": "end, last",
+     "note": "Kasrah because it follows فِي. آخِرِ دَقِيقَةٍ = the last minute.",
+     "ur": "آخری، (کا) آخر",
+     "root": "أ خ ر",
+     "tr": "ākhiri",
+     "form": "noun · after preposition, first of a pair"
+    },
+    {
+     "w": "دَقِيقَةٍ.",
+     "key": "دَقِيقَةٍ",
+     "en": "minute",
+     "base": "دَقِيقَةٌ",
+     "baseEn": "minute",
+     "note": "It ends in ـٍ because it is the second word of the pair آخِرِ دَقِيقَةٍ.",
+     "ur": "منٹ",
+     "root": "د ق ق",
+     "tr": "daqīqatin",
+     "form": "noun · second of a pair"
+    }
+   ]
+  },
+  {
+   "t": 44.107,
+   "ar": "فَازَ الْفَرِيقُ، وَفَرِحَ الْجَمِيعُ.",
+   "en": "The team won, and everyone was happy.",
+   "ur": "ٹیم جیت گئی، اور سب خوش ہوئے۔",
+   "words": [
+    {
+     "w": "فَازَ",
+     "key": "فَازَ",
+     "en": "won",
+     "base": "فَازَ",
+     "baseEn": "he won",
+     "note": "Past-tense verb in its basic “he” form, so nothing is added.",
+     "ur": "جیت گیا، کامیاب ہوا",
+     "root": "ف و ز",
+     "tr": "fāza",
+     "form": "past verb · he"
+    },
+    {
+     "w": "الْفَرِيقُ،",
+     "key": "الْفَرِيقُ",
+     "en": "the team",
+     "base": "فَرِيقٌ",
+     "baseEn": "team",
+     "note": "الـ (the) is added at the front. It ends in ḍammah (ـُ) because it is the one doing the action, or the thing being talked about.",
+     "ur": "ٹیم",
+     "root": "ف ر ق",
+     "tr": "al-farīqu",
+     "form": "noun · subject"
+    },
+    {
+     "w": "وَفَرِحَ",
+     "key": "وَفَرِحَ",
+     "en": "and was happy",
+     "base": "فَرِحَ",
+     "baseEn": "he was happy",
+     "note": "وَ (and) is joined to the front of فَرِحَ.",
+     "ur": "اور خوش ہوا",
+     "root": "ف ر ح",
+     "tr": "wa-fariḥa",
+     "form": "and + past verb · he"
+    },
+    {
+     "w": "الْجَمِيعُ.",
+     "key": "الْجَمِيعُ",
+     "en": "everyone",
+     "base": "جَمِيعٌ",
+     "baseEn": "all, everyone",
+     "note": "الـ (the) is added at the front. It ends in ḍammah (ـُ) because it is the one doing the action, or the thing being talked about.",
+     "ur": "سب، سب لوگ",
+     "root": "ج م ع",
+     "tr": "al-jamīʿu",
+     "form": "noun · subject"
+    }
+   ]
+  },
+  {
+   "t": 46.56,
+   "ar": "بَعْدَ الْمُبَارَاةِ قَالَ سَامِي: الْيَوْمَ تَعَلَّمْتُ أَنَّ الْفَرِيقَ أَقْوَى مِنْ لَاعِبٍ وَاحِدٍ.",
+   "en": "After the match Sami said, “Today I learned that the team is stronger than one player.”",
+   "ur": "میچ کے بعد سامی نے کہا: آج میں نے سیکھا کہ ٹیم ایک کھلاڑی سے زیادہ طاقتور ہوتی ہے۔",
+   "words": [
+    {
+     "w": "بَعْدَ",
+     "key": "بَعْدَ",
+     "en": "after",
+     "base": null,
+     "baseEn": null,
+     "note": "A time word. The noun after it ends in kasrah.",
+     "ur": "کے بعد",
+     "root": "ب ع د",
+     "tr": "baʿda",
+     "form": "time word"
+    },
+    {
+     "w": "الْمُبَارَاةِ",
+     "key": "الْمُبَارَاةِ",
+     "en": "the match",
+     "base": "مُبَارَاةٌ",
+     "baseEn": "match",
+     "note": "الـ (the) is added at the front. It ends in kasrah because it follows فِي or is the second word of a possessive pair.",
+     "ur": "میچ",
+     "root": "ب ر ي",
+     "tr": "al-mubārāti",
+     "form": "noun · second of a pair"
+    },
+    {
+     "w": "قَالَ",
+     "key": "قَالَ",
+     "en": "said",
+     "base": "قَالَ",
+     "baseEn": "he said",
+     "note": "Past-tense verb in its basic “he” form, so nothing is added.",
+     "ur": "کہا",
+     "root": "ق و ل",
+     "tr": "qāla",
+     "form": "past verb · he"
+    },
+    {
+     "w": "سَامِي:",
+     "key": "سَامِي",
+     "en": "Sami (a name)",
+     "base": null,
+     "baseEn": null,
+     "note": "A name. It ends in ي, so its ending does not show a vowel.",
+     "ur": "سامی (نام)",
+     "root": null,
+     "tr": "Sāmī",
+     "form": "name · subject"
+    },
+    {
+     "w": "الْيَوْمَ",
+     "key": "الْيَوْمَ",
+     "en": "today",
+     "base": "يَوْمٌ",
+     "baseEn": "day",
+     "note": "الـ (the) is added at the front. With fatḥah, الْيَوْمَ is used as a time word meaning “today”.",
+     "ur": "آج",
+     "root": "ي و م",
+     "tr": "al-yawma",
+     "form": "noun · time word"
+    },
+    {
+     "w": "تَعَلَّمْتُ",
+     "key": "تَعَلَّمْتُ",
+     "en": "I learned",
+     "base": "تَعَلَّمَ",
+     "baseEn": "he learned",
+     "note": "Past tense. The ending ـْتُ means “I”.",
+     "ur": "میں نے سیکھا",
+     "root": "ع ل م",
+     "tr": "taʿallamtu",
+     "form": "past verb · I"
+    },
+    {
+     "w": "أَنَّ",
+     "key": "أَنَّ",
+     "en": "that",
+     "base": null,
+     "baseEn": null,
+     "note": "Introduces a sentence. The noun right after أَنَّ ends in fatḥah.",
+     "ur": "کہ",
+     "root": null,
+     "tr": "anna",
+     "form": "particle"
+    },
+    {
+     "w": "الْفَرِيقَ",
+     "key": "الْفَرِيقَ",
+     "en": "the team",
+     "base": "فَرِيقٌ",
+     "baseEn": "team",
+     "note": "الـ (the) is added at the front. It ends in fatḥah because it comes right after أَنَّ.",
+     "ur": "ٹیم",
+     "root": "ف ر ق",
+     "tr": "al-farīqa",
+     "form": "noun · after أَنَّ"
+    },
+    {
+     "w": "أَقْوَى",
+     "key": "أَقْوَى",
+     "en": "stronger",
+     "base": "قَوِيٌّ",
+     "baseEn": "strong",
+     "note": "The “more” form of قَوِيّ. With مِنْ after it, it means “stronger than”.",
+     "ur": "زیادہ طاقتور",
+     "root": "ق و ي",
+     "tr": "aqwā",
+     "form": "comparative adjective"
+    },
+    {
+     "w": "مِنْ",
+     "key": "مِنْ",
+     "en": "from; than (after a “more” word such as أَقْوَى)",
+     "base": null,
+     "baseEn": null,
+     "note": "Preposition. The noun after it ends in kasrah.",
+     "ur": "سے",
+     "root": null,
+     "tr": "min",
+     "form": "preposition"
+    },
+    {
+     "w": "لَاعِبٍ",
+     "key": "لَاعِبٍ",
+     "en": "a player",
+     "base": "لَاعِبٌ",
+     "baseEn": "player",
+     "note": "No الـ, so it has tanwīn. Kasrah (ـٍ) because it comes after a preposition.",
+     "ur": "ایک کھلاڑی",
+     "root": "ل ع ب",
+     "tr": "lāʿibin",
+     "form": "noun · after preposition"
+    },
+    {
+     "w": "وَاحِدٍ.",
+     "key": "وَاحِدٍ",
+     "en": "one",
+     "base": "وَاحِدٌ",
+     "baseEn": "one",
+     "note": "The number one comes after the noun, like an adjective, and copies its ending (ـٍ).",
+     "ur": "ایک",
+     "root": "و ح د",
+     "tr": "wāḥidin",
+     "form": "number · adjective"
+    }
+   ]
+  }
+ ],
+ "scenes": [
+  {
+   "image": "img/s5-1.webp",
+   "alt": "Sami playing football with his friends after school",
+   "width": 1200,
+   "height": 800,
+   "pins": [
+    {
+     "x": 62,
+     "y": 84,
+     "ar": "كُرَةٌ",
+     "en": "ball"
+    },
+    {
+     "x": 28,
+     "y": 22,
+     "ar": "لَاعِبٌ",
+     "en": "player"
+    },
+    {
+     "x": 72,
+     "y": 14,
+     "ar": "مَدْرَسَةٌ",
+     "en": "school"
+    },
+    {
+     "x": 80,
+     "y": 62,
+     "ar": "أَصْدِقَاءُ",
+     "en": "friends"
+    }
+   ],
+   "fromLine": 0
+  },
+  {
+   "image": "img/s5-2.webp",
+   "alt": "The match, with father and mother watching",
+   "width": 1200,
+   "height": 800,
+   "pins": [
+    {
+     "x": 8,
+     "y": 62,
+     "ar": "أَبٌ",
+     "en": "father"
+    },
+    {
+     "x": 25,
+     "y": 76,
+     "ar": "أُمٌّ",
+     "en": "mother"
+    },
+    {
+     "x": 84,
+     "y": 12,
+     "ar": "مُبَارَاةٌ",
+     "en": "match"
+    },
+    {
+     "x": 62,
+     "y": 40,
+     "ar": "فَرِيقٌ",
+     "en": "team"
+    },
+    {
+     "x": 82,
+     "y": 86,
+     "ar": "مَلْعَبٌ",
+     "en": "playing ground"
+    }
+   ],
+   "fromLine": 3
+  },
+  {
+   "image": "img/s5-3.webp",
+   "alt": "Sami passes the ball and his friend scores a goal",
+   "width": 1200,
+   "height": 800,
+   "pins": [
+    {
+     "x": 10,
+     "y": 64,
+     "ar": "مُدَرِّبٌ",
+     "en": "coach"
+    },
+    {
+     "x": 86,
+     "y": 12,
+     "ar": "هَدَفٌ",
+     "en": "goal"
+    },
+    {
+     "x": 76,
+     "y": 52,
+     "ar": "كُرَةٌ",
+     "en": "ball"
+    },
+    {
+     "x": 30,
+     "y": 24,
+     "ar": "مَرَّرَ",
+     "en": "he passed"
+    }
+   ],
+   "fromLine": 9
+  }
+ ],
+ "vocab": [
+  {
+   "ar": "كُرَةُ الْقَدَمِ",
+   "en": "football"
+  },
+  {
+   "ar": "مُبَارَاةٌ",
+   "en": "match"
+  },
+  {
+   "ar": "فَرِيقٌ",
+   "en": "team"
+  },
+  {
+   "ar": "هَدَفٌ",
+   "en": "goal"
+  },
+  {
+   "ar": "مُدَرِّبٌ",
+   "en": "coach"
+  },
+  {
+   "ar": "سَجَّلَ",
+   "en": "he scored"
+  },
+  {
+   "ar": "فَازَ",
+   "en": "he won"
+  },
+  {
+   "ar": "لَاعِبٌ",
+   "en": "player"
+  },
+  {
+   "ar": "مَلْعَبٌ",
+   "en": "playing ground"
+  },
+  {
+   "ar": "مَرَّرَ",
+   "en": "he passed"
+  },
+  {
+   "ar": "أَضَاعَ",
+   "en": "he lost"
+  },
+  {
+   "ar": "تَعَادَلَ",
+   "en": "they were level"
+  }
+ ],
+ "questions": [
+  {
+   "ar": "مَاذَا يُحِبُّ سَامِي؟",
+   "words": [
+    {
+     "w": "مَاذَا",
+     "key": "مَاذَا",
+     "en": "what? (before a verb)",
+     "base": null,
+     "baseEn": null,
+     "note": "Question word, used before a verb.",
+     "ur": "کیا؟",
+     "root": null,
+     "tr": "mādhā",
+     "form": "question word"
+    },
+    {
+     "w": "يُحِبُّ",
+     "key": "يُحِبُّ",
+     "en": "loves",
+     "base": "أَحَبَّ",
+     "baseEn": "he loved",
+     "note": "Present tense of أَحَبَّ. The يُـ at the front means “he”.",
+     "ur": "پسند کرتا ہے، محبت کرتا ہے",
+     "root": "ح ب ب",
+     "tr": "yuḥibbu",
+     "form": "present verb · he"
+    },
+    {
+     "w": "سَامِي؟",
+     "key": "سَامِي",
+     "en": "Sami (a name)",
+     "base": null,
+     "baseEn": null,
+     "note": "A name. It ends in ي, so its ending does not show a vowel.",
+     "ur": "سامی (نام)",
+     "root": null,
+     "tr": "Sāmī",
+     "form": "name · subject"
+    }
+   ],
+   "clip": "audio/q-s5.mp3",
+   "from": 0,
+   "to": 1.65,
+   "options": [
+    "كُرَةَ الْقَدَمِ",
+    "السِّبَاحَةَ",
+    "الْقِرَاءَةَ",
+    "الرَّسْمَ"
+   ],
+   "answer": 0,
+   "explain": "The question: “What does Sami love?” يُحِبُّ سَامِي كُرَةَ الْقَدَمِ: Sami loves football."
+  },
+  {
+   "ar": "مَتَى يَلْعَبُ سَامِي مَعَ أَصْدِقَائِهِ؟",
+   "words": [
+    {
+     "w": "مَتَى",
+     "key": "مَتَى",
+     "en": "when?",
+     "base": null,
+     "baseEn": null,
+     "note": "Question word for time.",
+     "ur": "کب؟",
+     "root": null,
+     "tr": "matā",
+     "form": "question word"
+    },
+    {
+     "w": "يَلْعَبُ",
+     "key": "يَلْعَبُ",
+     "en": "plays",
+     "base": "لَعِبَ",
+     "baseEn": "he played",
+     "note": "Present tense of لَعِبَ. The يَـ at the front means “he”.",
+     "ur": "کھیلتا ہے",
+     "root": "ل ع ب",
+     "tr": "yalʿabu",
+     "form": "present verb · he"
+    },
+    {
+     "w": "سَامِي",
+     "key": "سَامِي",
+     "en": "Sami (a name)",
+     "base": null,
+     "baseEn": null,
+     "note": "A name. It ends in ي, so its ending does not show a vowel.",
+     "ur": "سامی (نام)",
+     "root": null,
+     "tr": "Sāmī",
+     "form": "name · subject"
+    },
+    {
+     "w": "مَعَ",
+     "key": "مَعَ",
+     "en": "with",
+     "base": null,
+     "baseEn": null,
+     "note": "The noun after it ends in kasrah.",
+     "ur": "کے ساتھ",
+     "root": null,
+     "tr": "maʿa",
+     "form": "preposition-like word"
+    },
+    {
+     "w": "أَصْدِقَائِهِ؟",
+     "key": "أَصْدِقَائِهِ",
+     "en": "his friends",
+     "base": "صَدِيقٌ",
+     "baseEn": "friend",
+     "note": "أَصْدِقَاء (friends, the plural of صَدِيق) + ـهِ (his). Kasrah because it follows مَعَ.",
+     "ur": "اس کے دوست (دوستوں)",
+     "root": "ص د ق",
+     "tr": "aṣdiqāʾihi",
+     "form": "plural noun + his · after مَعَ"
+    }
+   ],
+   "clip": "audio/q-s5.mp3",
+   "from": 1.68,
+   "to": 4.25,
+   "options": [
+    "قَبْلَ الْمَدْرَسَةِ",
+    "بَعْدَ الْمَدْرَسَةِ",
+    "فِي اللَّيْلِ",
+    "فِي الصَّبَاحِ"
+   ],
+   "answer": 1,
+   "explain": "The question: “When does Sami play with his friends?” بَعْدَ الْمَدْرَسَةِ: after school."
+  },
+  {
+   "ar": "مَنْ سَجَّلَ الْهَدَفَ الْأَوَّلَ فِي الْمُبَارَاةِ؟",
+   "words": [
+    {
+     "w": "مَنْ",
+     "key": "مَنْ",
+     "en": "who?",
+     "base": null,
+     "baseEn": null,
+     "note": "Question word for people (“who?”). At the start of a saying it can also mean “whoever”.",
+     "ur": "کون؟ کس نے؟",
+     "root": null,
+     "tr": "man",
+     "form": "question word"
+    },
+    {
+     "w": "سَجَّلَ",
+     "key": "سَجَّلَ",
+     "en": "scored",
+     "base": "سَجَّلَ",
+     "baseEn": "he scored",
+     "note": "Past tense, “he” form. The doubled middle letter (ـجَّـ) belongs to this verb pattern.",
+     "ur": "(گول) کیا",
+     "root": "س ج ل",
+     "tr": "sajjala",
+     "form": "past verb · he"
+    },
+    {
+     "w": "الْهَدَفَ",
+     "key": "الْهَدَفَ",
+     "en": "the goal",
+     "base": "هَدَفٌ",
+     "baseEn": "goal",
+     "note": "الـ (the) is added at the front. It ends in fatḥah (ـَ) because the action is done to it (it is the object).",
+     "ur": "گول",
+     "root": "ه د ف",
+     "tr": "al-hadafa",
+     "form": "noun · object"
+    },
+    {
+     "w": "الْأَوَّلَ",
+     "key": "الْأَوَّلَ",
+     "en": "the first",
+     "base": "أَوَّلُ",
+     "baseEn": "first, beginning",
+     "note": "It describes الْهَدَفَ, so it copies its الـ and its fatḥah.",
+     "ur": "پہلا",
+     "root": "أ و ل",
+     "tr": "al-ʾawwala",
+     "form": "adjective"
+    },
+    {
+     "w": "فِي",
+     "key": "فِي",
+     "en": "in",
+     "base": null,
+     "baseEn": null,
+     "note": "Preposition. The noun after it ends in kasrah.",
+     "ur": "میں",
+     "root": null,
+     "tr": "fī",
+     "form": "preposition"
+    },
+    {
+     "w": "الْمُبَارَاةِ؟",
+     "key": "الْمُبَارَاةِ",
+     "en": "the match",
+     "base": "مُبَارَاةٌ",
+     "baseEn": "match",
+     "note": "الـ (the) is added at the front. It ends in kasrah because it follows فِي or is the second word of a possessive pair.",
+     "ur": "میچ",
+     "root": "ب ر ي",
+     "tr": "al-mubārāti",
+     "form": "noun · second of a pair"
+    }
+   ],
+   "clip": "audio/q-s5.mp3",
+   "from": 4.267,
+   "to": 7.06,
+   "options": [
+    "سَامِي",
+    "صَدِيقُ سَامِي",
+    "الْفَرِيقُ الْآخَرُ",
+    "الْمُدَرِّبُ"
+   ],
+   "answer": 2,
+   "explain": "The question: “Who scored the first goal in the match?” سَجَّلَ الْفَرِيقُ الْآخَرُ هَدَفًا: the other team scored a goal."
+  },
+  {
+   "ar": "مَاذَا قَالَ الْمُدَرِّبُ لِسَامِي؟",
+   "words": [
+    {
+     "w": "مَاذَا",
+     "key": "مَاذَا",
+     "en": "what? (before a verb)",
+     "base": null,
+     "baseEn": null,
+     "note": "Question word, used before a verb.",
+     "ur": "کیا؟",
+     "root": null,
+     "tr": "mādhā",
+     "form": "question word"
+    },
+    {
+     "w": "قَالَ",
+     "key": "قَالَ",
+     "en": "said",
+     "base": "قَالَ",
+     "baseEn": "he said",
+     "note": "Past-tense verb in its basic “he” form, so nothing is added.",
+     "ur": "کہا",
+     "root": "ق و ل",
+     "tr": "qāla",
+     "form": "past verb · he"
+    },
+    {
+     "w": "الْمُدَرِّبُ",
+     "key": "الْمُدَرِّبُ",
+     "en": "the coach",
+     "base": "مُدَرِّبٌ",
+     "baseEn": "coach",
+     "note": "الـ (the) is added at the front. It ends in ḍammah (ـُ) because it is the one doing the action, or the thing being talked about.",
+     "ur": "کوچ",
+     "root": "د ر ب",
+     "tr": "al-mudarribu",
+     "form": "noun · subject"
+    },
+    {
+     "w": "لِسَامِي؟",
+     "key": "لِسَامِي",
+     "en": "to Sami",
+     "base": null,
+     "baseEn": null,
+     "note": "لِـ (to) + سَامِي (a name).",
+     "ur": "سامی سے، سامی کو",
+     "root": null,
+     "tr": "li-Sāmī",
+     "form": "preposition + name"
+    }
+   ],
+   "clip": "audio/q-s5.mp3",
+   "from": 7.08,
+   "to": 9.33,
+   "options": [
+    "لَا تَحْزَنْ",
+    "لَا تَلْعَبْ",
+    "اِرْجِعْ إِلَى الْبَيْتِ",
+    "أَنْتَ تَعْبَانُ"
+   ],
+   "answer": 0,
+   "explain": "The question: “What did the coach say to Sami?” لَا تَحْزَنْ، اِلْعَبْ مَعَ فَرِيقِكَ: don’t be sad, play with your team."
+  },
+  {
+   "ar": "مَتَى سَجَّلَ سَامِي هَدَفَهُ؟",
+   "words": [
+    {
+     "w": "مَتَى",
+     "key": "مَتَى",
+     "en": "when?",
+     "base": null,
+     "baseEn": null,
+     "note": "Question word for time.",
+     "ur": "کب؟",
+     "root": null,
+     "tr": "matā",
+     "form": "question word"
+    },
+    {
+     "w": "سَجَّلَ",
+     "key": "سَجَّلَ",
+     "en": "scored",
+     "base": "سَجَّلَ",
+     "baseEn": "he scored",
+     "note": "Past tense, “he” form. The doubled middle letter (ـجَّـ) belongs to this verb pattern.",
+     "ur": "(گول) کیا",
+     "root": "س ج ل",
+     "tr": "sajjala",
+     "form": "past verb · he"
+    },
+    {
+     "w": "سَامِي",
+     "key": "سَامِي",
+     "en": "Sami (a name)",
+     "base": null,
+     "baseEn": null,
+     "note": "A name. It ends in ي, so its ending does not show a vowel.",
+     "ur": "سامی (نام)",
+     "root": null,
+     "tr": "Sāmī",
+     "form": "name · subject"
+    },
+    {
+     "w": "هَدَفَهُ؟",
+     "key": "هَدَفَهُ",
+     "en": "his goal",
+     "base": "هَدَفٌ",
+     "baseEn": "goal",
+     "note": "هَدَف (goal) + ـهُ (his). Fatḥah on the ف because it is the thing scored (the object).",
+     "ur": "اپنا گول، اس کا گول",
+     "root": "ه د ف",
+     "tr": "hadafahu",
+     "form": "noun + his · object"
+    }
+   ],
+   "clip": "audio/q-s5.mp3",
+   "from": 9.36,
+   "to": 11.2,
+   "options": [
+    "فِي أَوَّلِ الْمُبَارَاةِ",
+    "بَعْدَ الْمُبَارَاةِ",
+    "فِي آخِرِ دَقِيقَةٍ",
+    "يَوْمَ الْأَحَدِ"
+   ],
+   "answer": 2,
+   "explain": "The question: “When did Sami score his goal?” فِي آخِرِ دَقِيقَةٍ: in the last minute."
+  }
+ ],
+ "sayIt": "Answer aloud: مَا الرِّيَاضَةُ الَّتِي تُحِبُّهَا؟ (Which sport do you love?)"
+}

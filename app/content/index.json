@@ -1,0 +1,127 @@
+{
+ "version": 1,
+ "generated": "2026-12-16",
+ "base": "https://raw.githubusercontent.com/myasirdotin/arabic/master/",
+ "stories": [
+  {
+   "id": 1,
+   "title": "The lion and the mouse",
+   "titleAr": "الْأَسَدُ وَالْفَأْرُ",
+   "teaser": "A small favour comes back when it is needed most.",
+   "level": "Easy",
+   "lines": 18,
+   "questions": 5,
+   "seconds": 63,
+   "cover": "img/s1-1.webp",
+   "free": true,
+   "files": [
+    "content/stories/1.json",
+    "audio/s1.mp3",
+    "audio/q-s1.mp3",
+    "img/s1-1.webp",
+    "img/s1-2.webp",
+    "img/s1-3.webp"
+   ]
+  },
+  {
+   "id": 2,
+   "title": "The thirsty crow",
+   "titleAr": "الْغُرَابُ الْعَطْشَانُ",
+   "teaser": "A clever bird solves a problem by thinking first.",
+   "level": "Easy",
+   "lines": 14,
+   "questions": 5,
+   "seconds": 48,
+   "cover": "img/s2-1.webp",
+   "free": true,
+   "files": [
+    "content/stories/2.json",
+    "audio/s2.mp3",
+    "audio/q-s2.mp3",
+    "img/s2-1.webp",
+    "img/s2-2.webp",
+    "img/s2-3.webp"
+   ]
+  },
+  {
+   "id": 3,
+   "title": "The shepherd boy and the wolf",
+   "titleAr": "الرَّاعِي وَالذِّئْبُ",
+   "teaser": "Why a liar is not believed, even when he tells the truth.",
+   "level": "Medium",
+   "lines": 16,
+   "questions": 5,
+   "seconds": 58,
+   "cover": "img/s3-1.webp",
+   "free": false,
+   "files": [
+    "content/stories/3.json",
+    "audio/s3.mp3",
+    "audio/q-s3.mp3",
+    "img/s3-1.webp",
+    "img/s3-2.webp",
+    "img/s3-3.webp"
+   ]
+  },
+  {
+   "id": 4,
+   "title": "Juha, his son and the donkey",
+   "titleAr": "جُحَا وَابْنُهُ وَالْحِمَارُ",
+   "teaser": "A well-known Juha tale about trying to please everyone.",
+   "level": "Medium",
+   "lines": 16,
+   "questions": 5,
+   "seconds": 55,
+   "cover": "img/s4-1.webp",
+   "free": false,
+   "files": [
+    "content/stories/4.json",
+    "audio/s4.mp3",
+    "audio/q-s4.mp3",
+    "img/s4-1.webp",
+    "img/s4-2.webp",
+    "img/s4-3.webp"
+   ]
+  },
+  {
+   "id": 5,
+   "title": "Sami’s match",
+   "titleAr": "مُبَارَاةُ سَامِي",
+   "teaser": "A boy, his team and an important match.",
+   "level": "Medium",
+   "lines": 14,
+   "questions": 5,
+   "seconds": 51,
+   "cover": "img/s5-1.webp",
+   "free": false,
+   "files": [
+    "content/stories/5.json",
+    "audio/s5.mp3",
+    "audio/q-s5.mp3",
+    "img/s5-1.webp",
+    "img/s5-2.webp",
+    "img/s5-3.webp"
+   ]
+  },
+  {
+   "id": 6,
+   "title": "The rabbit and the tortoise",
+   "titleAr": "الْأَرْنَبُ وَالسُّلَحْفَاةُ",
+   "teaser": "For children: a race, a nap and a lesson in patience.",
+   "level": "Easy",
+   "lines": 15,
+   "questions": 5,
+   "seconds": 65,
+   "cover": "img/s6-1.webp",
+   "free": false,
+   "files": [
+    "content/stories/6.json",
+    "audio/s6.mp3",
+    "audio/q-s6.mp3",
+    "img/s6-1.webp",
+    "img/s6-2.webp",
+    "img/s6-3.webp"
+   ]
+  }
+ ]
+}

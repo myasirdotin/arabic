@@ -1,0 +1,1935 @@
+{
+ "id": 3,
+ "title": "The shepherd boy and the wolf",
+ "titleAr": "الرَّاعِي وَالذِّئْبُ",
+ "intro": "Why a liar is not believed, even when he tells the truth. Watch the negatives with لَمْ.",
+ "audio": "audio/s3.mp3",
+ "lines": [
+  {
+   "t": 0,
+   "ar": "كَانَ وَلَدٌ يَرْعَى الْغَنَمَ قُرْبَ قَرْيَتِهِ.",
+   "en": "A boy used to graze the sheep near his village.",
+   "ur": "ایک لڑکا اپنے گاؤں کے قریب بھیڑ بکریاں چرایا کرتا تھا۔",
+   "words": [
+    {
+     "w": "كَانَ",
+     "key": "كَانَ",
+     "en": "was",
+     "base": "كَانَ",
+     "baseEn": "he was",
+     "note": "Past-tense verb in its basic “he” form, so nothing is added. With another verb after it (كَانَ يَفْعَلُ) it means “was doing”.",
+     "ur": "تھا",
+     "root": "ك و ن",
+     "tr": "kāna",
+     "form": "past verb · he"
+    },
+    {
+     "w": "وَلَدٌ",
+     "key": "وَلَدٌ",
+     "en": "a boy",
+     "base": "وَلَدٌ",
+     "baseEn": "boy",
+     "note": "It has no الـ, so it ends in tanwīn (ـٌ) and means “a …”. It is the subject of كَانَ.",
+     "ur": "ایک لڑکا",
+     "root": "و ل د",
+     "tr": "waladun",
+     "form": "noun · subject"
+    },
+    {
+     "w": "يَرْعَى",
+     "key": "يَرْعَى",
+     "en": "grazes, looks after animals",
+     "base": "رَعَى",
+     "baseEn": "he grazed (animals)",
+     "note": "Present tense of رَعَى. The يَـ at the front means “he”.",
+     "ur": "چراتا ہے (جانور)",
+     "root": "ر ع ي",
+     "tr": "yarʿā",
+     "form": "present verb · he"
+    },
+    {
+     "w": "الْغَنَمَ",
+     "key": "الْغَنَمَ",
+     "en": "the sheep",
+     "base": "غَنَمٌ",
+     "baseEn": "sheep",
+     "note": "الـ (the) is added at the front. It ends in fatḥah (ـَ) because the action is done to it (it is the object).",
+     "ur": "بھیڑ بکریاں",
+     "root": "غ ن م",
+     "tr": "al-ghanama",
+     "form": "noun · object"
+    },
+    {
+     "w": "قُرْبَ",
+     "key": "قُرْبَ",
+     "en": "near",
+     "base": null,
+     "baseEn": null,
+     "note": "A place word. The noun after it ends in kasrah.",
+     "ur": "کے قریب",
+     "root": "ق ر ب",
+     "tr": "qurba",
+     "form": "place word"
+    },
+    {
+     "w": "قَرْيَتِهِ.",
+     "key": "قَرْيَتِهِ",
+     "en": "his village",
+     "base": "قَرْيَةٌ",
+     "baseEn": "village",
+     "note": "قَرْيَة (village) + ـهِ (his). The ة is written ت when an ending is added. Kasrah because it follows قُرْبَ.",
+     "ur": "اس کا گاؤں، اپنا گاؤں",
+     "root": "ق ر ي",
+     "tr": "qaryatihi",
+     "form": "noun + his · after place word"
+    }
+   ]
+  },
+  {
+   "t": 3.4,
+   "ar": "كَانَ يَجْلِسُ تَحْتَ شَجَرَةٍ كُلَّ يَوْمٍ، وَلَا يَجِدُ مَا يَفْعَلُهُ.",
+   "en": "He sat under a tree every day and found nothing to do.",
+   "ur": "وہ ہر روز ایک درخت کے نیچے بیٹھا کرتا تھا، اور اسے کرنے کو کوئی کام نہیں ملتا تھا۔",
+   "words": [
+    {
+     "w": "كَانَ",
+     "key": "كَانَ",
+     "en": "was",
+     "base": "كَانَ",
+     "baseEn": "he was",
+     "note": "Past-tense verb in its basic “he” form, so nothing is added. With another verb after it (كَانَ يَفْعَلُ) it means “was doing”.",
+     "ur": "تھا",
+     "root": "ك و ن",
+     "tr": "kāna",
+     "form": "past verb · he"
+    },
+    {
+     "w": "يَجْلِسُ",
+     "key": "يَجْلِسُ",
+     "en": "sits",
+     "base": "جَلَسَ",
+     "baseEn": "he sat",
+     "note": "Present tense. With كَانَ before it, it means “used to sit”.",
+     "ur": "بیٹھتا ہے",
+     "root": "ج ل س",
+     "tr": "yajlisu",
+     "form": "present verb · he"
+    },
+    {
+     "w": "تَحْتَ",
+     "key": "تَحْتَ",
+     "en": "under",
+     "base": null,
+     "baseEn": null,
+     "note": "The noun after it ends in kasrah.",
+     "ur": "کے نیچے",
+     "root": "ت ح ت",
+     "tr": "taḥta",
+     "form": "place word"
+    },
+    {
+     "w": "شَجَرَةٍ",
+     "key": "شَجَرَةٍ",
+     "en": "a tree",
+     "base": "شَجَرَةٌ",
+     "baseEn": "tree",
+     "note": "No الـ, so it has tanwīn. Kasrah (ـٍ) because it follows تَحْتَ.",
+     "ur": "ایک درخت",
+     "root": "ش ج ر",
+     "tr": "shajaratin",
+     "form": "noun · after place word"
+    },
+    {
+     "w": "كُلَّ",
+     "key": "كُلَّ",
+     "en": "every",
+     "base": "كُلٌّ",
+     "baseEn": "every, all",
+     "note": "Fatḥah because كُلَّ يَوْمٍ (“every day”) tells when something happens. The noun after كُلّ ends in kasrah.",
+     "ur": "ہر",
+     "root": "ك ل ل",
+     "tr": "kulla",
+     "form": "noun · time expression"
+    },
+    {
+     "w": "يَوْمٍ،",
+     "key": "يَوْمٍ",
+     "en": "day",
+     "base": "يَوْمٌ",
+     "baseEn": "day",
+     "note": "It ends in ـٍ because it follows ذَاتَ (one day) or كُلَّ (every day).",
+     "ur": "دن",
+     "root": "ي و م",
+     "tr": "yawmin",
+     "form": "noun · second of a pair"
+    },
+    {
+     "w": "وَلَا",
+     "key": "وَلَا",
+     "en": "and not",
+     "base": null,
+     "baseEn": null,
+     "note": "وَ (and) + لَا (not).",
+     "ur": "اور نہیں",
+     "root": null,
+     "tr": "wa-lā",
+     "form": "particle · and + not"
+    },
+    {
+     "w": "يَجِدُ",
+     "key": "يَجِدُ",
+     "en": "finds",
+     "base": "وَجَدَ",
+     "baseEn": "he found",
+     "note": "Present tense. يَـ at the front means “he”. The و of وَجَدَ drops out in the present.",
+     "ur": "پاتا ہے",
+     "root": "و ج د",
+     "tr": "yajidu",
+     "form": "present verb · he"
+    },
+    {
+     "w": "مَا",
+     "key": "مَا",
+     "en": "what?; the thing that",
+     "base": null,
+     "baseEn": null,
+     "note": "As a question it means “what?” and is followed by a noun. In the middle of a sentence it means “the thing that”.",
+     "ur": "جو (چیز)، جو کچھ",
+     "root": null,
+     "tr": "mā",
+     "form": "relative word · the thing that"
+    },
+    {
+     "w": "يَفْعَلُهُ.",
+     "key": "يَفْعَلُهُ",
+     "en": "he does (it)",
+     "base": "فَعَلَ",
+     "baseEn": "he did",
+     "note": "يَفْعَلُ (he does) + ـهُ (it). مَا يَفْعَلُهُ = “something to do”.",
+     "ur": "وہ اسے کرتا ہے، (جو) وہ کرے",
+     "root": "ف ع ل",
+     "tr": "yafʿaluhu",
+     "form": "present verb · he + it"
+    }
+   ]
+  },
+  {
+   "t": 8.28,
+   "ar": "ذَاتَ يَوْمٍ صَاحَ: الذِّئْبُ! الذِّئْبُ!",
+   "en": "One day he shouted, “The wolf! The wolf!”",
+   "ur": "ایک دن وہ چلّایا: بھیڑیا! بھیڑیا!",
+   "words": [
+    {
+     "w": "ذَاتَ",
+     "key": "ذَاتَ",
+     "en": "one (in “one day”)",
+     "base": null,
+     "baseEn": null,
+     "note": "Fixed expression: ذَاتَ يَوْمٍ = “one day”.",
+     "ur": "ایک (دن)",
+     "root": null,
+     "tr": "dhāta",
+     "form": "time word"
+    },
+    {
+     "w": "يَوْمٍ",
+     "key": "يَوْمٍ",
+     "en": "day",
+     "base": "يَوْمٌ",
+     "baseEn": "day",
+     "note": "It ends in ـٍ because it follows ذَاتَ (one day) or كُلَّ (every day).",
+     "ur": "دن",
+     "root": "ي و م",
+     "tr": "yawmin",
+     "form": "noun · second of a pair"
+    },
+    {
+     "w": "صَاحَ:",
+     "key": "صَاحَ",
+     "en": "shouted",
+     "base": "صَاحَ",
+     "baseEn": "he shouted",
+     "note": "Past-tense verb in its basic “he” form, so nothing is added.",
+     "ur": "چلّایا، چیخا",
+     "root": "ص ي ح",
+     "tr": "ṣāḥa",
+     "form": "past verb · he"
+    },
+    {
+     "w": "الذِّئْبُ!",
+     "key": "الذِّئْبُ",
+     "en": "the wolf",
+     "base": "ذِئْبٌ",
+     "baseEn": "wolf",
+     "note": "الـ (the) is added at the front. It ends in ḍammah (ـُ) because it is the one doing the action, or the thing being talked about.",
+     "ur": "بھیڑیا",
+     "root": "ذ أ ب",
+     "tr": "adh-dhiʾbu",
+     "form": "noun · subject"
+    },
+    {
+     "w": "الذِّئْبُ!",
+     "key": "الذِّئْبُ",
+     "en": "the wolf",
+     "base": "ذِئْبٌ",
+     "baseEn": "wolf",
+     "note": "الـ (the) is added at the front. It ends in ḍammah (ـُ) because it is the one doing the action, or the thing being talked about.",
+     "ur": "بھیڑیا",
+     "root": "ذ أ ب",
+     "tr": "adh-dhiʾbu",
+     "form": "noun · subject"
+    }
+   ]
+  },
+  {
+   "t": 11.68,
+   "ar": "تَرَكَ النَّاسُ أَعْمَالَهُمْ لِيُسَاعِدُوهُ.",
+   "en": "The people left their work to help him.",
+   "ur": "لوگوں نے اس کی مدد کرنے کے لیے اپنے کام چھوڑ دیے۔",
+   "words": [
+    {
+     "w": "تَرَكَ",
+     "key": "تَرَكَ",
+     "en": "left",
+     "base": "تَرَكَ",
+     "baseEn": "he left",
+     "note": "Past-tense verb in its basic “he” form, so nothing is added.",
+     "ur": "چھوڑا",
+     "root": "ت ر ك",
+     "tr": "taraka",
+     "form": "past verb · he"
+    },
+    {
+     "w": "النَّاسُ",
+     "key": "النَّاسُ",
+     "en": "the people",
+     "base": "نَاسٌ",
+     "baseEn": "people",
+     "note": "الـ (the) is added at the front. It ends in ḍammah (ـُ) because it is the one doing the action, or the thing being asked about.",
+     "ur": "لوگ",
+     "root": "أ ن س",
+     "tr": "an-nāsu",
+     "form": "noun · subject"
+    },
+    {
+     "w": "أَعْمَالَهُمْ",
+     "key": "أَعْمَالَهُمْ",
+     "en": "their work",
+     "base": "عَمَلٌ",
+     "baseEn": "work",
+     "note": "أَعْمَال (plural of عَمَل) + ـهُمْ (their). Fatḥah because the action is done to it (it is the object).",
+     "ur": "اپنے کام",
+     "root": "ع م ل",
+     "tr": "aʿmālahum",
+     "form": "plural noun + their · object"
+    },
+    {
+     "w": "لِيُسَاعِدُوهُ.",
+     "key": "لِيُسَاعِدُوهُ",
+     "en": "to help him",
+     "base": "سَاعَدَ",
+     "baseEn": "he helped",
+     "note": "لِـ (in order to) + يُسَاعِدُوا (they help) + ـهُ (him).",
+     "ur": "تاکہ وہ اس کی مدد کریں",
+     "root": "س ع د",
+     "tr": "li-yusāʿidūhu",
+     "form": "present verb · they + him, after لِـ"
+    }
+   ]
+  },
+  {
+   "t": 14.68,
+   "ar": "جَاءَ أَهْلُ الْقَرْيَةِ مُسْرِعِينَ، وَلٰكِنْ لَمْ يَجِدُوا ذِئْبًا.",
+   "en": "The people of the village came hurrying, but they did not find a wolf.",
+   "ur": "گاؤں والے جلدی جلدی آئے، لیکن انہیں کوئی بھیڑیا نہ ملا۔",
+   "words": [
+    {
+     "w": "جَاءَ",
+     "key": "جَاءَ",
+     "en": "came",
+     "base": "جَاءَ",
+     "baseEn": "he came",
+     "note": "Past-tense verb in its basic “he” form, so nothing is added.",
+     "ur": "آیا",
+     "root": "ج ي أ",
+     "tr": "jāʾa",
+     "form": "past verb · he"
+    },
+    {
+     "w": "أَهْلُ",
+     "key": "أَهْلُ",
+     "en": "the people of",
+     "base": "أَهْلٌ",
+     "baseEn": "people, family",
+     "note": "First word of a possessive pair: أَهْلُ الْقَرْيَةِ = “the people of the village”. It takes no الـ and no tanwīn.",
+     "ur": "(کے) لوگ، والے",
+     "root": "أ ه ل",
+     "tr": "ahlu",
+     "form": "noun · subject, first of a pair"
+    },
+    {
+     "w": "الْقَرْيَةِ",
+     "key": "الْقَرْيَةِ",
+     "en": "the village",
+     "base": "قَرْيَةٌ",
+     "baseEn": "village",
+     "note": "الـ (the) is added at the front. It ends in kasrah because it is the second word of a possessive pair (the people of the village).",
+     "ur": "گاؤں",
+     "root": "ق ر ي",
+     "tr": "al-qaryati",
+     "form": "noun · second of a pair"
+    },
+    {
+     "w": "مُسْرِعِينَ،",
+     "key": "مُسْرِعِينَ",
+     "en": "hurrying",
+     "base": "مُسْرِعٌ",
+     "baseEn": "hurrying, quick",
+     "note": "مُسْرِع + ـِينَ (plural ending). It describes the state the people came in.",
+     "ur": "جلدی کرتے ہوئے، تیزی سے",
+     "root": "س ر ع",
+     "tr": "musriʿīna",
+     "form": "plural describing word · state"
+    },
+    {
+     "w": "وَلٰكِنْ",
+     "key": "وَلٰكِنْ",
+     "en": "but",
+     "base": null,
+     "baseEn": null,
+     "note": "وَ (and) + لٰكِنْ (but).",
+     "ur": "لیکن",
+     "root": null,
+     "tr": "wa-lākin",
+     "form": "particle · and + but"
+    },
+    {
+     "w": "لَمْ",
+     "key": "لَمْ",
+     "en": "did not (makes the past negative)",
+     "base": null,
+     "baseEn": null,
+     "note": "Comes before a present-tense verb, gives it a past negative meaning and shortens its ending.",
+     "ur": "نہیں (گزرے وقت کے لیے)",
+     "root": null,
+     "tr": "lam",
+     "form": "particle · negative"
+    },
+    {
+     "w": "يَجِدُوا",
+     "key": "يَجِدُوا",
+     "en": "(they) find",
+     "base": "وَجَدَ",
+     "baseEn": "he found",
+     "note": "Present tense يَجِدُونَ (“they find”). After لَمْ the final ن is dropped. لَمْ يَجِدُوا = “they did not find”.",
+     "ur": "(وہ) پاتے ہیں؛ لَمْ کے ساتھ: نہ پایا",
+     "root": "و ج د",
+     "tr": "yajidū",
+     "form": "present verb · they, after لَمْ"
+    },
+    {
+     "w": "ذِئْبًا.",
+     "key": "ذِئْبًا",
+     "en": "a wolf",
+     "base": "ذِئْبٌ",
+     "baseEn": "wolf",
+     "note": "It ends in ـًا because the action is done to it and it has no الـ.",
+     "ur": "کوئی بھیڑیا، ایک بھیڑیا",
+     "root": "ذ أ ب",
+     "tr": "dhiʾban",
+     "form": "noun · object"
+    }
+   ]
+  },
+  {
+   "t": 19.08,
+   "ar": "ضَحِكَ الْوَلَدُ وَقَالَ: كُنْتُ أَمْزَحُ.",
+   "en": "The boy laughed and said, “I was joking.”",
+   "ur": "لڑکا ہنسا اور بولا: میں تو مذاق کر رہا تھا۔",
+   "words": [
+    {
+     "w": "ضَحِكَ",
+     "key": "ضَحِكَ",
+     "en": "laughed",
+     "base": "ضَحِكَ",
+     "baseEn": "he laughed",
+     "note": "Past-tense verb in its basic “he” form, so nothing is added.",
+     "ur": "ہنسا",
+     "root": "ض ح ك",
+     "tr": "ḍaḥika",
+     "form": "past verb · he"
+    },
+    {
+     "w": "الْوَلَدُ",
+     "key": "الْوَلَدُ",
+     "en": "the boy",
+     "base": "وَلَدٌ",
+     "baseEn": "boy",
+     "note": "الـ (the) is added at the front. It ends in ḍammah (ـُ) because it is the one doing the action, or the thing being asked about.",
+     "ur": "لڑکا",
+     "root": "و ل د",
+     "tr": "al-waladu",
+     "form": "noun · subject"
+    },
+    {
+     "w": "وَقَالَ:",
+     "key": "وَقَالَ",
+     "en": "and said",
+     "base": "قَالَ",
+     "baseEn": "he said",
+     "note": "وَ (and) is joined to the front of قَالَ.",
+     "ur": "اور کہا",
+     "root": "ق و ل",
+     "tr": "wa-qāla",
+     "form": "and + past verb · he"
+    },
+    {
+     "w": "كُنْتُ",
+     "key": "كُنْتُ",
+     "en": "I was",
+     "base": "كَانَ",
+     "baseEn": "he was",
+     "note": "كَانَ with the ending ـتُ (I). The middle alif drops out: كُنْتُ.",
+     "ur": "میں تھا",
+     "root": "ك و ن",
+     "tr": "kuntu",
+     "form": "past verb · I"
+    },
+    {
+     "w": "أَمْزَحُ.",
+     "key": "أَمْزَحُ",
+     "en": "I joke",
+     "base": "مَزَحَ",
+     "baseEn": "he joked",
+     "note": "Present tense of مَزَحَ. The أَ at the front means “I”. كُنْتُ أَمْزَحُ = I was joking.",
+     "ur": "میں مذاق کرتا ہوں",
+     "root": "م ز ح",
+     "tr": "amzaḥu",
+     "form": "present verb · I"
+    }
+   ]
+  },
+  {
+   "t": 22.16,
+   "ar": "غَضِبَ النَّاسُ وَرَجَعُوا إِلَى الْقَرْيَةِ.",
+   "en": "The people were angry and went back to the village.",
+   "ur": "لوگ ناراض ہوئے اور گاؤں واپس چلے گئے۔",
+   "words": [
+    {
+     "w": "غَضِبَ",
+     "key": "غَضِبَ",
+     "en": "got angry",
+     "base": "غَضِبَ",
+     "baseEn": "he got angry",
+     "note": "Past-tense verb in its basic “he” form, so nothing is added.",
+     "ur": "ناراض ہوا، غصہ ہوا",
+     "root": "غ ض ب",
+     "tr": "ghaḍiba",
+     "form": "past verb · he"
+    },
+    {
+     "w": "النَّاسُ",
+     "key": "النَّاسُ",
+     "en": "the people",
+     "base": "نَاسٌ",
+     "baseEn": "people",
+     "note": "الـ (the) is added at the front. It ends in ḍammah (ـُ) because it is the one doing the action, or the thing being asked about.",
+     "ur": "لوگ",
+     "root": "أ ن س",
+     "tr": "an-nāsu",
+     "form": "noun · subject"
+    },
+    {
+     "w": "وَرَجَعُوا",
+     "key": "وَرَجَعُوا",
+     "en": "and they went back",
+     "base": "رَجَعَ",
+     "baseEn": "he returned",
+     "note": "وَ (and) + رَجَعُوا. The ending ـُوا means “they”.",
+     "ur": "اور وہ لوٹ گئے",
+     "root": "ر ج ع",
+     "tr": "wa-rajaʿū",
+     "form": "and + past verb · they"
+    },
+    {
+     "w": "إِلَى",
+     "key": "إِلَى",
+     "en": "to",
+     "base": null,
+     "baseEn": null,
+     "note": "Preposition. The noun after it ends in kasrah.",
+     "ur": "کی طرف، کو",
+     "root": null,
+     "tr": "ilā",
+     "form": "preposition"
+    },
+    {
+     "w": "الْقَرْيَةِ.",
+     "key": "الْقَرْيَةِ",
+     "en": "the village",
+     "base": "قَرْيَةٌ",
+     "baseEn": "village",
+     "note": "الـ (the) is added at the front. It ends in kasrah because it is the second word of a possessive pair (the people of the village).",
+     "ur": "گاؤں",
+     "root": "ق ر ي",
+     "tr": "al-qaryati",
+     "form": "noun · second of a pair"
+    }
+   ]
+  },
+  {
+   "t": 24.987,
+   "ar": "فِي الْيَوْمِ الثَّانِي فَعَلَ الْوَلَدُ الشَّيْءَ نَفْسَهُ.",
+   "en": "On the second day the boy did the same thing.",
+   "ur": "دوسرے دن لڑکے نے وہی کام کیا۔",
+   "words": [
+    {
+     "w": "فِي",
+     "key": "فِي",
+     "en": "in",
+     "base": null,
+     "baseEn": null,
+     "note": "Preposition. The noun after it ends in kasrah.",
+     "ur": "میں",
+     "root": null,
+     "tr": "fī",
+     "form": "preposition"
+    },
+    {
+     "w": "الْيَوْمِ",
+     "key": "الْيَوْمِ",
+     "en": "the day",
+     "base": "يَوْمٌ",
+     "baseEn": "day",
+     "note": "الـ (the) is added at the front. It ends in kasrah (ـِ) because it comes after a preposition.",
+     "ur": "دن",
+     "root": "ي و م",
+     "tr": "al-yawmi",
+     "form": "noun · after preposition"
+    },
+    {
+     "w": "الثَّانِي",
+     "key": "الثَّانِي",
+     "en": "the second",
+     "base": "ثَانٍ",
+     "baseEn": "second",
+     "note": "الـ + ثَانِي. It describes الْيَوْمِ. Its kasrah does not show because the word ends in ي.",
+     "ur": "دوسرا",
+     "root": "ث ن ي",
+     "tr": "ath-thānī",
+     "form": "adjective"
+    },
+    {
+     "w": "فَعَلَ",
+     "key": "فَعَلَ",
+     "en": "did",
+     "base": "فَعَلَ",
+     "baseEn": "he did",
+     "note": "Past-tense verb in its basic “he” form, so nothing is added.",
+     "ur": "کیا (کام کیا)",
+     "root": "ف ع ل",
+     "tr": "faʿala",
+     "form": "past verb · he"
+    },
+    {
+     "w": "الْوَلَدُ",
+     "key": "الْوَلَدُ",
+     "en": "the boy",
+     "base": "وَلَدٌ",
+     "baseEn": "boy",
+     "note": "الـ (the) is added at the front. It ends in ḍammah (ـُ) because it is the one doing the action, or the thing being asked about.",
+     "ur": "لڑکا",
+     "root": "و ل د",
+     "tr": "al-waladu",
+     "form": "noun · subject"
+    },
+    {
+     "w": "الشَّيْءَ",
+     "key": "الشَّيْءَ",
+     "en": "the thing",
+     "base": "شَيْءٌ",
+     "baseEn": "thing",
+     "note": "الـ (the) is added at the front. It ends in fatḥah (ـَ) because the action is done to it (it is the object).",
+     "ur": "چیز، کام",
+     "root": "ش ي أ",
+     "tr": "ash-shayʾa",
+     "form": "noun · object"
+    },
+    {
+     "w": "نَفْسَهُ.",
+     "key": "نَفْسَهُ",
+     "en": "itself, the same",
+     "base": "نَفْسٌ",
+     "baseEn": "self",
+     "note": "نَفْس (self) + ـهُ (it). الشَّيْءَ نَفْسَهُ = the same thing.",
+     "ur": "وہی، خود",
+     "root": "ن ف س",
+     "tr": "nafsahu",
+     "form": "noun + it · emphasis"
+    }
+   ]
+  },
+  {
+   "t": 28.24,
+   "ar": "جَاءَ النَّاسُ مَرَّةً ثَانِيَةً، وَضَحِكَ الْوَلَدُ مَرَّةً ثَانِيَةً.",
+   "en": "The people came a second time, and the boy laughed a second time.",
+   "ur": "لوگ دوسری بار آئے، اور لڑکا دوسری بار ہنسا۔",
+   "words": [
+    {
+     "w": "جَاءَ",
+     "key": "جَاءَ",
+     "en": "came",
+     "base": "جَاءَ",
+     "baseEn": "he came",
+     "note": "Past-tense verb in its basic “he” form, so nothing is added.",
+     "ur": "آیا",
+     "root": "ج ي أ",
+     "tr": "jāʾa",
+     "form": "past verb · he"
+    },
+    {
+     "w": "النَّاسُ",
+     "key": "النَّاسُ",
+     "en": "the people",
+     "base": "نَاسٌ",
+     "baseEn": "people",
+     "note": "الـ (the) is added at the front. It ends in ḍammah (ـُ) because it is the one doing the action, or the thing being asked about.",
+     "ur": "لوگ",
+     "root": "أ ن س",
+     "tr": "an-nāsu",
+     "form": "noun · subject"
+    },
+    {
+     "w": "مَرَّةً",
+     "key": "مَرَّةً",
+     "en": "time, once",
+     "base": "مَرَّةٌ",
+     "baseEn": "one time, once",
+     "note": "مَرَّة + ـً. This ending is used when counting times: after كَمْ (how many times?), or in مَرَّةً ثَانِيَةً (a second time).",
+     "ur": "بار، دفعہ",
+     "root": "م ر ر",
+     "tr": "marratan",
+     "form": "noun · counting times"
+    },
+    {
+     "w": "ثَانِيَةً،",
+     "key": "ثَانِيَةً",
+     "en": "second",
+     "base": "ثَانٍ",
+     "baseEn": "second",
+     "note": "Feminine form (with ة) to match مَرَّةً, and it copies its ـً ending.",
+     "ur": "دوسری",
+     "root": "ث ن ي",
+     "tr": "thāniyatan",
+     "form": "adjective · feminine"
+    },
+    {
+     "w": "وَضَحِكَ",
+     "key": "وَضَحِكَ",
+     "en": "and laughed",
+     "base": "ضَحِكَ",
+     "baseEn": "he laughed",
+     "note": "وَ (and) is joined to the front of ضَحِكَ, a past-tense verb.",
+     "ur": "اور ہنسا",
+     "root": "ض ح ك",
+     "tr": "wa-ḍaḥika",
+     "form": "and + past verb · he"
+    },
+    {
+     "w": "الْوَلَدُ",
+     "key": "الْوَلَدُ",
+     "en": "the boy",
+     "base": "وَلَدٌ",
+     "baseEn": "boy",
+     "note": "الـ (the) is added at the front. It ends in ḍammah (ـُ) because it is the one doing the action, or the thing being asked about.",
+     "ur": "لڑکا",
+     "root": "و ل د",
+     "tr": "al-waladu",
+     "form": "noun · subject"
+    },
+    {
+     "w": "مَرَّةً",
+     "key": "مَرَّةً",
+     "en": "time, once",
+     "base": "مَرَّةٌ",
+     "baseEn": "one time, once",
+     "note": "مَرَّة + ـً. This ending is used when counting times: after كَمْ (how many times?), or in مَرَّةً ثَانِيَةً (a second time).",
+     "ur": "بار، دفعہ",
+     "root": "م ر ر",
+     "tr": "marratan",
+     "form": "noun · counting times"
+    },
+    {
+     "w": "ثَانِيَةً.",
+     "key": "ثَانِيَةً",
+     "en": "second",
+     "base": "ثَانٍ",
+     "baseEn": "second",
+     "note": "Feminine form (with ة) to match مَرَّةً, and it copies its ـً ending.",
+     "ur": "دوسری",
+     "root": "ث ن ي",
+     "tr": "thāniyatan",
+     "form": "adjective · feminine"
+    }
+   ]
+  },
+  {
+   "t": 32.667,
+   "ar": "قَالَ لَهُ رَجُلٌ كَبِيرٌ: يَا وَلَدِي، الْكَذِبُ يُضَيِّعُ الثِّقَةَ.",
+   "en": "An old man said to him, “My boy, lying destroys trust.”",
+   "ur": "ایک بوڑھے آدمی نے اس سے کہا: اے میرے بیٹے، جھوٹ اعتماد کو ختم کر دیتا ہے۔",
+   "words": [
+    {
+     "w": "قَالَ",
+     "key": "قَالَ",
+     "en": "said",
+     "base": "قَالَ",
+     "baseEn": "he said",
+     "note": "Past-tense verb in its basic “he” form, so nothing is added.",
+     "ur": "کہا",
+     "root": "ق و ل",
+     "tr": "qāla",
+     "form": "past verb · he"
+    },
+    {
+     "w": "لَهُ",
+     "key": "لَهُ",
+     "en": "to him, for him; he has",
+     "base": null,
+     "baseEn": null,
+     "note": "لِـ (for, to) + ـهُ (him). In لَهُ أَخٌ, “for him is a brother” means “he has a brother”.",
+     "ur": "اس سے، اس کو",
+     "root": null,
+     "tr": "lahu",
+     "form": "preposition + him"
+    },
+    {
+     "w": "رَجُلٌ",
+     "key": "رَجُلٌ",
+     "en": "a man",
+     "base": "رَجُلٌ",
+     "baseEn": "man",
+     "note": "It has no الـ, so it ends in tanwīn (ـٌ) and means “a …”. Ḍammah because it is the one doing the action.",
+     "ur": "ایک آدمی",
+     "root": "ر ج ل",
+     "tr": "rajulun",
+     "form": "noun · subject"
+    },
+    {
+     "w": "كَبِيرٌ:",
+     "key": "كَبِيرٌ",
+     "en": "old, big",
+     "base": "كَبِيرٌ",
+     "baseEn": "big, old",
+     "note": "An adjective. It comes after its noun and copies its ending (ـٌ). For a person it means “old”.",
+     "ur": "بوڑھا، بڑا",
+     "root": "ك ب ر",
+     "tr": "kabīrun",
+     "form": "adjective"
+    },
+    {
+     "w": "يَا",
+     "key": "يَا",
+     "en": "O … (calling someone)",
+     "base": null,
+     "baseEn": null,
+     "note": "Calling word placed before the person you are speaking to.",
+     "ur": "اے",
+     "root": null,
+     "tr": "yā",
+     "form": "calling word"
+    },
+    {
+     "w": "وَلَدِي،",
+     "key": "وَلَدِي",
+     "en": "my boy",
+     "base": "وَلَدٌ",
+     "baseEn": "boy",
+     "note": "وَلَد (boy) + ـي (my).",
+     "ur": "میرے بیٹے",
+     "root": "و ل د",
+     "tr": "waladī",
+     "form": "noun + my · person called"
+    },
+    {
+     "w": "الْكَذِبُ",
+     "key": "الْكَذِبُ",
+     "en": "lying",
+     "base": "كَذِبٌ",
+     "baseEn": "lying, a lie",
+     "note": "الـ (the) is added at the front. It ends in ḍammah (ـُ) because it is the one doing the action, or the thing being talked about.",
+     "ur": "جھوٹ",
+     "root": "ك ذ ب",
+     "tr": "al-kadhibu",
+     "form": "noun · subject"
+    },
+    {
+     "w": "يُضَيِّعُ",
+     "key": "يُضَيِّعُ",
+     "en": "loses, destroys",
+     "base": "ضَيَّعَ",
+     "baseEn": "he lost, wasted",
+     "note": "Present tense. يُـ at the front means “he / it”.",
+     "ur": "ضائع کر دیتا ہے، ختم کر دیتا ہے",
+     "root": "ض ي ع",
+     "tr": "yuḍayyiʿu",
+     "form": "present verb · he / it"
+    },
+    {
+     "w": "الثِّقَةَ.",
+     "key": "الثِّقَةَ",
+     "en": "trust",
+     "base": "ثِقَةٌ",
+     "baseEn": "trust",
+     "note": "الـ (the) is added at the front. It ends in fatḥah (ـَ) because the action is done to it (it is the object).",
+     "ur": "اعتماد، بھروسا",
+     "root": "و ث ق",
+     "tr": "ath-thiqata",
+     "form": "noun · object"
+    }
+   ]
+  },
+  {
+   "t": 37.64,
+   "ar": "وَفِي الْيَوْمِ الثَّالِثِ جَاءَ الذِّئْبُ حَقًّا.",
+   "en": "And on the third day the wolf really came.",
+   "ur": "اور تیسرے دن بھیڑیا سچ مچ آ گیا۔",
+   "words": [
+    {
+     "w": "وَفِي",
+     "key": "وَفِي",
+     "en": "and on, and in",
+     "base": null,
+     "baseEn": null,
+     "note": "وَ (and) + فِي (in, on).",
+     "ur": "اور ... میں",
+     "root": null,
+     "tr": "wa-fī",
+     "form": "and + preposition"
+    },
+    {
+     "w": "الْيَوْمِ",
+     "key": "الْيَوْمِ",
+     "en": "the day",
+     "base": "يَوْمٌ",
+     "baseEn": "day",
+     "note": "الـ (the) is added at the front. It ends in kasrah (ـِ) because it comes after a preposition.",
+     "ur": "دن",
+     "root": "ي و م",
+     "tr": "al-yawmi",
+     "form": "noun · after preposition"
+    },
+    {
+     "w": "الثَّالِثِ",
+     "key": "الثَّالِثِ",
+     "en": "the third",
+     "base": "ثَالِثٌ",
+     "baseEn": "third",
+     "note": "الـ (the) is added at the front. It describes الْيَوْمِ, so it copies its الـ and its kasrah.",
+     "ur": "تیسرا",
+     "root": "ث ل ث",
+     "tr": "ath-thālithi",
+     "form": "adjective"
+    },
+    {
+     "w": "جَاءَ",
+     "key": "جَاءَ",
+     "en": "came",
+     "base": "جَاءَ",
+     "baseEn": "he came",
+     "note": "Past-tense verb in its basic “he” form, so nothing is added.",
+     "ur": "آیا",
+     "root": "ج ي أ",
+     "tr": "jāʾa",
+     "form": "past verb · he"
+    },
+    {
+     "w": "الذِّئْبُ",
+     "key": "الذِّئْبُ",
+     "en": "the wolf",
+     "base": "ذِئْبٌ",
+     "baseEn": "wolf",
+     "note": "الـ (the) is added at the front. It ends in ḍammah (ـُ) because it is the one doing the action, or the thing being talked about.",
+     "ur": "بھیڑیا",
+     "root": "ذ أ ب",
+     "tr": "adh-dhiʾbu",
+     "form": "noun · subject"
+    },
+    {
+     "w": "حَقًّا.",
+     "key": "حَقًّا",
+     "en": "really, truly",
+     "base": "حَقٌّ",
+     "baseEn": "truth",
+     "note": "حَقّ (truth) + ـًا = “truly”.",
+     "ur": "سچ مچ، واقعی",
+     "root": "ح ق ق",
+     "tr": "ḥaqqan",
+     "form": "adverb"
+    }
+   ]
+  },
+  {
+   "t": 40.72,
+   "ar": "صَاحَ الْوَلَدُ كَثِيرًا، وَلٰكِنْ لَمْ يَأْتِ أَحَدٌ.",
+   "en": "The boy shouted a lot, but nobody came.",
+   "ur": "لڑکا بہت چلّایا، لیکن کوئی نہ آیا۔",
+   "words": [
+    {
+     "w": "صَاحَ",
+     "key": "صَاحَ",
+     "en": "shouted",
+     "base": "صَاحَ",
+     "baseEn": "he shouted",
+     "note": "Past-tense verb in its basic “he” form, so nothing is added.",
+     "ur": "چلّایا، چیخا",
+     "root": "ص ي ح",
+     "tr": "ṣāḥa",
+     "form": "past verb · he"
+    },
+    {
+     "w": "الْوَلَدُ",
+     "key": "الْوَلَدُ",
+     "en": "the boy",
+     "base": "وَلَدٌ",
+     "baseEn": "boy",
+     "note": "الـ (the) is added at the front. It ends in ḍammah (ـُ) because it is the one doing the action, or the thing being asked about.",
+     "ur": "لڑکا",
+     "root": "و ل د",
+     "tr": "al-waladu",
+     "form": "noun · subject"
+    },
+    {
+     "w": "كَثِيرًا،",
+     "key": "كَثِيرًا",
+     "en": "a lot",
+     "base": "كَثِيرٌ",
+     "baseEn": "much, many",
+     "note": "كَثِير + ـًا. The ـًا ending turns it into “a lot”.",
+     "ur": "بہت",
+     "root": "ك ث ر",
+     "tr": "kathīran",
+     "form": "adverb"
+    },
+    {
+     "w": "وَلٰكِنْ",
+     "key": "وَلٰكِنْ",
+     "en": "but",
+     "base": null,
+     "baseEn": null,
+     "note": "وَ (and) + لٰكِنْ (but).",
+     "ur": "لیکن",
+     "root": null,
+     "tr": "wa-lākin",
+     "form": "particle · and + but"
+    },
+    {
+     "w": "لَمْ",
+     "key": "لَمْ",
+     "en": "did not (makes the past negative)",
+     "base": null,
+     "baseEn": null,
+     "note": "Comes before a present-tense verb, gives it a past negative meaning and shortens its ending.",
+     "ur": "نہیں (گزرے وقت کے لیے)",
+     "root": null,
+     "tr": "lam",
+     "form": "particle · negative"
+    },
+    {
+     "w": "يَأْتِ",
+     "key": "يَأْتِ",
+     "en": "come (short form after لَمْ)",
+     "base": "أَتَى",
+     "baseEn": "he came",
+     "note": "Present tense يَأْتِي (“he comes”). After لَمْ the final ي is dropped. لَمْ يَأْتِ = “did not come”.",
+     "ur": "آتا ہے؛ لَمْ کے ساتھ: نہ آیا",
+     "root": "أ ت ي",
+     "tr": "yaʾti",
+     "form": "present verb · he, after لَمْ"
+    },
+    {
+     "w": "أَحَدٌ.",
+     "key": "أَحَدٌ",
+     "en": "anyone",
+     "base": "أَحَدٌ",
+     "baseEn": "anyone, one",
+     "note": "No الـ, so it ends in tanwīn (ـٌ). With a negative it means “nobody”.",
+     "ur": "کوئی",
+     "root": "أ ح د",
+     "tr": "aḥadun",
+     "form": "noun · subject"
+    }
+   ]
+  },
+  {
+   "t": 44.427,
+   "ar": "قَالَ النَّاسُ: هُوَ يَمْزَحُ كَعَادَتِهِ.",
+   "en": "The people said, “He is joking, as usual.”",
+   "ur": "لوگوں نے کہا: وہ اپنی عادت کے مطابق مذاق کر رہا ہے۔",
+   "words": [
+    {
+     "w": "قَالَ",
+     "key": "قَالَ",
+     "en": "said",
+     "base": "قَالَ",
+     "baseEn": "he said",
+     "note": "Past-tense verb in its basic “he” form, so nothing is added.",
+     "ur": "کہا",
+     "root": "ق و ل",
+     "tr": "qāla",
+     "form": "past verb · he"
+    },
+    {
+     "w": "النَّاسُ:",
+     "key": "النَّاسُ",
+     "en": "the people",
+     "base": "نَاسٌ",
+     "baseEn": "people",
+     "note": "الـ (the) is added at the front. It ends in ḍammah (ـُ) because it is the one doing the action, or the thing being asked about.",
+     "ur": "لوگ",
+     "root": "أ ن س",
+     "tr": "an-nāsu",
+     "form": "noun · subject"
+    },
+    {
+     "w": "هُوَ",
+     "key": "هُوَ",
+     "en": "he",
+     "base": null,
+     "baseEn": null,
+     "note": "The pronoun “he”.",
+     "ur": "وہ",
+     "root": null,
+     "tr": "huwa",
+     "form": "pronoun"
+    },
+    {
+     "w": "يَمْزَحُ",
+     "key": "يَمْزَحُ",
+     "en": "is joking",
+     "base": "مَزَحَ",
+     "baseEn": "he joked",
+     "note": "Present tense. يَـ at the front means “he”.",
+     "ur": "مذاق کر رہا ہے",
+     "root": "م ز ح",
+     "tr": "yamzaḥu",
+     "form": "present verb · he"
+    },
+    {
+     "w": "كَعَادَتِهِ.",
+     "key": "كَعَادَتِهِ",
+     "en": "as usual (as his habit)",
+     "base": "عَادَةٌ",
+     "baseEn": "habit",
+     "note": "كَـ (like) + عَادَة (habit) + ـهِ (his).",
+     "ur": "اپنی عادت کے مطابق",
+     "root": "ع و د",
+     "tr": "ka-ʿādatihi",
+     "form": "like + noun + his"
+    }
+   ]
+  },
+  {
+   "t": 47.227,
+   "ar": "أَكَلَ الذِّئْبُ بَعْضَ الْغَنَمِ، وَهَرَبَتِ الْبَاقِيَةُ.",
+   "en": "The wolf ate some of the sheep, and the rest ran away.",
+   "ur": "بھیڑیے نے کچھ بھیڑ بکریاں کھا لیں، اور باقی بھاگ گئیں۔",
+   "words": [
+    {
+     "w": "أَكَلَ",
+     "key": "أَكَلَ",
+     "en": "ate",
+     "base": "أَكَلَ",
+     "baseEn": "he ate",
+     "note": "Past-tense verb in its basic “he” form, so nothing is added.",
+     "ur": "کھایا",
+     "root": "أ ك ل",
+     "tr": "akala",
+     "form": "past verb · he"
+    },
+    {
+     "w": "الذِّئْبُ",
+     "key": "الذِّئْبُ",
+     "en": "the wolf",
+     "base": "ذِئْبٌ",
+     "baseEn": "wolf",
+     "note": "الـ (the) is added at the front. It ends in ḍammah (ـُ) because it is the one doing the action, or the thing being talked about.",
+     "ur": "بھیڑیا",
+     "root": "ذ أ ب",
+     "tr": "adh-dhiʾbu",
+     "form": "noun · subject"
+    },
+    {
+     "w": "بَعْضَ",
+     "key": "بَعْضَ",
+     "en": "some of",
+     "base": "بَعْضٌ",
+     "baseEn": "some",
+     "note": "Fatḥah because it is the object. No tanwīn because it is the first word of a pair with the next noun.",
+     "ur": "کچھ",
+     "root": "ب ع ض",
+     "tr": "baʿḍa",
+     "form": "noun · object, first of a pair"
+    },
+    {
+     "w": "الْغَنَمِ،",
+     "key": "الْغَنَمِ",
+     "en": "the sheep",
+     "base": "غَنَمٌ",
+     "baseEn": "sheep",
+     "note": "الـ (the) is added at the front. Kasrah because it is the second word of a possessive pair (some of the sheep).",
+     "ur": "بھیڑ بکریاں",
+     "root": "غ ن م",
+     "tr": "al-ghanami",
+     "form": "noun · second of a pair"
+    },
+    {
+     "w": "وَهَرَبَتِ",
+     "key": "وَهَرَبَتِ",
+     "en": "and ran away",
+     "base": "هَرَبَ",
+     "baseEn": "he ran away",
+     "note": "وَ (and) + هَرَبَتْ, the “she” form, used for the rest of the sheep. The kasrah at the end only joins it to الـ in the next word.",
+     "ur": "اور بھاگ گئیں",
+     "root": "ه ر ب",
+     "tr": "wa-harabati",
+     "form": "and + past verb · she"
+    },
+    {
+     "w": "الْبَاقِيَةُ.",
+     "key": "الْبَاقِيَةُ",
+     "en": "the rest",
+     "base": "بَاقٍ",
+     "baseEn": "remaining",
+     "note": "الـ (the) is added at the front. Feminine, because it stands for the sheep. Ḍammah because it is the one doing the action.",
+     "ur": "باقی (بھیڑ بکریاں)",
+     "root": "ب ق ي",
+     "tr": "al-bāqiyatu",
+     "form": "describing word used as noun · subject"
+    }
+   ]
+  },
+  {
+   "t": 50.6,
+   "ar": "رَجَعَ الْوَلَدُ إِلَى الْقَرْيَةِ حَزِينًا يَبْكِي.",
+   "en": "The boy went back to the village sad and crying.",
+   "ur": "لڑکا اداس ہو کر روتا ہوا گاؤں واپس آیا۔",
+   "words": [
+    {
+     "w": "رَجَعَ",
+     "key": "رَجَعَ",
+     "en": "returned",
+     "base": "رَجَعَ",
+     "baseEn": "he returned",
+     "note": "Past-tense verb in its basic “he” form, so nothing is added.",
+     "ur": "لوٹا، واپس آیا",
+     "root": "ر ج ع",
+     "tr": "rajaʿa",
+     "form": "past verb · he"
+    },
+    {
+     "w": "الْوَلَدُ",
+     "key": "الْوَلَدُ",
+     "en": "the boy",
+     "base": "وَلَدٌ",
+     "baseEn": "boy",
+     "note": "الـ (the) is added at the front. It ends in ḍammah (ـُ) because it is the one doing the action, or the thing being asked about.",
+     "ur": "لڑکا",
+     "root": "و ل د",
+     "tr": "al-waladu",
+     "form": "noun · subject"
+    },
+    {
+     "w": "إِلَى",
+     "key": "إِلَى",
+     "en": "to",
+     "base": null,
+     "baseEn": null,
+     "note": "Preposition. The noun after it ends in kasrah.",
+     "ur": "کی طرف، کو",
+     "root": null,
+     "tr": "ilā",
+     "form": "preposition"
+    },
+    {
+     "w": "الْقَرْيَةِ",
+     "key": "الْقَرْيَةِ",
+     "en": "the village",
+     "base": "قَرْيَةٌ",
+     "baseEn": "village",
+     "note": "الـ (the) is added at the front. It ends in kasrah because it is the second word of a possessive pair (the people of the village).",
+     "ur": "گاؤں",
+     "root": "ق ر ي",
+     "tr": "al-qaryati",
+     "form": "noun · second of a pair"
+    },
+    {
+     "w": "حَزِينًا",
+     "key": "حَزِينًا",
+     "en": "sad",
+     "base": "حَزِينٌ",
+     "baseEn": "sad",
+     "note": "It ends in ـًا because it describes the state someone was in when the action happened.",
+     "ur": "اداس، غمگین",
+     "root": "ح ز ن",
+     "tr": "ḥazīnan",
+     "form": "adjective · state"
+    },
+    {
+     "w": "يَبْكِي.",
+     "key": "يَبْكِي",
+     "en": "crying",
+     "base": "بَكَى",
+     "baseEn": "he cried",
+     "note": "Present tense. Here it describes how he came back: “crying”.",
+     "ur": "روتا ہوا، روتا ہے",
+     "root": "ب ك ي",
+     "tr": "yabkī",
+     "form": "present verb · he"
+    }
+   ]
+  },
+  {
+   "t": 53.787,
+   "ar": "تَعَلَّمَ الْوَلَدُ أَنَّ الْكَذَّابَ لَا يُصَدِّقُهُ النَّاسُ.",
+   "en": "The boy learned that people do not believe a liar.",
+   "ur": "لڑکے نے سیکھ لیا کہ جھوٹے کی بات کا لوگ یقین نہیں کرتے۔",
+   "words": [
+    {
+     "w": "تَعَلَّمَ",
+     "key": "تَعَلَّمَ",
+     "en": "learned",
+     "base": "تَعَلَّمَ",
+     "baseEn": "he learned",
+     "note": "Past tense, “he” form. The تَـ at the front and the doubled لّ belong to this verb pattern.",
+     "ur": "سیکھا",
+     "root": "ع ل م",
+     "tr": "taʿallama",
+     "form": "past verb · he"
+    },
+    {
+     "w": "الْوَلَدُ",
+     "key": "الْوَلَدُ",
+     "en": "the boy",
+     "base": "وَلَدٌ",
+     "baseEn": "boy",
+     "note": "الـ (the) is added at the front. It ends in ḍammah (ـُ) because it is the one doing the action, or the thing being asked about.",
+     "ur": "لڑکا",
+     "root": "و ل د",
+     "tr": "al-waladu",
+     "form": "noun · subject"
+    },
+    {
+     "w": "أَنَّ",
+     "key": "أَنَّ",
+     "en": "that",
+     "base": null,
+     "baseEn": null,
+     "note": "Introduces a sentence. The noun right after أَنَّ ends in fatḥah (here الْكَذَّابَ).",
+     "ur": "کہ",
+     "root": null,
+     "tr": "anna",
+     "form": "particle"
+    },
+    {
+     "w": "الْكَذَّابَ",
+     "key": "الْكَذَّابَ",
+     "en": "the liar",
+     "base": "كَذَّابٌ",
+     "baseEn": "liar",
+     "note": "الـ (the) is added at the front. It ends in fatḥah because it comes right after أَنَّ.",
+     "ur": "جھوٹا، بہت جھوٹ بولنے والا",
+     "root": "ك ذ ب",
+     "tr": "al-kadhdhāba",
+     "form": "noun · after أَنَّ"
+    },
+    {
+     "w": "لَا",
+     "key": "لَا",
+     "en": "not",
+     "base": null,
+     "baseEn": null,
+     "note": "Before a present-tense verb it means “does not” or “cannot”.",
+     "ur": "نہیں",
+     "root": null,
+     "tr": "lā",
+     "form": "particle · negative"
+    },
+    {
+     "w": "يُصَدِّقُهُ",
+     "key": "يُصَدِّقُهُ",
+     "en": "believe him",
+     "base": "صَدَّقَ",
+     "baseEn": "he believed",
+     "note": "يُصَدِّقُ (believes) + ـهُ (him). The doer, النَّاسُ, comes after the verb.",
+     "ur": "اس کی بات کا یقین کرتے ہیں، اسے سچا مانتے ہیں",
+     "root": "ص د ق",
+     "tr": "yuṣaddiquhu",
+     "form": "present verb + him (doer: النَّاسُ)"
+    },
+    {
+     "w": "النَّاسُ.",
+     "key": "النَّاسُ",
+     "en": "the people",
+     "base": "نَاسٌ",
+     "baseEn": "people",
+     "note": "الـ (the) is added at the front. It ends in ḍammah (ـُ) because it is the one doing the action, or the thing being asked about.",
+     "ur": "لوگ",
+     "root": "أ ن س",
+     "tr": "an-nāsu",
+     "form": "noun · subject"
+    }
+   ]
+  }
+ ],
+ "scenes": [
+  {
+   "image": "img/s3-1.webp",
+   "alt": "A shepherd boy with his sheep near the village",
+   "width": 1200,
+   "height": 800,
+   "pins": [
+    {
+     "x": 30,
+     "y": 14,
+     "ar": "رَاعٍ",
+     "en": "shepherd"
+    },
+    {
+     "x": 62,
+     "y": 46,
+     "ar": "غَنَمٌ",
+     "en": "sheep"
+    },
+    {
+     "x": 82,
+     "y": 20,
+     "ar": "قَرْيَةٌ",
+     "en": "village"
+    },
+    {
+     "x": 8,
+     "y": 50,
+     "ar": "شَجَرَةٌ",
+     "en": "tree"
+    }
+   ],
+   "fromLine": 0
+  },
+  {
+   "image": "img/s3-2.webp",
+   "alt": "The people of the village hurrying to the laughing boy",
+   "width": 1200,
+   "height": 800,
+   "pins": [
+    {
+     "x": 30,
+     "y": 30,
+     "ar": "نَاسٌ",
+     "en": "people"
+    },
+    {
+     "x": 70,
+     "y": 18,
+     "ar": "وَلَدٌ",
+     "en": "boy"
+    },
+    {
+     "x": 12,
+     "y": 14,
+     "ar": "قَرْيَةٌ",
+     "en": "village"
+    },
+    {
+     "x": 84,
+     "y": 56,
+     "ar": "غَنَمٌ",
+     "en": "sheep"
+    }
+   ],
+   "fromLine": 3
+  },
+  {
+   "image": "img/s3-3.webp",
+   "alt": "The wolf running among the sheep",
+   "width": 1200,
+   "height": 800,
+   "pins": [
+    {
+     "x": 52,
+     "y": 34,
+     "ar": "ذِئْبٌ",
+     "en": "wolf"
+    },
+    {
+     "x": 82,
+     "y": 86,
+     "ar": "غَنَمٌ",
+     "en": "sheep"
+    },
+    {
+     "x": 32,
+     "y": 14,
+     "ar": "صَاحَ",
+     "en": "he shouted"
+    },
+    {
+     "x": 84,
+     "y": 14,
+     "ar": "قَرْيَةٌ",
+     "en": "village"
+    }
+   ],
+   "fromLine": 10
+  }
+ ],
+ "vocab": [
+  {
+   "ar": "رَاعٍ",
+   "en": "shepherd"
+  },
+  {
+   "ar": "غَنَمٌ",
+   "en": "sheep"
+  },
+  {
+   "ar": "ذِئْبٌ",
+   "en": "wolf"
+  },
+  {
+   "ar": "قَرْيَةٌ",
+   "en": "village"
+  },
+  {
+   "ar": "صَاحَ",
+   "en": "he shouted"
+  },
+  {
+   "ar": "كَذَّابٌ",
+   "en": "liar"
+  },
+  {
+   "ar": "مَزَحَ",
+   "en": "he joked"
+  },
+  {
+   "ar": "كَذِبٌ",
+   "en": "lying"
+  },
+  {
+   "ar": "ثِقَةٌ",
+   "en": "trust"
+  },
+  {
+   "ar": "بَكَى",
+   "en": "he cried"
+  }
+ ],
+ "questions": [
+  {
+   "ar": "مَاذَا وَجَدَ أَهْلُ الْقَرْيَةِ فِي الْيَوْمِ الْأَوَّلِ؟",
+   "words": [
+    {
+     "w": "مَاذَا",
+     "key": "مَاذَا",
+     "en": "what? (before a verb)",
+     "base": null,
+     "baseEn": null,
+     "note": "Question word, used before a verb.",
+     "ur": "کیا (چیز)؟",
+     "root": null,
+     "tr": "mādhā",
+     "form": "question word"
+    },
+    {
+     "w": "وَجَدَ",
+     "key": "وَجَدَ",
+     "en": "found",
+     "base": "وَجَدَ",
+     "baseEn": "he found",
+     "note": "Past-tense verb in its basic “he” form, so nothing is added.",
+     "ur": "پایا",
+     "root": "و ج د",
+     "tr": "wajada",
+     "form": "past verb · he"
+    },
+    {
+     "w": "أَهْلُ",
+     "key": "أَهْلُ",
+     "en": "the people of",
+     "base": "أَهْلٌ",
+     "baseEn": "people, family",
+     "note": "First word of a possessive pair: أَهْلُ الْقَرْيَةِ = “the people of the village”. It takes no الـ and no tanwīn.",
+     "ur": "(کے) لوگ، والے",
+     "root": "أ ه ل",
+     "tr": "ahlu",
+     "form": "noun · subject, first of a pair"
+    },
+    {
+     "w": "الْقَرْيَةِ",
+     "key": "الْقَرْيَةِ",
+     "en": "the village",
+     "base": "قَرْيَةٌ",
+     "baseEn": "village",
+     "note": "الـ (the) is added at the front. It ends in kasrah because it is the second word of a possessive pair (the people of the village).",
+     "ur": "گاؤں",
+     "root": "ق ر ي",
+     "tr": "al-qaryati",
+     "form": "noun · second of a pair"
+    },
+    {
+     "w": "فِي",
+     "key": "فِي",
+     "en": "in",
+     "base": null,
+     "baseEn": null,
+     "note": "Preposition. The noun after it ends in kasrah.",
+     "ur": "میں",
+     "root": null,
+     "tr": "fī",
+     "form": "preposition"
+    },
+    {
+     "w": "الْيَوْمِ",
+     "key": "الْيَوْمِ",
+     "en": "the day",
+     "base": "يَوْمٌ",
+     "baseEn": "day",
+     "note": "الـ (the) is added at the front. It ends in kasrah (ـِ) because it comes after a preposition.",
+     "ur": "دن",
+     "root": "ي و م",
+     "tr": "al-yawmi",
+     "form": "noun · after preposition"
+    },
+    {
+     "w": "الْأَوَّلِ؟",
+     "key": "الْأَوَّلِ",
+     "en": "the first",
+     "base": "أَوَّلُ",
+     "baseEn": "first",
+     "note": "الـ (the) is added at the front. It describes الْيَوْمِ, so it copies its الـ and its kasrah.",
+     "ur": "پہلا",
+     "root": "أ و ل",
+     "tr": "al-awwali",
+     "form": "adjective"
+    }
+   ],
+   "clip": "audio/q-s3.mp3",
+   "from": 0,
+   "to": 3.38,
+   "options": [
+    "وَجَدُوا ذِئْبًا كَبِيرًا",
+    "وَجَدُوا الْوَلَدَ نَائِمًا",
+    "لَمْ يَجِدُوا ذِئْبًا",
+    "لَمْ يَجِدُوا الْغَنَمَ"
+   ],
+   "answer": 2,
+   "explain": "The question: “What did the villagers find on the first day?” لَمْ يَجِدُوا ذِئْبًا: they did not find a wolf."
+  },
+  {
+   "ar": "مَاذَا حَدَثَ فِي الْيَوْمِ الثَّالِثِ؟",
+   "words": [
+    {
+     "w": "مَاذَا",
+     "key": "مَاذَا",
+     "en": "what? (before a verb)",
+     "base": null,
+     "baseEn": null,
+     "note": "Question word, used before a verb.",
+     "ur": "کیا (چیز)؟",
+     "root": null,
+     "tr": "mādhā",
+     "form": "question word"
+    },
+    {
+     "w": "حَدَثَ",
+     "key": "حَدَثَ",
+     "en": "happened",
+     "base": "حَدَثَ",
+     "baseEn": "it happened",
+     "note": "Past-tense verb in its basic “he” form, so nothing is added.",
+     "ur": "ہوا، پیش آیا",
+     "root": "ح د ث",
+     "tr": "ḥadatha",
+     "form": "past verb · he / it"
+    },
+    {
+     "w": "فِي",
+     "key": "فِي",
+     "en": "in",
+     "base": null,
+     "baseEn": null,
+     "note": "Preposition. The noun after it ends in kasrah.",
+     "ur": "میں",
+     "root": null,
+     "tr": "fī",
+     "form": "preposition"
+    },
+    {
+     "w": "الْيَوْمِ",
+     "key": "الْيَوْمِ",
+     "en": "the day",
+     "base": "يَوْمٌ",
+     "baseEn": "day",
+     "note": "الـ (the) is added at the front. It ends in kasrah (ـِ) because it comes after a preposition.",
+     "ur": "دن",
+     "root": "ي و م",
+     "tr": "al-yawmi",
+     "form": "noun · after preposition"
+    },
+    {
+     "w": "الثَّالِثِ؟",
+     "key": "الثَّالِثِ",
+     "en": "the third",
+     "base": "ثَالِثٌ",
+     "baseEn": "third",
+     "note": "الـ (the) is added at the front. It describes الْيَوْمِ, so it copies its الـ and its kasrah.",
+     "ur": "تیسرا",
+     "root": "ث ل ث",
+     "tr": "ath-thālithi",
+     "form": "adjective"
+    }
+   ],
+   "clip": "audio/q-s3.mp3",
+   "from": 3.4,
+   "to": 5.74,
+   "options": [
+    "جَاءَ الذِّئْبُ حَقًّا",
+    "بَقِيَ الْوَلَدُ فِي الْبَيْتِ",
+    "جَاءَ النَّاسُ مُسْرِعِينَ",
+    "ذَهَبَتِ الْغَنَمُ إِلَى الْقَرْيَةِ"
+   ],
+   "answer": 0,
+   "explain": "The question: “What happened on the third day?” جَاءَ الذِّئْبُ حَقًّا: the wolf really came."
+  },
+  {
+   "ar": "لِمَاذَا لَمْ يَأْتِ أَحَدٌ؟",
+   "words": [
+    {
+     "w": "لِمَاذَا",
+     "key": "لِمَاذَا",
+     "en": "why?",
+     "base": null,
+     "baseEn": null,
+     "note": "لِـ (for) + مَاذَا (what) = “for what?”, that is, “why?”.",
+     "ur": "کیوں؟",
+     "root": null,
+     "tr": "li-mādhā",
+     "form": "question word"
+    },
+    {
+     "w": "لَمْ",
+     "key": "لَمْ",
+     "en": "did not (makes the past negative)",
+     "base": null,
+     "baseEn": null,
+     "note": "Comes before a present-tense verb, gives it a past negative meaning and shortens its ending.",
+     "ur": "نہیں (گزرے وقت کے لیے)",
+     "root": null,
+     "tr": "lam",
+     "form": "particle · negative"
+    },
+    {
+     "w": "يَأْتِ",
+     "key": "يَأْتِ",
+     "en": "come (short form after لَمْ)",
+     "base": "أَتَى",
+     "baseEn": "he came",
+     "note": "Present tense يَأْتِي (“he comes”). After لَمْ the final ي is dropped. لَمْ يَأْتِ = “did not come”.",
+     "ur": "آتا ہے؛ لَمْ کے ساتھ: نہ آیا",
+     "root": "أ ت ي",
+     "tr": "yaʾti",
+     "form": "present verb · he, after لَمْ"
+    },
+    {
+     "w": "أَحَدٌ؟",
+     "key": "أَحَدٌ",
+     "en": "anyone",
+     "base": "أَحَدٌ",
+     "baseEn": "anyone, one",
+     "note": "No الـ, so it ends in tanwīn (ـٌ). With a negative it means “nobody”.",
+     "ur": "کوئی",
+     "root": "أ ح د",
+     "tr": "aḥadun",
+     "form": "noun · subject"
+    }
+   ],
+   "clip": "audio/q-s3.mp3",
+   "from": 5.76,
+   "to": 7.74,
+   "options": [
+    "لِأَنَّ الْقَرْيَةَ بَعِيدَةٌ",
+    "لِأَنَّ الْوَلَدَ كَذَبَ مِنْ قَبْلُ",
+    "لِأَنَّ النَّاسَ نَائِمُونَ",
+    "لِأَنَّ الْوَلَدَ لَمْ يَصِحْ"
+   ],
+   "answer": 1,
+   "explain": "The question: “Why did nobody come?” الْكَذَّابُ لَا يُصَدِّقُهُ النَّاسُ: people do not believe a liar; he had lied before."
+  },
+  {
+   "ar": "مَاذَا كَانَ الْوَلَدُ يَرْعَى؟",
+   "words": [
+    {
+     "w": "مَاذَا",
+     "key": "مَاذَا",
+     "en": "what? (before a verb)",
+     "base": null,
+     "baseEn": null,
+     "note": "Question word, used before a verb.",
+     "ur": "کیا (چیز)؟",
+     "root": null,
+     "tr": "mādhā",
+     "form": "question word"
+    },
+    {
+     "w": "كَانَ",
+     "key": "كَانَ",
+     "en": "was",
+     "base": "كَانَ",
+     "baseEn": "he was",
+     "note": "Past-tense verb in its basic “he” form, so nothing is added. With another verb after it (كَانَ يَفْعَلُ) it means “was doing”.",
+     "ur": "تھا",
+     "root": "ك و ن",
+     "tr": "kāna",
+     "form": "past verb · he"
+    },
+    {
+     "w": "الْوَلَدُ",
+     "key": "الْوَلَدُ",
+     "en": "the boy",
+     "base": "وَلَدٌ",
+     "baseEn": "boy",
+     "note": "الـ (the) is added at the front. It ends in ḍammah (ـُ) because it is the one doing the action, or the thing being asked about.",
+     "ur": "لڑکا",
+     "root": "و ل د",
+     "tr": "al-waladu",
+     "form": "noun · subject"
+    },
+    {
+     "w": "يَرْعَى؟",
+     "key": "يَرْعَى",
+     "en": "grazes, looks after animals",
+     "base": "رَعَى",
+     "baseEn": "he grazed (animals)",
+     "note": "Present tense of رَعَى. The يَـ at the front means “he”.",
+     "ur": "چراتا ہے (جانور)",
+     "root": "ر ع ي",
+     "tr": "yarʿā",
+     "form": "present verb · he"
+    }
+   ],
+   "clip": "audio/q-s3.mp3",
+   "from": 7.76,
+   "to": 9.87,
+   "options": [
+    "الْبَقَرَ",
+    "الْغَنَمَ",
+    "الْحِمَارَ",
+    "الْجِمَالَ"
+   ],
+   "answer": 1,
+   "explain": "The question: “What did the boy graze?” يَرْعَى الْغَنَمَ: he grazes the sheep."
+  },
+  {
+   "ar": "مَاذَا قَالَ الْوَلَدُ لِلنَّاسِ فِي الْيَوْمِ الْأَوَّلِ؟",
+   "words": [
+    {
+     "w": "مَاذَا",
+     "key": "مَاذَا",
+     "en": "what? (before a verb)",
+     "base": null,
+     "baseEn": null,
+     "note": "Question word, used before a verb.",
+     "ur": "کیا (چیز)؟",
+     "root": null,
+     "tr": "mādhā",
+     "form": "question word"
+    },
+    {
+     "w": "قَالَ",
+     "key": "قَالَ",
+     "en": "said",
+     "base": "قَالَ",
+     "baseEn": "he said",
+     "note": "Past-tense verb in its basic “he” form, so nothing is added.",
+     "ur": "کہا",
+     "root": "ق و ل",
+     "tr": "qāla",
+     "form": "past verb · he"
+    },
+    {
+     "w": "الْوَلَدُ",
+     "key": "الْوَلَدُ",
+     "en": "the boy",
+     "base": "وَلَدٌ",
+     "baseEn": "boy",
+     "note": "الـ (the) is added at the front. It ends in ḍammah (ـُ) because it is the one doing the action, or the thing being asked about.",
+     "ur": "لڑکا",
+     "root": "و ل د",
+     "tr": "al-waladu",
+     "form": "noun · subject"
+    },
+    {
+     "w": "لِلنَّاسِ",
+     "key": "لِلنَّاسِ",
+     "en": "to the people",
+     "base": "نَاسٌ",
+     "baseEn": "people",
+     "note": "لِـ (to, for) + النَّاس (the people). The alif of الـ is dropped in writing, and the word ends in kasrah because of لِـ.",
+     "ur": "لوگوں سے، لوگوں کو",
+     "root": "أ ن س",
+     "tr": "li-n-nāsi",
+     "form": "preposition + noun"
+    },
+    {
+     "w": "فِي",
+     "key": "فِي",
+     "en": "in",
+     "base": null,
+     "baseEn": null,
+     "note": "Preposition. The noun after it ends in kasrah.",
+     "ur": "میں",
+     "root": null,
+     "tr": "fī",
+     "form": "preposition"
+    },
+    {
+     "w": "الْيَوْمِ",
+     "key": "الْيَوْمِ",
+     "en": "the day",
+     "base": "يَوْمٌ",
+     "baseEn": "day",
+     "note": "الـ (the) is added at the front. It ends in kasrah (ـِ) because it comes after a preposition.",
+     "ur": "دن",
+     "root": "ي و م",
+     "tr": "al-yawmi",
+     "form": "noun · after preposition"
+    },
+    {
+     "w": "الْأَوَّلِ؟",
+     "key": "الْأَوَّلِ",
+     "en": "the first",
+     "base": "أَوَّلُ",
+     "baseEn": "first",
+     "note": "الـ (the) is added at the front. It describes الْيَوْمِ, so it copies its الـ and its kasrah.",
+     "ur": "پہلا",
+     "root": "أ و ل",
+     "tr": "al-awwali",
+     "form": "adjective"
+    }
+   ],
+   "clip": "audio/q-s3.mp3",
+   "from": 9.893,
+   "to": 12.64,
+   "options": [
+    "كُنْتُ أَمْزَحُ",
+    "شُكْرًا لَكُمْ",
+    "الذِّئْبُ ذَهَبَ",
+    "أَنَا خَائِفٌ"
+   ],
+   "answer": 0,
+   "explain": "The question: “What did the boy say to the people on the first day?” كُنْتُ أَمْزَحُ: I was joking."
+  }
+ ],
+ "sayIt": "Answer aloud: لِمَاذَا لَمْ يَأْتِ أَهْلُ الْقَرْيَةِ فِي الْيَوْمِ الثَّالِثِ؟"
+}

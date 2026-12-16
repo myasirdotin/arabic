@@ -1,0 +1,1743 @@
+{
+ "id": 4,
+ "title": "Juha, his son and the donkey",
+ "titleAr": "جُحَا وَابْنُهُ وَالْحِمَارُ",
+ "intro": "A well-known Juha tale about trying to please everyone. Listen for the dual verbs: رَكِبَا، نَزَلَا، مَشَيَا.",
+ "audio": "audio/s4.mp3",
+ "lines": [
+  {
+   "t": 0,
+   "ar": "خَرَجَ جُحَا مَعَ ابْنِهِ إِلَى السُّوقِ، وَمَعَهُمَا حِمَارٌ.",
+   "en": "Juha went out with his son to the market, and they had a donkey with them.",
+   "ur": "جحا اپنے بیٹے کے ساتھ بازار کی طرف نکلا، اور ان دونوں کے ساتھ ایک گدھا تھا۔",
+   "words": [
+    {
+     "w": "خَرَجَ",
+     "key": "خَرَجَ",
+     "en": "went out",
+     "base": "خَرَجَ",
+     "baseEn": "he went out",
+     "note": "Past-tense verb in its basic “he” form, so nothing is added.",
+     "ur": "نکلا",
+     "root": "خ ر ج",
+     "tr": "kharaja",
+     "form": "past verb · he"
+    },
+    {
+     "w": "جُحَا",
+     "key": "جُحَا",
+     "en": "Juha (a name)",
+     "base": null,
+     "baseEn": null,
+     "note": "A name. It ends in alif, so its ending does not show any vowel.",
+     "ur": "جحا (ایک نام)",
+     "root": null,
+     "tr": "Juḥā",
+     "form": "name · subject"
+    },
+    {
+     "w": "مَعَ",
+     "key": "مَعَ",
+     "en": "with",
+     "base": null,
+     "baseEn": null,
+     "note": "The noun after it ends in kasrah.",
+     "ur": "کے ساتھ",
+     "root": null,
+     "tr": "maʿa",
+     "form": "preposition-like word (with)"
+    },
+    {
+     "w": "ابْنِهِ",
+     "key": "ابْنِهِ",
+     "en": "his son",
+     "base": "اِبْنٌ",
+     "baseEn": "son",
+     "note": "اِبْن (son) + ـهِ (his). Kasrah because it follows مَعَ.",
+     "ur": "اپنے بیٹے (اس کا بیٹا)",
+     "root": "ب ن و",
+     "tr": "ibnihi",
+     "form": "noun + his · after مَعَ / إِلَى"
+    },
+    {
+     "w": "إِلَى",
+     "key": "إِلَى",
+     "en": "to",
+     "base": null,
+     "baseEn": null,
+     "note": "Preposition. The noun after it ends in kasrah.",
+     "ur": "کی طرف، تک",
+     "root": null,
+     "tr": "ilā",
+     "form": "preposition"
+    },
+    {
+     "w": "السُّوقِ،",
+     "key": "السُّوقِ",
+     "en": "the market",
+     "base": "سُوقٌ",
+     "baseEn": "market",
+     "note": "الـ (the) is added at the front. It ends in kasrah (ـِ) because it comes after a preposition.",
+     "ur": "بازار",
+     "root": "س و ق",
+     "tr": "as-sūqi",
+     "form": "noun · after preposition"
+    },
+    {
+     "w": "وَمَعَهُمَا",
+     "key": "وَمَعَهُمَا",
+     "en": "and with the two of them",
+     "base": null,
+     "baseEn": null,
+     "note": "Three parts: وَ (and) + مَعَ (with) + ـهُمَا (the two of them).",
+     "ur": "اور ان دونوں کے ساتھ",
+     "root": null,
+     "tr": "wa-maʿahumā",
+     "form": "and + with + them two"
+    },
+    {
+     "w": "حِمَارٌ.",
+     "key": "حِمَارٌ",
+     "en": "a donkey",
+     "base": "حِمَارٌ",
+     "baseEn": "donkey",
+     "note": "It has no الـ, so it ends in tanwīn (ـٌ) and means “a …”.",
+     "ur": "ایک گدھا",
+     "root": "ح م ر",
+     "tr": "ḥimārun",
+     "form": "noun · subject"
+    }
+   ]
+  },
+  {
+   "t": 4.48,
+   "ar": "كَانَ الطَّرِيقُ طَوِيلًا، وَكَانَتِ الشَّمْسُ حَارَّةً.",
+   "en": "The road was long, and the sun was hot.",
+   "ur": "راستہ لمبا تھا، اور سورج گرم تھا۔",
+   "words": [
+    {
+     "w": "كَانَ",
+     "key": "كَانَ",
+     "en": "was",
+     "base": "كَانَ",
+     "baseEn": "he was",
+     "note": "Past-tense verb in its basic “he” form, so nothing is added. With another verb after it (كَانَ يَفْعَلُ) it means “was doing”.",
+     "ur": "تھا",
+     "root": "ك و ن",
+     "tr": "kāna",
+     "form": "past verb · he"
+    },
+    {
+     "w": "الطَّرِيقُ",
+     "key": "الطَّرِيقُ",
+     "en": "the road",
+     "base": "طَرِيقٌ",
+     "baseEn": "road",
+     "note": "الـ (the) is added at the front. It ends in ḍammah (ـُ) because it is the subject of كَانَ.",
+     "ur": "راستہ",
+     "root": "ط ر ق",
+     "tr": "aṭ-ṭarīqu",
+     "form": "noun · subject of كَانَ"
+    },
+    {
+     "w": "طَوِيلًا،",
+     "key": "طَوِيلًا",
+     "en": "long",
+     "base": "طَوِيلٌ",
+     "baseEn": "long",
+     "note": "It ends in ـًا because it tells what the subject of كَانَ was.",
+     "ur": "لمبا",
+     "root": "ط و ل",
+     "tr": "ṭawīlan",
+     "form": "adjective · after كَانَ"
+    },
+    {
+     "w": "وَكَانَتِ",
+     "key": "وَكَانَتِ",
+     "en": "and (it) was",
+     "base": "كَانَ",
+     "baseEn": "he was",
+     "note": "وَ (and) + كَانَتْ, the “she” form of كَانَ, used because the next noun is feminine. The kasrah at the end only joins it to الـ in the next word.",
+     "ur": "اور تھا (مؤنث کے لیے)",
+     "root": "ك و ن",
+     "tr": "wa-kānati",
+     "form": "and + past verb · she"
+    },
+    {
+     "w": "الشَّمْسُ",
+     "key": "الشَّمْسُ",
+     "en": "the sun",
+     "base": "شَمْسٌ",
+     "baseEn": "sun",
+     "note": "الـ (the) is added at the front. It ends in ḍammah (ـُ) because it is the subject of كَانَتْ. شَمْس is feminine.",
+     "ur": "سورج",
+     "root": "ش م س",
+     "tr": "ash-shamsu",
+     "form": "noun (feminine) · subject of كَانَتْ"
+    },
+    {
+     "w": "حَارَّةً.",
+     "key": "حَارَّةً",
+     "en": "hot",
+     "base": "حَارٌّ",
+     "baseEn": "hot",
+     "note": "Feminine (ـَة) to match الشَّمْس. It ends in ـً because it tells what the subject of كَانَتْ was.",
+     "ur": "گرم",
+     "root": "ح ر ر",
+     "tr": "ḥārratan",
+     "form": "adjective (feminine) · after كَانَتْ"
+    }
+   ]
+  },
+  {
+   "t": 8.36,
+   "ar": "رَكِبَ جُحَا الْحِمَارَ، وَمَشَى ابْنُهُ خَلْفَهُ.",
+   "en": "Juha rode the donkey, and his son walked behind him.",
+   "ur": "جحا گدھے پر سوار ہو گیا، اور اس کا بیٹا اس کے پیچھے پیدل چلا۔",
+   "words": [
+    {
+     "w": "رَكِبَ",
+     "key": "رَكِبَ",
+     "en": "rode",
+     "base": "رَكِبَ",
+     "baseEn": "he rode",
+     "note": "Past-tense verb in its basic “he” form, so nothing is added.",
+     "ur": "سوار ہوا",
+     "root": "ر ك ب",
+     "tr": "rakiba",
+     "form": "past verb · he"
+    },
+    {
+     "w": "جُحَا",
+     "key": "جُحَا",
+     "en": "Juha (a name)",
+     "base": null,
+     "baseEn": null,
+     "note": "A name. It ends in alif, so its ending does not show any vowel.",
+     "ur": "جحا (ایک نام)",
+     "root": null,
+     "tr": "Juḥā",
+     "form": "name · subject"
+    },
+    {
+     "w": "الْحِمَارَ،",
+     "key": "الْحِمَارَ",
+     "en": "the donkey",
+     "base": "حِمَارٌ",
+     "baseEn": "donkey",
+     "note": "الـ (the) is added at the front. It ends in fatḥah (ـَ) because the action is done to it (it is the object).",
+     "ur": "گدھے پر (گدھا)",
+     "root": "ح م ر",
+     "tr": "al-ḥimāra",
+     "form": "noun · object"
+    },
+    {
+     "w": "وَمَشَى",
+     "key": "وَمَشَى",
+     "en": "and walked",
+     "base": "مَشَى",
+     "baseEn": "he walked",
+     "note": "وَ (and) is joined to the front of مَشَى.",
+     "ur": "اور پیدل چلا",
+     "root": "م ش ي",
+     "tr": "wa-mashā",
+     "form": "and + past verb · he"
+    },
+    {
+     "w": "ابْنُهُ",
+     "key": "ابْنُهُ",
+     "en": "his son",
+     "base": "اِبْنٌ",
+     "baseEn": "son",
+     "note": "اِبْن (son) + ـهُ (his). Ḍammah because he is the one doing the action.",
+     "ur": "اس کا بیٹا",
+     "root": "ب ن و",
+     "tr": "ibnuhu",
+     "form": "noun + his · subject"
+    },
+    {
+     "w": "خَلْفَهُ.",
+     "key": "خَلْفَهُ",
+     "en": "behind him",
+     "base": null,
+     "baseEn": null,
+     "note": "خَلْفَ (behind) + ـهُ (him).",
+     "ur": "اس کے پیچھے",
+     "root": "خ ل ف",
+     "tr": "khalfahu",
+     "form": "place word + him"
+    }
+   ]
+  },
+  {
+   "t": 11.84,
+   "ar": "مَرَّا بِنَاسٍ يَجْلِسُونَ أَمَامَ بَيْتٍ.",
+   "en": "They passed some people sitting in front of a house.",
+   "ur": "وہ دونوں کچھ لوگوں کے پاس سے گزرے جو ایک گھر کے سامنے بیٹھے تھے۔",
+   "words": [
+    {
+     "w": "مَرَّا",
+     "key": "مَرَّا",
+     "en": "the two of them passed",
+     "base": "مَرَّ",
+     "baseEn": "he passed",
+     "note": "Past tense. The ending ـَا means “the two of them”. مَرَّ بِـ = passed by.",
+     "ur": "وہ دونوں گزرے",
+     "root": "م ر ر",
+     "tr": "marrā",
+     "form": "past verb · they two"
+    },
+    {
+     "w": "بِنَاسٍ",
+     "key": "بِنَاسٍ",
+     "en": "by (some) people",
+     "base": "نَاسٌ",
+     "baseEn": "people",
+     "note": "بِـ (by) + نَاس. Kasrah (ـٍ) because it follows بِـ.",
+     "ur": "کچھ لوگوں کے پاس سے",
+     "root": "أ ن س",
+     "tr": "bi-nāsin",
+     "form": "preposition + noun"
+    },
+    {
+     "w": "يَجْلِسُونَ",
+     "key": "يَجْلِسُونَ",
+     "en": "sitting (they sit)",
+     "base": "جَلَسَ",
+     "baseEn": "he sat",
+     "note": "Present tense. يَـ at the front and ـُونَ at the end together mean “they”.",
+     "ur": "بیٹھے ہیں (وہ بیٹھتے ہیں)",
+     "root": "ج ل س",
+     "tr": "yajlisūna",
+     "form": "present verb · they"
+    },
+    {
+     "w": "أَمَامَ",
+     "key": "أَمَامَ",
+     "en": "in front of",
+     "base": null,
+     "baseEn": null,
+     "note": "The noun after it ends in kasrah.",
+     "ur": "کے سامنے",
+     "root": "أ م م",
+     "tr": "amāma",
+     "form": "place word (in front of)"
+    },
+    {
+     "w": "بَيْتٍ.",
+     "key": "بَيْتٍ",
+     "en": "a house",
+     "base": "بَيْتٌ",
+     "baseEn": "house",
+     "note": "No الـ, so it has tanwīn. It ends in kasrah (ـٍ) because it follows أَمَامَ (in front of).",
+     "ur": "ایک گھر",
+     "root": "ب ي ت",
+     "tr": "baytin",
+     "form": "noun · after أَمَامَ"
+    }
+   ]
+  },
+  {
+   "t": 14.827,
+   "ar": "قَالَ النَّاسُ: اُنْظُرُوا! الْأَبُ يَرْكَبُ وَالْوَلَدُ الصَّغِيرُ يَمْشِي.",
+   "en": "People said, “Look! The father rides and the little boy walks.”",
+   "ur": "لوگوں نے کہا: دیکھو! باپ سوار ہے اور چھوٹا لڑکا پیدل چل رہا ہے۔",
+   "words": [
+    {
+     "w": "قَالَ",
+     "key": "قَالَ",
+     "en": "said",
+     "base": "قَالَ",
+     "baseEn": "he said",
+     "note": "Past-tense verb in its basic “he” form, so nothing is added.",
+     "ur": "کہا",
+     "root": "ق و ل",
+     "tr": "qāla",
+     "form": "past verb · he"
+    },
+    {
+     "w": "النَّاسُ:",
+     "key": "النَّاسُ",
+     "en": "the people",
+     "base": "نَاسٌ",
+     "baseEn": "people",
+     "note": "الـ (the) is added at the front. It ends in ḍammah (ـُ) because it is the one doing the action, or the thing being asked about.",
+     "ur": "لوگ",
+     "root": "أ ن س",
+     "tr": "an-nāsu",
+     "form": "noun · subject"
+    },
+    {
+     "w": "اُنْظُرُوا!",
+     "key": "اُنْظُرُوا",
+     "en": "look! (to a group)",
+     "base": "نَظَرَ",
+     "baseEn": "he looked",
+     "note": "Command form of نَظَرَ. The ـُوا ending speaks to several people.",
+     "ur": "دیکھو! (کئی لوگوں سے)",
+     "root": "ن ظ ر",
+     "tr": "unẓurū",
+     "form": "command · you (plural)"
+    },
+    {
+     "w": "الْأَبُ",
+     "key": "الْأَبُ",
+     "en": "the father",
+     "base": "أَبٌ",
+     "baseEn": "father",
+     "note": "الـ (the) is added at the front. It ends in ḍammah (ـُ) because it is the one doing the action, or the thing being talked about.",
+     "ur": "باپ",
+     "root": "أ ب و",
+     "tr": "al-ʾabu",
+     "form": "noun · subject"
+    },
+    {
+     "w": "يَرْكَبُ",
+     "key": "يَرْكَبُ",
+     "en": "rides",
+     "base": "رَكِبَ",
+     "baseEn": "he rode",
+     "note": "Present tense of رَكِبَ. The يَـ at the front means “he”.",
+     "ur": "سوار ہوتا ہے / سوار ہے",
+     "root": "ر ك ب",
+     "tr": "yarkabu",
+     "form": "present verb · he"
+    },
+    {
+     "w": "وَالْوَلَدُ",
+     "key": "وَالْوَلَدُ",
+     "en": "and the boy",
+     "base": "وَلَدٌ",
+     "baseEn": "boy",
+     "note": "Three parts: وَ (and) + الـ (the) + وَلَد (boy). It ends in ḍammah (ـُ) because it is the one doing the action, or the thing being talked about.",
+     "ur": "اور لڑکا",
+     "root": "و ل د",
+     "tr": "wa-l-waladu",
+     "form": "and + noun · subject"
+    },
+    {
+     "w": "الصَّغِيرُ",
+     "key": "الصَّغِيرُ",
+     "en": "the little",
+     "base": "صَغِيرٌ",
+     "baseEn": "small",
+     "note": "It describes الْوَلَدُ, so it copies its الـ and its ḍammah.",
+     "ur": "چھوٹا",
+     "root": "ص غ ر",
+     "tr": "aṣ-ṣaghīru",
+     "form": "adjective"
+    },
+    {
+     "w": "يَمْشِي.",
+     "key": "يَمْشِي",
+     "en": "walks",
+     "base": "مَشَى",
+     "baseEn": "he walked",
+     "note": "Present tense of مَشَى. The يَـ at the front means “he”.",
+     "ur": "پیدل چلتا ہے",
+     "root": "م ش ي",
+     "tr": "yamshī",
+     "form": "present verb · he"
+    }
+   ]
+  },
+  {
+   "t": 19.84,
+   "ar": "خَجِلَ جُحَا مِنْ كَلَامِهِمْ.",
+   "en": "Juha was embarrassed by their words.",
+   "ur": "جحا کو ان کی بات سے شرم آئی۔",
+   "words": [
+    {
+     "w": "خَجِلَ",
+     "key": "خَجِلَ",
+     "en": "was embarrassed",
+     "base": "خَجِلَ",
+     "baseEn": "he was embarrassed",
+     "note": "Past-tense verb in its basic “he” form, so nothing is added.",
+     "ur": "شرمندہ ہوا",
+     "root": "خ ج ل",
+     "tr": "khajila",
+     "form": "past verb · he"
+    },
+    {
+     "w": "جُحَا",
+     "key": "جُحَا",
+     "en": "Juha (a name)",
+     "base": null,
+     "baseEn": null,
+     "note": "A name. It ends in alif, so its ending does not show any vowel.",
+     "ur": "جحا (ایک نام)",
+     "root": null,
+     "tr": "Juḥā",
+     "form": "name · subject"
+    },
+    {
+     "w": "مِنْ",
+     "key": "مِنْ",
+     "en": "from",
+     "base": null,
+     "baseEn": null,
+     "note": "Preposition. The noun after it ends in kasrah.",
+     "ur": "سے",
+     "root": null,
+     "tr": "min",
+     "form": "preposition"
+    },
+    {
+     "w": "كَلَامِهِمْ.",
+     "key": "كَلَامِهِمْ",
+     "en": "their words",
+     "base": "كَلَامٌ",
+     "baseEn": "speech, words",
+     "note": "كَلَام + ـهِمْ (their). Kasrah because it comes after a preposition.",
+     "ur": "ان کی بات",
+     "root": "ك ل م",
+     "tr": "kalāmihim",
+     "form": "noun + their · after preposition"
+    }
+   ]
+  },
+  {
+   "t": 21.96,
+   "ar": "فَنَزَلَ جُحَا وَرَكِبَ ابْنُهُ.",
+   "en": "So Juha got down and his son rode.",
+   "ur": "تو جحا اتر گیا اور اس کا بیٹا سوار ہو گیا۔",
+   "words": [
+    {
+     "w": "فَنَزَلَ",
+     "key": "فَنَزَلَ",
+     "en": "so he got down",
+     "base": "نَزَلَ",
+     "baseEn": "he went down",
+     "note": "فَـ (so, then) is joined to the front of نَزَلَ.",
+     "ur": "تو وہ اتر گیا",
+     "root": "ن ز ل",
+     "tr": "fa-nazala",
+     "form": "so + past verb · he"
+    },
+    {
+     "w": "جُحَا",
+     "key": "جُحَا",
+     "en": "Juha (a name)",
+     "base": null,
+     "baseEn": null,
+     "note": "A name. It ends in alif, so its ending does not show any vowel.",
+     "ur": "جحا (ایک نام)",
+     "root": null,
+     "tr": "Juḥā",
+     "form": "name · subject"
+    },
+    {
+     "w": "وَرَكِبَ",
+     "key": "وَرَكِبَ",
+     "en": "and rode",
+     "base": "رَكِبَ",
+     "baseEn": "he rode",
+     "note": "وَ (and) is joined to the front of رَكِبَ.",
+     "ur": "اور سوار ہوا",
+     "root": "ر ك ب",
+     "tr": "wa-rakiba",
+     "form": "and + past verb · he"
+    },
+    {
+     "w": "ابْنُهُ.",
+     "key": "ابْنُهُ",
+     "en": "his son",
+     "base": "اِبْنٌ",
+     "baseEn": "son",
+     "note": "اِبْن (son) + ـهُ (his). Ḍammah because he is the one doing the action.",
+     "ur": "اس کا بیٹا",
+     "root": "ب ن و",
+     "tr": "ibnuhu",
+     "form": "noun + his · subject"
+    }
+   ]
+  },
+  {
+   "t": 24.36,
+   "ar": "بَعْدَ قَلِيلٍ مَرَّا بِنَاسٍ آخَرِينَ.",
+   "en": "A little later they passed some other people.",
+   "ur": "تھوڑی دیر بعد وہ دونوں کچھ اور لوگوں کے پاس سے گزرے۔",
+   "words": [
+    {
+     "w": "بَعْدَ",
+     "key": "بَعْدَ",
+     "en": "after",
+     "base": null,
+     "baseEn": null,
+     "note": "A time word. The noun after it ends in kasrah.",
+     "ur": "کے بعد",
+     "root": "ب ع د",
+     "tr": "baʿda",
+     "form": "time word (after)"
+    },
+    {
+     "w": "قَلِيلٍ",
+     "key": "قَلِيلٍ",
+     "en": "a little (while)",
+     "base": "قَلِيلٌ",
+     "baseEn": "little",
+     "note": "Kasrah (ـٍ) because it follows بَعْدَ. بَعْدَ قَلِيلٍ = after a little while.",
+     "ur": "تھوڑی (دیر)",
+     "root": "ق ل ل",
+     "tr": "qalīlin",
+     "form": "adjective · after بَعْدَ"
+    },
+    {
+     "w": "مَرَّا",
+     "key": "مَرَّا",
+     "en": "the two of them passed",
+     "base": "مَرَّ",
+     "baseEn": "he passed",
+     "note": "Past tense. The ending ـَا means “the two of them”. مَرَّ بِـ = passed by.",
+     "ur": "وہ دونوں گزرے",
+     "root": "م ر ر",
+     "tr": "marrā",
+     "form": "past verb · they two"
+    },
+    {
+     "w": "بِنَاسٍ",
+     "key": "بِنَاسٍ",
+     "en": "by (some) people",
+     "base": "نَاسٌ",
+     "baseEn": "people",
+     "note": "بِـ (by) + نَاس. Kasrah (ـٍ) because it follows بِـ.",
+     "ur": "کچھ لوگوں کے پاس سے",
+     "root": "أ ن س",
+     "tr": "bi-nāsin",
+     "form": "preposition + noun"
+    },
+    {
+     "w": "آخَرِينَ.",
+     "key": "آخَرِينَ",
+     "en": "other",
+     "base": "آخَرُ",
+     "baseEn": "other",
+     "note": "Plural of آخَر, made with ـِينَ. It is an adjective and copies the kasrah of the noun before it.",
+     "ur": "دوسرے، اور",
+     "root": "أ خ ر",
+     "tr": "ākharīna",
+     "form": "adjective · plural"
+    }
+   ]
+  },
+  {
+   "t": 27.36,
+   "ar": "قَالَ النَّاسُ: الْوَلَدُ يَرْكَبُ وَأَبُوهُ الْكَبِيرُ يَمْشِي!",
+   "en": "People said, “The boy rides and his old father walks!”",
+   "ur": "لوگوں نے کہا: لڑکا سوار ہے اور اس کا بوڑھا باپ پیدل چل رہا ہے!",
+   "words": [
+    {
+     "w": "قَالَ",
+     "key": "قَالَ",
+     "en": "said",
+     "base": "قَالَ",
+     "baseEn": "he said",
+     "note": "Past-tense verb in its basic “he” form, so nothing is added.",
+     "ur": "کہا",
+     "root": "ق و ل",
+     "tr": "qāla",
+     "form": "past verb · he"
+    },
+    {
+     "w": "النَّاسُ:",
+     "key": "النَّاسُ",
+     "en": "the people",
+     "base": "نَاسٌ",
+     "baseEn": "people",
+     "note": "الـ (the) is added at the front. It ends in ḍammah (ـُ) because it is the one doing the action, or the thing being asked about.",
+     "ur": "لوگ",
+     "root": "أ ن س",
+     "tr": "an-nāsu",
+     "form": "noun · subject"
+    },
+    {
+     "w": "الْوَلَدُ",
+     "key": "الْوَلَدُ",
+     "en": "the boy",
+     "base": "وَلَدٌ",
+     "baseEn": "boy",
+     "note": "الـ (the) is added at the front. It ends in ḍammah (ـُ) because it is the one doing the action, or the thing being asked about.",
+     "ur": "لڑکا",
+     "root": "و ل د",
+     "tr": "al-waladu",
+     "form": "noun · subject"
+    },
+    {
+     "w": "يَرْكَبُ",
+     "key": "يَرْكَبُ",
+     "en": "rides",
+     "base": "رَكِبَ",
+     "baseEn": "he rode",
+     "note": "Present tense of رَكِبَ. The يَـ at the front means “he”.",
+     "ur": "سوار ہوتا ہے / سوار ہے",
+     "root": "ر ك ب",
+     "tr": "yarkabu",
+     "form": "present verb · he"
+    },
+    {
+     "w": "وَأَبُوهُ",
+     "key": "وَأَبُوهُ",
+     "en": "and his father",
+     "base": "أَبٌ",
+     "baseEn": "father",
+     "note": "Three parts: وَ (and) + أَبُو (father) + ـهُ (his). أَب becomes أَبُو before an ending when it is the doer.",
+     "ur": "اور اس کا باپ",
+     "root": "أ ب و",
+     "tr": "wa-ʾabūhu",
+     "form": "and + noun + his · subject"
+    },
+    {
+     "w": "الْكَبِيرُ",
+     "key": "الْكَبِيرُ",
+     "en": "the old, the big",
+     "base": "كَبِيرٌ",
+     "baseEn": "big, old",
+     "note": "It describes أَبُوهُ, so it takes الـ and ḍammah like it.",
+     "ur": "بوڑھا، بڑا",
+     "root": "ك ب ر",
+     "tr": "al-kabīru",
+     "form": "adjective"
+    },
+    {
+     "w": "يَمْشِي!",
+     "key": "يَمْشِي",
+     "en": "walks",
+     "base": "مَشَى",
+     "baseEn": "he walked",
+     "note": "Present tense of مَشَى. The يَـ at the front means “he”.",
+     "ur": "پیدل چلتا ہے",
+     "root": "م ش ي",
+     "tr": "yamshī",
+     "form": "present verb · he"
+    }
+   ]
+  },
+  {
+   "t": 31.52,
+   "ar": "فَرَكِبَا الْحِمَارَ مَعًا.",
+   "en": "So they both rode the donkey together.",
+   "ur": "تو وہ دونوں اکٹھے گدھے پر سوار ہو گئے۔",
+   "words": [
+    {
+     "w": "فَرَكِبَا",
+     "key": "فَرَكِبَا",
+     "en": "so the two of them rode",
+     "base": "رَكِبَ",
+     "baseEn": "he rode",
+     "note": "فَـ (so) + رَكِبَ + ـَا. The added alif shows that two people did it.",
+     "ur": "تو وہ دونوں سوار ہو گئے",
+     "root": "ر ك ب",
+     "tr": "fa-rakibā",
+     "form": "so + past verb · they two"
+    },
+    {
+     "w": "الْحِمَارَ",
+     "key": "الْحِمَارَ",
+     "en": "the donkey",
+     "base": "حِمَارٌ",
+     "baseEn": "donkey",
+     "note": "الـ (the) is added at the front. It ends in fatḥah (ـَ) because the action is done to it (it is the object).",
+     "ur": "گدھے پر (گدھا)",
+     "root": "ح م ر",
+     "tr": "al-ḥimāra",
+     "form": "noun · object"
+    },
+    {
+     "w": "مَعًا.",
+     "key": "مَعًا",
+     "en": "together",
+     "base": null,
+     "baseEn": null,
+     "note": "مَعَ (with) + ـًا, used as “together”.",
+     "ur": "اکٹھے، ایک ساتھ",
+     "root": null,
+     "tr": "maʿan",
+     "form": "adverb (together)"
+    }
+   ]
+  },
+  {
+   "t": 33.44,
+   "ar": "قَالَ النَّاسُ: مِسْكِينٌ هٰذَا الْحِمَارُ!",
+   "en": "People said, “This poor donkey!”",
+   "ur": "لوگوں نے کہا: بے چارہ ہے یہ گدھا!",
+   "words": [
+    {
+     "w": "قَالَ",
+     "key": "قَالَ",
+     "en": "said",
+     "base": "قَالَ",
+     "baseEn": "he said",
+     "note": "Past-tense verb in its basic “he” form, so nothing is added.",
+     "ur": "کہا",
+     "root": "ق و ل",
+     "tr": "qāla",
+     "form": "past verb · he"
+    },
+    {
+     "w": "النَّاسُ:",
+     "key": "النَّاسُ",
+     "en": "the people",
+     "base": "نَاسٌ",
+     "baseEn": "people",
+     "note": "الـ (the) is added at the front. It ends in ḍammah (ـُ) because it is the one doing the action, or the thing being asked about.",
+     "ur": "لوگ",
+     "root": "أ ن س",
+     "tr": "an-nāsu",
+     "form": "noun · subject"
+    },
+    {
+     "w": "مِسْكِينٌ",
+     "key": "مِسْكِينٌ",
+     "en": "poor (to be pitied)",
+     "base": "مِسْكِينٌ",
+     "baseEn": "poor, to be pitied",
+     "note": "No الـ, so it ends in tanwīn. It is put first in the sentence for emphasis.",
+     "ur": "بے چارہ",
+     "root": "س ك ن",
+     "tr": "miskīnun",
+     "form": "adjective · said about the subject"
+    },
+    {
+     "w": "هٰذَا",
+     "key": "هٰذَا",
+     "en": "this",
+     "base": null,
+     "baseEn": null,
+     "note": "Pointing word for something near (masculine). Its ending never changes.",
+     "ur": "یہ",
+     "root": null,
+     "tr": "hādhā",
+     "form": "pointing word · this (m.)"
+    },
+    {
+     "w": "الْحِمَارُ!",
+     "key": "الْحِمَارُ",
+     "en": "the donkey",
+     "base": "حِمَارٌ",
+     "baseEn": "donkey",
+     "note": "الـ (the) is added at the front. It ends in ḍammah (ـُ) because it is the one doing the action, or the thing being talked about.",
+     "ur": "گدھا",
+     "root": "ح م ر",
+     "tr": "al-ḥimāru",
+     "form": "noun · subject"
+    }
+   ]
+  },
+  {
+   "t": 36.48,
+   "ar": "فَنَزَلَا وَمَشَيَا.",
+   "en": "So they both got down and walked.",
+   "ur": "تو وہ دونوں اتر گئے اور پیدل چلنے لگے۔",
+   "words": [
+    {
+     "w": "فَنَزَلَا",
+     "key": "فَنَزَلَا",
+     "en": "so the two of them got down",
+     "base": "نَزَلَ",
+     "baseEn": "he went down",
+     "note": "فَـ (so) + نَزَلَ + ـَا. The added alif shows that two people did it.",
+     "ur": "تو وہ دونوں اتر گئے",
+     "root": "ن ز ل",
+     "tr": "fa-nazalā",
+     "form": "so + past verb · they two"
+    },
+    {
+     "w": "وَمَشَيَا.",
+     "key": "وَمَشَيَا",
+     "en": "and the two of them walked",
+     "base": "مَشَى",
+     "baseEn": "he walked",
+     "note": "وَ (and) + مَشَى + ـَا (two people). The final ى turns into ي before the ending: مَشَيَا.",
+     "ur": "اور وہ دونوں پیدل چلے",
+     "root": "م ش ي",
+     "tr": "wa-mashayā",
+     "form": "and + past verb · they two"
+    }
+   ]
+  },
+  {
+   "t": 38.32,
+   "ar": "ضَحِكَ النَّاسُ وَقَالُوا: عِنْدَهُمَا حِمَارٌ وَلَا يَرْكَبَانِهِ!",
+   "en": "People laughed and said, “They have a donkey and they do not ride it!”",
+   "ur": "لوگ ہنسے اور کہنے لگے: ان دونوں کے پاس گدھا ہے اور یہ اس پر سوار نہیں ہوتے!",
+   "words": [
+    {
+     "w": "ضَحِكَ",
+     "key": "ضَحِكَ",
+     "en": "laughed",
+     "base": "ضَحِكَ",
+     "baseEn": "he laughed",
+     "note": "Past-tense verb in its basic “he” form, so nothing is added.",
+     "ur": "ہنسا / ہنسے",
+     "root": "ض ح ك",
+     "tr": "ḍaḥika",
+     "form": "past verb · he"
+    },
+    {
+     "w": "النَّاسُ",
+     "key": "النَّاسُ",
+     "en": "the people",
+     "base": "نَاسٌ",
+     "baseEn": "people",
+     "note": "الـ (the) is added at the front. It ends in ḍammah (ـُ) because it is the one doing the action, or the thing being asked about.",
+     "ur": "لوگ",
+     "root": "أ ن س",
+     "tr": "an-nāsu",
+     "form": "noun · subject"
+    },
+    {
+     "w": "وَقَالُوا:",
+     "key": "وَقَالُوا",
+     "en": "and they said",
+     "base": "قَالَ",
+     "baseEn": "he said",
+     "note": "وَ (and) + قَالَ + ـُوا. The ـُوا ending shows that a group did it.",
+     "ur": "اور انہوں نے کہا",
+     "root": "ق و ل",
+     "tr": "wa-qālū",
+     "form": "and + past verb · they"
+    },
+    {
+     "w": "عِنْدَهُمَا",
+     "key": "عِنْدَهُمَا",
+     "en": "the two of them have",
+     "base": null,
+     "baseEn": null,
+     "note": "عِنْدَ (at, with) + ـهُمَا (the two of them). “With them is…” is how Arabic says “they have”.",
+     "ur": "ان دونوں کے پاس ہے",
+     "root": null,
+     "tr": "ʿindahumā",
+     "form": "place word + them two (they have)"
+    },
+    {
+     "w": "حِمَارٌ",
+     "key": "حِمَارٌ",
+     "en": "a donkey",
+     "base": "حِمَارٌ",
+     "baseEn": "donkey",
+     "note": "It has no الـ, so it ends in tanwīn (ـٌ) and means “a …”.",
+     "ur": "ایک گدھا",
+     "root": "ح م ر",
+     "tr": "ḥimārun",
+     "form": "noun · subject"
+    },
+    {
+     "w": "وَلَا",
+     "key": "وَلَا",
+     "en": "and not",
+     "base": null,
+     "baseEn": null,
+     "note": "وَ (and) + لَا (not).",
+     "ur": "اور نہیں / اور نہ",
+     "root": null,
+     "tr": "wa-lā",
+     "form": "and + particle (not)"
+    },
+    {
+     "w": "يَرْكَبَانِهِ!",
+     "key": "يَرْكَبَانِهِ",
+     "en": "the two of them ride it",
+     "base": "رَكِبَ",
+     "baseEn": "he rode",
+     "note": "يَرْكَبَانِ (the two of them ride; ـَانِ shows two people) + ـهِ (it).",
+     "ur": "وہ دونوں اس پر سوار ہوتے ہیں",
+     "root": "ر ك ب",
+     "tr": "yarkabānihi",
+     "form": "present verb · they two + it"
+    }
+   ]
+  },
+  {
+   "t": 43,
+   "ar": "وَقَفَ جُحَا وَنَظَرَ إِلَى ابْنِهِ.",
+   "en": "Juha stopped and looked at his son.",
+   "ur": "جحا رک گیا اور اس نے اپنے بیٹے کی طرف دیکھا۔",
+   "words": [
+    {
+     "w": "وَقَفَ",
+     "key": "وَقَفَ",
+     "en": "stopped, stood",
+     "base": "وَقَفَ",
+     "baseEn": "he stood, stopped",
+     "note": "Past-tense verb in its basic “he” form, so nothing is added.",
+     "ur": "رک گیا، کھڑا ہوا",
+     "root": "و ق ف",
+     "tr": "waqafa",
+     "form": "past verb · he"
+    },
+    {
+     "w": "جُحَا",
+     "key": "جُحَا",
+     "en": "Juha (a name)",
+     "base": null,
+     "baseEn": null,
+     "note": "A name. It ends in alif, so its ending does not show any vowel.",
+     "ur": "جحا (ایک نام)",
+     "root": null,
+     "tr": "Juḥā",
+     "form": "name · subject"
+    },
+    {
+     "w": "وَنَظَرَ",
+     "key": "وَنَظَرَ",
+     "en": "and looked",
+     "base": "نَظَرَ",
+     "baseEn": "he looked",
+     "note": "وَ (and) is joined to the front of نَظَرَ, a past-tense verb.",
+     "ur": "اور اس نے دیکھا",
+     "root": "ن ظ ر",
+     "tr": "wa-naẓara",
+     "form": "and + past verb · he"
+    },
+    {
+     "w": "إِلَى",
+     "key": "إِلَى",
+     "en": "to",
+     "base": null,
+     "baseEn": null,
+     "note": "Preposition. The noun after it ends in kasrah.",
+     "ur": "کی طرف، تک",
+     "root": null,
+     "tr": "ilā",
+     "form": "preposition"
+    },
+    {
+     "w": "ابْنِهِ.",
+     "key": "ابْنِهِ",
+     "en": "his son",
+     "base": "اِبْنٌ",
+     "baseEn": "son",
+     "note": "اِبْن (son) + ـهِ (his). Kasrah because it follows مَعَ.",
+     "ur": "اپنے بیٹے (اس کا بیٹا)",
+     "root": "ب ن و",
+     "tr": "ibnihi",
+     "form": "noun + his · after مَعَ / إِلَى"
+    }
+   ]
+  },
+  {
+   "t": 45.467,
+   "ar": "قَالَ جُحَا لِابْنِهِ: يَا بُنَيَّ، رِضَا النَّاسِ غَايَةٌ لَا تُدْرَكُ.",
+   "en": "Juha said to his son, “My dear son, pleasing people is a goal that cannot be reached.”",
+   "ur": "جحا نے اپنے بیٹے سے کہا: اے میرے پیارے بیٹے، لوگوں کو راضی کرنا ایسا مقصد ہے جو حاصل نہیں ہو سکتا۔",
+   "words": [
+    {
+     "w": "قَالَ",
+     "key": "قَالَ",
+     "en": "said",
+     "base": "قَالَ",
+     "baseEn": "he said",
+     "note": "Past-tense verb in its basic “he” form, so nothing is added.",
+     "ur": "کہا",
+     "root": "ق و ل",
+     "tr": "qāla",
+     "form": "past verb · he"
+    },
+    {
+     "w": "جُحَا",
+     "key": "جُحَا",
+     "en": "Juha (a name)",
+     "base": null,
+     "baseEn": null,
+     "note": "A name. It ends in alif, so its ending does not show any vowel.",
+     "ur": "جحا (ایک نام)",
+     "root": null,
+     "tr": "Juḥā",
+     "form": "name · subject"
+    },
+    {
+     "w": "لِابْنِهِ:",
+     "key": "لِابْنِهِ",
+     "en": "to his son",
+     "base": "اِبْنٌ",
+     "baseEn": "son",
+     "note": "Three parts: لِـ (to) + اِبْن (son) + ـهِ (his).",
+     "ur": "اپنے بیٹے سے",
+     "root": "ب ن و",
+     "tr": "li-bnihi",
+     "form": "preposition + noun + his"
+    },
+    {
+     "w": "يَا",
+     "key": "يَا",
+     "en": "O … (calling someone)",
+     "base": null,
+     "baseEn": null,
+     "note": "Calling word placed before the person you are speaking to.",
+     "ur": "اے",
+     "root": null,
+     "tr": "yā",
+     "form": "calling particle"
+    },
+    {
+     "w": "بُنَيَّ،",
+     "key": "بُنَيَّ",
+     "en": "my dear son",
+     "base": "اِبْنٌ",
+     "baseEn": "son",
+     "note": "A loving “small” form of اِبْن (son) with “my” built in: “my little son”.",
+     "ur": "میرے پیارے بیٹے",
+     "root": "ب ن و",
+     "tr": "bunayya",
+     "form": "noun (small form) + my · person called"
+    },
+    {
+     "w": "رِضَا",
+     "key": "رِضَا",
+     "en": "the approval of",
+     "base": "رِضًا",
+     "baseEn": "approval, being pleased",
+     "note": "First word of a possessive pair: رِضَا النَّاسِ = people’s approval. It ends in alif, so no vowel shows.",
+     "ur": "رضا، خوشنودی (راضی ہونا)",
+     "root": "ر ض و",
+     "tr": "riḍā",
+     "form": "noun · subject, first of a possessive pair"
+    },
+    {
+     "w": "النَّاسِ",
+     "key": "النَّاسِ",
+     "en": "the people",
+     "base": "نَاسٌ",
+     "baseEn": "people",
+     "note": "الـ (the) is added at the front. It ends in kasrah because it is the second word of a possessive pair.",
+     "ur": "لوگوں کی",
+     "root": "أ ن س",
+     "tr": "an-nāsi",
+     "form": "noun · second of a possessive pair"
+    },
+    {
+     "w": "غَايَةٌ",
+     "key": "غَايَةٌ",
+     "en": "a goal",
+     "base": "غَايَةٌ",
+     "baseEn": "goal",
+     "note": "It has no الـ, so it ends in tanwīn (ـٌ) and means “a …”.",
+     "ur": "ایک مقصد، منزل",
+     "root": "غ ي ي",
+     "tr": "ghāyatun",
+     "form": "noun (feminine) · said about the subject"
+    },
+    {
+     "w": "لَا",
+     "key": "لَا",
+     "en": "not",
+     "base": null,
+     "baseEn": null,
+     "note": "Before a present-tense verb it means “does not” or “cannot”.",
+     "ur": "نہیں",
+     "root": null,
+     "tr": "lā",
+     "form": "particle (not)"
+    },
+    {
+     "w": "تُدْرَكُ.",
+     "key": "تُدْرَكُ",
+     "en": "is reached",
+     "base": "أَدْرَكَ",
+     "baseEn": "he reached",
+     "note": "Passive form: the تُـ at the front, with fatḥah before the last letter, means “is reached”. لَا تُدْرَكُ = cannot be reached.",
+     "ur": "حاصل کیا جاتا ہے، پایا جاتا ہے",
+     "root": "د ر ك",
+     "tr": "tudraku",
+     "form": "present passive verb · she/it"
+    }
+   ]
+  },
+  {
+   "t": 50.68,
+   "ar": "اِفْعَلْ مَا تَرَاهُ صَوَابًا، وَلَا تَسْمَعْ كُلَّ كَلَامٍ.",
+   "en": "“Do what you see to be right, and do not listen to every word.”",
+   "ur": "وہی کرو جسے تم صحیح سمجھو، اور ہر بات نہ سنو۔",
+   "words": [
+    {
+     "w": "اِفْعَلْ",
+     "key": "اِفْعَلْ",
+     "en": "do!",
+     "base": "فَعَلَ",
+     "baseEn": "he did",
+     "note": "A command to one man. Commands end in sukūn.",
+     "ur": "کرو!",
+     "root": "ف ع ل",
+     "tr": "ifʿal",
+     "form": "command · you (m.)"
+    },
+    {
+     "w": "مَا",
+     "key": "مَا",
+     "en": "what, the thing that (in a question: what?)",
+     "base": null,
+     "baseEn": null,
+     "note": "As a question it means “what?” and is followed by a noun. In the middle of a sentence it means “the thing that”.",
+     "ur": "جو، جو چیز (سوال میں: کیا؟)",
+     "root": null,
+     "tr": "mā",
+     "form": "linking word (what, that which) / question word"
+    },
+    {
+     "w": "تَرَاهُ",
+     "key": "تَرَاهُ",
+     "en": "you see it",
+     "base": "رَأَى",
+     "baseEn": "he saw",
+     "note": "تَرَى (you see) + ـهُ (it). The present tense of رَأَى loses its hamzah.",
+     "ur": "تم اسے دیکھتے ہو، سمجھتے ہو",
+     "root": "ر أ ي",
+     "tr": "tarāhu",
+     "form": "present verb · you (m.) + it"
+    },
+    {
+     "w": "صَوَابًا،",
+     "key": "صَوَابًا",
+     "en": "right, correct",
+     "base": "صَوَابٌ",
+     "baseEn": "right, correct",
+     "note": "It ends in ـًا because it tells how you see the thing: “as right”.",
+     "ur": "صحیح، درست",
+     "root": "ص و ب",
+     "tr": "ṣawāban",
+     "form": "noun · second object (as right)"
+    },
+    {
+     "w": "وَلَا",
+     "key": "وَلَا",
+     "en": "and not",
+     "base": null,
+     "baseEn": null,
+     "note": "وَ (and) + لَا (not).",
+     "ur": "اور نہیں / اور نہ",
+     "root": null,
+     "tr": "wa-lā",
+     "form": "and + particle (not)"
+    },
+    {
+     "w": "تَسْمَعْ",
+     "key": "تَسْمَعْ",
+     "en": "listen",
+     "base": "سَمِعَ",
+     "baseEn": "he heard",
+     "note": "Present tense تَسْمَعُ. After لَا (“do not”) the ending becomes sukūn.",
+     "ur": "سنو (لَا کے ساتھ: مت سنو)",
+     "root": "س م ع",
+     "tr": "tasmaʿ",
+     "form": "present verb · you (m.), after لَا (do not)"
+    },
+    {
+     "w": "كُلَّ",
+     "key": "كُلَّ",
+     "en": "every",
+     "base": "كُلٌّ",
+     "baseEn": "every, all",
+     "note": "Fatḥah because it is the thing (not) listened to — the object of تَسْمَعْ. The noun after كُلّ ends in kasrah.",
+     "ur": "ہر",
+     "root": "ك ل ل",
+     "tr": "kulla",
+     "form": "noun · object, first of a possessive pair"
+    },
+    {
+     "w": "كَلَامٍ.",
+     "key": "كَلَامٍ",
+     "en": "speech, word",
+     "base": "كَلَامٌ",
+     "baseEn": "speech, words",
+     "note": "Kasrah (ـٍ) because it is the second word of a pair after كُلَّ (every).",
+     "ur": "بات",
+     "root": "ك ل م",
+     "tr": "kalāmin",
+     "form": "noun · second of a possessive pair"
+    }
+   ]
+  }
+ ],
+ "scenes": [
+  {
+   "image": "img/s4-1.webp",
+   "alt": "Juha, his son and the donkey on the road to the market",
+   "width": 1200,
+   "height": 800,
+   "pins": [
+    {
+     "x": 14,
+     "y": 18,
+     "ar": "حِمَارٌ",
+     "en": "donkey"
+    },
+    {
+     "x": 56,
+     "y": 38,
+     "ar": "اِبْنٌ",
+     "en": "son"
+    },
+    {
+     "x": 82,
+     "y": 62,
+     "ar": "سُوقٌ",
+     "en": "market"
+    },
+    {
+     "x": 66,
+     "y": 88,
+     "ar": "طَرِيقٌ",
+     "en": "road"
+    },
+    {
+     "x": 68,
+     "y": 14,
+     "ar": "شَمْسٌ",
+     "en": "sun"
+    }
+   ],
+   "fromLine": 0
+  },
+  {
+   "image": "img/s4-2.webp",
+   "alt": "Juha rides the donkey while his son walks",
+   "width": 1200,
+   "height": 800,
+   "pins": [
+    {
+     "x": 34,
+     "y": 14,
+     "ar": "رَكِبَ",
+     "en": "he rode"
+    },
+    {
+     "x": 12,
+     "y": 28,
+     "ar": "مَشَى",
+     "en": "he walked"
+    },
+    {
+     "x": 68,
+     "y": 14,
+     "ar": "بَيْتٌ",
+     "en": "house"
+    },
+    {
+     "x": 88,
+     "y": 30,
+     "ar": "نَاسٌ",
+     "en": "people"
+    }
+   ],
+   "fromLine": 3
+  },
+  {
+   "image": "img/s4-3.webp",
+   "alt": "Juha and his son both riding the tired donkey",
+   "width": 1200,
+   "height": 800,
+   "pins": [
+    {
+     "x": 52,
+     "y": 86,
+     "ar": "حِمَارٌ",
+     "en": "donkey"
+    },
+    {
+     "x": 80,
+     "y": 74,
+     "ar": "مِسْكِينٌ",
+     "en": "poor"
+    },
+    {
+     "x": 10,
+     "y": 14,
+     "ar": "نَاسٌ",
+     "en": "people"
+    }
+   ],
+   "fromLine": 9
+  }
+ ],
+ "vocab": [
+  {
+   "ar": "حِمَارٌ",
+   "en": "donkey"
+  },
+  {
+   "ar": "سُوقٌ",
+   "en": "market"
+  },
+  {
+   "ar": "رَكِبَ",
+   "en": "he rode"
+  },
+  {
+   "ar": "مَشَى",
+   "en": "he walked"
+  },
+  {
+   "ar": "مِسْكِينٌ",
+   "en": "poor (to be pitied)"
+  },
+  {
+   "ar": "رِضَا",
+   "en": "approval, being pleased"
+  },
+  {
+   "ar": "طَرِيقٌ",
+   "en": "road"
+  },
+  {
+   "ar": "خَجِلَ",
+   "en": "he was embarrassed"
+  },
+  {
+   "ar": "كَلَامٌ",
+   "en": "words, talk"
+  },
+  {
+   "ar": "صَوَابٌ",
+   "en": "right, correct"
+  }
+ ],
+ "questions": [
+  {
+   "ar": "مَنْ رَكِبَ الْحِمَارَ أَوَّلًا؟",
+   "words": [
+    {
+     "w": "مَنْ",
+     "key": "مَنْ",
+     "en": "who?",
+     "base": null,
+     "baseEn": null,
+     "note": "Question word for people (“who?”). At the start of a saying it can also mean “whoever”.",
+     "ur": "کون؟ / کس نے؟",
+     "root": null,
+     "tr": "man",
+     "form": "question word"
+    },
+    {
+     "w": "رَكِبَ",
+     "key": "رَكِبَ",
+     "en": "rode",
+     "base": "رَكِبَ",
+     "baseEn": "he rode",
+     "note": "Past-tense verb in its basic “he” form, so nothing is added.",
+     "ur": "سوار ہوا",
+     "root": "ر ك ب",
+     "tr": "rakiba",
+     "form": "past verb · he"
+    },
+    {
+     "w": "الْحِمَارَ",
+     "key": "الْحِمَارَ",
+     "en": "the donkey",
+     "base": "حِمَارٌ",
+     "baseEn": "donkey",
+     "note": "الـ (the) is added at the front. It ends in fatḥah (ـَ) because the action is done to it (it is the object).",
+     "ur": "گدھے پر (گدھا)",
+     "root": "ح م ر",
+     "tr": "al-ḥimāra",
+     "form": "noun · object"
+    },
+    {
+     "w": "أَوَّلًا؟",
+     "key": "أَوَّلًا",
+     "en": "first, at first",
+     "base": null,
+     "baseEn": null,
+     "note": "أَوَّل (first) + ـًا. The ـًا ending turns it into “firstly, at first”.",
+     "ur": "پہلے، سب سے پہلے",
+     "root": "أ و ل",
+     "tr": "awwalan",
+     "form": "adverb (first)"
+    }
+   ],
+   "clip": "audio/q-s4.mp3",
+   "from": 0,
+   "to": 2.3,
+   "options": [
+    "الِابْنُ",
+    "جُحَا وَابْنُهُ مَعًا",
+    "جُحَا",
+    "لَا أَحَدَ"
+   ],
+   "answer": 2,
+   "explain": "The question: “Who rode the donkey first?” رَكِبَ جُحَا الْحِمَارَ: Juha rode the donkey."
+  },
+  {
+   "ar": "مَاذَا قَالَ النَّاسُ عِنْدَمَا رَكِبَا مَعًا؟",
+   "words": [
+    {
+     "w": "مَاذَا",
+     "key": "مَاذَا",
+     "en": "what? (before a verb)",
+     "base": null,
+     "baseEn": null,
+     "note": "Question word, used before a verb.",
+     "ur": "کیا؟",
+     "root": null,
+     "tr": "mādhā",
+     "form": "question word"
+    },
+    {
+     "w": "قَالَ",
+     "key": "قَالَ",
+     "en": "said",
+     "base": "قَالَ",
+     "baseEn": "he said",
+     "note": "Past-tense verb in its basic “he” form, so nothing is added.",
+     "ur": "کہا",
+     "root": "ق و ل",
+     "tr": "qāla",
+     "form": "past verb · he"
+    },
+    {
+     "w": "النَّاسُ",
+     "key": "النَّاسُ",
+     "en": "the people",
+     "base": "نَاسٌ",
+     "baseEn": "people",
+     "note": "الـ (the) is added at the front. It ends in ḍammah (ـُ) because it is the one doing the action, or the thing being asked about.",
+     "ur": "لوگ",
+     "root": "أ ن س",
+     "tr": "an-nāsu",
+     "form": "noun · subject"
+    },
+    {
+     "w": "عِنْدَمَا",
+     "key": "عِنْدَمَا",
+     "en": "when (at the time that)",
+     "base": null,
+     "baseEn": null,
+     "note": "عِنْدَ (at) + مَا = “at the time when”. A verb follows it.",
+     "ur": "جب",
+     "root": null,
+     "tr": "ʿindamā",
+     "form": "time word (when)"
+    },
+    {
+     "w": "رَكِبَا",
+     "key": "رَكِبَا",
+     "en": "the two of them rode",
+     "base": "رَكِبَ",
+     "baseEn": "he rode",
+     "note": "رَكِبَ + ـَا. The added alif shows that two people did it.",
+     "ur": "وہ دونوں سوار ہوئے",
+     "root": "ر ك ب",
+     "tr": "rakibā",
+     "form": "past verb · they two"
+    },
+    {
+     "w": "مَعًا؟",
+     "key": "مَعًا",
+     "en": "together",
+     "base": null,
+     "baseEn": null,
+     "note": "مَعَ (with) + ـًا, used as “together”.",
+     "ur": "اکٹھے، ایک ساتھ",
+     "root": null,
+     "tr": "maʿan",
+     "form": "adverb (together)"
+    }
+   ],
+   "clip": "audio/q-s4.mp3",
+   "from": 2.32,
+   "to": 5.34,
+   "options": [
+    "مِسْكِينٌ هٰذَا الْحِمَارُ",
+    "الْأَبُ يَرْكَبُ",
+    "الْوَلَدُ يَرْكَبُ",
+    "لَا يَرْكَبَانِهِ"
+   ],
+   "answer": 0,
+   "explain": "The question: “What did people say when they both rode together?” مِسْكِينٌ هٰذَا الْحِمَارُ: this poor donkey."
+  },
+  {
+   "ar": "مَا دَرْسُ الْقِصَّةِ؟",
+   "words": [
+    {
+     "w": "مَا",
+     "key": "مَا",
+     "en": "what, the thing that (in a question: what?)",
+     "base": null,
+     "baseEn": null,
+     "note": "As a question it means “what?” and is followed by a noun. In the middle of a sentence it means “the thing that”.",
+     "ur": "جو، جو چیز (سوال میں: کیا؟)",
+     "root": null,
+     "tr": "mā",
+     "form": "linking word (what, that which) / question word"
+    },
+    {
+     "w": "دَرْسُ",
+     "key": "دَرْسُ",
+     "en": "the lesson of",
+     "base": "دَرْسٌ",
+     "baseEn": "lesson",
+     "note": "First word of a possessive pair: دَرْسُ الْقِصَّةِ = “the lesson of the story”. It takes no الـ and no tanwīn.",
+     "ur": "سبق",
+     "root": "د ر س",
+     "tr": "darsu",
+     "form": "noun · first of a possessive pair"
+    },
+    {
+     "w": "الْقِصَّةِ؟",
+     "key": "الْقِصَّةِ",
+     "en": "the story",
+     "base": "قِصَّةٌ",
+     "baseEn": "story",
+     "note": "الـ (the) is added at the front. It ends in kasrah because it is the second word of a possessive pair (the lesson of the story).",
+     "ur": "کہانی کا",
+     "root": "ق ص ص",
+     "tr": "al-qiṣṣati",
+     "form": "noun · second of a possessive pair"
+    }
+   ],
+   "clip": "audio/q-s4.mp3",
+   "from": 5.36,
+   "to": 6.82,
+   "options": [
+    "الْحِمَارُ لَا يُرْكَبُ",
+    "رِضَا النَّاسِ غَايَةٌ لَا تُدْرَكُ",
+    "السُّوقُ بَعِيدٌ",
+    "الْوَلَدُ يَمْشِي دَائِمًا"
+   ],
+   "answer": 1,
+   "explain": "The question: “What is the lesson of the story?” رِضَا النَّاسِ غَايَةٌ لَا تُدْرَكُ: pleasing people is a goal that cannot be reached."
+  },
+  {
+   "ar": "إِلَى أَيْنَ ذَهَبَ جُحَا وَابْنُهُ؟",
+   "words": [
+    {
+     "w": "إِلَى",
+     "key": "إِلَى",
+     "en": "to",
+     "base": null,
+     "baseEn": null,
+     "note": "Preposition. The noun after it ends in kasrah.",
+     "ur": "کی طرف، تک",
+     "root": null,
+     "tr": "ilā",
+     "form": "preposition"
+    },
+    {
+     "w": "أَيْنَ",
+     "key": "أَيْنَ",
+     "en": "where?",
+     "base": null,
+     "baseEn": null,
+     "note": "Question word. Its ending never changes.",
+     "ur": "کہاں؟",
+     "root": null,
+     "tr": "ayna",
+     "form": "question word"
+    },
+    {
+     "w": "ذَهَبَ",
+     "key": "ذَهَبَ",
+     "en": "went",
+     "base": "ذَهَبَ",
+     "baseEn": "he went",
+     "note": "Past-tense verb in its basic “he” form, so nothing is added.",
+     "ur": "گیا",
+     "root": "ذ ه ب",
+     "tr": "dhahaba",
+     "form": "past verb · he"
+    },
+    {
+     "w": "جُحَا",
+     "key": "جُحَا",
+     "en": "Juha (a name)",
+     "base": null,
+     "baseEn": null,
+     "note": "A name. It ends in alif, so its ending does not show any vowel.",
+     "ur": "جحا (ایک نام)",
+     "root": null,
+     "tr": "Juḥā",
+     "form": "name · subject"
+    },
+    {
+     "w": "وَابْنُهُ؟",
+     "key": "وَابْنُهُ",
+     "en": "and his son",
+     "base": "اِبْنٌ",
+     "baseEn": "son",
+     "note": "وَ (and) + اِبْن (son) + ـهُ (his) = “and his son”.",
+     "ur": "اور اس کا بیٹا",
+     "root": "ب ن و",
+     "tr": "wa-bnuhu",
+     "form": "and + noun + his · subject"
+    }
+   ],
+   "clip": "audio/q-s4.mp3",
+   "from": 6.84,
+   "to": 9.26,
+   "options": [
+    "إِلَى الْمَسْجِدِ",
+    "إِلَى الْمَدْرَسَةِ",
+    "إِلَى الْقَرْيَةِ",
+    "إِلَى السُّوقِ"
+   ],
+   "answer": 3,
+   "explain": "The question: “Where did Juha and his son go?” خَرَجَ جُحَا مَعَ ابْنِهِ إِلَى السُّوقِ: Juha went out with his son to the market."
+  },
+  {
+   "ar": "مَاذَا فَعَلَا فِي الْآخِرِ؟",
+   "words": [
+    {
+     "w": "مَاذَا",
+     "key": "مَاذَا",
+     "en": "what? (before a verb)",
+     "base": null,
+     "baseEn": null,
+     "note": "Question word, used before a verb.",
+     "ur": "کیا؟",
+     "root": null,
+     "tr": "mādhā",
+     "form": "question word"
+    },
+    {
+     "w": "فَعَلَا",
+     "key": "فَعَلَا",
+     "en": "the two of them did",
+     "base": "فَعَلَ",
+     "baseEn": "he did",
+     "note": "فَعَلَ + ـَا. The added alif shows that two people did it.",
+     "ur": "ان دونوں نے کیا",
+     "root": "ف ع ل",
+     "tr": "faʿalā",
+     "form": "past verb · they two"
+    },
+    {
+     "w": "فِي",
+     "key": "فِي",
+     "en": "in",
+     "base": null,
+     "baseEn": null,
+     "note": "Preposition. The noun after it ends in kasrah.",
+     "ur": "میں",
+     "root": null,
+     "tr": "fī",
+     "form": "preposition"
+    },
+    {
+     "w": "الْآخِرِ؟",
+     "key": "الْآخِرِ",
+     "en": "the end",
+     "base": "آخِرٌ",
+     "baseEn": "end, last",
+     "note": "الـ (the) is added at the front. It ends in kasrah (ـِ) because it comes after a preposition.",
+     "ur": "آخر",
+     "root": "أ خ ر",
+     "tr": "al-ʾākhiri",
+     "form": "noun · after preposition"
+    }
+   ],
+   "clip": "audio/q-s4.mp3",
+   "from": 9.28,
+   "to": 10.96,
+   "options": [
+    "رَكِبَا مَعًا",
+    "بَاعَا الْحِمَارَ",
+    "نَزَلَا وَمَشَيَا",
+    "رَجَعَا إِلَى الْبَيْتِ"
+   ],
+   "answer": 2,
+   "explain": "The question: “What did the two of them do in the end?” فَنَزَلَا وَمَشَيَا: so they both got down and walked."
+  }
+ ],
+ "sayIt": "Say Juha’s last sentence aloud from memory, then explain it in your own Arabic words."
+}
