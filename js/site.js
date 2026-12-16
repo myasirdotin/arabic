@@ -655,7 +655,7 @@
       // Settings: choose which helper buttons appear on each sentence.
       var panel = el('div', { class: 'tools-panel' }, '<label class="slow"><input type="checkbox"> 🐢 Play slower</label>' +
         '<b>Show in the story</b><label><input type="checkbox" data-show="en"> 🌐 English translation</label>' +
-        (document.querySelector('.s-line .ur') ? '<label><input type="checkbox" data-show="ur"> 🇵🇰 Urdu translation (اردو)</label>' : '') +
+        (document.querySelector('.s-line .ur') ? '<label><input type="checkbox" data-show="ur"> 📖 Urdu translation (اردو)</label>' : '') +
         '<label><input type="checkbox" data-show="words"> 🧩 Every word with its meaning</label>' +
         '<label><input type="checkbox" data-show="kar"> ✨ Light up each word as it is read</label>' +
         '<small class="panel-note">Untick the first two to read the Arabic on its own. Tap any word to see what it means.</small>' +
@@ -1095,7 +1095,7 @@
           '<b>Speed</b>' + seg('speed', [['1', 'Normal'], ['0.75', '🐢 Slow']]) +
           (box.dataset.urSrc ? '<b>Urdu voice (اردو آواز)</b>' + seg('urv', [['0', 'Off'], ['1', '🔊 After each sentence']]) : '') +
           '<b>Show</b><label><input type="checkbox" data-show="en"> 🌐 English translation</label>' +
-          (document.querySelector('.s-line .ur') ? '<label><input type="checkbox" data-show="ur"> 🇵🇰 Urdu translation (اردو)</label>' : '') +
+          (document.querySelector('.s-line .ur') ? '<label><input type="checkbox" data-show="ur"> 📖 Urdu translation (اردو)</label>' : '') +
           '<label><input type="checkbox" data-show="words"> 🧩 Word-by-word meanings</label>' +
           '<label><input type="checkbox" data-show="kar"> ✨ Light up each word as it is read</label>' +
           (book ? '<b>View</b>' + seg('view', [['list', '☰ List'], ['cards', '🃏 Cards'], ['reel', '▶ Stories']]) : ''));
