@@ -1046,14 +1046,18 @@
           if (state.storyView === 'cards') sp.click(); else l.classList.toggle('flip'); // a card is tapped to hear it; in a list a tap hides or shows its translation
         });
       });
-      // Controls within thumb reach: a small bar at the bottom of the screen, and a sheet with the story settings.
+      // Controls within thumb reach: a bar across the bottom of the screen (resting on the tab bar on a phone), and a sheet with the story settings.
       if (document.body.dataset.story && !players.length) (function () {
         var dock = el('div', { class: 'story-dock', role: 'toolbar', 'aria-label': 'Story controls' },
+          '<span class="d-prog" aria-hidden="true"><i></i></span>' +
+          '<button type="button" class="d-rep" aria-label="Repeat each sentence" title="Repeat each sentence">🔁</button>' +
           '<button type="button" class="d-prev" aria-label="Sentence before" title="Sentence before">⏮</button>' +
           '<button type="button" class="d-play" aria-label="Play the story">▶</button>' +
           '<button type="button" class="d-next" aria-label="Next sentence" title="Next sentence">⏭</button>' +
-          '<button type="button" class="d-rep" aria-label="Repeat each sentence" title="Repeat each sentence">🔁</button>' +
           '<button type="button" class="d-set" aria-label="Story settings" aria-expanded="false" title="Settings">⚙</button>');
+        // A thin line along the top of the bar shows how far the story has been read.
+        var prog = dock.querySelector('.d-prog i');
+        audio.addEventListener('timeupdate', function () { if (audio.duration) prog.style.width = Math.min(100, audio.currentTime / audio.duration * 100) + '%'; });
         var seg = function (name, items) {
           return '<div class="seg" role="group" data-seg="' + name + '">' + items.map(function (x) { return '<button type="button" data-v="' + x[0] + '">' + x[1] + '</button>'; }).join('') + '</div>';
         };
@@ -1106,7 +1110,7 @@
           var lim = window.innerHeight;
           [].forEach.call(document.querySelectorAll('.tabbar, .story-nav'), function (x) { var r = x.getBoundingClientRect(); if (getComputedStyle(x).position === 'fixed' && r.height && r.top > lim / 2) lim = Math.min(lim, r.top); });
           var gap = window.innerHeight - lim;
-          dock.style.bottom = (gap + 10) + 'px'; sheet.style.bottom = (gap + 66) + 'px';
+          dock.style.bottom = gap + 'px'; dock.classList.toggle('stacked', gap > 0); sheet.style.bottom = (gap + dock.offsetHeight + 8) + 'px';
         }
         place(); window.addEventListener('resize', place);
         var cur = function () { return loop ? loop.k : lastK; };
