@@ -1,0 +1,1887 @@
+{
+ "id": 13,
+ "title": "Phone and money",
+ "titleAr": "الْهَاتِفُ وَالنُّقُودُ",
+ "intro": "Yusuf buys a SIM card and changes money. Listen for شَرِيحَة (a SIM card), أُغَيِّرُ النُّقُودَ (I change money) and مَعِي (I have with me). The recording for this story is being added; until it is here, the play buttons stay silent.",
+ "audio": "audio/s13.mp3",
+ "lines": [
+  {
+   "t": 0,
+   "ar": "فِي الصَّبَاحِ ذَهَبَ يُوسُفُ إِلَى مَحَلِّ الْهَوَاتِفِ.",
+   "en": "In the morning Yusuf went to the phone shop.",
+   "ur": "صبح یوسف موبائل فون کی دکان پر گیا۔",
+   "words": [
+    {
+     "w": "فِي",
+     "key": "فِي",
+     "en": "in",
+     "base": null,
+     "baseEn": null,
+     "note": "Preposition. The noun after it ends in kasrah.",
+     "ur": "میں",
+     "root": null,
+     "tr": "fī",
+     "form": "preposition"
+    },
+    {
+     "w": "الصَّبَاحِ",
+     "key": "الصَّبَاحِ",
+     "en": "the morning",
+     "base": "صَبَاحٌ",
+     "baseEn": "morning",
+     "note": "الـ (the) is added at the front. It ends in kasrah (ـِ) because it comes after a preposition.",
+     "ur": "صبح",
+     "root": "ص ب ح",
+     "tr": "aṣ-ṣabāḥi",
+     "form": "noun · after preposition"
+    },
+    {
+     "w": "ذَهَبَ",
+     "key": "ذَهَبَ",
+     "en": "went",
+     "base": "ذَهَبَ",
+     "baseEn": "he went",
+     "note": "Past-tense verb in its basic “he” form, so nothing is added.",
+     "ur": "گیا",
+     "root": "ذ ه ب",
+     "tr": "dhahaba",
+     "form": "past verb · he"
+    },
+    {
+     "w": "يُوسُفُ",
+     "key": "يُوسُفُ",
+     "en": "Yusuf",
+     "base": null,
+     "baseEn": null,
+     "note": "A man’s name. Names like this take no tanwīn. Ḍammah because he is the one being talked about or doing the action.",
+     "ur": "یوسف",
+     "root": null,
+     "tr": "yūsufu",
+     "form": "name · subject"
+    },
+    {
+     "w": "إِلَى",
+     "key": "إِلَى",
+     "en": "to",
+     "base": null,
+     "baseEn": null,
+     "note": "Preposition. The noun after it ends in kasrah.",
+     "ur": "کی طرف، تک",
+     "root": null,
+     "tr": "ilā",
+     "form": "preposition"
+    },
+    {
+     "w": "مَحَلِّ",
+     "key": "مَحَلِّ",
+     "en": "the shop of",
+     "base": "مَحَلٌّ",
+     "baseEn": "shop",
+     "note": "Kasrah after إِلَى. No tanwīn because it is the first word of a pair: مَحَلِّ الْهَوَاتِفِ = the phone shop.",
+     "ur": "دکان",
+     "root": "ح ل ل",
+     "tr": "maḥalli",
+     "form": "noun · first of a pair"
+    },
+    {
+     "w": "الْهَوَاتِفِ.",
+     "key": "الْهَوَاتِفِ",
+     "en": "the phones",
+     "base": "هَاتِفٌ",
+     "baseEn": "phone",
+     "note": "A broken plural of هَاتِف. Kasrah because it is the second word of a pair.",
+     "ur": "فون (جمع)",
+     "root": "ه ت ف",
+     "tr": "al-hawātifi",
+     "form": "noun (pl.) · second of a pair"
+    }
+   ]
+  },
+  {
+   "t": 3.547,
+   "ar": "قَالَ لِلْبَائِعِ: أُرِيدُ شَرِيحَةً لِهَاتِفِي، مِنْ فَضْلِكَ.",
+   "en": "He said to the seller, “I would like a SIM card for my phone, please.”",
+   "ur": "اس نے دکاندار سے کہا: مجھے اپنے فون کے لیے سِم چاہیے، براہِ کرم۔",
+   "words": [
+    {
+     "w": "قَالَ",
+     "key": "قَالَ",
+     "en": "said",
+     "base": "قَالَ",
+     "baseEn": "he said",
+     "note": "Past-tense verb in its basic “he” form, so nothing is added.",
+     "ur": "کہا",
+     "root": "ق و ل",
+     "tr": "qāla",
+     "form": "past verb · he"
+    },
+    {
+     "w": "لِلْبَائِعِ:",
+     "key": "لِلْبَائِعِ",
+     "en": "to the seller",
+     "base": "بَائِعٌ",
+     "baseEn": "seller, shopkeeper",
+     "note": "لِـ (to) + الْبَائِع. The alif of الـ is not written after لِـ.",
+     "ur": "دکاندار سے",
+     "root": "ب ي ع",
+     "tr": "lil-bāʾiʿi",
+     "form": "to + noun"
+    },
+    {
+     "w": "أُرِيدُ",
+     "key": "أُرِيدُ",
+     "en": "I want",
+     "base": "أَرَادَ",
+     "baseEn": "he wanted",
+     "note": "Present tense. The أُ at the front means “I”.",
+     "ur": "میں چاہتا ہوں",
+     "root": "ر و د",
+     "tr": "urīdu",
+     "form": "present verb · I"
+    },
+    {
+     "w": "شَرِيحَةً",
+     "key": "شَرِيحَةً",
+     "en": "a SIM card",
+     "base": "شَرِيحَةٌ",
+     "baseEn": "SIM card; slice",
+     "note": "No الـ, so “a SIM card”. It ends in ـً because it is the thing wanted.",
+     "ur": "سِم کارڈ",
+     "root": "ش ر ح",
+     "tr": "sharīḥatan",
+     "form": "noun · object"
+    },
+    {
+     "w": "لِهَاتِفِي،",
+     "key": "لِهَاتِفِي",
+     "en": "for my phone",
+     "base": "هَاتِفٌ",
+     "baseEn": "phone",
+     "note": "لِـ (for) + هَاتِف + ـِي (my).",
+     "ur": "میرے فون کے لیے",
+     "root": "ه ت ف",
+     "tr": "li-hātifī",
+     "form": "for + noun + my"
+    },
+    {
+     "w": "مِنْ",
+     "key": "مِنْ",
+     "en": "from",
+     "base": null,
+     "baseEn": null,
+     "note": "Preposition. The noun after it ends in kasrah.",
+     "ur": "سے",
+     "root": null,
+     "tr": "min",
+     "form": "preposition"
+    },
+    {
+     "w": "فَضْلِكَ.",
+     "key": "فَضْلِكَ",
+     "en": "your kindness",
+     "base": "فَضْلٌ",
+     "baseEn": "kindness, favour",
+     "note": "مِنْ فَضْلِكَ = “from your kindness”: the usual way to say “please” to a man.",
+     "ur": "آپ کی مہربانی",
+     "root": "ف ض ل",
+     "tr": "faḍlika",
+     "form": "noun + your (m.) · after preposition"
+    }
+   ]
+  },
+  {
+   "t": 7.72,
+   "ar": "سَأَلَ الْبَائِعُ: هَلْ تُرِيدُ الْإِنْتَرْنِتَ أَيْضًا؟",
+   "en": "The seller asked, “Do you want the internet as well?”",
+   "ur": "دکاندار نے پوچھا: کیا آپ کو انٹرنیٹ بھی چاہیے؟",
+   "words": [
+    {
+     "w": "سَأَلَ",
+     "key": "سَأَلَ",
+     "en": "asked",
+     "base": "سَأَلَ",
+     "baseEn": "he asked",
+     "note": "Past-tense verb in its basic “he” form, so nothing is added.",
+     "ur": "پوچھا",
+     "root": "س ء ل",
+     "tr": "saʾala",
+     "form": "past verb · he"
+    },
+    {
+     "w": "الْبَائِعُ:",
+     "key": "الْبَائِعُ",
+     "en": "the seller",
+     "base": "بَائِعٌ",
+     "baseEn": "seller, shopkeeper",
+     "note": "الـ (the) is added at the front. Ḍammah because he is the one speaking.",
+     "ur": "دکاندار",
+     "root": "ب ي ع",
+     "tr": "al-bāʾiʿu",
+     "form": "noun · subject"
+    },
+    {
+     "w": "هَلْ",
+     "key": "هَلْ",
+     "en": "(starts a yes/no question)",
+     "base": null,
+     "baseEn": null,
+     "note": "Put at the start of a sentence to make it a yes-or-no question.",
+     "ur": "کیا",
+     "root": null,
+     "tr": "hal",
+     "form": "question word"
+    },
+    {
+     "w": "تُرِيدُ",
+     "key": "تُرِيدُ",
+     "en": "you want",
+     "base": "أَرَادَ",
+     "baseEn": "he wanted",
+     "note": "Present tense. The تُـ at the front means “you” (to a man).",
+     "ur": "آپ چاہتے ہیں",
+     "root": "ر و د",
+     "tr": "turīdu",
+     "form": "present verb · you (m.)"
+    },
+    {
+     "w": "الْإِنْتَرْنِتَ",
+     "key": "الْإِنْتَرْنِتَ",
+     "en": "the internet",
+     "base": null,
+     "baseEn": null,
+     "note": "A borrowed word. Fatḥah because it is the thing wanted (object).",
+     "ur": "انٹرنیٹ",
+     "root": null,
+     "tr": "al-intarnita",
+     "form": "noun · object"
+    },
+    {
+     "w": "أَيْضًا؟",
+     "key": "أَيْضًا",
+     "en": "also, too",
+     "base": null,
+     "baseEn": null,
+     "note": "A fixed word; it always ends in ـًا.",
+     "ur": "بھی",
+     "root": null,
+     "tr": "ayḍan",
+     "form": "adverb"
+    }
+   ]
+  },
+  {
+   "t": 10.92,
+   "ar": "قَالَ يُوسُفُ: نَعَمْ، أُرِيدُ الْإِنْتَرْنِتَ لِأَتَّصِلَ بِأُمِّي.",
+   "en": "Yusuf said, “Yes, I want the internet so that I can call my mother.”",
+   "ur": "یوسف نے کہا: جی ہاں، مجھے انٹرنیٹ چاہیے تاکہ میں اپنی امی کو فون کر سکوں۔",
+   "words": [
+    {
+     "w": "قَالَ",
+     "key": "قَالَ",
+     "en": "said",
+     "base": "قَالَ",
+     "baseEn": "he said",
+     "note": "Past-tense verb in its basic “he” form, so nothing is added.",
+     "ur": "کہا",
+     "root": "ق و ل",
+     "tr": "qāla",
+     "form": "past verb · he"
+    },
+    {
+     "w": "يُوسُفُ:",
+     "key": "يُوسُفُ",
+     "en": "Yusuf",
+     "base": null,
+     "baseEn": null,
+     "note": "A man’s name. Names like this take no tanwīn. Ḍammah because he is the one being talked about or doing the action.",
+     "ur": "یوسف",
+     "root": null,
+     "tr": "yūsufu",
+     "form": "name · subject"
+    },
+    {
+     "w": "نَعَمْ،",
+     "key": "نَعَمْ",
+     "en": "yes",
+     "base": null,
+     "baseEn": null,
+     "note": "The usual word for “yes”.",
+     "ur": "جی ہاں",
+     "root": null,
+     "tr": "naʿam",
+     "form": "answer word"
+    },
+    {
+     "w": "أُرِيدُ",
+     "key": "أُرِيدُ",
+     "en": "I want",
+     "base": "أَرَادَ",
+     "baseEn": "he wanted",
+     "note": "Present tense. The أُ at the front means “I”.",
+     "ur": "میں چاہتا ہوں",
+     "root": "ر و د",
+     "tr": "urīdu",
+     "form": "present verb · I"
+    },
+    {
+     "w": "الْإِنْتَرْنِتَ",
+     "key": "الْإِنْتَرْنِتَ",
+     "en": "the internet",
+     "base": null,
+     "baseEn": null,
+     "note": "A borrowed word. Fatḥah because it is the thing wanted (object).",
+     "ur": "انٹرنیٹ",
+     "root": null,
+     "tr": "al-intarnita",
+     "form": "noun · object"
+    },
+    {
+     "w": "لِأَتَّصِلَ",
+     "key": "لِأَتَّصِلَ",
+     "en": "so that I can call",
+     "base": "اِتَّصَلَ",
+     "baseEn": "he phoned, contacted",
+     "note": "لِـ (in order to) + أَتَّصِلَ (I call). After this لِـ the verb ends in fatḥah.",
+     "ur": "تاکہ میں فون کروں",
+     "root": "و ص ل",
+     "tr": "li-attaṣila",
+     "form": "in order to + present verb · I"
+    },
+    {
+     "w": "بِأُمِّي.",
+     "key": "بِأُمِّي",
+     "en": "(call) my mother",
+     "base": "أُمٌّ",
+     "baseEn": "mother",
+     "note": "بِـ + أُمّ + ـِي (my). The verb اِتَّصَلَ takes بِـ.",
+     "ur": "اپنی امی کو",
+     "root": "ء م م",
+     "tr": "bi-ummī",
+     "form": "with + noun + my"
+    }
+   ]
+  },
+  {
+   "t": 15.387,
+   "ar": "قَالَ الْبَائِعُ: هٰذِهِ الشَّرِيحَةُ بِأَرْبَعِينَ رِيَالًا، لِشَهْرٍ كَامِلٍ.",
+   "en": "The seller said, “This SIM card is forty riyals, for a whole month.”",
+   "ur": "دکاندار نے کہا: یہ سِم چالیس ریال کی ہے، پورے ایک مہینے کے لیے۔",
+   "words": [
+    {
+     "w": "قَالَ",
+     "key": "قَالَ",
+     "en": "said",
+     "base": "قَالَ",
+     "baseEn": "he said",
+     "note": "Past-tense verb in its basic “he” form, so nothing is added.",
+     "ur": "کہا",
+     "root": "ق و ل",
+     "tr": "qāla",
+     "form": "past verb · he"
+    },
+    {
+     "w": "الْبَائِعُ:",
+     "key": "الْبَائِعُ",
+     "en": "the seller",
+     "base": "بَائِعٌ",
+     "baseEn": "seller, shopkeeper",
+     "note": "الـ (the) is added at the front. Ḍammah because he is the one speaking.",
+     "ur": "دکاندار",
+     "root": "ب ي ع",
+     "tr": "al-bāʾiʿu",
+     "form": "noun · subject"
+    },
+    {
+     "w": "هٰذِهِ",
+     "key": "هٰذِهِ",
+     "en": "this (f.)",
+     "base": null,
+     "baseEn": null,
+     "note": "Used for feminine nouns.",
+     "ur": "یہ (مؤنث)",
+     "root": null,
+     "tr": "hādhihi",
+     "form": "pointing word (f.)"
+    },
+    {
+     "w": "الشَّرِيحَةُ",
+     "key": "الشَّرِيحَةُ",
+     "en": "the SIM card",
+     "base": "شَرِيحَةٌ",
+     "baseEn": "SIM card; slice",
+     "note": "الـ (the) is added at the front. Ḍammah because it is the thing being talked about.",
+     "ur": "سِم کارڈ",
+     "root": "ش ر ح",
+     "tr": "ash-sharīḥatu",
+     "form": "noun · subject"
+    },
+    {
+     "w": "بِأَرْبَعِينَ",
+     "key": "بِأَرْبَعِينَ",
+     "en": "for forty",
+     "base": "أَرْبَعُونَ",
+     "baseEn": "forty",
+     "note": "بِـ (for) + أَرْبَعِينَ. After بِـ the ending ـُونَ becomes ـِينَ.",
+     "ur": "چالیس میں",
+     "root": "ر ب ع",
+     "tr": "bi-arbaʿīna",
+     "form": "for + number"
+    },
+    {
+     "w": "رِيَالًا،",
+     "key": "رِيَالًا",
+     "en": "riyal",
+     "base": "رِيَالٌ",
+     "baseEn": "riyal",
+     "note": "After the numbers 11 to 99 the thing counted is singular and ends in ـًا.",
+     "ur": "ریال",
+     "root": null,
+     "tr": "riyālan",
+     "form": "noun · counted thing"
+    },
+    {
+     "w": "لِشَهْرٍ",
+     "key": "لِشَهْرٍ",
+     "en": "for a month",
+     "base": "شَهْرٌ",
+     "baseEn": "month",
+     "note": "لِـ (for) + شَهْر.",
+     "ur": "ایک مہینے کے لیے",
+     "root": "ش ه ر",
+     "tr": "li-shahrin",
+     "form": "for + noun"
+    },
+    {
+     "w": "كَامِلٍ.",
+     "key": "كَامِلٍ",
+     "en": "whole, complete",
+     "base": "كَامِلٌ",
+     "baseEn": "whole, complete",
+     "note": "It describes شَهْرٍ, so it copies its tanwīn kasrah.",
+     "ur": "پورا",
+     "root": "ك م ل",
+     "tr": "kāmilin",
+     "form": "adjective"
+    }
+   ]
+  },
+  {
+   "t": 20.187,
+   "ar": "قَالَ يُوسُفُ: طَيِّبٌ، آخُذُهَا.",
+   "en": "Yusuf said, “Fine, I will take it.”",
+   "ur": "یوسف نے کہا: ٹھیک ہے، میں یہ لے لیتا ہوں۔",
+   "words": [
+    {
+     "w": "قَالَ",
+     "key": "قَالَ",
+     "en": "said",
+     "base": "قَالَ",
+     "baseEn": "he said",
+     "note": "Past-tense verb in its basic “he” form, so nothing is added.",
+     "ur": "کہا",
+     "root": "ق و ل",
+     "tr": "qāla",
+     "form": "past verb · he"
+    },
+    {
+     "w": "يُوسُفُ:",
+     "key": "يُوسُفُ",
+     "en": "Yusuf",
+     "base": null,
+     "baseEn": null,
+     "note": "A man’s name. Names like this take no tanwīn. Ḍammah because he is the one being talked about or doing the action.",
+     "ur": "یوسف",
+     "root": null,
+     "tr": "yūsufu",
+     "form": "name · subject"
+    },
+    {
+     "w": "طَيِّبٌ،",
+     "key": "طَيِّبٌ",
+     "en": "fine, all right",
+     "base": "طَيِّبٌ",
+     "baseEn": "good",
+     "note": "On its own it means “fine”, “all right”, “okay”.",
+     "ur": "ٹھیک ہے، اچھا",
+     "root": "ط ي ب",
+     "tr": "ṭayyibun",
+     "form": "answer word"
+    },
+    {
+     "w": "آخُذُهَا.",
+     "key": "آخُذُهَا",
+     "en": "I take it",
+     "base": "أَخَذَ",
+     "baseEn": "he took",
+     "note": "آخُذُ (I take) + ـهَا (it, feminine: the SIM card).",
+     "ur": "میں یہ لیتا ہوں",
+     "root": "ء خ ذ",
+     "tr": "ākhudhuhā",
+     "form": "present verb · I + it (f.)"
+    }
+   ]
+  },
+  {
+   "t": 22.827,
+   "ar": "قَالَ الْبَائِعُ: أَعْطِنِي جَوَازَ السَّفَرِ مِنْ فَضْلِكَ.",
+   "en": "The seller said, “Give me the passport, please.”",
+   "ur": "دکاندار نے کہا: براہِ کرم مجھے پاسپورٹ دیں۔",
+   "words": [
+    {
+     "w": "قَالَ",
+     "key": "قَالَ",
+     "en": "said",
+     "base": "قَالَ",
+     "baseEn": "he said",
+     "note": "Past-tense verb in its basic “he” form, so nothing is added.",
+     "ur": "کہا",
+     "root": "ق و ل",
+     "tr": "qāla",
+     "form": "past verb · he"
+    },
+    {
+     "w": "الْبَائِعُ:",
+     "key": "الْبَائِعُ",
+     "en": "the seller",
+     "base": "بَائِعٌ",
+     "baseEn": "seller, shopkeeper",
+     "note": "الـ (the) is added at the front. Ḍammah because he is the one speaking.",
+     "ur": "دکاندار",
+     "root": "ب ي ع",
+     "tr": "al-bāʾiʿu",
+     "form": "noun · subject"
+    },
+    {
+     "w": "أَعْطِنِي",
+     "key": "أَعْطِنِي",
+     "en": "give me",
+     "base": "أَعْطَى",
+     "baseEn": "he gave",
+     "note": "A command to one man (أَعْطِ) + ـنِي (me).",
+     "ur": "مجھے دو",
+     "root": "ع ط و",
+     "tr": "aʿṭinī",
+     "form": "command · you (m.) + me"
+    },
+    {
+     "w": "جَوَازَ",
+     "key": "جَوَازَ",
+     "en": "the permit of",
+     "base": "جَوَازٌ",
+     "baseEn": "permit, pass",
+     "note": "جَوَازَ السَّفَرِ = the passport. Fatḥah because it is the thing asked for (object).",
+     "ur": "پاسپورٹ (جَوَازَ السَّفَرِ)",
+     "root": "ج و ز",
+     "tr": "jawāza",
+     "form": "noun · object, first of a pair"
+    },
+    {
+     "w": "السَّفَرِ",
+     "key": "السَّفَرِ",
+     "en": "travel",
+     "base": "سَفَرٌ",
+     "baseEn": "travel, journey",
+     "note": "Kasrah because it is the second word of a pair.",
+     "ur": "سفر",
+     "root": "س ف ر",
+     "tr": "as-safari",
+     "form": "noun · second of a pair"
+    },
+    {
+     "w": "مِنْ",
+     "key": "مِنْ",
+     "en": "from",
+     "base": null,
+     "baseEn": null,
+     "note": "Preposition. The noun after it ends in kasrah.",
+     "ur": "سے",
+     "root": null,
+     "tr": "min",
+     "form": "preposition"
+    },
+    {
+     "w": "فَضْلِكَ.",
+     "key": "فَضْلِكَ",
+     "en": "your kindness",
+     "base": "فَضْلٌ",
+     "baseEn": "kindness, favour",
+     "note": "مِنْ فَضْلِكَ = “from your kindness”: the usual way to say “please” to a man.",
+     "ur": "آپ کی مہربانی",
+     "root": "ف ض ل",
+     "tr": "faḍlika",
+     "form": "noun + your (m.) · after preposition"
+    }
+   ]
+  },
+  {
+   "t": 26.2,
+   "ar": "بَعْدَ قَلِيلٍ قَالَ الْبَائِعُ: الشَّرِيحَةُ تَعْمَلُ الْآنَ.",
+   "en": "After a little while the seller said, “The SIM card is working now.”",
+   "ur": "تھوڑی دیر بعد دکاندار نے کہا: سِم اب کام کر رہی ہے۔",
+   "words": [
+    {
+     "w": "بَعْدَ",
+     "key": "بَعْدَ",
+     "en": "after",
+     "base": null,
+     "baseEn": null,
+     "note": "A time word. The noun after it ends in kasrah.",
+     "ur": "کے بعد",
+     "root": null,
+     "tr": "baʿda",
+     "form": "time word"
+    },
+    {
+     "w": "قَلِيلٍ",
+     "key": "قَلِيلٍ",
+     "en": "a little (while)",
+     "base": "قَلِيلٌ",
+     "baseEn": "little",
+     "note": "Kasrah (ـٍ) because it follows بَعْدَ. بَعْدَ قَلِيلٍ = after a little while.",
+     "ur": "تھوڑی دیر",
+     "root": "ق ل ل",
+     "tr": "qalīlin",
+     "form": "noun · after بَعْدَ"
+    },
+    {
+     "w": "قَالَ",
+     "key": "قَالَ",
+     "en": "said",
+     "base": "قَالَ",
+     "baseEn": "he said",
+     "note": "Past-tense verb in its basic “he” form, so nothing is added.",
+     "ur": "کہا",
+     "root": "ق و ل",
+     "tr": "qāla",
+     "form": "past verb · he"
+    },
+    {
+     "w": "الْبَائِعُ:",
+     "key": "الْبَائِعُ",
+     "en": "the seller",
+     "base": "بَائِعٌ",
+     "baseEn": "seller, shopkeeper",
+     "note": "الـ (the) is added at the front. Ḍammah because he is the one speaking.",
+     "ur": "دکاندار",
+     "root": "ب ي ع",
+     "tr": "al-bāʾiʿu",
+     "form": "noun · subject"
+    },
+    {
+     "w": "الشَّرِيحَةُ",
+     "key": "الشَّرِيحَةُ",
+     "en": "the SIM card",
+     "base": "شَرِيحَةٌ",
+     "baseEn": "SIM card; slice",
+     "note": "الـ (the) is added at the front. Ḍammah because it is the thing being talked about.",
+     "ur": "سِم کارڈ",
+     "root": "ش ر ح",
+     "tr": "ash-sharīḥatu",
+     "form": "noun · subject"
+    },
+    {
+     "w": "تَعْمَلُ",
+     "key": "تَعْمَلُ",
+     "en": "works (f.)",
+     "base": "عَمِلَ",
+     "baseEn": "he worked",
+     "note": "Present tense in the “she” form, because الشَّرِيحَة is feminine.",
+     "ur": "کام کر رہی ہے",
+     "root": "ع م ل",
+     "tr": "taʿmalu",
+     "form": "present verb · she"
+    },
+    {
+     "w": "الْآنَ.",
+     "key": "الْآنَ",
+     "en": "now",
+     "base": null,
+     "baseEn": null,
+     "note": "A time word. Its ending never changes.",
+     "ur": "اب، ابھی",
+     "root": null,
+     "tr": "al-āna",
+     "form": "time word"
+    }
+   ]
+  },
+  {
+   "t": 30,
+   "ar": "ثُمَّ سَأَلَ يُوسُفُ: أَيْنَ أُغَيِّرُ النُّقُودَ؟",
+   "en": "Then Yusuf asked, “Where can I change money?”",
+   "ur": "پھر یوسف نے پوچھا: میں پیسے کہاں تبدیل کراؤں؟",
+   "words": [
+    {
+     "w": "ثُمَّ",
+     "key": "ثُمَّ",
+     "en": "then",
+     "base": null,
+     "baseEn": null,
+     "note": "Joining word: “then, after that”. Its ending never changes.",
+     "ur": "پھر",
+     "root": null,
+     "tr": "thumma",
+     "form": "linking word"
+    },
+    {
+     "w": "سَأَلَ",
+     "key": "سَأَلَ",
+     "en": "asked",
+     "base": "سَأَلَ",
+     "baseEn": "he asked",
+     "note": "Past-tense verb in its basic “he” form, so nothing is added.",
+     "ur": "پوچھا",
+     "root": "س ء ل",
+     "tr": "saʾala",
+     "form": "past verb · he"
+    },
+    {
+     "w": "يُوسُفُ:",
+     "key": "يُوسُفُ",
+     "en": "Yusuf",
+     "base": null,
+     "baseEn": null,
+     "note": "A man’s name. Names like this take no tanwīn. Ḍammah because he is the one being talked about or doing the action.",
+     "ur": "یوسف",
+     "root": null,
+     "tr": "yūsufu",
+     "form": "name · subject"
+    },
+    {
+     "w": "أَيْنَ",
+     "key": "أَيْنَ",
+     "en": "where?",
+     "base": null,
+     "baseEn": null,
+     "note": "Question word. Its ending never changes.",
+     "ur": "کہاں",
+     "root": null,
+     "tr": "ayna",
+     "form": "question word"
+    },
+    {
+     "w": "أُغَيِّرُ",
+     "key": "أُغَيِّرُ",
+     "en": "I change",
+     "base": "غَيَّرَ",
+     "baseEn": "he changed",
+     "note": "Present tense. The أُ at the front means “I”.",
+     "ur": "میں تبدیل کراؤں",
+     "root": "غ ي ر",
+     "tr": "ughayyiru",
+     "form": "present verb · I"
+    },
+    {
+     "w": "النُّقُودَ؟",
+     "key": "النُّقُودَ",
+     "en": "the money",
+     "base": "نَقْدٌ",
+     "baseEn": "cash",
+     "note": "A plural used for “money”. Fatḥah because it is the object.",
+     "ur": "پیسے",
+     "root": "ن ق د",
+     "tr": "an-nuqūda",
+     "form": "noun (pl.) · object"
+    }
+   ]
+  },
+  {
+   "t": 33.067,
+   "ar": "قَالَ الْبَائِعُ: مَكْتَبُ الصَّرَافَةِ فِي آخِرِ هٰذَا الشَّارِعِ.",
+   "en": "The seller said, “The money exchange office is at the end of this street.”",
+   "ur": "دکاندار نے کہا: منی ایکسچینج کا دفتر اس سڑک کے آخر میں ہے۔",
+   "words": [
+    {
+     "w": "قَالَ",
+     "key": "قَالَ",
+     "en": "said",
+     "base": "قَالَ",
+     "baseEn": "he said",
+     "note": "Past-tense verb in its basic “he” form, so nothing is added.",
+     "ur": "کہا",
+     "root": "ق و ل",
+     "tr": "qāla",
+     "form": "past verb · he"
+    },
+    {
+     "w": "الْبَائِعُ:",
+     "key": "الْبَائِعُ",
+     "en": "the seller",
+     "base": "بَائِعٌ",
+     "baseEn": "seller, shopkeeper",
+     "note": "الـ (the) is added at the front. Ḍammah because he is the one speaking.",
+     "ur": "دکاندار",
+     "root": "ب ي ع",
+     "tr": "al-bāʾiʿu",
+     "form": "noun · subject"
+    },
+    {
+     "w": "مَكْتَبُ",
+     "key": "مَكْتَبُ",
+     "en": "the office of",
+     "base": "مَكْتَبٌ",
+     "baseEn": "office",
+     "note": "No tanwīn because it is the first word of a pair: مَكْتَبُ الصَّرَافَةِ = the money exchange office.",
+     "ur": "دفتر",
+     "root": "ك ت ب",
+     "tr": "maktabu",
+     "form": "noun · first of a pair"
+    },
+    {
+     "w": "الصَّرَافَةِ",
+     "key": "الصَّرَافَةِ",
+     "en": "money exchange",
+     "base": "صَرَافَةٌ",
+     "baseEn": "money exchange",
+     "note": "Kasrah because it is the second word of a pair.",
+     "ur": "منی ایکسچینج",
+     "root": "ص ر ف",
+     "tr": "aṣ-ṣarāfati",
+     "form": "noun · second of a pair"
+    },
+    {
+     "w": "فِي",
+     "key": "فِي",
+     "en": "in",
+     "base": null,
+     "baseEn": null,
+     "note": "Preposition. The noun after it ends in kasrah.",
+     "ur": "میں",
+     "root": null,
+     "tr": "fī",
+     "form": "preposition"
+    },
+    {
+     "w": "آخِرِ",
+     "key": "آخِرِ",
+     "en": "the last … of",
+     "base": "آخِرٌ",
+     "baseEn": "end, last",
+     "note": "Kasrah because it follows فِي. آخِرِ دَقِيقَةٍ = the last minute.",
+     "ur": "آخر",
+     "root": "ء خ ر",
+     "tr": "ākhiri",
+     "form": "noun · after preposition"
+    },
+    {
+     "w": "هٰذَا",
+     "key": "هٰذَا",
+     "en": "this",
+     "base": null,
+     "baseEn": null,
+     "note": "Pointing word for something near (masculine). Its ending never changes.",
+     "ur": "یہ",
+     "root": null,
+     "tr": "hādhā",
+     "form": "pointing word (m.)"
+    },
+    {
+     "w": "الشَّارِعِ.",
+     "key": "الشَّارِعِ",
+     "en": "the street",
+     "base": "شَارِعٌ",
+     "baseEn": "street",
+     "note": "الـ (the) is added at the front. Kasrah because it follows a preposition.",
+     "ur": "سڑک",
+     "root": "ش ر ع",
+     "tr": "ash-shāriʿi",
+     "form": "noun · after preposition"
+    }
+   ]
+  },
+  {
+   "t": 37,
+   "ar": "فِي الْمَكْتَبِ قَالَ يُوسُفُ: أُرِيدُ أَنْ أُغَيِّرَ هٰذِهِ الرُّوبِيَّاتِ إِلَى رِيَالَاتٍ.",
+   "en": "In the office Yusuf said, “I want to change these rupees into riyals.”",
+   "ur": "دفتر میں یوسف نے کہا: میں یہ روپے ریال میں تبدیل کرانا چاہتا ہوں۔",
+   "words": [
+    {
+     "w": "فِي",
+     "key": "فِي",
+     "en": "in",
+     "base": null,
+     "baseEn": null,
+     "note": "Preposition. The noun after it ends in kasrah.",
+     "ur": "میں",
+     "root": null,
+     "tr": "fī",
+     "form": "preposition"
+    },
+    {
+     "w": "الْمَكْتَبِ",
+     "key": "الْمَكْتَبِ",
+     "en": "the office",
+     "base": "مَكْتَبٌ",
+     "baseEn": "office",
+     "note": "الـ (the) is added at the front. Kasrah because it follows a preposition.",
+     "ur": "دفتر",
+     "root": "ك ت ب",
+     "tr": "al-maktabi",
+     "form": "noun · after preposition"
+    },
+    {
+     "w": "قَالَ",
+     "key": "قَالَ",
+     "en": "said",
+     "base": "قَالَ",
+     "baseEn": "he said",
+     "note": "Past-tense verb in its basic “he” form, so nothing is added.",
+     "ur": "کہا",
+     "root": "ق و ل",
+     "tr": "qāla",
+     "form": "past verb · he"
+    },
+    {
+     "w": "يُوسُفُ:",
+     "key": "يُوسُفُ",
+     "en": "Yusuf",
+     "base": null,
+     "baseEn": null,
+     "note": "A man’s name. Names like this take no tanwīn. Ḍammah because he is the one being talked about or doing the action.",
+     "ur": "یوسف",
+     "root": null,
+     "tr": "yūsufu",
+     "form": "name · subject"
+    },
+    {
+     "w": "أُرِيدُ",
+     "key": "أُرِيدُ",
+     "en": "I want",
+     "base": "أَرَادَ",
+     "baseEn": "he wanted",
+     "note": "Present tense. The أُ at the front means “I”.",
+     "ur": "میں چاہتا ہوں",
+     "root": "ر و د",
+     "tr": "urīdu",
+     "form": "present verb · I"
+    },
+    {
+     "w": "أَنْ",
+     "key": "أَنْ",
+     "en": "that (links to a verb)",
+     "base": null,
+     "baseEn": null,
+     "note": "Links two parts of a sentence: بَعْدَ أَنْ خَرَجَ = “after he came out”.",
+     "ur": "کہ",
+     "root": null,
+     "tr": "an",
+     "form": "linking word before a verb"
+    },
+    {
+     "w": "أُغَيِّرَ",
+     "key": "أُغَيِّرَ",
+     "en": "I change",
+     "base": "غَيَّرَ",
+     "baseEn": "he changed",
+     "note": "Present tense with أُ (I). It ends in fatḥah because it follows أَنْ.",
+     "ur": "میں تبدیل کراؤں",
+     "root": "غ ي ر",
+     "tr": "ughayyira",
+     "form": "present verb · I, after أَنْ"
+    },
+    {
+     "w": "هٰذِهِ",
+     "key": "هٰذِهِ",
+     "en": "this (f.)",
+     "base": null,
+     "baseEn": null,
+     "note": "Used for feminine nouns.",
+     "ur": "یہ (مؤنث)",
+     "root": null,
+     "tr": "hādhihi",
+     "form": "pointing word (f.)"
+    },
+    {
+     "w": "الرُّوبِيَّاتِ",
+     "key": "الرُّوبِيَّاتِ",
+     "en": "the rupees",
+     "base": "رُوبِيَّةٌ",
+     "baseEn": "rupee",
+     "note": "Plural with ـَات. As the object, this plural takes kasrah instead of fatḥah.",
+     "ur": "روپے",
+     "root": null,
+     "tr": "ar-rūbiyyāti",
+     "form": "noun (pl.) · object"
+    },
+    {
+     "w": "إِلَى",
+     "key": "إِلَى",
+     "en": "to",
+     "base": null,
+     "baseEn": null,
+     "note": "Preposition. The noun after it ends in kasrah.",
+     "ur": "کی طرف، تک",
+     "root": null,
+     "tr": "ilā",
+     "form": "preposition"
+    },
+    {
+     "w": "رِيَالَاتٍ.",
+     "key": "رِيَالَاتٍ",
+     "en": "riyals",
+     "base": "رِيَالٌ",
+     "baseEn": "riyal",
+     "note": "Plural made with ـَات. After the numbers 3 to 10 the thing counted is plural and ends in kasrah (here ـٍ).",
+     "ur": "ریال (جمع)",
+     "root": null,
+     "tr": "riyālātin",
+     "form": "noun (pl.) · counted thing"
+    }
+   ]
+  },
+  {
+   "t": 42.56,
+   "ar": "سَأَلَ الْمُوَظَّفُ: كَمْ رُوبِيَّةً مَعَكَ؟",
+   "en": "The clerk asked, “How many rupees do you have with you?”",
+   "ur": "ملازم نے پوچھا: آپ کے پاس کتنے روپے ہیں؟",
+   "words": [
+    {
+     "w": "سَأَلَ",
+     "key": "سَأَلَ",
+     "en": "asked",
+     "base": "سَأَلَ",
+     "baseEn": "he asked",
+     "note": "Past-tense verb in its basic “he” form, so nothing is added.",
+     "ur": "پوچھا",
+     "root": "س ء ل",
+     "tr": "saʾala",
+     "form": "past verb · he"
+    },
+    {
+     "w": "الْمُوَظَّفُ:",
+     "key": "الْمُوَظَّفُ",
+     "en": "the clerk",
+     "base": "مُوَظَّفٌ",
+     "baseEn": "employee, clerk",
+     "note": "الـ (the) is added at the front. Ḍammah because he is the one speaking.",
+     "ur": "ملازم",
+     "root": "و ظ ف",
+     "tr": "al-muwaẓẓafu",
+     "form": "noun · subject"
+    },
+    {
+     "w": "كَمْ",
+     "key": "كَمْ",
+     "en": "how many?",
+     "base": null,
+     "baseEn": null,
+     "note": "Question word for number. The noun after it is singular and ends in ـًا.",
+     "ur": "کتنے؟",
+     "root": null,
+     "tr": "kam",
+     "form": "question word"
+    },
+    {
+     "w": "رُوبِيَّةً",
+     "key": "رُوبِيَّةً",
+     "en": "rupee",
+     "base": "رُوبِيَّةٌ",
+     "baseEn": "rupee",
+     "note": "After كَمْ (how many?) the noun is singular and ends in ـً.",
+     "ur": "روپیہ",
+     "root": null,
+     "tr": "rūbiyyatan",
+     "form": "noun · after كَمْ"
+    },
+    {
+     "w": "مَعَكَ؟",
+     "key": "مَعَكَ",
+     "en": "with you",
+     "base": null,
+     "baseEn": null,
+     "note": "مَعَ (with) + ـكَ (you, to a man).",
+     "ur": "آپ کے پاس",
+     "root": null,
+     "tr": "maʿaka",
+     "form": "preposition + you (m.)"
+    }
+   ]
+  },
+  {
+   "t": 45.387,
+   "ar": "قَالَ يُوسُفُ: مَعِي عِشْرُونَ أَلْفَ رُوبِيَّةٍ.",
+   "en": "Yusuf said, “I have twenty thousand rupees with me.”",
+   "ur": "یوسف نے کہا: میرے پاس بیس ہزار روپے ہیں۔",
+   "words": [
+    {
+     "w": "قَالَ",
+     "key": "قَالَ",
+     "en": "said",
+     "base": "قَالَ",
+     "baseEn": "he said",
+     "note": "Past-tense verb in its basic “he” form, so nothing is added.",
+     "ur": "کہا",
+     "root": "ق و ل",
+     "tr": "qāla",
+     "form": "past verb · he"
+    },
+    {
+     "w": "يُوسُفُ:",
+     "key": "يُوسُفُ",
+     "en": "Yusuf",
+     "base": null,
+     "baseEn": null,
+     "note": "A man’s name. Names like this take no tanwīn. Ḍammah because he is the one being talked about or doing the action.",
+     "ur": "یوسف",
+     "root": null,
+     "tr": "yūsufu",
+     "form": "name · subject"
+    },
+    {
+     "w": "مَعِي",
+     "key": "مَعِي",
+     "en": "with me",
+     "base": null,
+     "baseEn": null,
+     "note": "مَعَ (with) + ـي (me).",
+     "ur": "میرے پاس",
+     "root": null,
+     "tr": "maʿī",
+     "form": "preposition + me"
+    },
+    {
+     "w": "عِشْرُونَ",
+     "key": "عِشْرُونَ",
+     "en": "twenty",
+     "base": "عِشْرُونَ",
+     "baseEn": "twenty",
+     "note": "The numbers 20, 30, 40 … end in ـُونَ, and the thing counted after them is singular with ـًا.",
+     "ur": "بیس",
+     "root": "ع ش ر",
+     "tr": "ʿishrūna",
+     "form": "number"
+    },
+    {
+     "w": "أَلْفَ",
+     "key": "أَلْفَ",
+     "en": "thousand",
+     "base": "أَلْفٌ",
+     "baseEn": "a thousand",
+     "note": "عِشْرُونَ أَلْفَ رُوبِيَّةٍ = twenty thousand rupees. After أَلْف the thing counted is singular with kasrah.",
+     "ur": "ہزار",
+     "root": "ء ل ف",
+     "tr": "alfa",
+     "form": "number"
+    },
+    {
+     "w": "رُوبِيَّةٍ.",
+     "key": "رُوبِيَّةٍ",
+     "en": "rupee",
+     "base": "رُوبِيَّةٌ",
+     "baseEn": "rupee",
+     "note": "Singular with tanwīn kasrah because it is counted after أَلْف.",
+     "ur": "روپیہ",
+     "root": null,
+     "tr": "rūbiyyatin",
+     "form": "noun · counted thing"
+    }
+   ]
+  },
+  {
+   "t": 48.6,
+   "ar": "عَدَّ الْمُوَظَّفُ النُّقُودَ، ثُمَّ أَعْطَاهُ الرِّيَالَاتِ.",
+   "en": "The clerk counted the money, then gave him the riyals.",
+   "ur": "ملازم نے پیسے گنے، پھر اسے ریال دے دیے۔",
+   "words": [
+    {
+     "w": "عَدَّ",
+     "key": "عَدَّ",
+     "en": "counted",
+     "base": "عَدَّ",
+     "baseEn": "he counted",
+     "note": "Past-tense verb in its basic “he” form.",
+     "ur": "گنا",
+     "root": "ع د د",
+     "tr": "ʿadda",
+     "form": "past verb · he"
+    },
+    {
+     "w": "الْمُوَظَّفُ",
+     "key": "الْمُوَظَّفُ",
+     "en": "the clerk",
+     "base": "مُوَظَّفٌ",
+     "baseEn": "employee, clerk",
+     "note": "الـ (the) is added at the front. Ḍammah because he is the one speaking.",
+     "ur": "ملازم",
+     "root": "و ظ ف",
+     "tr": "al-muwaẓẓafu",
+     "form": "noun · subject"
+    },
+    {
+     "w": "النُّقُودَ،",
+     "key": "النُّقُودَ",
+     "en": "the money",
+     "base": "نَقْدٌ",
+     "baseEn": "cash",
+     "note": "A plural used for “money”. Fatḥah because it is the object.",
+     "ur": "پیسے",
+     "root": "ن ق د",
+     "tr": "an-nuqūda",
+     "form": "noun (pl.) · object"
+    },
+    {
+     "w": "ثُمَّ",
+     "key": "ثُمَّ",
+     "en": "then",
+     "base": null,
+     "baseEn": null,
+     "note": "Joining word: “then, after that”. Its ending never changes.",
+     "ur": "پھر",
+     "root": null,
+     "tr": "thumma",
+     "form": "linking word"
+    },
+    {
+     "w": "أَعْطَاهُ",
+     "key": "أَعْطَاهُ",
+     "en": "gave him",
+     "base": "أَعْطَى",
+     "baseEn": "he gave",
+     "note": "أَعْطَى + ـهُ (him).",
+     "ur": "اسے دیا",
+     "root": "ع ط و",
+     "tr": "aʿṭāhu",
+     "form": "past verb · he + him"
+    },
+    {
+     "w": "الرِّيَالَاتِ.",
+     "key": "الرِّيَالَاتِ",
+     "en": "the riyals",
+     "base": "رِيَالٌ",
+     "baseEn": "riyal",
+     "note": "Plural with ـَات. As the object, this plural takes kasrah instead of fatḥah.",
+     "ur": "ریال (جمع)",
+     "root": null,
+     "tr": "ar-riyālāti",
+     "form": "noun (pl.) · object"
+    }
+   ]
+  },
+  {
+   "t": 52.08,
+   "ar": "سَأَلَ يُوسُفُ: وَهَلْ هُنَا صَرَّافٌ آلِيٌّ؟",
+   "en": "Yusuf asked, “And is there a cash machine here?”",
+   "ur": "یوسف نے پوچھا: اور کیا یہاں اے ٹی ایم ہے؟",
+   "words": [
+    {
+     "w": "سَأَلَ",
+     "key": "سَأَلَ",
+     "en": "asked",
+     "base": "سَأَلَ",
+     "baseEn": "he asked",
+     "note": "Past-tense verb in its basic “he” form, so nothing is added.",
+     "ur": "پوچھا",
+     "root": "س ء ل",
+     "tr": "saʾala",
+     "form": "past verb · he"
+    },
+    {
+     "w": "يُوسُفُ:",
+     "key": "يُوسُفُ",
+     "en": "Yusuf",
+     "base": null,
+     "baseEn": null,
+     "note": "A man’s name. Names like this take no tanwīn. Ḍammah because he is the one being talked about or doing the action.",
+     "ur": "یوسف",
+     "root": null,
+     "tr": "yūsufu",
+     "form": "name · subject"
+    },
+    {
+     "w": "وَهَلْ",
+     "key": "وَهَلْ",
+     "en": "and did…? / and is…?",
+     "base": "هَلْ",
+     "baseEn": "question word",
+     "note": "وَ (and) + هَلْ, the word that turns a sentence into a yes-or-no question.",
+     "ur": "اور کیا",
+     "root": null,
+     "tr": "wa-hal",
+     "form": "and + question word"
+    },
+    {
+     "w": "هُنَا",
+     "key": "هُنَا",
+     "en": "here",
+     "base": null,
+     "baseEn": null,
+     "note": "Points to the place of the speaker. Its ending never changes.",
+     "ur": "یہاں",
+     "root": null,
+     "tr": "hunā",
+     "form": "place word"
+    },
+    {
+     "w": "صَرَّافٌ",
+     "key": "صَرَّافٌ",
+     "en": "a cash machine",
+     "base": "صَرَّافٌ",
+     "baseEn": "money changer; صَرَّافٌ آلِيٌّ = cash machine",
+     "note": "صَرَّافٌ آلِيٌّ = cash machine, ATM (word for word: an automatic money changer).",
+     "ur": "اے ٹی ایم (صَرَّافٌ آلِيٌّ)",
+     "root": "ص ر ف",
+     "tr": "ṣarrāfun",
+     "form": "noun · subject"
+    },
+    {
+     "w": "آلِيٌّ؟",
+     "key": "آلِيٌّ",
+     "en": "automatic",
+     "base": "آلِيٌّ",
+     "baseEn": "automatic",
+     "note": "It describes صَرَّافٌ, so it copies its tanwīn ḍammah.",
+     "ur": "خودکار",
+     "root": "ء و ل",
+     "tr": "āliyyun",
+     "form": "adjective"
+    }
+   ]
+  },
+  {
+   "t": 55.147,
+   "ar": "قَالَ الْمُوَظَّفُ: نَعَمْ، أَمَامَ الْمَكْتَبِ.",
+   "en": "The clerk said, “Yes, in front of the office.”",
+   "ur": "ملازم نے کہا: جی ہاں، دفتر کے سامنے۔",
+   "words": [
+    {
+     "w": "قَالَ",
+     "key": "قَالَ",
+     "en": "said",
+     "base": "قَالَ",
+     "baseEn": "he said",
+     "note": "Past-tense verb in its basic “he” form, so nothing is added.",
+     "ur": "کہا",
+     "root": "ق و ل",
+     "tr": "qāla",
+     "form": "past verb · he"
+    },
+    {
+     "w": "الْمُوَظَّفُ:",
+     "key": "الْمُوَظَّفُ",
+     "en": "the clerk",
+     "base": "مُوَظَّفٌ",
+     "baseEn": "employee, clerk",
+     "note": "الـ (the) is added at the front. Ḍammah because he is the one speaking.",
+     "ur": "ملازم",
+     "root": "و ظ ف",
+     "tr": "al-muwaẓẓafu",
+     "form": "noun · subject"
+    },
+    {
+     "w": "نَعَمْ،",
+     "key": "نَعَمْ",
+     "en": "yes",
+     "base": null,
+     "baseEn": null,
+     "note": "The usual word for “yes”.",
+     "ur": "جی ہاں",
+     "root": null,
+     "tr": "naʿam",
+     "form": "answer word"
+    },
+    {
+     "w": "أَمَامَ",
+     "key": "أَمَامَ",
+     "en": "in front of",
+     "base": null,
+     "baseEn": null,
+     "note": "The noun after it ends in kasrah.",
+     "ur": "کے سامنے",
+     "root": "ء م م",
+     "tr": "amāma",
+     "form": "place word"
+    },
+    {
+     "w": "الْمَكْتَبِ.",
+     "key": "الْمَكْتَبِ",
+     "en": "the office",
+     "base": "مَكْتَبٌ",
+     "baseEn": "office",
+     "note": "الـ (the) is added at the front. Kasrah because it follows a preposition.",
+     "ur": "دفتر",
+     "root": "ك ت ب",
+     "tr": "al-maktabi",
+     "form": "noun · after preposition"
+    }
+   ]
+  },
+  {
+   "t": 58.133,
+   "ar": "اِتَّصَلَ يُوسُفُ بِأُمِّهِ وَقَالَ: نَحْنُ بِخَيْرٍ يَا أُمِّي. اُدْعِي لَنَا.",
+   "en": "Yusuf called his mother and said, “We are fine, mother. Pray for us.”",
+   "ur": "یوسف نے اپنی امی کو فون کیا اور کہا: امی جان، ہم خیریت سے ہیں۔ ہمارے لیے دعا کریں۔",
+   "words": [
+    {
+     "w": "اِتَّصَلَ",
+     "key": "اِتَّصَلَ",
+     "en": "phoned, contacted",
+     "base": "اِتَّصَلَ",
+     "baseEn": "he phoned, contacted",
+     "note": "Past-tense verb in its “he” form. It takes بِـ: اِتَّصَلَ بِـ = he phoned (someone).",
+     "ur": "فون کیا",
+     "root": "و ص ل",
+     "tr": "ittaṣala",
+     "form": "past verb · he"
+    },
+    {
+     "w": "يُوسُفُ",
+     "key": "يُوسُفُ",
+     "en": "Yusuf",
+     "base": null,
+     "baseEn": null,
+     "note": "A man’s name. Names like this take no tanwīn. Ḍammah because he is the one being talked about or doing the action.",
+     "ur": "یوسف",
+     "root": null,
+     "tr": "yūsufu",
+     "form": "name · subject"
+    },
+    {
+     "w": "بِأُمِّهِ",
+     "key": "بِأُمِّهِ",
+     "en": "(called) his mother",
+     "base": "أُمٌّ",
+     "baseEn": "mother",
+     "note": "بِـ + أُمّ + ـهِ (his). The verb اِتَّصَلَ takes بِـ.",
+     "ur": "اپنی امی کو",
+     "root": "ء م م",
+     "tr": "bi-ummihi",
+     "form": "with + noun + his"
+    },
+    {
+     "w": "وَقَالَ:",
+     "key": "وَقَالَ",
+     "en": "and said",
+     "base": "قَالَ",
+     "baseEn": "he said",
+     "note": "وَ (and) is joined to the front of قَالَ.",
+     "ur": "اور کہا",
+     "root": "ق و ل",
+     "tr": "wa-qāla",
+     "form": "and + past verb · he"
+    },
+    {
+     "w": "نَحْنُ",
+     "key": "نَحْنُ",
+     "en": "we",
+     "base": null,
+     "baseEn": null,
+     "note": "The pronoun “we”. Its ending never changes.",
+     "ur": "ہم",
+     "root": null,
+     "tr": "naḥnu",
+     "form": "pronoun"
+    },
+    {
+     "w": "بِخَيْرٍ",
+     "key": "بِخَيْرٍ",
+     "en": "well, fine",
+     "base": "خَيْرٌ",
+     "baseEn": "good",
+     "note": "بِـ (with) + خَيْر. أَنَا بِخَيْرٍ = I am fine.",
+     "ur": "خیریت سے",
+     "root": "خ ي ر",
+     "tr": "bi-khayrin",
+     "form": "with + noun"
+    },
+    {
+     "w": "يَا",
+     "key": "يَا",
+     "en": "O … (calling someone)",
+     "base": null,
+     "baseEn": null,
+     "note": "Calling word placed before the person you are speaking to.",
+     "ur": "اے",
+     "root": null,
+     "tr": "yā",
+     "form": "calling word"
+    },
+    {
+     "w": "أُمِّي.",
+     "key": "أُمِّي",
+     "en": "my mother",
+     "base": "أُمٌّ",
+     "baseEn": "mother",
+     "note": "أُمّ + ـِي (my).",
+     "ur": "میری امی",
+     "root": "ء م م",
+     "tr": "ummī",
+     "form": "noun + my · called"
+    },
+    {
+     "w": "اُدْعِي",
+     "key": "اُدْعِي",
+     "en": "pray, make duʿa (to a woman)",
+     "base": "دَعَا",
+     "baseEn": "he called, he made duʿa",
+     "note": "A command to one woman; the ـِي at the end shows that.",
+     "ur": "دعا کریں",
+     "root": "د ع و",
+     "tr": "udʿī",
+     "form": "command · you (f.)"
+    },
+    {
+     "w": "لَنَا.",
+     "key": "لَنَا",
+     "en": "for us",
+     "base": null,
+     "baseEn": null,
+     "note": "لِـ (for) + ـنَا (us).",
+     "ur": "ہمارے لیے",
+     "root": null,
+     "tr": "lanā",
+     "form": "preposition + us"
+    }
+   ]
+  }
+ ],
+ "scenes": [],
+ "vocab": [
+  {
+   "ar": "هَاتِفٌ",
+   "en": "phone"
+  },
+  {
+   "ar": "مَحَلٌّ",
+   "en": "shop"
+  },
+  {
+   "ar": "شَرِيحَةٌ",
+   "en": "SIM card"
+  },
+  {
+   "ar": "شَهْرٌ",
+   "en": "month"
+  },
+  {
+   "ar": "نُقُودٌ",
+   "en": "money"
+  },
+  {
+   "ar": "مَكْتَبُ الصَّرَافَةِ",
+   "en": "money exchange office"
+  },
+  {
+   "ar": "رُوبِيَّةٌ",
+   "en": "rupee"
+  },
+  {
+   "ar": "أَلْفٌ",
+   "en": "thousand"
+  },
+  {
+   "ar": "صَرَّافٌ آلِيٌّ",
+   "en": "cash machine (ATM)"
+  },
+  {
+   "ar": "أَعْطِنِي",
+   "en": "give me"
+  },
+  {
+   "ar": "اِتَّصَلَ بِـ",
+   "en": "he phoned"
+  },
+  {
+   "ar": "أُمٌّ",
+   "en": "mother"
+  }
+ ],
+ "questions": [
+  {
+   "ar": "مَاذَا اشْتَرَى يُوسُفُ مِنَ الْمَحَلِّ؟",
+   "words": [
+    {
+     "w": "مَاذَا",
+     "key": "مَاذَا",
+     "en": "what? (before a verb)",
+     "base": null,
+     "baseEn": null,
+     "note": "Question word, used before a verb.",
+     "ur": "کیا",
+     "root": null,
+     "tr": "mādhā",
+     "form": "question word"
+    },
+    {
+     "w": "اشْتَرَى",
+     "key": "اشْتَرَى",
+     "en": "bought",
+     "base": "اِشْتَرَى",
+     "baseEn": "he bought",
+     "note": "Past-tense verb in its “he” form. Its first alif is not pronounced after another word.",
+     "ur": "خریدا",
+     "root": "ش ر ي",
+     "tr": "ishtarā",
+     "form": "past verb · he"
+    },
+    {
+     "w": "يُوسُفُ",
+     "key": "يُوسُفُ",
+     "en": "Yusuf",
+     "base": null,
+     "baseEn": null,
+     "note": "A man’s name. Names like this take no tanwīn. Ḍammah because he is the one being talked about or doing the action.",
+     "ur": "یوسف",
+     "root": null,
+     "tr": "yūsufu",
+     "form": "name · subject"
+    },
+    {
+     "w": "مِنَ",
+     "key": "مِنَ",
+     "en": "from",
+     "base": null,
+     "baseEn": null,
+     "note": "The preposition مِنْ. Its end becomes ـَ only to join smoothly to الـ in the next word.",
+     "ur": "سے",
+     "root": null,
+     "tr": "mina",
+     "form": "preposition"
+    },
+    {
+     "w": "الْمَحَلِّ؟",
+     "key": "الْمَحَلِّ",
+     "en": "the shop",
+     "base": "مَحَلٌّ",
+     "baseEn": "shop",
+     "note": "الـ (the) is added at the front. Kasrah because it follows a preposition.",
+     "ur": "دکان",
+     "root": "ح ل ل",
+     "tr": "al-maḥalli",
+     "form": "noun · after preposition"
+    }
+   ],
+   "clip": "audio/q-s10-13.mp3",
+   "from": 27.06,
+   "to": 29.44,
+   "options": [
+    "شَرِيحَةً",
+    "هَاتِفًا",
+    "حَقِيبَةً",
+    "دَوَاءً"
+   ],
+   "answer": 0,
+   "explain": "The question: “What did Yusuf buy from the shop?” أُرِيدُ شَرِيحَةً لِهَاتِفِي: I would like a SIM card for my phone."
+  },
+  {
+   "ar": "بِكَمِ الشَّرِيحَةُ؟",
+   "words": [
+    {
+     "w": "بِكَمِ",
+     "key": "بِكَمِ",
+     "en": "for how much?",
+     "base": null,
+     "baseEn": null,
+     "note": "بِـ (for) + كَمْ (how much). The small kasrah at the end only joins it smoothly to الـ in the next word.",
+     "ur": "کتنے کا؟",
+     "root": null,
+     "tr": "bi-kami",
+     "form": "question word"
+    },
+    {
+     "w": "الشَّرِيحَةُ؟",
+     "key": "الشَّرِيحَةُ",
+     "en": "the SIM card",
+     "base": "شَرِيحَةٌ",
+     "baseEn": "SIM card; slice",
+     "note": "الـ (the) is added at the front. Ḍammah because it is the thing being talked about.",
+     "ur": "سِم کارڈ",
+     "root": "ش ر ح",
+     "tr": "ash-sharīḥatu",
+     "form": "noun · subject"
+    }
+   ],
+   "clip": "audio/q-s10-13.mp3",
+   "from": 29.5,
+   "to": 30.88,
+   "options": [
+    "بِعِشْرِينَ رِيَالًا",
+    "بِثَلَاثِينَ رِيَالًا",
+    "بِأَرْبَعِينَ رِيَالًا",
+    "بِخَمْسِينَ رِيَالًا"
+   ],
+   "answer": 2,
+   "explain": "The question: “How much is the SIM card?” بِأَرْبَعِينَ رِيَالًا: forty riyals."
+  },
+  {
+   "ar": "مَاذَا طَلَبَ الْبَائِعُ مِنْ يُوسُفَ؟",
+   "words": [
+    {
+     "w": "مَاذَا",
+     "key": "مَاذَا",
+     "en": "what? (before a verb)",
+     "base": null,
+     "baseEn": null,
+     "note": "Question word, used before a verb.",
+     "ur": "کیا",
+     "root": null,
+     "tr": "mādhā",
+     "form": "question word"
+    },
+    {
+     "w": "طَلَبَ",
+     "key": "طَلَبَ",
+     "en": "ordered, asked for",
+     "base": "طَلَبَ",
+     "baseEn": "he asked for, ordered",
+     "note": "Past-tense verb in its basic “he” form, so nothing is added.",
+     "ur": "منگوایا",
+     "root": "ط ل ب",
+     "tr": "ṭalaba",
+     "form": "past verb · he"
+    },
+    {
+     "w": "الْبَائِعُ",
+     "key": "الْبَائِعُ",
+     "en": "the seller",
+     "base": "بَائِعٌ",
+     "baseEn": "seller, shopkeeper",
+     "note": "الـ (the) is added at the front. Ḍammah because he is the one speaking.",
+     "ur": "دکاندار",
+     "root": "ب ي ع",
+     "tr": "al-bāʾiʿu",
+     "form": "noun · subject"
+    },
+    {
+     "w": "مِنْ",
+     "key": "مِنْ",
+     "en": "from",
+     "base": null,
+     "baseEn": null,
+     "note": "Preposition. The noun after it ends in kasrah.",
+     "ur": "سے",
+     "root": null,
+     "tr": "min",
+     "form": "preposition"
+    },
+    {
+     "w": "يُوسُفَ؟",
+     "key": "يُوسُفَ",
+     "en": "Yusuf",
+     "base": null,
+     "baseEn": null,
+     "note": "Names like this take fatḥah instead of kasrah, and also when they are the object.",
+     "ur": "یوسف",
+     "root": null,
+     "tr": "yūsufa",
+     "form": "name"
+    }
+   ],
+   "clip": "audio/q-s10-13.mp3",
+   "from": 30.9,
+   "to": 33.28,
+   "options": [
+    "الْمِفْتَاحَ",
+    "جَوَازَ السَّفَرِ",
+    "الْحَقِيبَةَ",
+    "الْهَاتِفَ"
+   ],
+   "answer": 1,
+   "explain": "The question: “What did the seller ask Yusuf for?” أَعْطِنِي جَوَازَ السَّفَرِ: give me the passport."
+  },
+  {
+   "ar": "أَيْنَ مَكْتَبُ الصَّرَافَةِ؟",
+   "words": [
+    {
+     "w": "أَيْنَ",
+     "key": "أَيْنَ",
+     "en": "where?",
+     "base": null,
+     "baseEn": null,
+     "note": "Question word. Its ending never changes.",
+     "ur": "کہاں",
+     "root": null,
+     "tr": "ayna",
+     "form": "question word"
+    },
+    {
+     "w": "مَكْتَبُ",
+     "key": "مَكْتَبُ",
+     "en": "the office of",
+     "base": "مَكْتَبٌ",
+     "baseEn": "office",
+     "note": "No tanwīn because it is the first word of a pair: مَكْتَبُ الصَّرَافَةِ = the money exchange office.",
+     "ur": "دفتر",
+     "root": "ك ت ب",
+     "tr": "maktabu",
+     "form": "noun · first of a pair"
+    },
+    {
+     "w": "الصَّرَافَةِ؟",
+     "key": "الصَّرَافَةِ",
+     "en": "money exchange",
+     "base": "صَرَافَةٌ",
+     "baseEn": "money exchange",
+     "note": "Kasrah because it is the second word of a pair.",
+     "ur": "منی ایکسچینج",
+     "root": "ص ر ف",
+     "tr": "aṣ-ṣarāfati",
+     "form": "noun · second of a pair"
+    }
+   ],
+   "clip": "audio/q-s10-13.mp3",
+   "from": 33.3,
+   "to": 35.04,
+   "options": [
+    "فِي الْفُنْدُقِ",
+    "بِجَانِبِ الْحَرَمِ",
+    "فِي الْمَطَارِ",
+    "فِي آخِرِ الشَّارِعِ"
+   ],
+   "answer": 3,
+   "explain": "The question: “Where is the money exchange office?” فِي آخِرِ هٰذَا الشَّارِعِ: at the end of this street."
+  },
+  {
+   "ar": "بِمَنِ اتَّصَلَ يُوسُفُ؟",
+   "words": [
+    {
+     "w": "بِمَنِ",
+     "key": "بِمَنِ",
+     "en": "(with) whom?",
+     "base": null,
+     "baseEn": null,
+     "note": "بِـ + مَنْ (who). The kasrah at the end only joins it to the next word. بِمَنِ اتَّصَلَ = whom did he call?",
+     "ur": "کس کو؟",
+     "root": null,
+     "tr": "bi-mani",
+     "form": "with + question word"
+    },
+    {
+     "w": "اتَّصَلَ",
+     "key": "اتَّصَلَ",
+     "en": "phoned, contacted",
+     "base": "اِتَّصَلَ",
+     "baseEn": "he phoned, contacted",
+     "note": "Past-tense verb in its “he” form. Its first alif is not pronounced after another word.",
+     "ur": "فون کیا",
+     "root": "و ص ل",
+     "tr": "ittaṣala",
+     "form": "past verb · he"
+    },
+    {
+     "w": "يُوسُفُ؟",
+     "key": "يُوسُفُ",
+     "en": "Yusuf",
+     "base": null,
+     "baseEn": null,
+     "note": "A man’s name. Names like this take no tanwīn. Ḍammah because he is the one being talked about or doing the action.",
+     "ur": "یوسف",
+     "root": null,
+     "tr": "yūsufu",
+     "form": "name · subject"
+    }
+   ],
+   "clip": "audio/q-s10-13.mp3",
+   "from": 35.1,
+   "to": 36.56,
+   "options": [
+    "بِأُمِّهِ",
+    "بِأَبِيهِ",
+    "بِالسَّائِقِ",
+    "بِالْمُوَظَّفِ"
+   ],
+   "answer": 0,
+   "explain": "The question: “Whom did Yusuf call?” اِتَّصَلَ يُوسُفُ بِأُمِّهِ: Yusuf called his mother."
+  }
+ ],
+ "sayIt": "Say aloud: أُرِيدُ شَرِيحَةً لِهَاتِفِي. (I would like a SIM card for my phone.) Then ask: أَيْنَ أُغَيِّرُ النُّقُودَ؟ (Where can I change money?)"
+}

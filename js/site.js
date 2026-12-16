@@ -1251,7 +1251,14 @@
       var STORIES = [
         ['The lion and the mouse', 'الْأَسَدُ وَالْفَأْرُ', 'Easy', 18], ['The thirsty crow', 'الْغُرَابُ الْعَطْشَانُ', 'Easy', 14],
         ['The shepherd boy and the wolf', 'الرَّاعِي وَالذِّئْبُ', 'Medium', 16], ['Juha, his son and the donkey', 'جُحَا وَابْنُهُ وَالْحِمَارُ', 'Medium', 16],
-        ['Sami’s match', 'مُبَارَاةُ سَامِي', 'Medium', 14], ['The rabbit and the tortoise', 'الْأَرْنَبُ وَالسُّلَحْفَاةُ', 'Easy', 15]
+        ['Sami’s match', 'مُبَارَاةُ سَامِي', 'Medium', 14], ['The rabbit and the tortoise', 'الْأَرْنَبُ وَالسُّلَحْفَاةُ', 'Easy', 15],
+        ['Yusuf’s Umrah', 'عُمْرَةُ يُوسُفَ', 'Medium', 22],
+        ['A visit to Madinah', 'زِيَارَةُ الْمَدِينَةِ', 'Medium', 19],
+        ['Lunch at the restaurant', 'الْغَدَاءُ فِي الْمَطْعَمِ', 'Easy', 17],
+        ['At the airport', 'فِي الْمَطَارِ', 'Easy', 17],
+        ['At the hotel', 'فِي الْفُنْدُقِ', 'Medium', 16],
+        ['Where is my father?', 'أَيْنَ أَبِي؟', 'Medium', 17],
+        ['Phone and money', 'الْهَاتِفُ وَالنُّقُودُ', 'Medium', 17]
       ];
       var readOf = function (k) {
         var best = null;

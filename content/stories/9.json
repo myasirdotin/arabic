@@ -1,0 +1,1851 @@
+{
+ "id": 9,
+ "title": "Lunch at the restaurant",
+ "titleAr": "الْغَدَاءُ فِي الْمَطْعَمِ",
+ "intro": "Yusuf and his father look for cheap food. Listen for أَيْنَ أَجِدُ (where can I find), عِنْدَنَا (we have) and الْحِسَاب (the bill). The recording for this story is being added; until it is here, the play buttons stay silent.",
+ "audio": "audio/s9.mp3",
+ "lines": [
+  {
+   "t": 0,
+   "ar": "بَعْدَ صَلَاةِ الظُّهْرِ قَالَ الْأَبُ: أَنَا جَائِعٌ يَا يُوسُفُ.",
+   "en": "After the Dhuhr prayer the father said, “I am hungry, Yusuf.”",
+   "ur": "ظہر کی نماز کے بعد ابو نے کہا: یوسف، مجھے بھوک لگی ہے۔",
+   "words": [
+    {
+     "w": "بَعْدَ",
+     "key": "بَعْدَ",
+     "en": "after",
+     "base": null,
+     "baseEn": null,
+     "note": "A time word. The noun after it ends in kasrah.",
+     "ur": "کے بعد",
+     "root": null,
+     "tr": "baʿda",
+     "form": "time word"
+    },
+    {
+     "w": "صَلَاةِ",
+     "key": "صَلَاةِ",
+     "en": "the prayer of",
+     "base": "صَلَاةٌ",
+     "baseEn": "prayer",
+     "note": "Kasrah because it follows قَبْلَ or بَعْدَ. No tanwīn because it is the first word of a pair: صَلَاةِ الظُّهْرِ.",
+     "ur": "نماز",
+     "root": "ص ل و",
+     "tr": "ṣalāti",
+     "form": "noun · first of a pair"
+    },
+    {
+     "w": "الظُّهْرِ",
+     "key": "الظُّهْرِ",
+     "en": "Dhuhr, midday",
+     "base": "ظُهْرٌ",
+     "baseEn": "midday",
+     "note": "صَلَاةُ الظُّهْرِ = the midday prayer. Kasrah because it is the second word of a pair.",
+     "ur": "ظہر",
+     "root": "ظ ه ر",
+     "tr": "aẓ-ẓuhri",
+     "form": "noun · second of a pair"
+    },
+    {
+     "w": "قَالَ",
+     "key": "قَالَ",
+     "en": "said",
+     "base": "قَالَ",
+     "baseEn": "he said",
+     "note": "Past-tense verb in its basic “he” form, so nothing is added.",
+     "ur": "کہا",
+     "root": "ق و ل",
+     "tr": "qāla",
+     "form": "past verb · he"
+    },
+    {
+     "w": "الْأَبُ:",
+     "key": "الْأَبُ",
+     "en": "the father",
+     "base": "أَبٌ",
+     "baseEn": "father",
+     "note": "الـ (the) is added at the front. It ends in ḍammah (ـُ) because it is the one doing the action, or the thing being talked about.",
+     "ur": "ابو، والد",
+     "root": "ء ب و",
+     "tr": "al-abu",
+     "form": "noun · subject"
+    },
+    {
+     "w": "أَنَا",
+     "key": "أَنَا",
+     "en": "I",
+     "base": null,
+     "baseEn": null,
+     "note": "Pronoun. Its ending never changes.",
+     "ur": "میں",
+     "root": null,
+     "tr": "anā",
+     "form": "pronoun"
+    },
+    {
+     "w": "جَائِعٌ",
+     "key": "جَائِعٌ",
+     "en": "hungry",
+     "base": "جَائِعٌ",
+     "baseEn": "hungry",
+     "note": "It tells us about أَنَا, so it ends in tanwīn ḍammah (ـٌ). A woman says جَائِعَةٌ.",
+     "ur": "بھوکا",
+     "root": "ج و ع",
+     "tr": "jāʾiʿun",
+     "form": "adjective · what is said about it"
+    },
+    {
+     "w": "يَا",
+     "key": "يَا",
+     "en": "O … (calling someone)",
+     "base": null,
+     "baseEn": null,
+     "note": "Calling word placed before the person you are speaking to.",
+     "ur": "اے",
+     "root": null,
+     "tr": "yā",
+     "form": "calling word"
+    },
+    {
+     "w": "يُوسُفُ.",
+     "key": "يُوسُفُ",
+     "en": "Yusuf",
+     "base": null,
+     "baseEn": null,
+     "note": "A man’s name. Names like this take no tanwīn. Ḍammah because he is the one being talked about or doing the action.",
+     "ur": "یوسف",
+     "root": null,
+     "tr": "yūsufu",
+     "form": "name · subject"
+    }
+   ]
+  },
+  {
+   "t": 4.64,
+   "ar": "قَالَ يُوسُفُ: وَأَنَا أَيْضًا. أُرِيدُ أَنْ أَتَغَدَّى.",
+   "en": "Yusuf said, “Me too. I want to have lunch.”",
+   "ur": "یوسف نے کہا: مجھے بھی۔ میں دوپہر کا کھانا کھانا چاہتا ہوں۔",
+   "words": [
+    {
+     "w": "قَالَ",
+     "key": "قَالَ",
+     "en": "said",
+     "base": "قَالَ",
+     "baseEn": "he said",
+     "note": "Past-tense verb in its basic “he” form, so nothing is added.",
+     "ur": "کہا",
+     "root": "ق و ل",
+     "tr": "qāla",
+     "form": "past verb · he"
+    },
+    {
+     "w": "يُوسُفُ:",
+     "key": "يُوسُفُ",
+     "en": "Yusuf",
+     "base": null,
+     "baseEn": null,
+     "note": "A man’s name. Names like this take no tanwīn. Ḍammah because he is the one being talked about or doing the action.",
+     "ur": "یوسف",
+     "root": null,
+     "tr": "yūsufu",
+     "form": "name · subject"
+    },
+    {
+     "w": "وَأَنَا",
+     "key": "وَأَنَا",
+     "en": "and I",
+     "base": "أَنَا",
+     "baseEn": "I",
+     "note": "وَ (and) is joined to the front of أَنَا.",
+     "ur": "اور میں",
+     "root": null,
+     "tr": "wa-anā",
+     "form": "and + pronoun"
+    },
+    {
+     "w": "أَيْضًا.",
+     "key": "أَيْضًا",
+     "en": "also, too",
+     "base": null,
+     "baseEn": null,
+     "note": "A fixed word; it always ends in ـًا.",
+     "ur": "بھی",
+     "root": null,
+     "tr": "ayḍan",
+     "form": "adverb"
+    },
+    {
+     "w": "أُرِيدُ",
+     "key": "أُرِيدُ",
+     "en": "I want",
+     "base": "أَرَادَ",
+     "baseEn": "he wanted",
+     "note": "Present tense. The أُ at the front means “I”.",
+     "ur": "میں چاہتا ہوں",
+     "root": "ر و د",
+     "tr": "urīdu",
+     "form": "present verb · I"
+    },
+    {
+     "w": "أَنْ",
+     "key": "أَنْ",
+     "en": "that (links to a verb)",
+     "base": null,
+     "baseEn": null,
+     "note": "Links two parts of a sentence: بَعْدَ أَنْ خَرَجَ = “after he came out”.",
+     "ur": "کہ",
+     "root": null,
+     "tr": "an",
+     "form": "linking word before a verb"
+    },
+    {
+     "w": "أَتَغَدَّى.",
+     "key": "أَتَغَدَّى",
+     "en": "I have lunch",
+     "base": "تَغَدَّى",
+     "baseEn": "he had lunch",
+     "note": "Present tense with أَ (I). It ends in ـَى, so nothing changes after أَنْ.",
+     "ur": "میں دوپہر کا کھانا کھاؤں",
+     "root": "غ د و",
+     "tr": "ataghaddā",
+     "form": "present verb · I, after أَنْ"
+    }
+   ]
+  },
+  {
+   "t": 8.84,
+   "ar": "سَأَلَ يُوسُفُ رَجُلًا: لَوْ سَمَحْتَ، أَيْنَ أَجِدُ طَعَامًا رَخِيصًا؟",
+   "en": "Yusuf asked a man, “Excuse me, where can I find cheap food?”",
+   "ur": "یوسف نے ایک آدمی سے پوچھا: معاف کیجیے، سستا کھانا کہاں ملے گا؟",
+   "words": [
+    {
+     "w": "سَأَلَ",
+     "key": "سَأَلَ",
+     "en": "asked",
+     "base": "سَأَلَ",
+     "baseEn": "he asked",
+     "note": "Past-tense verb in its basic “he” form, so nothing is added.",
+     "ur": "پوچھا",
+     "root": "س ء ل",
+     "tr": "saʾala",
+     "form": "past verb · he"
+    },
+    {
+     "w": "يُوسُفُ",
+     "key": "يُوسُفُ",
+     "en": "Yusuf",
+     "base": null,
+     "baseEn": null,
+     "note": "A man’s name. Names like this take no tanwīn. Ḍammah because he is the one being talked about or doing the action.",
+     "ur": "یوسف",
+     "root": null,
+     "tr": "yūsufu",
+     "form": "name · subject"
+    },
+    {
+     "w": "رَجُلًا:",
+     "key": "رَجُلًا",
+     "en": "a man",
+     "base": "رَجُلٌ",
+     "baseEn": "man",
+     "note": "It has no الـ, so it means “a man”. It ends in ـًا because he is the one who was asked.",
+     "ur": "ایک آدمی سے",
+     "root": "ر ج ل",
+     "tr": "rajulan",
+     "form": "noun · object"
+    },
+    {
+     "w": "لَوْ",
+     "key": "لَوْ",
+     "en": "if",
+     "base": null,
+     "baseEn": null,
+     "note": "لَوْ سَمَحْتَ = “if you permit”: the polite way to say “excuse me” or “please”.",
+     "ur": "اگر",
+     "root": null,
+     "tr": "law",
+     "form": "linking word"
+    },
+    {
+     "w": "سَمَحْتَ،",
+     "key": "سَمَحْتَ",
+     "en": "you permitted",
+     "base": "سَمَحَ",
+     "baseEn": "he permitted",
+     "note": "Past tense. The ـْتَ at the end means “you” (to a man).",
+     "ur": "آپ اجازت دیں",
+     "root": "س م ح",
+     "tr": "samaḥta",
+     "form": "past verb · you (m.)"
+    },
+    {
+     "w": "أَيْنَ",
+     "key": "أَيْنَ",
+     "en": "where?",
+     "base": null,
+     "baseEn": null,
+     "note": "Question word. Its ending never changes.",
+     "ur": "کہاں",
+     "root": null,
+     "tr": "ayna",
+     "form": "question word"
+    },
+    {
+     "w": "أَجِدُ",
+     "key": "أَجِدُ",
+     "en": "I find",
+     "base": "وَجَدَ",
+     "baseEn": "he found",
+     "note": "Present tense. The أَ at the front means “I”. أَيْنَ أَجِدُ = where can I find?",
+     "ur": "مجھے ملے گا / میں پاؤں",
+     "root": "و ج د",
+     "tr": "ajidu",
+     "form": "present verb · I"
+    },
+    {
+     "w": "طَعَامًا",
+     "key": "طَعَامًا",
+     "en": "food",
+     "base": "طَعَامٌ",
+     "baseEn": "food",
+     "note": "No الـ, so “(some) food”. It ends in ـًا because it is the thing being looked for.",
+     "ur": "کھانا",
+     "root": "ط ع م",
+     "tr": "ṭaʿāman",
+     "form": "noun · object"
+    },
+    {
+     "w": "رَخِيصًا؟",
+     "key": "رَخِيصًا",
+     "en": "cheap",
+     "base": "رَخِيصٌ",
+     "baseEn": "cheap",
+     "note": "It describes طَعَامًا, so it copies its ـًا.",
+     "ur": "سستا",
+     "root": "ر خ ص",
+     "tr": "rakhīṣan",
+     "form": "adjective"
+    }
+   ]
+  },
+  {
+   "t": 14.027,
+   "ar": "قَالَ الرَّجُلُ: هُنَاكَ مَطْعَمٌ جَيِّدٌ وَرَخِيصٌ، خَلْفَ هٰذَا الْفُنْدُقِ.",
+   "en": "The man said, “There is a good, cheap restaurant behind this hotel.”",
+   "ur": "آدمی نے کہا: وہاں ایک اچھا اور سستا ریستوران ہے، اس ہوٹل کے پیچھے۔",
+   "words": [
+    {
+     "w": "قَالَ",
+     "key": "قَالَ",
+     "en": "said",
+     "base": "قَالَ",
+     "baseEn": "he said",
+     "note": "Past-tense verb in its basic “he” form, so nothing is added.",
+     "ur": "کہا",
+     "root": "ق و ل",
+     "tr": "qāla",
+     "form": "past verb · he"
+    },
+    {
+     "w": "الرَّجُلُ:",
+     "key": "الرَّجُلُ",
+     "en": "the man",
+     "base": "رَجُلٌ",
+     "baseEn": "man",
+     "note": "الـ (the) is added at the front. It ends in ḍammah (ـُ) because it is the one doing the action, or the thing being asked about.",
+     "ur": "آدمی",
+     "root": "ر ج ل",
+     "tr": "ar-rajulu",
+     "form": "noun · subject"
+    },
+    {
+     "w": "هُنَاكَ",
+     "key": "هُنَاكَ",
+     "en": "there, over there",
+     "base": null,
+     "baseEn": null,
+     "note": "Points to a place away from the speaker. Its ending never changes.",
+     "ur": "وہاں",
+     "root": null,
+     "tr": "hunāka",
+     "form": "place word"
+    },
+    {
+     "w": "مَطْعَمٌ",
+     "key": "مَطْعَمٌ",
+     "en": "a restaurant",
+     "base": "مَطْعَمٌ",
+     "baseEn": "restaurant",
+     "note": "No الـ, so “a restaurant”. هُنَاكَ مَطْعَمٌ = there is a restaurant.",
+     "ur": "ایک ریستوران",
+     "root": "ط ع م",
+     "tr": "maṭʿamun",
+     "form": "noun · subject"
+    },
+    {
+     "w": "جَيِّدٌ",
+     "key": "جَيِّدٌ",
+     "en": "good",
+     "base": "جَيِّدٌ",
+     "baseEn": "good",
+     "note": "It describes مَطْعَمٌ, so it copies its tanwīn ḍammah.",
+     "ur": "اچھا",
+     "root": "ج و د",
+     "tr": "jayyidun",
+     "form": "adjective"
+    },
+    {
+     "w": "وَرَخِيصٌ،",
+     "key": "وَرَخِيصٌ",
+     "en": "and cheap",
+     "base": "رَخِيصٌ",
+     "baseEn": "cheap",
+     "note": "وَ (and) + رَخِيص.",
+     "ur": "اور سستا",
+     "root": "ر خ ص",
+     "tr": "wa-rakhīṣun",
+     "form": "and + adjective"
+    },
+    {
+     "w": "خَلْفَ",
+     "key": "خَلْفَ",
+     "en": "behind",
+     "base": null,
+     "baseEn": null,
+     "note": "The noun after it ends in kasrah.",
+     "ur": "کے پیچھے",
+     "root": "خ ل ف",
+     "tr": "khalfa",
+     "form": "place word"
+    },
+    {
+     "w": "هٰذَا",
+     "key": "هٰذَا",
+     "en": "this",
+     "base": null,
+     "baseEn": null,
+     "note": "Pointing word for something near (masculine). Its ending never changes.",
+     "ur": "یہ",
+     "root": null,
+     "tr": "hādhā",
+     "form": "pointing word (m.)"
+    },
+    {
+     "w": "الْفُنْدُقِ.",
+     "key": "الْفُنْدُقِ",
+     "en": "the hotel",
+     "base": "فُنْدُقٌ",
+     "baseEn": "hotel",
+     "note": "الـ (the) is added at the front. Kasrah because it follows a preposition.",
+     "ur": "ہوٹل",
+     "root": null,
+     "tr": "al-funduqi",
+     "form": "noun · after preposition"
+    }
+   ]
+  },
+  {
+   "t": 19.48,
+   "ar": "دَخَلَا الْمَطْعَمَ وَجَلَسَا.",
+   "en": "They went into the restaurant and sat down.",
+   "ur": "وہ دونوں ریستوران میں داخل ہوئے اور بیٹھ گئے۔",
+   "words": [
+    {
+     "w": "دَخَلَا",
+     "key": "دَخَلَا",
+     "en": "they (two) entered",
+     "base": "دَخَلَ",
+     "baseEn": "he entered",
+     "note": "Past tense. The ـَا at the end means two people did it.",
+     "ur": "وہ دونوں داخل ہوئے",
+     "root": "د خ ل",
+     "tr": "dakhalā",
+     "form": "past verb · they two"
+    },
+    {
+     "w": "الْمَطْعَمَ",
+     "key": "الْمَطْعَمَ",
+     "en": "the restaurant",
+     "base": "مَطْعَمٌ",
+     "baseEn": "restaurant",
+     "note": "الـ (the) is added at the front. Fatḥah because it is the place they entered (object).",
+     "ur": "ریستوران",
+     "root": "ط ع م",
+     "tr": "al-maṭʿama",
+     "form": "noun · object"
+    },
+    {
+     "w": "وَجَلَسَا.",
+     "key": "وَجَلَسَا",
+     "en": "and they (two) sat",
+     "base": "جَلَسَ",
+     "baseEn": "he sat",
+     "note": "وَ (and) + جَلَسَا. The ـَا at the end means two people.",
+     "ur": "اور وہ دونوں بیٹھ گئے",
+     "root": "ج ل س",
+     "tr": "wa-jalasā",
+     "form": "and + past verb · they two"
+    }
+   ]
+  },
+  {
+   "t": 21.68,
+   "ar": "قَالَ النَّادِلُ: أَهْلًا وَسَهْلًا. مَاذَا تَطْلُبَانِ؟",
+   "en": "The waiter said, “Welcome. What would you like to order?”",
+   "ur": "ویٹر نے کہا: خوش آمدید۔ آپ دونوں کیا منگوائیں گے؟",
+   "words": [
+    {
+     "w": "قَالَ",
+     "key": "قَالَ",
+     "en": "said",
+     "base": "قَالَ",
+     "baseEn": "he said",
+     "note": "Past-tense verb in its basic “he” form, so nothing is added.",
+     "ur": "کہا",
+     "root": "ق و ل",
+     "tr": "qāla",
+     "form": "past verb · he"
+    },
+    {
+     "w": "النَّادِلُ:",
+     "key": "النَّادِلُ",
+     "en": "the waiter",
+     "base": "نَادِلٌ",
+     "baseEn": "waiter",
+     "note": "الـ (the) is added at the front. Ḍammah because he is the one speaking.",
+     "ur": "ویٹر",
+     "root": "ن د ل",
+     "tr": "an-nādilu",
+     "form": "noun · subject"
+    },
+    {
+     "w": "أَهْلًا",
+     "key": "أَهْلًا",
+     "en": "welcome",
+     "base": null,
+     "baseEn": null,
+     "note": "أَهْلًا وَسَهْلًا = welcome. A fixed greeting.",
+     "ur": "خوش آمدید",
+     "root": "ء ه ل",
+     "tr": "ahlan",
+     "form": "greeting"
+    },
+    {
+     "w": "وَسَهْلًا.",
+     "key": "وَسَهْلًا",
+     "en": "(and) welcome",
+     "base": null,
+     "baseEn": null,
+     "note": "The second half of the greeting أَهْلًا وَسَهْلًا.",
+     "ur": "خوش آمدید",
+     "root": "س ه ل",
+     "tr": "wa-sahlan",
+     "form": "greeting"
+    },
+    {
+     "w": "مَاذَا",
+     "key": "مَاذَا",
+     "en": "what? (before a verb)",
+     "base": null,
+     "baseEn": null,
+     "note": "Question word, used before a verb.",
+     "ur": "کیا",
+     "root": null,
+     "tr": "mādhā",
+     "form": "question word"
+    },
+    {
+     "w": "تَطْلُبَانِ؟",
+     "key": "تَطْلُبَانِ",
+     "en": "you (two) order",
+     "base": "طَلَبَ",
+     "baseEn": "he asked for, ordered",
+     "note": "Present tense. تَـ at the front and ـَانِ at the end = “you two”.",
+     "ur": "آپ دونوں منگواتے ہیں",
+     "root": "ط ل ب",
+     "tr": "taṭlubāni",
+     "form": "present verb · you two"
+    }
+   ]
+  },
+  {
+   "t": 25.467,
+   "ar": "قَالَ يُوسُفُ: مَاذَا عِنْدَكُمُ الْيَوْمَ؟",
+   "en": "Yusuf said, “What do you have today?”",
+   "ur": "یوسف نے کہا: آج آپ کے پاس کیا ہے؟",
+   "words": [
+    {
+     "w": "قَالَ",
+     "key": "قَالَ",
+     "en": "said",
+     "base": "قَالَ",
+     "baseEn": "he said",
+     "note": "Past-tense verb in its basic “he” form, so nothing is added.",
+     "ur": "کہا",
+     "root": "ق و ل",
+     "tr": "qāla",
+     "form": "past verb · he"
+    },
+    {
+     "w": "يُوسُفُ:",
+     "key": "يُوسُفُ",
+     "en": "Yusuf",
+     "base": null,
+     "baseEn": null,
+     "note": "A man’s name. Names like this take no tanwīn. Ḍammah because he is the one being talked about or doing the action.",
+     "ur": "یوسف",
+     "root": null,
+     "tr": "yūsufu",
+     "form": "name · subject"
+    },
+    {
+     "w": "مَاذَا",
+     "key": "مَاذَا",
+     "en": "what? (before a verb)",
+     "base": null,
+     "baseEn": null,
+     "note": "Question word, used before a verb.",
+     "ur": "کیا",
+     "root": null,
+     "tr": "mādhā",
+     "form": "question word"
+    },
+    {
+     "w": "عِنْدَكُمُ",
+     "key": "عِنْدَكُمُ",
+     "en": "you (pl.) have",
+     "base": null,
+     "baseEn": null,
+     "note": "عِنْدَ (with, at) + ـكُمْ (you all). The ḍammah at the end only joins it to الـ in the next word.",
+     "ur": "آپ لوگوں کے پاس",
+     "root": "ع ن د",
+     "tr": "ʿindakumu",
+     "form": "place word + you (pl.)"
+    },
+    {
+     "w": "الْيَوْمَ؟",
+     "key": "الْيَوْمَ",
+     "en": "today",
+     "base": "يَوْمٌ",
+     "baseEn": "day",
+     "note": "الـ (the) is added at the front. With fatḥah, الْيَوْمَ is used as a time word meaning “today”.",
+     "ur": "آج",
+     "root": "ي و م",
+     "tr": "al-yawma",
+     "form": "time word"
+    }
+   ]
+  },
+  {
+   "t": 28.32,
+   "ar": "قَالَ النَّادِلُ: عِنْدَنَا أَرُزٌّ وَدَجَاجٌ، وَعِنْدَنَا سَمَكٌ وَخُبْزٌ.",
+   "en": "The waiter said, “We have rice and chicken, and we have fish and bread.”",
+   "ur": "ویٹر نے کہا: ہمارے پاس چاول اور مرغی ہے، اور مچھلی اور روٹی ہے۔",
+   "words": [
+    {
+     "w": "قَالَ",
+     "key": "قَالَ",
+     "en": "said",
+     "base": "قَالَ",
+     "baseEn": "he said",
+     "note": "Past-tense verb in its basic “he” form, so nothing is added.",
+     "ur": "کہا",
+     "root": "ق و ل",
+     "tr": "qāla",
+     "form": "past verb · he"
+    },
+    {
+     "w": "النَّادِلُ:",
+     "key": "النَّادِلُ",
+     "en": "the waiter",
+     "base": "نَادِلٌ",
+     "baseEn": "waiter",
+     "note": "الـ (the) is added at the front. Ḍammah because he is the one speaking.",
+     "ur": "ویٹر",
+     "root": "ن د ل",
+     "tr": "an-nādilu",
+     "form": "noun · subject"
+    },
+    {
+     "w": "عِنْدَنَا",
+     "key": "عِنْدَنَا",
+     "en": "we have",
+     "base": null,
+     "baseEn": null,
+     "note": "عِنْدَ (with, at) + ـنَا (us) = we have.",
+     "ur": "ہمارے پاس",
+     "root": "ع ن د",
+     "tr": "ʿindanā",
+     "form": "place word + us"
+    },
+    {
+     "w": "أَرُزٌّ",
+     "key": "أَرُزٌّ",
+     "en": "rice",
+     "base": "أَرُزٌّ",
+     "baseEn": "rice",
+     "note": "No الـ. Tanwīn ḍammah because it is the thing they have.",
+     "ur": "چاول",
+     "root": "ء ر ز",
+     "tr": "aruzzun",
+     "form": "noun · subject"
+    },
+    {
+     "w": "وَدَجَاجٌ،",
+     "key": "وَدَجَاجٌ",
+     "en": "and chicken",
+     "base": "دَجَاجٌ",
+     "baseEn": "chicken",
+     "note": "وَ (and) + دَجَاج.",
+     "ur": "اور مرغی",
+     "root": "د ج ج",
+     "tr": "wa-dajājun",
+     "form": "and + noun"
+    },
+    {
+     "w": "وَعِنْدَنَا",
+     "key": "وَعِنْدَنَا",
+     "en": "and we have",
+     "base": null,
+     "baseEn": null,
+     "note": "وَ (and) + عِنْدَ + ـنَا (us).",
+     "ur": "اور ہمارے پاس",
+     "root": "ع ن د",
+     "tr": "wa-ʿindanā",
+     "form": "and + place word + us"
+    },
+    {
+     "w": "سَمَكٌ",
+     "key": "سَمَكٌ",
+     "en": "fish",
+     "base": "سَمَكٌ",
+     "baseEn": "fish",
+     "note": "No الـ. Tanwīn ḍammah because it is the thing they have.",
+     "ur": "مچھلی",
+     "root": "س م ك",
+     "tr": "samakun",
+     "form": "noun · subject"
+    },
+    {
+     "w": "وَخُبْزٌ.",
+     "key": "وَخُبْزٌ",
+     "en": "and bread",
+     "base": "خُبْزٌ",
+     "baseEn": "bread",
+     "note": "وَ (and) + خُبْز.",
+     "ur": "اور روٹی",
+     "root": "خ ب ز",
+     "tr": "wa-khubzun",
+     "form": "and + noun"
+    }
+   ]
+  },
+  {
+   "t": 33.88,
+   "ar": "قَالَ يُوسُفُ: نُرِيدُ أَرُزًّا وَدَجَاجًا لِشَخْصَيْنِ، مِنْ فَضْلِكَ.",
+   "en": "Yusuf said, “We want rice and chicken for two people, please.”",
+   "ur": "یوسف نے کہا: ہمیں دو آدمیوں کے لیے چاول اور مرغی چاہیے، براہِ کرم۔",
+   "words": [
+    {
+     "w": "قَالَ",
+     "key": "قَالَ",
+     "en": "said",
+     "base": "قَالَ",
+     "baseEn": "he said",
+     "note": "Past-tense verb in its basic “he” form, so nothing is added.",
+     "ur": "کہا",
+     "root": "ق و ل",
+     "tr": "qāla",
+     "form": "past verb · he"
+    },
+    {
+     "w": "يُوسُفُ:",
+     "key": "يُوسُفُ",
+     "en": "Yusuf",
+     "base": null,
+     "baseEn": null,
+     "note": "A man’s name. Names like this take no tanwīn. Ḍammah because he is the one being talked about or doing the action.",
+     "ur": "یوسف",
+     "root": null,
+     "tr": "yūsufu",
+     "form": "name · subject"
+    },
+    {
+     "w": "نُرِيدُ",
+     "key": "نُرِيدُ",
+     "en": "we want",
+     "base": "أَرَادَ",
+     "baseEn": "he wanted",
+     "note": "Present tense. The نُـ at the front means “we”.",
+     "ur": "ہم چاہتے ہیں",
+     "root": "ر و د",
+     "tr": "nurīdu",
+     "form": "present verb · we"
+    },
+    {
+     "w": "أَرُزًّا",
+     "key": "أَرُزًّا",
+     "en": "rice",
+     "base": "أَرُزٌّ",
+     "baseEn": "rice",
+     "note": "It ends in ـًا because it is the thing wanted (object).",
+     "ur": "چاول",
+     "root": "ء ر ز",
+     "tr": "aruzzan",
+     "form": "noun · object"
+    },
+    {
+     "w": "وَدَجَاجًا",
+     "key": "وَدَجَاجًا",
+     "en": "and chicken",
+     "base": "دَجَاجٌ",
+     "baseEn": "chicken",
+     "note": "وَ (and) + دَجَاج. It ends in ـًا because it is joined to the object.",
+     "ur": "اور مرغی",
+     "root": "د ج ج",
+     "tr": "wa-dajājan",
+     "form": "and + noun · object"
+    },
+    {
+     "w": "لِشَخْصَيْنِ،",
+     "key": "لِشَخْصَيْنِ",
+     "en": "for two people",
+     "base": "شَخْصٌ",
+     "baseEn": "person",
+     "note": "لِـ (for) + شَخْصَيْنِ. The ending ـَيْنِ means two.",
+     "ur": "دو افراد کے لیے",
+     "root": "ش خ ص",
+     "tr": "li-shakhṣayni",
+     "form": "for + noun · dual"
+    },
+    {
+     "w": "مِنْ",
+     "key": "مِنْ",
+     "en": "from",
+     "base": null,
+     "baseEn": null,
+     "note": "Preposition. The noun after it ends in kasrah.",
+     "ur": "سے",
+     "root": null,
+     "tr": "min",
+     "form": "preposition"
+    },
+    {
+     "w": "فَضْلِكَ.",
+     "key": "فَضْلِكَ",
+     "en": "your kindness",
+     "base": "فَضْلٌ",
+     "baseEn": "kindness, favour",
+     "note": "مِنْ فَضْلِكَ = “from your kindness”: the usual way to say “please” to a man.",
+     "ur": "آپ کی مہربانی",
+     "root": "ف ض ل",
+     "tr": "faḍlika",
+     "form": "noun + your (m.) · after preposition"
+    }
+   ]
+  },
+  {
+   "t": 38.96,
+   "ar": "سَأَلَ النَّادِلُ: وَمَاذَا تَشْرَبَانِ؟",
+   "en": "The waiter asked, “And what will you drink?”",
+   "ur": "ویٹر نے پوچھا: اور آپ دونوں کیا پئیں گے؟",
+   "words": [
+    {
+     "w": "سَأَلَ",
+     "key": "سَأَلَ",
+     "en": "asked",
+     "base": "سَأَلَ",
+     "baseEn": "he asked",
+     "note": "Past-tense verb in its basic “he” form, so nothing is added.",
+     "ur": "پوچھا",
+     "root": "س ء ل",
+     "tr": "saʾala",
+     "form": "past verb · he"
+    },
+    {
+     "w": "النَّادِلُ:",
+     "key": "النَّادِلُ",
+     "en": "the waiter",
+     "base": "نَادِلٌ",
+     "baseEn": "waiter",
+     "note": "الـ (the) is added at the front. Ḍammah because he is the one speaking.",
+     "ur": "ویٹر",
+     "root": "ن د ل",
+     "tr": "an-nādilu",
+     "form": "noun · subject"
+    },
+    {
+     "w": "وَمَاذَا",
+     "key": "وَمَاذَا",
+     "en": "and what?",
+     "base": null,
+     "baseEn": null,
+     "note": "وَ (and) + مَاذَا (what), the question word used before a verb.",
+     "ur": "اور کیا",
+     "root": null,
+     "tr": "wa-mādhā",
+     "form": "and + question word"
+    },
+    {
+     "w": "تَشْرَبَانِ؟",
+     "key": "تَشْرَبَانِ",
+     "en": "you (two) drink",
+     "base": "شَرِبَ",
+     "baseEn": "he drank",
+     "note": "Present tense. تَـ at the front and ـَانِ at the end = “you two”.",
+     "ur": "آپ دونوں پیتے ہیں",
+     "root": "ش ر ب",
+     "tr": "tashrabāni",
+     "form": "present verb · you two"
+    }
+   ]
+  },
+  {
+   "t": 41.72,
+   "ar": "قَالَ الْأَبُ: مَاءً وَشَايًا، بِدُونِ سُكَّرٍ.",
+   "en": "The father said, “Water and tea, without sugar.”",
+   "ur": "ابو نے کہا: پانی اور چائے، بغیر چینی کے۔",
+   "words": [
+    {
+     "w": "قَالَ",
+     "key": "قَالَ",
+     "en": "said",
+     "base": "قَالَ",
+     "baseEn": "he said",
+     "note": "Past-tense verb in its basic “he” form, so nothing is added.",
+     "ur": "کہا",
+     "root": "ق و ل",
+     "tr": "qāla",
+     "form": "past verb · he"
+    },
+    {
+     "w": "الْأَبُ:",
+     "key": "الْأَبُ",
+     "en": "the father",
+     "base": "أَبٌ",
+     "baseEn": "father",
+     "note": "الـ (the) is added at the front. It ends in ḍammah (ـُ) because it is the one doing the action, or the thing being talked about.",
+     "ur": "ابو، والد",
+     "root": "ء ب و",
+     "tr": "al-abu",
+     "form": "noun · subject"
+    },
+    {
+     "w": "مَاءً",
+     "key": "مَاءً",
+     "en": "with water",
+     "base": "مَاءٌ",
+     "baseEn": "water",
+     "note": "مَاء + ـً. The ending shows what it was filled with.",
+     "ur": "پانی",
+     "root": "م و ه",
+     "tr": "māʾan",
+     "form": "noun · object"
+    },
+    {
+     "w": "وَشَايًا،",
+     "key": "وَشَايًا",
+     "en": "and tea",
+     "base": "شَايٌ",
+     "baseEn": "tea",
+     "note": "وَ (and) + شَاي. It ends in ـًا because it is joined to the object.",
+     "ur": "اور چائے",
+     "root": null,
+     "tr": "wa-shāyan",
+     "form": "and + noun · object"
+    },
+    {
+     "w": "بِدُونِ",
+     "key": "بِدُونِ",
+     "en": "without",
+     "base": null,
+     "baseEn": null,
+     "note": "بِدُونِ = without. The noun after it ends in kasrah.",
+     "ur": "کے بغیر",
+     "root": "د و ن",
+     "tr": "bi-dūni",
+     "form": "preposition"
+    },
+    {
+     "w": "سُكَّرٍ.",
+     "key": "سُكَّرٍ",
+     "en": "sugar",
+     "base": "سُكَّرٌ",
+     "baseEn": "sugar",
+     "note": "Tanwīn kasrah because it follows بِدُونِ.",
+     "ur": "چینی",
+     "root": "س ك ر",
+     "tr": "sukkarin",
+     "form": "noun · after بِدُونِ"
+    }
+   ]
+  },
+  {
+   "t": 45.48,
+   "ar": "قَالَا: بِسْمِ اللّٰهِ، ثُمَّ أَكَلَا. كَانَ الطَّعَامُ لَذِيذًا.",
+   "en": "They said, “In the name of Allah,” then they ate. The food was delicious.",
+   "ur": "ان دونوں نے بسم اللہ کہا، پھر کھانا کھایا۔ کھانا مزیدار تھا۔",
+   "words": [
+    {
+     "w": "قَالَا:",
+     "key": "قَالَا",
+     "en": "they (two) said",
+     "base": "قَالَ",
+     "baseEn": "he said",
+     "note": "Past tense. The ـَا at the end means two people said it.",
+     "ur": "ان دونوں نے کہا",
+     "root": "ق و ل",
+     "tr": "qālā",
+     "form": "past verb · they two"
+    },
+    {
+     "w": "بِسْمِ",
+     "key": "بِسْمِ",
+     "en": "in the name of",
+     "base": "اِسْمٌ",
+     "baseEn": "name",
+     "note": "بِـ (in, with) + اِسْم. بِسْمِ اللّٰهِ is said before eating.",
+     "ur": "کے نام سے",
+     "root": "س م و",
+     "tr": "bismi",
+     "form": "with + noun · first of a pair"
+    },
+    {
+     "w": "اللّٰهِ،",
+     "key": "اللّٰهِ",
+     "en": "Allah",
+     "base": null,
+     "baseEn": null,
+     "note": "Kasrah because it is the second word of a pair.",
+     "ur": "اللہ",
+     "root": null,
+     "tr": "allāhi",
+     "form": "the name of Allah · second of a pair"
+    },
+    {
+     "w": "ثُمَّ",
+     "key": "ثُمَّ",
+     "en": "then",
+     "base": null,
+     "baseEn": null,
+     "note": "Joining word: “then, after that”. Its ending never changes.",
+     "ur": "پھر",
+     "root": null,
+     "tr": "thumma",
+     "form": "linking word"
+    },
+    {
+     "w": "أَكَلَا.",
+     "key": "أَكَلَا",
+     "en": "they (two) ate",
+     "base": "أَكَلَ",
+     "baseEn": "he ate",
+     "note": "Past tense. The ـَا at the end means two people did it.",
+     "ur": "ان دونوں نے کھایا",
+     "root": "ء ك ل",
+     "tr": "akalā",
+     "form": "past verb · they two"
+    },
+    {
+     "w": "كَانَ",
+     "key": "كَانَ",
+     "en": "was",
+     "base": "كَانَ",
+     "baseEn": "he was",
+     "note": "Past-tense verb in its basic “he” form, so nothing is added. With another verb after it (كَانَ يَفْعَلُ) it means “was doing”.",
+     "ur": "تھا",
+     "root": "ك و ن",
+     "tr": "kāna",
+     "form": "past verb · he"
+    },
+    {
+     "w": "الطَّعَامُ",
+     "key": "الطَّعَامُ",
+     "en": "the food",
+     "base": "طَعَامٌ",
+     "baseEn": "food",
+     "note": "الـ (the) is added at the front. Ḍammah because it is the thing being talked about.",
+     "ur": "کھانا",
+     "root": "ط ع م",
+     "tr": "aṭ-ṭaʿāmu",
+     "form": "noun · subject"
+    },
+    {
+     "w": "لَذِيذًا.",
+     "key": "لَذِيذًا",
+     "en": "delicious",
+     "base": "لَذِيذٌ",
+     "baseEn": "delicious",
+     "note": "It ends in ـًا because it tells what the food was, after كَانَ.",
+     "ur": "مزیدار",
+     "root": "ل ذ ذ",
+     "tr": "ladhīdhan",
+     "form": "adjective · after kāna"
+    }
+   ]
+  },
+  {
+   "t": 50.76,
+   "ar": "بَعْدَ الْأَكْلِ قَالَ يُوسُفُ: أُرِيدُ الْحِسَابَ مِنْ فَضْلِكَ.",
+   "en": "After eating Yusuf said, “I would like the bill, please.”",
+   "ur": "کھانے کے بعد یوسف نے کہا: براہِ کرم بل لے آئیں۔",
+   "words": [
+    {
+     "w": "بَعْدَ",
+     "key": "بَعْدَ",
+     "en": "after",
+     "base": null,
+     "baseEn": null,
+     "note": "A time word. The noun after it ends in kasrah.",
+     "ur": "کے بعد",
+     "root": null,
+     "tr": "baʿda",
+     "form": "time word"
+    },
+    {
+     "w": "الْأَكْلِ",
+     "key": "الْأَكْلِ",
+     "en": "the eating, the meal",
+     "base": "أَكْلٌ",
+     "baseEn": "eating; food",
+     "note": "الـ (the) is added at the front. Kasrah because it follows بَعْدَ.",
+     "ur": "کھانا کھانے",
+     "root": "ء ك ل",
+     "tr": "al-akli",
+     "form": "noun · after بَعْدَ"
+    },
+    {
+     "w": "قَالَ",
+     "key": "قَالَ",
+     "en": "said",
+     "base": "قَالَ",
+     "baseEn": "he said",
+     "note": "Past-tense verb in its basic “he” form, so nothing is added.",
+     "ur": "کہا",
+     "root": "ق و ل",
+     "tr": "qāla",
+     "form": "past verb · he"
+    },
+    {
+     "w": "يُوسُفُ:",
+     "key": "يُوسُفُ",
+     "en": "Yusuf",
+     "base": null,
+     "baseEn": null,
+     "note": "A man’s name. Names like this take no tanwīn. Ḍammah because he is the one being talked about or doing the action.",
+     "ur": "یوسف",
+     "root": null,
+     "tr": "yūsufu",
+     "form": "name · subject"
+    },
+    {
+     "w": "أُرِيدُ",
+     "key": "أُرِيدُ",
+     "en": "I want",
+     "base": "أَرَادَ",
+     "baseEn": "he wanted",
+     "note": "Present tense. The أُ at the front means “I”.",
+     "ur": "میں چاہتا ہوں",
+     "root": "ر و د",
+     "tr": "urīdu",
+     "form": "present verb · I"
+    },
+    {
+     "w": "الْحِسَابَ",
+     "key": "الْحِسَابَ",
+     "en": "the bill",
+     "base": "حِسَابٌ",
+     "baseEn": "bill, account",
+     "note": "الـ (the) is added at the front. Fatḥah because it is the thing wanted (object).",
+     "ur": "بل، حساب",
+     "root": "ح س ب",
+     "tr": "al-ḥisāba",
+     "form": "noun · object"
+    },
+    {
+     "w": "مِنْ",
+     "key": "مِنْ",
+     "en": "from",
+     "base": null,
+     "baseEn": null,
+     "note": "Preposition. The noun after it ends in kasrah.",
+     "ur": "سے",
+     "root": null,
+     "tr": "min",
+     "form": "preposition"
+    },
+    {
+     "w": "فَضْلِكَ.",
+     "key": "فَضْلِكَ",
+     "en": "your kindness",
+     "base": "فَضْلٌ",
+     "baseEn": "kindness, favour",
+     "note": "مِنْ فَضْلِكَ = “from your kindness”: the usual way to say “please” to a man.",
+     "ur": "آپ کی مہربانی",
+     "root": "ف ض ل",
+     "tr": "faḍlika",
+     "form": "noun + your (m.) · after preposition"
+    }
+   ]
+  },
+  {
+   "t": 54.96,
+   "ar": "قَالَ النَّادِلُ: الْحِسَابُ خَمْسَةٌ وَأَرْبَعُونَ رِيَالًا.",
+   "en": "The waiter said, “The bill is forty-five riyals.”",
+   "ur": "ویٹر نے کہا: بل پینتالیس ریال ہے۔",
+   "words": [
+    {
+     "w": "قَالَ",
+     "key": "قَالَ",
+     "en": "said",
+     "base": "قَالَ",
+     "baseEn": "he said",
+     "note": "Past-tense verb in its basic “he” form, so nothing is added.",
+     "ur": "کہا",
+     "root": "ق و ل",
+     "tr": "qāla",
+     "form": "past verb · he"
+    },
+    {
+     "w": "النَّادِلُ:",
+     "key": "النَّادِلُ",
+     "en": "the waiter",
+     "base": "نَادِلٌ",
+     "baseEn": "waiter",
+     "note": "الـ (the) is added at the front. Ḍammah because he is the one speaking.",
+     "ur": "ویٹر",
+     "root": "ن د ل",
+     "tr": "an-nādilu",
+     "form": "noun · subject"
+    },
+    {
+     "w": "الْحِسَابُ",
+     "key": "الْحِسَابُ",
+     "en": "the bill",
+     "base": "حِسَابٌ",
+     "baseEn": "bill, account",
+     "note": "الـ (the) is added at the front. Ḍammah because it is the thing being talked about.",
+     "ur": "بل، حساب",
+     "root": "ح س ب",
+     "tr": "al-ḥisābu",
+     "form": "noun · subject"
+    },
+    {
+     "w": "خَمْسَةٌ",
+     "key": "خَمْسَةٌ",
+     "en": "five",
+     "base": "خَمْسَةٌ",
+     "baseEn": "five",
+     "note": "In numbers like 45 the ones come first: خَمْسَةٌ وَأَرْبَعُونَ = five and forty.",
+     "ur": "پانچ",
+     "root": "خ م س",
+     "tr": "khamsatun",
+     "form": "number"
+    },
+    {
+     "w": "وَأَرْبَعُونَ",
+     "key": "وَأَرْبَعُونَ",
+     "en": "and forty",
+     "base": "أَرْبَعُونَ",
+     "baseEn": "forty",
+     "note": "وَ (and) + أَرْبَعُونَ. The thing counted after it is singular with ـًا.",
+     "ur": "اور چالیس",
+     "root": "ر ب ع",
+     "tr": "wa-arbaʿūna",
+     "form": "and + number"
+    },
+    {
+     "w": "رِيَالًا.",
+     "key": "رِيَالًا",
+     "en": "riyal",
+     "base": "رِيَالٌ",
+     "baseEn": "riyal",
+     "note": "After the numbers 11 to 99 the thing counted is singular and ends in ـًا.",
+     "ur": "ریال",
+     "root": null,
+     "tr": "riyālan",
+     "form": "noun · counted thing"
+    }
+   ]
+  },
+  {
+   "t": 59.28,
+   "ar": "دَفَعَ يُوسُفُ خَمْسِينَ رِيَالًا، وَأَخَذَ الْبَاقِيَ.",
+   "en": "Yusuf paid fifty riyals and took the change.",
+   "ur": "یوسف نے پچاس ریال دیے، اور باقی پیسے واپس لیے۔",
+   "words": [
+    {
+     "w": "دَفَعَ",
+     "key": "دَفَعَ",
+     "en": "paid",
+     "base": "دَفَعَ",
+     "baseEn": "he paid",
+     "note": "Past-tense verb in its basic “he” form, so nothing is added.",
+     "ur": "ادا کیا",
+     "root": "د ف ع",
+     "tr": "dafaʿa",
+     "form": "past verb · he"
+    },
+    {
+     "w": "يُوسُفُ",
+     "key": "يُوسُفُ",
+     "en": "Yusuf",
+     "base": null,
+     "baseEn": null,
+     "note": "A man’s name. Names like this take no tanwīn. Ḍammah because he is the one being talked about or doing the action.",
+     "ur": "یوسف",
+     "root": null,
+     "tr": "yūsufu",
+     "form": "name · subject"
+    },
+    {
+     "w": "خَمْسِينَ",
+     "key": "خَمْسِينَ",
+     "en": "fifty",
+     "base": "خَمْسُونَ",
+     "baseEn": "fifty",
+     "note": "It is the amount paid (object), so ـُونَ becomes ـِينَ.",
+     "ur": "پچاس",
+     "root": "خ م س",
+     "tr": "khamsīna",
+     "form": "number · object"
+    },
+    {
+     "w": "رِيَالًا،",
+     "key": "رِيَالًا",
+     "en": "riyal",
+     "base": "رِيَالٌ",
+     "baseEn": "riyal",
+     "note": "After the numbers 11 to 99 the thing counted is singular and ends in ـًا.",
+     "ur": "ریال",
+     "root": null,
+     "tr": "riyālan",
+     "form": "noun · counted thing"
+    },
+    {
+     "w": "وَأَخَذَ",
+     "key": "وَأَخَذَ",
+     "en": "and took",
+     "base": "أَخَذَ",
+     "baseEn": "he took",
+     "note": "وَ (and) is joined to the front of أَخَذَ.",
+     "ur": "اور لیا",
+     "root": "ء خ ذ",
+     "tr": "wa-akhadha",
+     "form": "and + past verb · he"
+    },
+    {
+     "w": "الْبَاقِيَ.",
+     "key": "الْبَاقِيَ",
+     "en": "the rest, the change",
+     "base": "بَاقٍ",
+     "baseEn": "remaining",
+     "note": "الـ (the) is added at the front. Fatḥah because it is the object. الْبَاقِي is the money you get back.",
+     "ur": "باقی (پیسے)",
+     "root": "ب ق ي",
+     "tr": "al-bāqiya",
+     "form": "noun · object"
+    }
+   ]
+  },
+  {
+   "t": 62.987,
+   "ar": "قَالَ الْأَبُ: الْحَمْدُ لِلّٰهِ. الطَّعَامُ لَذِيذٌ وَرَخِيصٌ.",
+   "en": "The father said, “All praise is for Allah. The food is delicious and cheap.”",
+   "ur": "ابو نے کہا: الحمد للہ۔ کھانا مزیدار اور سستا ہے۔",
+   "words": [
+    {
+     "w": "قَالَ",
+     "key": "قَالَ",
+     "en": "said",
+     "base": "قَالَ",
+     "baseEn": "he said",
+     "note": "Past-tense verb in its basic “he” form, so nothing is added.",
+     "ur": "کہا",
+     "root": "ق و ل",
+     "tr": "qāla",
+     "form": "past verb · he"
+    },
+    {
+     "w": "الْأَبُ:",
+     "key": "الْأَبُ",
+     "en": "the father",
+     "base": "أَبٌ",
+     "baseEn": "father",
+     "note": "الـ (the) is added at the front. It ends in ḍammah (ـُ) because it is the one doing the action, or the thing being talked about.",
+     "ur": "ابو، والد",
+     "root": "ء ب و",
+     "tr": "al-abu",
+     "form": "noun · subject"
+    },
+    {
+     "w": "الْحَمْدُ",
+     "key": "الْحَمْدُ",
+     "en": "praise",
+     "base": "حَمْدٌ",
+     "baseEn": "praise",
+     "note": "الْحَمْدُ لِلّٰهِ = all praise is for Allah.",
+     "ur": "تعریف، حمد",
+     "root": "ح م د",
+     "tr": "al-ḥamdu",
+     "form": "noun · subject"
+    },
+    {
+     "w": "لِلّٰهِ.",
+     "key": "لِلّٰهِ",
+     "en": "for Allah",
+     "base": null,
+     "baseEn": null,
+     "note": "لِـ (for) + the name of Allah.",
+     "ur": "اللہ کے لیے",
+     "root": null,
+     "tr": "lillāhi",
+     "form": "for + the name of Allah"
+    },
+    {
+     "w": "الطَّعَامُ",
+     "key": "الطَّعَامُ",
+     "en": "the food",
+     "base": "طَعَامٌ",
+     "baseEn": "food",
+     "note": "الـ (the) is added at the front. Ḍammah because it is the thing being talked about.",
+     "ur": "کھانا",
+     "root": "ط ع م",
+     "tr": "aṭ-ṭaʿāmu",
+     "form": "noun · subject"
+    },
+    {
+     "w": "لَذِيذٌ",
+     "key": "لَذِيذٌ",
+     "en": "delicious",
+     "base": "لَذِيذٌ",
+     "baseEn": "delicious",
+     "note": "It tells us about the food, so it ends in tanwīn ḍammah (ـٌ).",
+     "ur": "مزیدار",
+     "root": "ل ذ ذ",
+     "tr": "ladhīdhun",
+     "form": "adjective · what is said about it"
+    },
+    {
+     "w": "وَرَخِيصٌ.",
+     "key": "وَرَخِيصٌ",
+     "en": "and cheap",
+     "base": "رَخِيصٌ",
+     "baseEn": "cheap",
+     "note": "وَ (and) + رَخِيص.",
+     "ur": "اور سستا",
+     "root": "ر خ ص",
+     "tr": "wa-rakhīṣun",
+     "form": "and + adjective"
+    }
+   ]
+  },
+  {
+   "t": 67.84,
+   "ar": "قَالَ يُوسُفُ لِلنَّادِلِ: شُكْرًا لَكَ. جَزَاكَ اللّٰهُ خَيْرًا.",
+   "en": "Yusuf said to the waiter, “Thank you. May Allah reward you with good.”",
+   "ur": "یوسف نے ویٹر سے کہا: آپ کا شکریہ۔ اللہ آپ کو جزائے خیر دے۔",
+   "words": [
+    {
+     "w": "قَالَ",
+     "key": "قَالَ",
+     "en": "said",
+     "base": "قَالَ",
+     "baseEn": "he said",
+     "note": "Past-tense verb in its basic “he” form, so nothing is added.",
+     "ur": "کہا",
+     "root": "ق و ل",
+     "tr": "qāla",
+     "form": "past verb · he"
+    },
+    {
+     "w": "يُوسُفُ",
+     "key": "يُوسُفُ",
+     "en": "Yusuf",
+     "base": null,
+     "baseEn": null,
+     "note": "A man’s name. Names like this take no tanwīn. Ḍammah because he is the one being talked about or doing the action.",
+     "ur": "یوسف",
+     "root": null,
+     "tr": "yūsufu",
+     "form": "name · subject"
+    },
+    {
+     "w": "لِلنَّادِلِ:",
+     "key": "لِلنَّادِلِ",
+     "en": "to the waiter",
+     "base": "نَادِلٌ",
+     "baseEn": "waiter",
+     "note": "لِـ (to) + النَّادِل. The alif of الـ is not written after لِـ.",
+     "ur": "ویٹر سے",
+     "root": "ن د ل",
+     "tr": "lin-nādili",
+     "form": "to + noun"
+    },
+    {
+     "w": "شُكْرًا",
+     "key": "شُكْرًا",
+     "en": "thank you",
+     "base": "شُكْرٌ",
+     "baseEn": "thanks",
+     "note": "A fixed expression. It is always said with ـًا.",
+     "ur": "شکریہ",
+     "root": "ش ك ر",
+     "tr": "shukran",
+     "form": "thanking word"
+    },
+    {
+     "w": "لَكَ.",
+     "key": "لَكَ",
+     "en": "to you",
+     "base": null,
+     "baseEn": null,
+     "note": "لِـ (to) + ـكَ (you, speaking to a male).",
+     "ur": "آپ کا / آپ کے لیے",
+     "root": null,
+     "tr": "laka",
+     "form": "preposition + you (m.)"
+    },
+    {
+     "w": "جَزَاكَ",
+     "key": "جَزَاكَ",
+     "en": "may (He) reward you",
+     "base": "جَزَى",
+     "baseEn": "he rewarded",
+     "note": "جَزَى + ـكَ (you). A past-tense form used as a prayer: جَزَاكَ اللّٰهُ خَيْرًا = may Allah reward you with good.",
+     "ur": "تمہیں بدلہ دے",
+     "root": "ج ز ي",
+     "tr": "jazāka",
+     "form": "past verb as a prayer + you (m.)"
+    },
+    {
+     "w": "اللّٰهُ",
+     "key": "اللّٰهُ",
+     "en": "Allah",
+     "base": null,
+     "baseEn": null,
+     "note": "Ḍammah because He is the doer.",
+     "ur": "اللہ",
+     "root": null,
+     "tr": "allāhu",
+     "form": "the name of Allah · subject"
+    },
+    {
+     "w": "خَيْرًا.",
+     "key": "خَيْرًا",
+     "en": "good",
+     "base": "خَيْرٌ",
+     "baseEn": "good",
+     "note": "It ends in ـًا as the second object: reward you with good.",
+     "ur": "بھلائی",
+     "root": "خ ي ر",
+     "tr": "khayran",
+     "form": "noun · object"
+    }
+   ]
+  }
+ ],
+ "scenes": [],
+ "vocab": [
+  {
+   "ar": "جَائِعٌ",
+   "en": "hungry"
+  },
+  {
+   "ar": "طَعَامٌ",
+   "en": "food"
+  },
+  {
+   "ar": "رَخِيصٌ",
+   "en": "cheap"
+  },
+  {
+   "ar": "مَطْعَمٌ",
+   "en": "restaurant"
+  },
+  {
+   "ar": "غَدَاءٌ",
+   "en": "lunch"
+  },
+  {
+   "ar": "أَرُزٌّ",
+   "en": "rice"
+  },
+  {
+   "ar": "دَجَاجٌ",
+   "en": "chicken"
+  },
+  {
+   "ar": "سَمَكٌ",
+   "en": "fish"
+  },
+  {
+   "ar": "خُبْزٌ",
+   "en": "bread"
+  },
+  {
+   "ar": "سُكَّرٌ",
+   "en": "sugar"
+  },
+  {
+   "ar": "لَذِيذٌ",
+   "en": "delicious"
+  },
+  {
+   "ar": "حِسَابٌ",
+   "en": "bill"
+  }
+ ],
+ "questions": [
+  {
+   "ar": "مَتَى قَالَ الْأَبُ: أَنَا جَائِعٌ؟",
+   "words": [
+    {
+     "w": "مَتَى",
+     "key": "مَتَى",
+     "en": "when?",
+     "base": null,
+     "baseEn": null,
+     "note": "Question word for time.",
+     "ur": "کب",
+     "root": null,
+     "tr": "matā",
+     "form": "question word"
+    },
+    {
+     "w": "قَالَ",
+     "key": "قَالَ",
+     "en": "said",
+     "base": "قَالَ",
+     "baseEn": "he said",
+     "note": "Past-tense verb in its basic “he” form, so nothing is added.",
+     "ur": "کہا",
+     "root": "ق و ل",
+     "tr": "qāla",
+     "form": "past verb · he"
+    },
+    {
+     "w": "الْأَبُ:",
+     "key": "الْأَبُ",
+     "en": "the father",
+     "base": "أَبٌ",
+     "baseEn": "father",
+     "note": "الـ (the) is added at the front. It ends in ḍammah (ـُ) because it is the one doing the action, or the thing being talked about.",
+     "ur": "ابو، والد",
+     "root": "ء ب و",
+     "tr": "al-abu",
+     "form": "noun · subject"
+    },
+    {
+     "w": "أَنَا",
+     "key": "أَنَا",
+     "en": "I",
+     "base": null,
+     "baseEn": null,
+     "note": "Pronoun. Its ending never changes.",
+     "ur": "میں",
+     "root": null,
+     "tr": "anā",
+     "form": "pronoun"
+    },
+    {
+     "w": "جَائِعٌ؟",
+     "key": "جَائِعٌ",
+     "en": "hungry",
+     "base": "جَائِعٌ",
+     "baseEn": "hungry",
+     "note": "It tells us about أَنَا, so it ends in tanwīn ḍammah (ـٌ). A woman says جَائِعَةٌ.",
+     "ur": "بھوکا",
+     "root": "ج و ع",
+     "tr": "jāʾiʿun",
+     "form": "adjective · what is said about it"
+    }
+   ],
+   "clip": "audio/q-s9.mp3",
+   "from": 0,
+   "to": 2.56,
+   "options": [
+    "قَبْلَ صَلَاةِ الْفَجْرِ",
+    "بَعْدَ صَلَاةِ الظُّهْرِ",
+    "فِي اللَّيْلِ",
+    "فِي الْقِطَارِ"
+   ],
+   "answer": 1,
+   "explain": "The question: “When did the father say: I am hungry?” بَعْدَ صَلَاةِ الظُّهْرِ: after the Dhuhr prayer."
+  },
+  {
+   "ar": "أَيْنَ الْمَطْعَمُ؟",
+   "words": [
+    {
+     "w": "أَيْنَ",
+     "key": "أَيْنَ",
+     "en": "where?",
+     "base": null,
+     "baseEn": null,
+     "note": "Question word. Its ending never changes.",
+     "ur": "کہاں",
+     "root": null,
+     "tr": "ayna",
+     "form": "question word"
+    },
+    {
+     "w": "الْمَطْعَمُ؟",
+     "key": "الْمَطْعَمُ",
+     "en": "the restaurant",
+     "base": "مَطْعَمٌ",
+     "baseEn": "restaurant",
+     "note": "الـ (the) is added at the front. Ḍammah because it is the thing being asked about.",
+     "ur": "ریستوران",
+     "root": "ط ع م",
+     "tr": "al-maṭʿamu",
+     "form": "noun · subject"
+    }
+   ],
+   "clip": "audio/q-s9.mp3",
+   "from": 2.62,
+   "to": 3.92,
+   "options": [
+    "أَمَامَ الْفُنْدُقِ",
+    "بِجَانِبِ الْمَسْجِدِ",
+    "خَلْفَ الْفُنْدُقِ",
+    "فِي السُّوقِ"
+   ],
+   "answer": 2,
+   "explain": "The question: “Where is the restaurant?” خَلْفَ هٰذَا الْفُنْدُقِ: behind this hotel."
+  },
+  {
+   "ar": "مَاذَا طَلَبَ يُوسُفُ؟",
+   "words": [
+    {
+     "w": "مَاذَا",
+     "key": "مَاذَا",
+     "en": "what? (before a verb)",
+     "base": null,
+     "baseEn": null,
+     "note": "Question word, used before a verb.",
+     "ur": "کیا",
+     "root": null,
+     "tr": "mādhā",
+     "form": "question word"
+    },
+    {
+     "w": "طَلَبَ",
+     "key": "طَلَبَ",
+     "en": "ordered, asked for",
+     "base": "طَلَبَ",
+     "baseEn": "he asked for, ordered",
+     "note": "Past-tense verb in its basic “he” form, so nothing is added.",
+     "ur": "منگوایا",
+     "root": "ط ل ب",
+     "tr": "ṭalaba",
+     "form": "past verb · he"
+    },
+    {
+     "w": "يُوسُفُ؟",
+     "key": "يُوسُفُ",
+     "en": "Yusuf",
+     "base": null,
+     "baseEn": null,
+     "note": "A man’s name. Names like this take no tanwīn. Ḍammah because he is the one being talked about or doing the action.",
+     "ur": "یوسف",
+     "root": null,
+     "tr": "yūsufu",
+     "form": "name · subject"
+    }
+   ],
+   "clip": "audio/q-s9.mp3",
+   "from": 3.94,
+   "to": 5.6,
+   "options": [
+    "أَرُزًّا وَدَجَاجًا",
+    "سَمَكًا وَخُبْزًا",
+    "خُبْزًا فَقَطْ",
+    "أَرُزًّا وَسَمَكًا"
+   ],
+   "answer": 0,
+   "explain": "The question: “What did Yusuf order?” نُرِيدُ أَرُزًّا وَدَجَاجًا: we want rice and chicken."
+  },
+  {
+   "ar": "مَاذَا شَرِبَا؟",
+   "words": [
+    {
+     "w": "مَاذَا",
+     "key": "مَاذَا",
+     "en": "what? (before a verb)",
+     "base": null,
+     "baseEn": null,
+     "note": "Question word, used before a verb.",
+     "ur": "کیا",
+     "root": null,
+     "tr": "mādhā",
+     "form": "question word"
+    },
+    {
+     "w": "شَرِبَا؟",
+     "key": "شَرِبَا",
+     "en": "they (two) drank",
+     "base": "شَرِبَ",
+     "baseEn": "he drank",
+     "note": "Past tense. The ـَا at the end means two people did it.",
+     "ur": "ان دونوں نے پیا",
+     "root": "ش ر ب",
+     "tr": "sharibā",
+     "form": "past verb · they two"
+    }
+   ],
+   "clip": "audio/q-s9.mp3",
+   "from": 5.66,
+   "to": 6.88,
+   "options": [
+    "قَهْوَةً",
+    "حَلِيبًا",
+    "عَصِيرًا",
+    "مَاءً وَشَايًا"
+   ],
+   "answer": 3,
+   "explain": "The question: “What did they drink?” مَاءً وَشَايًا: water and tea."
+  },
+  {
+   "ar": "كَمِ الْحِسَابُ؟",
+   "words": [
+    {
+     "w": "كَمِ",
+     "key": "كَمِ",
+     "en": "how much?",
+     "base": null,
+     "baseEn": null,
+     "note": "كَمْ = how much / how many. The kasrah at the end only joins it to الـ in the next word.",
+     "ur": "کتنا؟",
+     "root": null,
+     "tr": "kami",
+     "form": "question word"
+    },
+    {
+     "w": "الْحِسَابُ؟",
+     "key": "الْحِسَابُ",
+     "en": "the bill",
+     "base": "حِسَابٌ",
+     "baseEn": "bill, account",
+     "note": "الـ (the) is added at the front. Ḍammah because it is the thing being talked about.",
+     "ur": "بل، حساب",
+     "root": "ح س ب",
+     "tr": "al-ḥisābu",
+     "form": "noun · subject"
+    }
+   ],
+   "clip": "audio/q-s9.mp3",
+   "from": 6.9,
+   "to": 7.92,
+   "options": [
+    "خَمْسُونَ رِيَالًا",
+    "خَمْسَةٌ وَأَرْبَعُونَ رِيَالًا",
+    "ثَلَاثُونَ رِيَالًا",
+    "عِشْرُونَ رِيَالًا"
+   ],
+   "answer": 1,
+   "explain": "The question: “How much is the bill?” خَمْسَةٌ وَأَرْبَعُونَ رِيَالًا: forty-five riyals."
+  }
+ ],
+ "sayIt": "Ask aloud: لَوْ سَمَحْتَ، أَيْنَ أَجِدُ طَعَامًا رَخِيصًا؟ (Excuse me, where can I find cheap food?) Then order: أُرِيدُ أَرُزًّا وَدَجَاجًا، مِنْ فَضْلِكَ."
+}

@@ -1,0 +1,2347 @@
+{
+ "id": 8,
+ "title": "A visit to Madinah",
+ "titleAr": "زِيَارَةُ الْمَدِينَةِ",
+ "intro": "Yusuf and his father hire a car in Madinah. Listen for أُرِيدُ أَنْ أَذْهَبَ إِلَى (I want to go to) and لَا أُرِيدُ (I do not want). The recording for this story is being added; until it is here, the play buttons stay silent.",
+ "audio": "audio/s8.mp3",
+ "lines": [
+  {
+   "t": 0,
+   "ar": "سَافَرَ يُوسُفُ وَأَبُوهُ مِنْ مَكَّةَ إِلَى الْمَدِينَةِ بِالْقِطَارِ.",
+   "en": "Yusuf and his father travelled from Makkah to Madinah by train.",
+   "ur": "یوسف اور اس کے ابو نے مکہ سے مدینہ تک ٹرین سے سفر کیا۔",
+   "words": [
+    {
+     "w": "سَافَرَ",
+     "key": "سَافَرَ",
+     "en": "travelled",
+     "base": "سَافَرَ",
+     "baseEn": "he travelled",
+     "note": "Past-tense verb in its “he” form. It comes before its two doers, so it stays singular.",
+     "ur": "سفر کیا",
+     "root": "س ف ر",
+     "tr": "sāfara",
+     "form": "past verb · he"
+    },
+    {
+     "w": "يُوسُفُ",
+     "key": "يُوسُفُ",
+     "en": "Yusuf",
+     "base": null,
+     "baseEn": null,
+     "note": "A man’s name. Names like this take no tanwīn. Ḍammah because he is the one being talked about or doing the action.",
+     "ur": "یوسف",
+     "root": null,
+     "tr": "yūsufu",
+     "form": "name · subject"
+    },
+    {
+     "w": "وَأَبُوهُ",
+     "key": "وَأَبُوهُ",
+     "en": "and his father",
+     "base": "أَبٌ",
+     "baseEn": "father",
+     "note": "Three parts: وَ (and) + أَبُو (father) + ـهُ (his). أَب becomes أَبُو before an ending when it is the doer.",
+     "ur": "اور اس کے ابو",
+     "root": "ء ب و",
+     "tr": "wa-abūhu",
+     "form": "and + noun + his · subject"
+    },
+    {
+     "w": "مِنْ",
+     "key": "مِنْ",
+     "en": "from",
+     "base": null,
+     "baseEn": null,
+     "note": "Preposition. The noun after it ends in kasrah.",
+     "ur": "سے",
+     "root": null,
+     "tr": "min",
+     "form": "preposition"
+    },
+    {
+     "w": "مَكَّةَ",
+     "key": "مَكَّةَ",
+     "en": "Makkah",
+     "base": null,
+     "baseEn": null,
+     "note": "The name of the city. It follows فِي, but names of cities take fatḥah instead of kasrah.",
+     "ur": "مکہ",
+     "root": null,
+     "tr": "makkata",
+     "form": "place name · after preposition"
+    },
+    {
+     "w": "إِلَى",
+     "key": "إِلَى",
+     "en": "to",
+     "base": null,
+     "baseEn": null,
+     "note": "Preposition. The noun after it ends in kasrah.",
+     "ur": "کی طرف، تک",
+     "root": null,
+     "tr": "ilā",
+     "form": "preposition"
+    },
+    {
+     "w": "الْمَدِينَةِ",
+     "key": "الْمَدِينَةِ",
+     "en": "Madinah",
+     "base": "مَدِينَةٌ",
+     "baseEn": "city",
+     "note": "الْمَدِينَة means “the city”; with الـ it is also the name of Madinah, the city of the Prophet ﷺ. Kasrah because it follows a preposition.",
+     "ur": "مدینہ",
+     "root": "م د ن",
+     "tr": "al-madīnati",
+     "form": "place name · after preposition"
+    },
+    {
+     "w": "بِالْقِطَارِ.",
+     "key": "بِالْقِطَارِ",
+     "en": "by train",
+     "base": "قِطَارٌ",
+     "baseEn": "train",
+     "note": "بِـ (by) + الْقِطَار. Kasrah after بِـ.",
+     "ur": "ٹرین سے",
+     "root": "ق ط ر",
+     "tr": "bil-qiṭāri",
+     "form": "by + noun"
+    }
+   ]
+  },
+  {
+   "t": 4.68,
+   "ar": "صَلَّيَا فِي الْمَسْجِدِ النَّبَوِيِّ، وَفَرِحَا كَثِيرًا.",
+   "en": "They prayed in the Prophet’s Mosque and were very happy.",
+   "ur": "ان دونوں نے مسجدِ نبوی میں نماز پڑھی، اور بہت خوش ہوئے۔",
+   "words": [
+    {
+     "w": "صَلَّيَا",
+     "key": "صَلَّيَا",
+     "en": "they (two) prayed",
+     "base": "صَلَّى",
+     "baseEn": "he prayed",
+     "note": "Past tense. The ـَا at the end means two people did it.",
+     "ur": "ان دونوں نے نماز پڑھی",
+     "root": "ص ل و",
+     "tr": "ṣallayā",
+     "form": "past verb · they two"
+    },
+    {
+     "w": "فِي",
+     "key": "فِي",
+     "en": "in",
+     "base": null,
+     "baseEn": null,
+     "note": "Preposition. The noun after it ends in kasrah.",
+     "ur": "میں",
+     "root": null,
+     "tr": "fī",
+     "form": "preposition"
+    },
+    {
+     "w": "الْمَسْجِدِ",
+     "key": "الْمَسْجِدِ",
+     "en": "the mosque",
+     "base": "مَسْجِدٌ",
+     "baseEn": "mosque",
+     "note": "الـ (the) is added at the front. It ends in kasrah (ـِ) because it comes after a preposition.",
+     "ur": "مسجد",
+     "root": "س ج د",
+     "tr": "al-masjidi",
+     "form": "noun · after preposition"
+    },
+    {
+     "w": "النَّبَوِيِّ،",
+     "key": "النَّبَوِيِّ",
+     "en": "the Prophet’s",
+     "base": "نَبَوِيٌّ",
+     "baseEn": "of the Prophet",
+     "note": "الْمَسْجِدُ النَّبَوِيُّ = the Prophet’s Mosque in Madinah. It describes الْمَسْجِدِ, so it copies its kasrah.",
+     "ur": "نبوی",
+     "root": "ن ب ء",
+     "tr": "an-nabawiyyi",
+     "form": "adjective"
+    },
+    {
+     "w": "وَفَرِحَا",
+     "key": "وَفَرِحَا",
+     "en": "and they (two) were happy",
+     "base": "فَرِحَ",
+     "baseEn": "he was happy",
+     "note": "وَ (and) + فَرِحَا. The ـَا at the end means two people.",
+     "ur": "اور وہ دونوں خوش ہوئے",
+     "root": "ف ر ح",
+     "tr": "wa-fariḥā",
+     "form": "and + past verb · they two"
+    },
+    {
+     "w": "كَثِيرًا.",
+     "key": "كَثِيرًا",
+     "en": "a lot",
+     "base": "كَثِيرٌ",
+     "baseEn": "much, many",
+     "note": "كَثِير + ـًا. The ـًا ending turns it into “a lot”.",
+     "ur": "بہت",
+     "root": "ك ث ر",
+     "tr": "kathīran",
+     "form": "adverb"
+    }
+   ]
+  },
+  {
+   "t": 8.667,
+   "ar": "فِي الصَّبَاحِ قَالَ يُوسُفُ لِمُوَظَّفِ الْفُنْدُقِ: أَيْنَ أَجِدُ سَيَّارَةً لِلزِّيَارَةِ؟",
+   "en": "In the morning Yusuf said to the hotel clerk, “Where can I find a car for the visits?”",
+   "ur": "صبح یوسف نے ہوٹل کے ملازم سے کہا: زیارت کے لیے گاڑی کہاں ملے گی؟",
+   "words": [
+    {
+     "w": "فِي",
+     "key": "فِي",
+     "en": "in",
+     "base": null,
+     "baseEn": null,
+     "note": "Preposition. The noun after it ends in kasrah.",
+     "ur": "میں",
+     "root": null,
+     "tr": "fī",
+     "form": "preposition"
+    },
+    {
+     "w": "الصَّبَاحِ",
+     "key": "الصَّبَاحِ",
+     "en": "the morning",
+     "base": "صَبَاحٌ",
+     "baseEn": "morning",
+     "note": "الـ (the) is added at the front. It ends in kasrah (ـِ) because it comes after a preposition.",
+     "ur": "صبح",
+     "root": "ص ب ح",
+     "tr": "aṣ-ṣabāḥi",
+     "form": "noun · after preposition"
+    },
+    {
+     "w": "قَالَ",
+     "key": "قَالَ",
+     "en": "said",
+     "base": "قَالَ",
+     "baseEn": "he said",
+     "note": "Past-tense verb in its basic “he” form, so nothing is added.",
+     "ur": "کہا",
+     "root": "ق و ل",
+     "tr": "qāla",
+     "form": "past verb · he"
+    },
+    {
+     "w": "يُوسُفُ",
+     "key": "يُوسُفُ",
+     "en": "Yusuf",
+     "base": null,
+     "baseEn": null,
+     "note": "A man’s name. Names like this take no tanwīn. Ḍammah because he is the one being talked about or doing the action.",
+     "ur": "یوسف",
+     "root": null,
+     "tr": "yūsufu",
+     "form": "name · subject"
+    },
+    {
+     "w": "لِمُوَظَّفِ",
+     "key": "لِمُوَظَّفِ",
+     "en": "to the clerk of",
+     "base": "مُوَظَّفٌ",
+     "baseEn": "employee, clerk",
+     "note": "لِـ (to) + مُوَظَّف. No tanwīn because it is the first word of a pair: مُوَظَّفِ الْفُنْدُقِ = the hotel clerk.",
+     "ur": "ملازم سے",
+     "root": "و ظ ف",
+     "tr": "li-muwaẓẓafi",
+     "form": "to + noun · first of a pair"
+    },
+    {
+     "w": "الْفُنْدُقِ:",
+     "key": "الْفُنْدُقِ",
+     "en": "the hotel",
+     "base": "فُنْدُقٌ",
+     "baseEn": "hotel",
+     "note": "الـ (the) is added at the front. Kasrah because it follows a preposition.",
+     "ur": "ہوٹل",
+     "root": null,
+     "tr": "al-funduqi",
+     "form": "noun · after preposition"
+    },
+    {
+     "w": "أَيْنَ",
+     "key": "أَيْنَ",
+     "en": "where?",
+     "base": null,
+     "baseEn": null,
+     "note": "Question word. Its ending never changes.",
+     "ur": "کہاں",
+     "root": null,
+     "tr": "ayna",
+     "form": "question word"
+    },
+    {
+     "w": "أَجِدُ",
+     "key": "أَجِدُ",
+     "en": "I find",
+     "base": "وَجَدَ",
+     "baseEn": "he found",
+     "note": "Present tense. The أَ at the front means “I”. أَيْنَ أَجِدُ = where can I find?",
+     "ur": "مجھے ملے گا / میں پاؤں",
+     "root": "و ج د",
+     "tr": "ajidu",
+     "form": "present verb · I"
+    },
+    {
+     "w": "سَيَّارَةً",
+     "key": "سَيَّارَةً",
+     "en": "a car",
+     "base": "سَيَّارَةٌ",
+     "baseEn": "car",
+     "note": "No الـ, so “a car”. It ends in ـً because it is the thing being looked for.",
+     "ur": "ایک گاڑی",
+     "root": "س ي ر",
+     "tr": "sayyāratan",
+     "form": "noun · object"
+    },
+    {
+     "w": "لِلزِّيَارَةِ؟",
+     "key": "لِلزِّيَارَةِ",
+     "en": "for the visit",
+     "base": "زِيَارَةٌ",
+     "baseEn": "visit",
+     "note": "لِـ (for) + الزِّيَارَة. In Madinah الزِّيَارَة is the usual word for visiting the well-known places.",
+     "ur": "زیارت کے لیے",
+     "root": "ز و ر",
+     "tr": "liz-ziyārati",
+     "form": "for + noun"
+    }
+   ]
+  },
+  {
+   "t": 14.507,
+   "ar": "قَالَ الْمُوَظَّفُ: السَّيَّارَاتُ أَمَامَ الْفُنْدُقِ، عِنْدَ الْبَابِ.",
+   "en": "The clerk said, “The cars are in front of the hotel, at the door.”",
+   "ur": "ملازم نے کہا: گاڑیاں ہوٹل کے سامنے ہیں، دروازے کے پاس۔",
+   "words": [
+    {
+     "w": "قَالَ",
+     "key": "قَالَ",
+     "en": "said",
+     "base": "قَالَ",
+     "baseEn": "he said",
+     "note": "Past-tense verb in its basic “he” form, so nothing is added.",
+     "ur": "کہا",
+     "root": "ق و ل",
+     "tr": "qāla",
+     "form": "past verb · he"
+    },
+    {
+     "w": "الْمُوَظَّفُ:",
+     "key": "الْمُوَظَّفُ",
+     "en": "the clerk",
+     "base": "مُوَظَّفٌ",
+     "baseEn": "employee, clerk",
+     "note": "الـ (the) is added at the front. Ḍammah because he is the one speaking.",
+     "ur": "ملازم",
+     "root": "و ظ ف",
+     "tr": "al-muwaẓẓafu",
+     "form": "noun · subject"
+    },
+    {
+     "w": "السَّيَّارَاتُ",
+     "key": "السَّيَّارَاتُ",
+     "en": "the cars",
+     "base": "سَيَّارَةٌ",
+     "baseEn": "car",
+     "note": "Plural with ـَات. Ḍammah because it is the thing being talked about.",
+     "ur": "گاڑیاں",
+     "root": "س ي ر",
+     "tr": "as-sayyārātu",
+     "form": "noun (pl.) · subject"
+    },
+    {
+     "w": "أَمَامَ",
+     "key": "أَمَامَ",
+     "en": "in front of",
+     "base": null,
+     "baseEn": null,
+     "note": "The noun after it ends in kasrah.",
+     "ur": "کے سامنے",
+     "root": "ء م م",
+     "tr": "amāma",
+     "form": "place word"
+    },
+    {
+     "w": "الْفُنْدُقِ،",
+     "key": "الْفُنْدُقِ",
+     "en": "the hotel",
+     "base": "فُنْدُقٌ",
+     "baseEn": "hotel",
+     "note": "الـ (the) is added at the front. Kasrah because it follows a preposition.",
+     "ur": "ہوٹل",
+     "root": null,
+     "tr": "al-funduqi",
+     "form": "noun · after preposition"
+    },
+    {
+     "w": "عِنْدَ",
+     "key": "عِنْدَ",
+     "en": "at, near",
+     "base": null,
+     "baseEn": null,
+     "note": "The noun after it ends in kasrah.",
+     "ur": "کے پاس",
+     "root": "ع ن د",
+     "tr": "ʿinda",
+     "form": "place word"
+    },
+    {
+     "w": "الْبَابِ.",
+     "key": "الْبَابِ",
+     "en": "the door, the gate",
+     "base": "بَابٌ",
+     "baseEn": "door, gate",
+     "note": "الـ (the) is added at the front. Kasrah because it comes after بِجَانِبِ.",
+     "ur": "دروازہ",
+     "root": "ب و ب",
+     "tr": "al-bābi",
+     "form": "noun · second of a pair"
+    }
+   ]
+  },
+  {
+   "t": 18.907,
+   "ar": "قَالَ يُوسُفُ لِلسَّائِقِ: أُرِيدُ أَنْ أَذْهَبَ إِلَى مَسْجِدِ قُبَاءَ، ثُمَّ إِلَى جَبَلِ أُحُدٍ.",
+   "en": "Yusuf said to the driver, “I want to go to Masjid Quba, then to Mount Uhud.”",
+   "ur": "یوسف نے ڈرائیور سے کہا: میں مسجدِ قبا جانا چاہتا ہوں، پھر جبلِ اُحد۔",
+   "words": [
+    {
+     "w": "قَالَ",
+     "key": "قَالَ",
+     "en": "said",
+     "base": "قَالَ",
+     "baseEn": "he said",
+     "note": "Past-tense verb in its basic “he” form, so nothing is added.",
+     "ur": "کہا",
+     "root": "ق و ل",
+     "tr": "qāla",
+     "form": "past verb · he"
+    },
+    {
+     "w": "يُوسُفُ",
+     "key": "يُوسُفُ",
+     "en": "Yusuf",
+     "base": null,
+     "baseEn": null,
+     "note": "A man’s name. Names like this take no tanwīn. Ḍammah because he is the one being talked about or doing the action.",
+     "ur": "یوسف",
+     "root": null,
+     "tr": "yūsufu",
+     "form": "name · subject"
+    },
+    {
+     "w": "لِلسَّائِقِ:",
+     "key": "لِلسَّائِقِ",
+     "en": "to the driver",
+     "base": "سَائِقٌ",
+     "baseEn": "driver",
+     "note": "لِـ (to) + السَّائِق. The alif of الـ is not written after لِـ.",
+     "ur": "ڈرائیور سے",
+     "root": "س و ق",
+     "tr": "lis-sāʾiqi",
+     "form": "to + noun"
+    },
+    {
+     "w": "أُرِيدُ",
+     "key": "أُرِيدُ",
+     "en": "I want",
+     "base": "أَرَادَ",
+     "baseEn": "he wanted",
+     "note": "Present tense. The أُ at the front means “I”.",
+     "ur": "میں چاہتا ہوں",
+     "root": "ر و د",
+     "tr": "urīdu",
+     "form": "present verb · I"
+    },
+    {
+     "w": "أَنْ",
+     "key": "أَنْ",
+     "en": "that (links to a verb)",
+     "base": null,
+     "baseEn": null,
+     "note": "Links two parts of a sentence: بَعْدَ أَنْ خَرَجَ = “after he came out”.",
+     "ur": "کہ",
+     "root": null,
+     "tr": "an",
+     "form": "linking word before a verb"
+    },
+    {
+     "w": "أَذْهَبَ",
+     "key": "أَذْهَبَ",
+     "en": "I go",
+     "base": "ذَهَبَ",
+     "baseEn": "he went",
+     "note": "Present tense with أَ (I). It ends in fatḥah because it follows أَنْ.",
+     "ur": "میں جاؤں",
+     "root": "ذ ه ب",
+     "tr": "adhhaba",
+     "form": "present verb · I, after أَنْ"
+    },
+    {
+     "w": "إِلَى",
+     "key": "إِلَى",
+     "en": "to",
+     "base": null,
+     "baseEn": null,
+     "note": "Preposition. The noun after it ends in kasrah.",
+     "ur": "کی طرف، تک",
+     "root": null,
+     "tr": "ilā",
+     "form": "preposition"
+    },
+    {
+     "w": "مَسْجِدِ",
+     "key": "مَسْجِدِ",
+     "en": "the mosque of",
+     "base": "مَسْجِدٌ",
+     "baseEn": "mosque",
+     "note": "Kasrah after the preposition. No الـ and no tanwīn because it is the first word of a pair: مَسْجِدِ عَائِشَةَ.",
+     "ur": "مسجد",
+     "root": "س ج د",
+     "tr": "masjidi",
+     "form": "noun · first of a pair"
+    },
+    {
+     "w": "قُبَاءَ،",
+     "key": "قُبَاءَ",
+     "en": "Quba",
+     "base": null,
+     "baseEn": null,
+     "note": "مَسْجِدُ قُبَاءَ is the first mosque built in Islam, in Madinah. The name takes fatḥah instead of kasrah.",
+     "ur": "قبا",
+     "root": null,
+     "tr": "qubāʾa",
+     "form": "place name · second of a pair"
+    },
+    {
+     "w": "ثُمَّ",
+     "key": "ثُمَّ",
+     "en": "then",
+     "base": null,
+     "baseEn": null,
+     "note": "Joining word: “then, after that”. Its ending never changes.",
+     "ur": "پھر",
+     "root": null,
+     "tr": "thumma",
+     "form": "linking word"
+    },
+    {
+     "w": "إِلَى",
+     "key": "إِلَى",
+     "en": "to",
+     "base": null,
+     "baseEn": null,
+     "note": "Preposition. The noun after it ends in kasrah.",
+     "ur": "کی طرف، تک",
+     "root": null,
+     "tr": "ilā",
+     "form": "preposition"
+    },
+    {
+     "w": "جَبَلِ",
+     "key": "جَبَلِ",
+     "en": "the mountain of",
+     "base": "جَبَلٌ",
+     "baseEn": "mountain",
+     "note": "Kasrah after إِلَى. No tanwīn because it is the first word of a pair: جَبَلِ أُحُدٍ = Mount Uhud.",
+     "ur": "پہاڑ",
+     "root": "ج ب ل",
+     "tr": "jabali",
+     "form": "noun · first of a pair"
+    },
+    {
+     "w": "أُحُدٍ.",
+     "key": "أُحُدٍ",
+     "en": "Uhud",
+     "base": null,
+     "baseEn": null,
+     "note": "The mountain north of Madinah. Tanwīn kasrah because it is the second word of a pair.",
+     "ur": "اُحد",
+     "root": null,
+     "tr": "uḥudin",
+     "form": "place name · second of a pair"
+    }
+   ]
+  },
+  {
+   "t": 25.4,
+   "ar": "سَأَلَ السَّائِقُ: هَلْ تُرِيدُ أَنْ تَذْهَبَ إِلَى بَدْرٍ أَيْضًا؟",
+   "en": "The driver asked, “Do you want to go to Badr as well?”",
+   "ur": "ڈرائیور نے پوچھا: کیا آپ بدر بھی جانا چاہتے ہیں؟",
+   "words": [
+    {
+     "w": "سَأَلَ",
+     "key": "سَأَلَ",
+     "en": "asked",
+     "base": "سَأَلَ",
+     "baseEn": "he asked",
+     "note": "Past-tense verb in its basic “he” form, so nothing is added.",
+     "ur": "پوچھا",
+     "root": "س ء ل",
+     "tr": "saʾala",
+     "form": "past verb · he"
+    },
+    {
+     "w": "السَّائِقُ:",
+     "key": "السَّائِقُ",
+     "en": "the driver",
+     "base": "سَائِقٌ",
+     "baseEn": "driver",
+     "note": "الـ (the) is added at the front. Ḍammah because he is the one speaking.",
+     "ur": "ڈرائیور",
+     "root": "س و ق",
+     "tr": "as-sāʾiqu",
+     "form": "noun · subject"
+    },
+    {
+     "w": "هَلْ",
+     "key": "هَلْ",
+     "en": "(starts a yes/no question)",
+     "base": null,
+     "baseEn": null,
+     "note": "Put at the start of a sentence to make it a yes-or-no question.",
+     "ur": "کیا",
+     "root": null,
+     "tr": "hal",
+     "form": "question word"
+    },
+    {
+     "w": "تُرِيدُ",
+     "key": "تُرِيدُ",
+     "en": "you want",
+     "base": "أَرَادَ",
+     "baseEn": "he wanted",
+     "note": "Present tense. The تُـ at the front means “you” (to a man).",
+     "ur": "آپ چاہتے ہیں",
+     "root": "ر و د",
+     "tr": "turīdu",
+     "form": "present verb · you (m.)"
+    },
+    {
+     "w": "أَنْ",
+     "key": "أَنْ",
+     "en": "that (links to a verb)",
+     "base": null,
+     "baseEn": null,
+     "note": "Links two parts of a sentence: بَعْدَ أَنْ خَرَجَ = “after he came out”.",
+     "ur": "کہ",
+     "root": null,
+     "tr": "an",
+     "form": "linking word before a verb"
+    },
+    {
+     "w": "تَذْهَبَ",
+     "key": "تَذْهَبَ",
+     "en": "you go",
+     "base": "ذَهَبَ",
+     "baseEn": "he went",
+     "note": "Present tense with تَـ (you). It ends in fatḥah because it follows أَنْ.",
+     "ur": "آپ جائیں",
+     "root": "ذ ه ب",
+     "tr": "tadhhaba",
+     "form": "present verb · you (m.), after أَنْ"
+    },
+    {
+     "w": "إِلَى",
+     "key": "إِلَى",
+     "en": "to",
+     "base": null,
+     "baseEn": null,
+     "note": "Preposition. The noun after it ends in kasrah.",
+     "ur": "کی طرف، تک",
+     "root": null,
+     "tr": "ilā",
+     "form": "preposition"
+    },
+    {
+     "w": "بَدْرٍ",
+     "key": "بَدْرٍ",
+     "en": "Badr",
+     "base": null,
+     "baseEn": null,
+     "note": "A place south-west of Madinah, far from the city. Tanwīn kasrah because it follows إِلَى.",
+     "ur": "بدر",
+     "root": null,
+     "tr": "badrin",
+     "form": "place name · after preposition"
+    },
+    {
+     "w": "أَيْضًا؟",
+     "key": "أَيْضًا",
+     "en": "also, too",
+     "base": null,
+     "baseEn": null,
+     "note": "A fixed word; it always ends in ـًا.",
+     "ur": "بھی",
+     "root": null,
+     "tr": "ayḍan",
+     "form": "adverb"
+    }
+   ]
+  },
+  {
+   "t": 29.627,
+   "ar": "قَالَ يُوسُفُ: لَا، لَا أُرِيدُ أَنْ أَذْهَبَ إِلَى بَدْرٍ. الطَّرِيقُ طَوِيلٌ.",
+   "en": "Yusuf said, “No, I do not want to go to Badr. The road is long.”",
+   "ur": "یوسف نے کہا: نہیں، میں بدر نہیں جانا چاہتا۔ راستہ لمبا ہے۔",
+   "words": [
+    {
+     "w": "قَالَ",
+     "key": "قَالَ",
+     "en": "said",
+     "base": "قَالَ",
+     "baseEn": "he said",
+     "note": "Past-tense verb in its basic “he” form, so nothing is added.",
+     "ur": "کہا",
+     "root": "ق و ل",
+     "tr": "qāla",
+     "form": "past verb · he"
+    },
+    {
+     "w": "يُوسُفُ:",
+     "key": "يُوسُفُ",
+     "en": "Yusuf",
+     "base": null,
+     "baseEn": null,
+     "note": "A man’s name. Names like this take no tanwīn. Ḍammah because he is the one being talked about or doing the action.",
+     "ur": "یوسف",
+     "root": null,
+     "tr": "yūsufu",
+     "form": "name · subject"
+    },
+    {
+     "w": "لَا،",
+     "key": "لَا",
+     "en": "not",
+     "base": null,
+     "baseEn": null,
+     "note": "Before a present-tense verb it means “does not” or “cannot”.",
+     "ur": "نہیں",
+     "root": null,
+     "tr": "lā",
+     "form": "negative word"
+    },
+    {
+     "w": "لَا",
+     "key": "لَا",
+     "en": "not",
+     "base": null,
+     "baseEn": null,
+     "note": "Before a present-tense verb it means “does not” or “cannot”.",
+     "ur": "نہیں",
+     "root": null,
+     "tr": "lā",
+     "form": "negative word"
+    },
+    {
+     "w": "أُرِيدُ",
+     "key": "أُرِيدُ",
+     "en": "I want",
+     "base": "أَرَادَ",
+     "baseEn": "he wanted",
+     "note": "Present tense. The أُ at the front means “I”.",
+     "ur": "میں چاہتا ہوں",
+     "root": "ر و د",
+     "tr": "urīdu",
+     "form": "present verb · I"
+    },
+    {
+     "w": "أَنْ",
+     "key": "أَنْ",
+     "en": "that (links to a verb)",
+     "base": null,
+     "baseEn": null,
+     "note": "Links two parts of a sentence: بَعْدَ أَنْ خَرَجَ = “after he came out”.",
+     "ur": "کہ",
+     "root": null,
+     "tr": "an",
+     "form": "linking word before a verb"
+    },
+    {
+     "w": "أَذْهَبَ",
+     "key": "أَذْهَبَ",
+     "en": "I go",
+     "base": "ذَهَبَ",
+     "baseEn": "he went",
+     "note": "Present tense with أَ (I). It ends in fatḥah because it follows أَنْ.",
+     "ur": "میں جاؤں",
+     "root": "ذ ه ب",
+     "tr": "adhhaba",
+     "form": "present verb · I, after أَنْ"
+    },
+    {
+     "w": "إِلَى",
+     "key": "إِلَى",
+     "en": "to",
+     "base": null,
+     "baseEn": null,
+     "note": "Preposition. The noun after it ends in kasrah.",
+     "ur": "کی طرف، تک",
+     "root": null,
+     "tr": "ilā",
+     "form": "preposition"
+    },
+    {
+     "w": "بَدْرٍ.",
+     "key": "بَدْرٍ",
+     "en": "Badr",
+     "base": null,
+     "baseEn": null,
+     "note": "A place south-west of Madinah, far from the city. Tanwīn kasrah because it follows إِلَى.",
+     "ur": "بدر",
+     "root": null,
+     "tr": "badrin",
+     "form": "place name · after preposition"
+    },
+    {
+     "w": "الطَّرِيقُ",
+     "key": "الطَّرِيقُ",
+     "en": "the road",
+     "base": "طَرِيقٌ",
+     "baseEn": "road",
+     "note": "الـ (the) is added at the front. It ends in ḍammah (ـُ) because it is the subject of كَانَ.",
+     "ur": "راستہ",
+     "root": "ط ر ق",
+     "tr": "aṭ-ṭarīqu",
+     "form": "noun · subject"
+    },
+    {
+     "w": "طَوِيلٌ.",
+     "key": "طَوِيلٌ",
+     "en": "long",
+     "base": "طَوِيلٌ",
+     "baseEn": "long, tall",
+     "note": "It tells us about the road, so it ends in tanwīn ḍammah (ـٌ).",
+     "ur": "لمبا",
+     "root": "ط و ل",
+     "tr": "ṭawīlun",
+     "form": "adjective · what is said about it"
+    }
+   ]
+  },
+  {
+   "t": 34.64,
+   "ar": "قَالَ السَّائِقُ: طَيِّبٌ. قُبَاءُ وَأُحُدٌ بِمِئَةِ رِيَالٍ.",
+   "en": "The driver said, “Fine. Quba and Uhud for a hundred riyals.”",
+   "ur": "ڈرائیور نے کہا: ٹھیک ہے۔ قبا اور اُحد سو ریال میں۔",
+   "words": [
+    {
+     "w": "قَالَ",
+     "key": "قَالَ",
+     "en": "said",
+     "base": "قَالَ",
+     "baseEn": "he said",
+     "note": "Past-tense verb in its basic “he” form, so nothing is added.",
+     "ur": "کہا",
+     "root": "ق و ل",
+     "tr": "qāla",
+     "form": "past verb · he"
+    },
+    {
+     "w": "السَّائِقُ:",
+     "key": "السَّائِقُ",
+     "en": "the driver",
+     "base": "سَائِقٌ",
+     "baseEn": "driver",
+     "note": "الـ (the) is added at the front. Ḍammah because he is the one speaking.",
+     "ur": "ڈرائیور",
+     "root": "س و ق",
+     "tr": "as-sāʾiqu",
+     "form": "noun · subject"
+    },
+    {
+     "w": "طَيِّبٌ.",
+     "key": "طَيِّبٌ",
+     "en": "fine, all right",
+     "base": "طَيِّبٌ",
+     "baseEn": "good",
+     "note": "On its own it means “fine”, “all right”, “okay”.",
+     "ur": "ٹھیک ہے، اچھا",
+     "root": "ط ي ب",
+     "tr": "ṭayyibun",
+     "form": "answer word"
+    },
+    {
+     "w": "قُبَاءُ",
+     "key": "قُبَاءُ",
+     "en": "Quba",
+     "base": null,
+     "baseEn": null,
+     "note": "The place of Masjid Quba in Madinah. Ḍammah because it is the thing being talked about.",
+     "ur": "قبا",
+     "root": null,
+     "tr": "qubāʾu",
+     "form": "place name · subject"
+    },
+    {
+     "w": "وَأُحُدٌ",
+     "key": "وَأُحُدٌ",
+     "en": "and Uhud",
+     "base": null,
+     "baseEn": null,
+     "note": "وَ (and) + أُحُد, the mountain north of Madinah.",
+     "ur": "اور اُحد",
+     "root": null,
+     "tr": "wa-uḥudun",
+     "form": "and + place name"
+    },
+    {
+     "w": "بِمِئَةِ",
+     "key": "بِمِئَةِ",
+     "en": "for a hundred",
+     "base": "مِئَةٌ",
+     "baseEn": "a hundred",
+     "note": "بِـ (for) + مِئَة. After مِئَة the thing counted is singular with kasrah: مِئَةِ رِيَالٍ.",
+     "ur": "سو میں",
+     "root": "م ء ي",
+     "tr": "bi-miʾati",
+     "form": "for + number"
+    },
+    {
+     "w": "رِيَالٍ.",
+     "key": "رِيَالٍ",
+     "en": "riyal",
+     "base": "رِيَالٌ",
+     "baseEn": "riyal",
+     "note": "Singular with tanwīn kasrah because it is counted after مِئَة.",
+     "ur": "ریال",
+     "root": null,
+     "tr": "riyālin",
+     "form": "noun · counted thing"
+    }
+   ]
+  },
+  {
+   "t": 39,
+   "ar": "قَالَ يُوسُفُ: هٰذَا كَثِيرٌ. هَلْ تَأْخُذُ ثَمَانِينَ؟",
+   "en": "Yusuf said, “That is a lot. Will you take eighty?”",
+   "ur": "یوسف نے کہا: یہ زیادہ ہے۔ کیا آپ اسّی لیں گے؟",
+   "words": [
+    {
+     "w": "قَالَ",
+     "key": "قَالَ",
+     "en": "said",
+     "base": "قَالَ",
+     "baseEn": "he said",
+     "note": "Past-tense verb in its basic “he” form, so nothing is added.",
+     "ur": "کہا",
+     "root": "ق و ل",
+     "tr": "qāla",
+     "form": "past verb · he"
+    },
+    {
+     "w": "يُوسُفُ:",
+     "key": "يُوسُفُ",
+     "en": "Yusuf",
+     "base": null,
+     "baseEn": null,
+     "note": "A man’s name. Names like this take no tanwīn. Ḍammah because he is the one being talked about or doing the action.",
+     "ur": "یوسف",
+     "root": null,
+     "tr": "yūsufu",
+     "form": "name · subject"
+    },
+    {
+     "w": "هٰذَا",
+     "key": "هٰذَا",
+     "en": "this",
+     "base": null,
+     "baseEn": null,
+     "note": "Pointing word for something near (masculine). Its ending never changes.",
+     "ur": "یہ",
+     "root": null,
+     "tr": "hādhā",
+     "form": "pointing word (m.)"
+    },
+    {
+     "w": "كَثِيرٌ.",
+     "key": "كَثِيرٌ",
+     "en": "a lot, much",
+     "base": "كَثِيرٌ",
+     "baseEn": "much, many",
+     "note": "It tells us about هٰذَا, so it ends in tanwīn ḍammah (ـٌ). هٰذَا كَثِيرٌ = that is a lot.",
+     "ur": "زیادہ",
+     "root": "ك ث ر",
+     "tr": "kathīrun",
+     "form": "adjective · what is said about it"
+    },
+    {
+     "w": "هَلْ",
+     "key": "هَلْ",
+     "en": "(starts a yes/no question)",
+     "base": null,
+     "baseEn": null,
+     "note": "Put at the start of a sentence to make it a yes-or-no question.",
+     "ur": "کیا",
+     "root": null,
+     "tr": "hal",
+     "form": "question word"
+    },
+    {
+     "w": "تَأْخُذُ",
+     "key": "تَأْخُذُ",
+     "en": "you take",
+     "base": "أَخَذَ",
+     "baseEn": "he took",
+     "note": "Present tense. The تَـ at the front means “you” (to a man).",
+     "ur": "آپ لیں گے",
+     "root": "ء خ ذ",
+     "tr": "taʾkhudhu",
+     "form": "present verb · you (m.)"
+    },
+    {
+     "w": "ثَمَانِينَ؟",
+     "key": "ثَمَانِينَ",
+     "en": "eighty",
+     "base": "ثَمَانُونَ",
+     "baseEn": "eighty",
+     "note": "It is the object, so ـُونَ becomes ـِينَ.",
+     "ur": "اسّی",
+     "root": "ث م ن",
+     "tr": "thamānīna",
+     "form": "number · object"
+    }
+   ]
+  },
+  {
+   "t": 42.8,
+   "ar": "ضَحِكَ السَّائِقُ وَقَالَ: طَيِّبٌ، ثَمَانُونَ رِيَالًا. تَفَضَّلَا.",
+   "en": "The driver laughed and said, “Fine, eighty riyals. Please, get in.”",
+   "ur": "ڈرائیور ہنسا اور کہا: ٹھیک ہے، اسّی ریال۔ تشریف لائیں۔",
+   "words": [
+    {
+     "w": "ضَحِكَ",
+     "key": "ضَحِكَ",
+     "en": "laughed",
+     "base": "ضَحِكَ",
+     "baseEn": "he laughed",
+     "note": "Past-tense verb in its basic “he” form, so nothing is added.",
+     "ur": "ہنسا",
+     "root": "ض ح ك",
+     "tr": "ḍaḥika",
+     "form": "past verb · he"
+    },
+    {
+     "w": "السَّائِقُ",
+     "key": "السَّائِقُ",
+     "en": "the driver",
+     "base": "سَائِقٌ",
+     "baseEn": "driver",
+     "note": "الـ (the) is added at the front. Ḍammah because he is the one speaking.",
+     "ur": "ڈرائیور",
+     "root": "س و ق",
+     "tr": "as-sāʾiqu",
+     "form": "noun · subject"
+    },
+    {
+     "w": "وَقَالَ:",
+     "key": "وَقَالَ",
+     "en": "and said",
+     "base": "قَالَ",
+     "baseEn": "he said",
+     "note": "وَ (and) is joined to the front of قَالَ.",
+     "ur": "اور کہا",
+     "root": "ق و ل",
+     "tr": "wa-qāla",
+     "form": "and + past verb · he"
+    },
+    {
+     "w": "طَيِّبٌ،",
+     "key": "طَيِّبٌ",
+     "en": "fine, all right",
+     "base": "طَيِّبٌ",
+     "baseEn": "good",
+     "note": "On its own it means “fine”, “all right”, “okay”.",
+     "ur": "ٹھیک ہے، اچھا",
+     "root": "ط ي ب",
+     "tr": "ṭayyibun",
+     "form": "answer word"
+    },
+    {
+     "w": "ثَمَانُونَ",
+     "key": "ثَمَانُونَ",
+     "en": "eighty",
+     "base": "ثَمَانُونَ",
+     "baseEn": "eighty",
+     "note": "The numbers 20, 30 … 90 end in ـُونَ, and the thing counted after them is singular with ـًا.",
+     "ur": "اسّی",
+     "root": "ث م ن",
+     "tr": "thamānūna",
+     "form": "number"
+    },
+    {
+     "w": "رِيَالًا.",
+     "key": "رِيَالًا",
+     "en": "riyal",
+     "base": "رِيَالٌ",
+     "baseEn": "riyal",
+     "note": "After the numbers 11 to 99 the thing counted is singular and ends in ـًا.",
+     "ur": "ریال",
+     "root": null,
+     "tr": "riyālan",
+     "form": "noun · counted thing"
+    },
+    {
+     "w": "تَفَضَّلَا.",
+     "key": "تَفَضَّلَا",
+     "en": "please, go ahead (to two people)",
+     "base": "تَفَضَّلَ",
+     "baseEn": "he was so kind",
+     "note": "A polite command. The ـَا at the end shows it is said to two people.",
+     "ur": "تشریف لائیں (دو افراد سے)",
+     "root": "ف ض ل",
+     "tr": "tafaḍḍalā",
+     "form": "command · you two"
+    }
+   ]
+  },
+  {
+   "t": 47.48,
+   "ar": "فِي الطَّرِيقِ سَأَلَ الْأَبُ: كَمْ دَقِيقَةً إِلَى مَسْجِدِ قُبَاءَ؟",
+   "en": "On the way the father asked, “How many minutes to Masjid Quba?”",
+   "ur": "راستے میں ابو نے پوچھا: مسجدِ قبا تک کتنے منٹ لگیں گے؟",
+   "words": [
+    {
+     "w": "فِي",
+     "key": "فِي",
+     "en": "in",
+     "base": null,
+     "baseEn": null,
+     "note": "Preposition. The noun after it ends in kasrah.",
+     "ur": "میں",
+     "root": null,
+     "tr": "fī",
+     "form": "preposition"
+    },
+    {
+     "w": "الطَّرِيقِ",
+     "key": "الطَّرِيقِ",
+     "en": "the road, the way",
+     "base": "طَرِيقٌ",
+     "baseEn": "road, way",
+     "note": "فِي الطَّرِيقِ = on the way. الـ (the) is added at the front. Kasrah because it follows a preposition.",
+     "ur": "راستہ",
+     "root": "ط ر ق",
+     "tr": "aṭ-ṭarīqi",
+     "form": "noun · after preposition"
+    },
+    {
+     "w": "سَأَلَ",
+     "key": "سَأَلَ",
+     "en": "asked",
+     "base": "سَأَلَ",
+     "baseEn": "he asked",
+     "note": "Past-tense verb in its basic “he” form, so nothing is added.",
+     "ur": "پوچھا",
+     "root": "س ء ل",
+     "tr": "saʾala",
+     "form": "past verb · he"
+    },
+    {
+     "w": "الْأَبُ:",
+     "key": "الْأَبُ",
+     "en": "the father",
+     "base": "أَبٌ",
+     "baseEn": "father",
+     "note": "الـ (the) is added at the front. It ends in ḍammah (ـُ) because it is the one doing the action, or the thing being talked about.",
+     "ur": "ابو، والد",
+     "root": "ء ب و",
+     "tr": "al-abu",
+     "form": "noun · subject"
+    },
+    {
+     "w": "كَمْ",
+     "key": "كَمْ",
+     "en": "how many?",
+     "base": null,
+     "baseEn": null,
+     "note": "Question word for number. The noun after it is singular and ends in ـًا.",
+     "ur": "کتنے؟",
+     "root": null,
+     "tr": "kam",
+     "form": "question word"
+    },
+    {
+     "w": "دَقِيقَةً",
+     "key": "دَقِيقَةً",
+     "en": "minute",
+     "base": "دَقِيقَةٌ",
+     "baseEn": "minute",
+     "note": "After كَمْ (how many?) the noun is singular and ends in ـً.",
+     "ur": "منٹ",
+     "root": "د ق ق",
+     "tr": "daqīqatan",
+     "form": "noun · after كَمْ"
+    },
+    {
+     "w": "إِلَى",
+     "key": "إِلَى",
+     "en": "to",
+     "base": null,
+     "baseEn": null,
+     "note": "Preposition. The noun after it ends in kasrah.",
+     "ur": "کی طرف، تک",
+     "root": null,
+     "tr": "ilā",
+     "form": "preposition"
+    },
+    {
+     "w": "مَسْجِدِ",
+     "key": "مَسْجِدِ",
+     "en": "the mosque of",
+     "base": "مَسْجِدٌ",
+     "baseEn": "mosque",
+     "note": "Kasrah after the preposition. No الـ and no tanwīn because it is the first word of a pair: مَسْجِدِ عَائِشَةَ.",
+     "ur": "مسجد",
+     "root": "س ج د",
+     "tr": "masjidi",
+     "form": "noun · first of a pair"
+    },
+    {
+     "w": "قُبَاءَ؟",
+     "key": "قُبَاءَ",
+     "en": "Quba",
+     "base": null,
+     "baseEn": null,
+     "note": "مَسْجِدُ قُبَاءَ is the first mosque built in Islam, in Madinah. The name takes fatḥah instead of kasrah.",
+     "ur": "قبا",
+     "root": null,
+     "tr": "qubāʾa",
+     "form": "place name · second of a pair"
+    }
+   ]
+  },
+  {
+   "t": 51.867,
+   "ar": "قَالَ السَّائِقُ: عَشْرُ دَقَائِقَ فَقَطْ.",
+   "en": "The driver said, “Only ten minutes.”",
+   "ur": "ڈرائیور نے کہا: صرف دس منٹ۔",
+   "words": [
+    {
+     "w": "قَالَ",
+     "key": "قَالَ",
+     "en": "said",
+     "base": "قَالَ",
+     "baseEn": "he said",
+     "note": "Past-tense verb in its basic “he” form, so nothing is added.",
+     "ur": "کہا",
+     "root": "ق و ل",
+     "tr": "qāla",
+     "form": "past verb · he"
+    },
+    {
+     "w": "السَّائِقُ:",
+     "key": "السَّائِقُ",
+     "en": "the driver",
+     "base": "سَائِقٌ",
+     "baseEn": "driver",
+     "note": "الـ (the) is added at the front. Ḍammah because he is the one speaking.",
+     "ur": "ڈرائیور",
+     "root": "س و ق",
+     "tr": "as-sāʾiqu",
+     "form": "noun · subject"
+    },
+    {
+     "w": "عَشْرُ",
+     "key": "عَشْرُ",
+     "en": "ten",
+     "base": "عَشْرٌ",
+     "baseEn": "ten",
+     "note": "The form of “ten” used with a feminine noun. The thing counted is plural: عَشْرُ دَقَائِقَ.",
+     "ur": "دس",
+     "root": "ع ش ر",
+     "tr": "ʿashru",
+     "form": "number"
+    },
+    {
+     "w": "دَقَائِقَ",
+     "key": "دَقَائِقَ",
+     "en": "minutes",
+     "base": "دَقِيقَةٌ",
+     "baseEn": "minute",
+     "note": "A broken plural of دَقِيقَة. Plurals of this shape take fatḥah instead of kasrah and no tanwīn.",
+     "ur": "منٹ (جمع)",
+     "root": "د ق ق",
+     "tr": "daqāʾiqa",
+     "form": "noun (pl.) · counted thing"
+    },
+    {
+     "w": "فَقَطْ.",
+     "key": "فَقَطْ",
+     "en": "only",
+     "base": null,
+     "baseEn": null,
+     "note": "Comes at the end. Its ending never changes.",
+     "ur": "صرف",
+     "root": null,
+     "tr": "faqaṭ",
+     "form": "adverb"
+    }
+   ]
+  },
+  {
+   "t": 54.88,
+   "ar": "فِي مَسْجِدِ قُبَاءَ صَلَّيَا رَكْعَتَيْنِ.",
+   "en": "At Masjid Quba they prayed two rakʿahs.",
+   "ur": "مسجدِ قبا میں ان دونوں نے دو رکعتیں پڑھیں۔",
+   "words": [
+    {
+     "w": "فِي",
+     "key": "فِي",
+     "en": "in",
+     "base": null,
+     "baseEn": null,
+     "note": "Preposition. The noun after it ends in kasrah.",
+     "ur": "میں",
+     "root": null,
+     "tr": "fī",
+     "form": "preposition"
+    },
+    {
+     "w": "مَسْجِدِ",
+     "key": "مَسْجِدِ",
+     "en": "the mosque of",
+     "base": "مَسْجِدٌ",
+     "baseEn": "mosque",
+     "note": "Kasrah after the preposition. No الـ and no tanwīn because it is the first word of a pair: مَسْجِدِ عَائِشَةَ.",
+     "ur": "مسجد",
+     "root": "س ج د",
+     "tr": "masjidi",
+     "form": "noun · first of a pair"
+    },
+    {
+     "w": "قُبَاءَ",
+     "key": "قُبَاءَ",
+     "en": "Quba",
+     "base": null,
+     "baseEn": null,
+     "note": "مَسْجِدُ قُبَاءَ is the first mosque built in Islam, in Madinah. The name takes fatḥah instead of kasrah.",
+     "ur": "قبا",
+     "root": null,
+     "tr": "qubāʾa",
+     "form": "place name · second of a pair"
+    },
+    {
+     "w": "صَلَّيَا",
+     "key": "صَلَّيَا",
+     "en": "they (two) prayed",
+     "base": "صَلَّى",
+     "baseEn": "he prayed",
+     "note": "Past tense. The ـَا at the end means two people did it.",
+     "ur": "ان دونوں نے نماز پڑھی",
+     "root": "ص ل و",
+     "tr": "ṣallayā",
+     "form": "past verb · they two"
+    },
+    {
+     "w": "رَكْعَتَيْنِ.",
+     "key": "رَكْعَتَيْنِ",
+     "en": "two rakʿahs",
+     "base": "رَكْعَةٌ",
+     "baseEn": "a rakʿah (one unit of prayer)",
+     "note": "The ending ـَيْنِ means two, as the object.",
+     "ur": "دو رکعتیں",
+     "root": "ر ك ع",
+     "tr": "rakʿatayni",
+     "form": "noun · dual, object"
+    }
+   ]
+  },
+  {
+   "t": 57.56,
+   "ar": "ثُمَّ ذَهَبَا إِلَى جَبَلِ أُحُدٍ، وَزَارَا مَقْبَرَةَ الشُّهَدَاءِ.",
+   "en": "Then they went to Mount Uhud and visited the cemetery of the martyrs.",
+   "ur": "پھر وہ دونوں جبلِ اُحد گئے، اور شہداء کے قبرستان کی زیارت کی۔",
+   "words": [
+    {
+     "w": "ثُمَّ",
+     "key": "ثُمَّ",
+     "en": "then",
+     "base": null,
+     "baseEn": null,
+     "note": "Joining word: “then, after that”. Its ending never changes.",
+     "ur": "پھر",
+     "root": null,
+     "tr": "thumma",
+     "form": "linking word"
+    },
+    {
+     "w": "ذَهَبَا",
+     "key": "ذَهَبَا",
+     "en": "they (two) went",
+     "base": "ذَهَبَ",
+     "baseEn": "he went",
+     "note": "Past tense. The ـَا at the end means two people did it.",
+     "ur": "وہ دونوں گئے",
+     "root": "ذ ه ب",
+     "tr": "dhahabā",
+     "form": "past verb · they two"
+    },
+    {
+     "w": "إِلَى",
+     "key": "إِلَى",
+     "en": "to",
+     "base": null,
+     "baseEn": null,
+     "note": "Preposition. The noun after it ends in kasrah.",
+     "ur": "کی طرف، تک",
+     "root": null,
+     "tr": "ilā",
+     "form": "preposition"
+    },
+    {
+     "w": "جَبَلِ",
+     "key": "جَبَلِ",
+     "en": "the mountain of",
+     "base": "جَبَلٌ",
+     "baseEn": "mountain",
+     "note": "Kasrah after إِلَى. No tanwīn because it is the first word of a pair: جَبَلِ أُحُدٍ = Mount Uhud.",
+     "ur": "پہاڑ",
+     "root": "ج ب ل",
+     "tr": "jabali",
+     "form": "noun · first of a pair"
+    },
+    {
+     "w": "أُحُدٍ،",
+     "key": "أُحُدٍ",
+     "en": "Uhud",
+     "base": null,
+     "baseEn": null,
+     "note": "The mountain north of Madinah. Tanwīn kasrah because it is the second word of a pair.",
+     "ur": "اُحد",
+     "root": null,
+     "tr": "uḥudin",
+     "form": "place name · second of a pair"
+    },
+    {
+     "w": "وَزَارَا",
+     "key": "وَزَارَا",
+     "en": "and they (two) visited",
+     "base": "زَارَ",
+     "baseEn": "he visited",
+     "note": "وَ (and) + زَارَا. The ـَا at the end means two people did it.",
+     "ur": "اور ان دونوں نے زیارت کی",
+     "root": "ز و ر",
+     "tr": "wa-zārā",
+     "form": "and + past verb · they two"
+    },
+    {
+     "w": "مَقْبَرَةَ",
+     "key": "مَقْبَرَةَ",
+     "en": "the cemetery of",
+     "base": "مَقْبَرَةٌ",
+     "baseEn": "cemetery",
+     "note": "Fatḥah because it is the place visited (object). No tanwīn because it is the first word of a pair.",
+     "ur": "قبرستان",
+     "root": "ق ب ر",
+     "tr": "maqbarata",
+     "form": "noun · object, first of a pair"
+    },
+    {
+     "w": "الشُّهَدَاءِ.",
+     "key": "الشُّهَدَاءِ",
+     "en": "the martyrs",
+     "base": "شَهِيدٌ",
+     "baseEn": "martyr",
+     "note": "A broken plural of شَهِيد. Kasrah because it is the second word of a pair. The martyrs of Uhud are buried at the foot of the mountain.",
+     "ur": "شہداء",
+     "root": "ش ه د",
+     "tr": "ash-shuhadāʾi",
+     "form": "noun (pl.) · second of a pair"
+    }
+   ]
+  },
+  {
+   "t": 61.6,
+   "ar": "قَالَ يُوسُفُ لِلسَّائِقِ: اِنْتَظِرْنَا هُنَا مِنْ فَضْلِكَ.",
+   "en": "Yusuf said to the driver, “Wait for us here, please.”",
+   "ur": "یوسف نے ڈرائیور سے کہا: براہِ کرم یہاں ہمارا انتظار کریں۔",
+   "words": [
+    {
+     "w": "قَالَ",
+     "key": "قَالَ",
+     "en": "said",
+     "base": "قَالَ",
+     "baseEn": "he said",
+     "note": "Past-tense verb in its basic “he” form, so nothing is added.",
+     "ur": "کہا",
+     "root": "ق و ل",
+     "tr": "qāla",
+     "form": "past verb · he"
+    },
+    {
+     "w": "يُوسُفُ",
+     "key": "يُوسُفُ",
+     "en": "Yusuf",
+     "base": null,
+     "baseEn": null,
+     "note": "A man’s name. Names like this take no tanwīn. Ḍammah because he is the one being talked about or doing the action.",
+     "ur": "یوسف",
+     "root": null,
+     "tr": "yūsufu",
+     "form": "name · subject"
+    },
+    {
+     "w": "لِلسَّائِقِ:",
+     "key": "لِلسَّائِقِ",
+     "en": "to the driver",
+     "base": "سَائِقٌ",
+     "baseEn": "driver",
+     "note": "لِـ (to) + السَّائِق. The alif of الـ is not written after لِـ.",
+     "ur": "ڈرائیور سے",
+     "root": "س و ق",
+     "tr": "lis-sāʾiqi",
+     "form": "to + noun"
+    },
+    {
+     "w": "اِنْتَظِرْنَا",
+     "key": "اِنْتَظِرْنَا",
+     "en": "wait for us",
+     "base": "اِنْتَظَرَ",
+     "baseEn": "he waited",
+     "note": "A command to one man (اِنْتَظِرْ) + ـنَا (us).",
+     "ur": "ہمارا انتظار کریں",
+     "root": "ن ظ ر",
+     "tr": "intaẓirnā",
+     "form": "command · you (m.) + us"
+    },
+    {
+     "w": "هُنَا",
+     "key": "هُنَا",
+     "en": "here",
+     "base": null,
+     "baseEn": null,
+     "note": "Points to the place of the speaker. Its ending never changes.",
+     "ur": "یہاں",
+     "root": null,
+     "tr": "hunā",
+     "form": "place word"
+    },
+    {
+     "w": "مِنْ",
+     "key": "مِنْ",
+     "en": "from",
+     "base": null,
+     "baseEn": null,
+     "note": "Preposition. The noun after it ends in kasrah.",
+     "ur": "سے",
+     "root": null,
+     "tr": "min",
+     "form": "preposition"
+    },
+    {
+     "w": "فَضْلِكَ.",
+     "key": "فَضْلِكَ",
+     "en": "your kindness",
+     "base": "فَضْلٌ",
+     "baseEn": "kindness, favour",
+     "note": "مِنْ فَضْلِكَ = “from your kindness”: the usual way to say “please” to a man.",
+     "ur": "آپ کی مہربانی",
+     "root": "ف ض ل",
+     "tr": "faḍlika",
+     "form": "noun + your (m.) · after preposition"
+    }
+   ]
+  },
+  {
+   "t": 65.2,
+   "ar": "قَالَ السَّائِقُ: لَا مُشْكِلَةَ. أَنَا هُنَا.",
+   "en": "The driver said, “No problem. I am here.”",
+   "ur": "ڈرائیور نے کہا: کوئی مسئلہ نہیں۔ میں یہیں ہوں۔",
+   "words": [
+    {
+     "w": "قَالَ",
+     "key": "قَالَ",
+     "en": "said",
+     "base": "قَالَ",
+     "baseEn": "he said",
+     "note": "Past-tense verb in its basic “he” form, so nothing is added.",
+     "ur": "کہا",
+     "root": "ق و ل",
+     "tr": "qāla",
+     "form": "past verb · he"
+    },
+    {
+     "w": "السَّائِقُ:",
+     "key": "السَّائِقُ",
+     "en": "the driver",
+     "base": "سَائِقٌ",
+     "baseEn": "driver",
+     "note": "الـ (the) is added at the front. Ḍammah because he is the one speaking.",
+     "ur": "ڈرائیور",
+     "root": "س و ق",
+     "tr": "as-sāʾiqu",
+     "form": "noun · subject"
+    },
+    {
+     "w": "لَا",
+     "key": "لَا",
+     "en": "not",
+     "base": null,
+     "baseEn": null,
+     "note": "Before a present-tense verb it means “does not” or “cannot”.",
+     "ur": "نہیں",
+     "root": null,
+     "tr": "lā",
+     "form": "negative word"
+    },
+    {
+     "w": "مُشْكِلَةَ.",
+     "key": "مُشْكِلَةَ",
+     "en": "problem",
+     "base": "مُشْكِلَةٌ",
+     "baseEn": "problem",
+     "note": "After لَا that means “there is no …” the noun ends in fatḥah with no tanwīn: لَا مُشْكِلَةَ = no problem.",
+     "ur": "مسئلہ",
+     "root": "ش ك ل",
+     "tr": "mushkilata",
+     "form": "noun · after لَا"
+    },
+    {
+     "w": "أَنَا",
+     "key": "أَنَا",
+     "en": "I",
+     "base": null,
+     "baseEn": null,
+     "note": "Pronoun. Its ending never changes.",
+     "ur": "میں",
+     "root": null,
+     "tr": "anā",
+     "form": "pronoun"
+    },
+    {
+     "w": "هُنَا.",
+     "key": "هُنَا",
+     "en": "here",
+     "base": null,
+     "baseEn": null,
+     "note": "Points to the place of the speaker. Its ending never changes.",
+     "ur": "یہاں",
+     "root": null,
+     "tr": "hunā",
+     "form": "place word"
+    }
+   ]
+  },
+  {
+   "t": 67.92,
+   "ar": "بَعْدَ الزِّيَارَةِ رَجَعَا إِلَى الْفُنْدُقِ قَبْلَ صَلَاةِ الظُّهْرِ.",
+   "en": "After the visit they returned to the hotel before the Dhuhr prayer.",
+   "ur": "زیارت کے بعد وہ دونوں ظہر کی نماز سے پہلے ہوٹل واپس آئے۔",
+   "words": [
+    {
+     "w": "بَعْدَ",
+     "key": "بَعْدَ",
+     "en": "after",
+     "base": null,
+     "baseEn": null,
+     "note": "A time word. The noun after it ends in kasrah.",
+     "ur": "کے بعد",
+     "root": null,
+     "tr": "baʿda",
+     "form": "time word"
+    },
+    {
+     "w": "الزِّيَارَةِ",
+     "key": "الزِّيَارَةِ",
+     "en": "the visit",
+     "base": "زِيَارَةٌ",
+     "baseEn": "visit",
+     "note": "الـ (the) is added at the front. Kasrah because it follows بَعْدَ.",
+     "ur": "زیارت",
+     "root": "ز و ر",
+     "tr": "az-ziyārati",
+     "form": "noun · after بَعْدَ"
+    },
+    {
+     "w": "رَجَعَا",
+     "key": "رَجَعَا",
+     "en": "they (two) returned",
+     "base": "رَجَعَ",
+     "baseEn": "he returned",
+     "note": "Past tense. The ـَا at the end means two people did it.",
+     "ur": "وہ دونوں واپس آئے",
+     "root": "ر ج ع",
+     "tr": "rajaʿā",
+     "form": "past verb · they two"
+    },
+    {
+     "w": "إِلَى",
+     "key": "إِلَى",
+     "en": "to",
+     "base": null,
+     "baseEn": null,
+     "note": "Preposition. The noun after it ends in kasrah.",
+     "ur": "کی طرف، تک",
+     "root": null,
+     "tr": "ilā",
+     "form": "preposition"
+    },
+    {
+     "w": "الْفُنْدُقِ",
+     "key": "الْفُنْدُقِ",
+     "en": "the hotel",
+     "base": "فُنْدُقٌ",
+     "baseEn": "hotel",
+     "note": "الـ (the) is added at the front. Kasrah because it follows a preposition.",
+     "ur": "ہوٹل",
+     "root": null,
+     "tr": "al-funduqi",
+     "form": "noun · after preposition"
+    },
+    {
+     "w": "قَبْلَ",
+     "key": "قَبْلَ",
+     "en": "before",
+     "base": null,
+     "baseEn": null,
+     "note": "The noun after it ends in kasrah.",
+     "ur": "سے پہلے",
+     "root": null,
+     "tr": "qabla",
+     "form": "time word"
+    },
+    {
+     "w": "صَلَاةِ",
+     "key": "صَلَاةِ",
+     "en": "the prayer of",
+     "base": "صَلَاةٌ",
+     "baseEn": "prayer",
+     "note": "Kasrah because it follows قَبْلَ or بَعْدَ. No tanwīn because it is the first word of a pair: صَلَاةِ الظُّهْرِ.",
+     "ur": "نماز",
+     "root": "ص ل و",
+     "tr": "ṣalāti",
+     "form": "noun · first of a pair"
+    },
+    {
+     "w": "الظُّهْرِ.",
+     "key": "الظُّهْرِ",
+     "en": "Dhuhr, midday",
+     "base": "ظُهْرٌ",
+     "baseEn": "midday",
+     "note": "صَلَاةُ الظُّهْرِ = the midday prayer. Kasrah because it is the second word of a pair.",
+     "ur": "ظہر",
+     "root": "ظ ه ر",
+     "tr": "aẓ-ẓuhri",
+     "form": "noun · second of a pair"
+    }
+   ]
+  },
+  {
+   "t": 71.88,
+   "ar": "قَالَ يُوسُفُ: شُكْرًا لَكَ. تَفَضَّلْ، هٰذِهِ ثَمَانُونَ رِيَالًا.",
+   "en": "Yusuf said, “Thank you. Here you are, this is eighty riyals.”",
+   "ur": "یوسف نے کہا: آپ کا شکریہ۔ یہ لیجیے، یہ اسّی ریال ہیں۔",
+   "words": [
+    {
+     "w": "قَالَ",
+     "key": "قَالَ",
+     "en": "said",
+     "base": "قَالَ",
+     "baseEn": "he said",
+     "note": "Past-tense verb in its basic “he” form, so nothing is added.",
+     "ur": "کہا",
+     "root": "ق و ل",
+     "tr": "qāla",
+     "form": "past verb · he"
+    },
+    {
+     "w": "يُوسُفُ:",
+     "key": "يُوسُفُ",
+     "en": "Yusuf",
+     "base": null,
+     "baseEn": null,
+     "note": "A man’s name. Names like this take no tanwīn. Ḍammah because he is the one being talked about or doing the action.",
+     "ur": "یوسف",
+     "root": null,
+     "tr": "yūsufu",
+     "form": "name · subject"
+    },
+    {
+     "w": "شُكْرًا",
+     "key": "شُكْرًا",
+     "en": "thank you",
+     "base": "شُكْرٌ",
+     "baseEn": "thanks",
+     "note": "A fixed expression. It is always said with ـًا.",
+     "ur": "شکریہ",
+     "root": "ش ك ر",
+     "tr": "shukran",
+     "form": "thanking word"
+    },
+    {
+     "w": "لَكَ.",
+     "key": "لَكَ",
+     "en": "to you",
+     "base": null,
+     "baseEn": null,
+     "note": "لِـ (to) + ـكَ (you, speaking to a male).",
+     "ur": "آپ کا / آپ کے لیے",
+     "root": null,
+     "tr": "laka",
+     "form": "preposition + you (m.)"
+    },
+    {
+     "w": "تَفَضَّلْ،",
+     "key": "تَفَضَّلْ",
+     "en": "please, go ahead",
+     "base": "تَفَضَّلَ",
+     "baseEn": "he was so kind",
+     "note": "A polite command to one man: “please”, “here you are”, “come in”.",
+     "ur": "تشریف رکھیں، لیجیے",
+     "root": "ف ض ل",
+     "tr": "tafaḍḍal",
+     "form": "command · you (m.)"
+    },
+    {
+     "w": "هٰذِهِ",
+     "key": "هٰذِهِ",
+     "en": "this (f.)",
+     "base": null,
+     "baseEn": null,
+     "note": "Used for feminine nouns.",
+     "ur": "یہ (مؤنث)",
+     "root": null,
+     "tr": "hādhihi",
+     "form": "pointing word (f.)"
+    },
+    {
+     "w": "ثَمَانُونَ",
+     "key": "ثَمَانُونَ",
+     "en": "eighty",
+     "base": "ثَمَانُونَ",
+     "baseEn": "eighty",
+     "note": "The numbers 20, 30 … 90 end in ـُونَ, and the thing counted after them is singular with ـًا.",
+     "ur": "اسّی",
+     "root": "ث م ن",
+     "tr": "thamānūna",
+     "form": "number"
+    },
+    {
+     "w": "رِيَالًا.",
+     "key": "رِيَالًا",
+     "en": "riyal",
+     "base": "رِيَالٌ",
+     "baseEn": "riyal",
+     "note": "After the numbers 11 to 99 the thing counted is singular and ends in ـًا.",
+     "ur": "ریال",
+     "root": null,
+     "tr": "riyālan",
+     "form": "noun · counted thing"
+    }
+   ]
+  },
+  {
+   "t": 76.68,
+   "ar": "قَالَ السَّائِقُ: بَارَكَ اللّٰهُ فِيكَ. فِي أَمَانِ اللّٰهِ.",
+   "en": "The driver said, “May Allah bless you. Go in Allah’s protection.”",
+   "ur": "ڈرائیور نے کہا: اللہ آپ کو برکت دے۔ اللہ کی امان میں۔",
+   "words": [
+    {
+     "w": "قَالَ",
+     "key": "قَالَ",
+     "en": "said",
+     "base": "قَالَ",
+     "baseEn": "he said",
+     "note": "Past-tense verb in its basic “he” form, so nothing is added.",
+     "ur": "کہا",
+     "root": "ق و ل",
+     "tr": "qāla",
+     "form": "past verb · he"
+    },
+    {
+     "w": "السَّائِقُ:",
+     "key": "السَّائِقُ",
+     "en": "the driver",
+     "base": "سَائِقٌ",
+     "baseEn": "driver",
+     "note": "الـ (the) is added at the front. Ḍammah because he is the one speaking.",
+     "ur": "ڈرائیور",
+     "root": "س و ق",
+     "tr": "as-sāʾiqu",
+     "form": "noun · subject"
+    },
+    {
+     "w": "بَارَكَ",
+     "key": "بَارَكَ",
+     "en": "may (He) bless",
+     "base": "بَارَكَ",
+     "baseEn": "he blessed",
+     "note": "A past-tense form used as a prayer: بَارَكَ اللّٰهُ فِيكَ = may Allah bless you.",
+     "ur": "برکت دے",
+     "root": "ب ر ك",
+     "tr": "bāraka",
+     "form": "past verb as a prayer"
+    },
+    {
+     "w": "اللّٰهُ",
+     "key": "اللّٰهُ",
+     "en": "Allah",
+     "base": null,
+     "baseEn": null,
+     "note": "Ḍammah because He is the doer.",
+     "ur": "اللہ",
+     "root": null,
+     "tr": "allāhu",
+     "form": "the name of Allah · subject"
+    },
+    {
+     "w": "فِيكَ.",
+     "key": "فِيكَ",
+     "en": "in you",
+     "base": null,
+     "baseEn": null,
+     "note": "فِي (in) + ـكَ (you, to a man).",
+     "ur": "آپ میں",
+     "root": null,
+     "tr": "fīka",
+     "form": "preposition + you (m.)"
+    },
+    {
+     "w": "فِي",
+     "key": "فِي",
+     "en": "in",
+     "base": null,
+     "baseEn": null,
+     "note": "Preposition. The noun after it ends in kasrah.",
+     "ur": "میں",
+     "root": null,
+     "tr": "fī",
+     "form": "preposition"
+    },
+    {
+     "w": "أَمَانِ",
+     "key": "أَمَانِ",
+     "en": "the protection of",
+     "base": "أَمَانٌ",
+     "baseEn": "safety, protection",
+     "note": "فِي أَمَانِ اللّٰهِ = in Allah’s protection: said when parting.",
+     "ur": "امان، حفاظت",
+     "root": "ء م ن",
+     "tr": "amāni",
+     "form": "noun · first of a pair"
+    },
+    {
+     "w": "اللّٰهِ.",
+     "key": "اللّٰهِ",
+     "en": "Allah",
+     "base": null,
+     "baseEn": null,
+     "note": "Kasrah because it is the second word of a pair.",
+     "ur": "اللہ",
+     "root": null,
+     "tr": "allāhi",
+     "form": "the name of Allah · second of a pair"
+    }
+   ]
+  }
+ ],
+ "scenes": [],
+ "vocab": [
+  {
+   "ar": "زِيَارَةٌ",
+   "en": "visit"
+  },
+  {
+   "ar": "قِطَارٌ",
+   "en": "train"
+  },
+  {
+   "ar": "سَيَّارَةٌ",
+   "en": "car"
+  },
+  {
+   "ar": "سَائِقٌ",
+   "en": "driver"
+  },
+  {
+   "ar": "جَبَلٌ",
+   "en": "mountain"
+  },
+  {
+   "ar": "طَرِيقٌ",
+   "en": "road, way"
+  },
+  {
+   "ar": "طَوِيلٌ",
+   "en": "long"
+  },
+  {
+   "ar": "دَقِيقَةٌ",
+   "en": "minute"
+  },
+  {
+   "ar": "أَيْضًا",
+   "en": "also"
+  },
+  {
+   "ar": "فَقَطْ",
+   "en": "only"
+  },
+  {
+   "ar": "مِنْ فَضْلِكَ",
+   "en": "please"
+  },
+  {
+   "ar": "شُكْرًا",
+   "en": "thank you"
+  }
+ ],
+ "questions": [
+  {
+   "ar": "كَيْفَ سَافَرَا إِلَى الْمَدِينَةِ؟",
+   "words": [
+    {
+     "w": "كَيْفَ",
+     "key": "كَيْفَ",
+     "en": "how?",
+     "base": null,
+     "baseEn": null,
+     "note": "Question word. Its ending never changes.",
+     "ur": "کیسے",
+     "root": null,
+     "tr": "kayfa",
+     "form": "question word"
+    },
+    {
+     "w": "سَافَرَا",
+     "key": "سَافَرَا",
+     "en": "they (two) travelled",
+     "base": "سَافَرَ",
+     "baseEn": "he travelled",
+     "note": "Past tense. The ـَا at the end means two people did it.",
+     "ur": "ان دونوں نے سفر کیا",
+     "root": "س ف ر",
+     "tr": "sāfarā",
+     "form": "past verb · they two"
+    },
+    {
+     "w": "إِلَى",
+     "key": "إِلَى",
+     "en": "to",
+     "base": null,
+     "baseEn": null,
+     "note": "Preposition. The noun after it ends in kasrah.",
+     "ur": "کی طرف، تک",
+     "root": null,
+     "tr": "ilā",
+     "form": "preposition"
+    },
+    {
+     "w": "الْمَدِينَةِ؟",
+     "key": "الْمَدِينَةِ",
+     "en": "Madinah",
+     "base": "مَدِينَةٌ",
+     "baseEn": "city",
+     "note": "الْمَدِينَة means “the city”; with الـ it is also the name of Madinah, the city of the Prophet ﷺ. Kasrah because it follows a preposition.",
+     "ur": "مدینہ",
+     "root": "م د ن",
+     "tr": "al-madīnati",
+     "form": "place name · after preposition"
+    }
+   ],
+   "clip": "audio/q-s8.mp3",
+   "from": 0,
+   "to": 2.08,
+   "options": [
+    "بِالطَّائِرَةِ",
+    "بِالْقِطَارِ",
+    "بِالْحَافِلَةِ",
+    "بِالسَّيَّارَةِ"
+   ],
+   "answer": 1,
+   "explain": "The question: “How did they travel to Madinah?” بِالْقِطَارِ: by train."
+  },
+  {
+   "ar": "أَيْنَ السَّيَّارَاتُ؟",
+   "words": [
+    {
+     "w": "أَيْنَ",
+     "key": "أَيْنَ",
+     "en": "where?",
+     "base": null,
+     "baseEn": null,
+     "note": "Question word. Its ending never changes.",
+     "ur": "کہاں",
+     "root": null,
+     "tr": "ayna",
+     "form": "question word"
+    },
+    {
+     "w": "السَّيَّارَاتُ؟",
+     "key": "السَّيَّارَاتُ",
+     "en": "the cars",
+     "base": "سَيَّارَةٌ",
+     "baseEn": "car",
+     "note": "Plural with ـَات. Ḍammah because it is the thing being talked about.",
+     "ur": "گاڑیاں",
+     "root": "س ي ر",
+     "tr": "as-sayyārātu",
+     "form": "noun (pl.) · subject"
+    }
+   ],
+   "clip": "audio/q-s8.mp3",
+   "from": 2.1,
+   "to": 3.2,
+   "options": [
+    "أَمَامَ الْفُنْدُقِ",
+    "خَلْفَ الْفُنْدُقِ",
+    "فِي السُّوقِ",
+    "عِنْدَ الْمَسْجِدِ"
+   ],
+   "answer": 0,
+   "explain": "The question: “Where are the cars?” السَّيَّارَاتُ أَمَامَ الْفُنْدُقِ: the cars are in front of the hotel."
+  },
+  {
+   "ar": "إِلَى أَيْنَ لَا يُرِيدُ يُوسُفُ أَنْ يَذْهَبَ؟",
+   "words": [
+    {
+     "w": "إِلَى",
+     "key": "إِلَى",
+     "en": "to",
+     "base": null,
+     "baseEn": null,
+     "note": "Preposition. The noun after it ends in kasrah.",
+     "ur": "کی طرف، تک",
+     "root": null,
+     "tr": "ilā",
+     "form": "preposition"
+    },
+    {
+     "w": "أَيْنَ",
+     "key": "أَيْنَ",
+     "en": "where?",
+     "base": null,
+     "baseEn": null,
+     "note": "Question word. Its ending never changes.",
+     "ur": "کہاں",
+     "root": null,
+     "tr": "ayna",
+     "form": "question word"
+    },
+    {
+     "w": "لَا",
+     "key": "لَا",
+     "en": "not",
+     "base": null,
+     "baseEn": null,
+     "note": "Before a present-tense verb it means “does not” or “cannot”.",
+     "ur": "نہیں",
+     "root": null,
+     "tr": "lā",
+     "form": "negative word"
+    },
+    {
+     "w": "يُرِيدُ",
+     "key": "يُرِيدُ",
+     "en": "he wants",
+     "base": "أَرَادَ",
+     "baseEn": "he wanted",
+     "note": "Present tense. The يُـ at the front means “he”.",
+     "ur": "وہ چاہتا ہے",
+     "root": "ر و د",
+     "tr": "yurīdu",
+     "form": "present verb · he"
+    },
+    {
+     "w": "يُوسُفُ",
+     "key": "يُوسُفُ",
+     "en": "Yusuf",
+     "base": null,
+     "baseEn": null,
+     "note": "A man’s name. Names like this take no tanwīn. Ḍammah because he is the one being talked about or doing the action.",
+     "ur": "یوسف",
+     "root": null,
+     "tr": "yūsufu",
+     "form": "name · subject"
+    },
+    {
+     "w": "أَنْ",
+     "key": "أَنْ",
+     "en": "that (links to a verb)",
+     "base": null,
+     "baseEn": null,
+     "note": "Links two parts of a sentence: بَعْدَ أَنْ خَرَجَ = “after he came out”.",
+     "ur": "کہ",
+     "root": null,
+     "tr": "an",
+     "form": "linking word before a verb"
+    },
+    {
+     "w": "يَذْهَبَ؟",
+     "key": "يَذْهَبَ",
+     "en": "he goes",
+     "base": "ذَهَبَ",
+     "baseEn": "he went",
+     "note": "Present tense with يَـ (he). It ends in fatḥah because it follows أَنْ.",
+     "ur": "وہ جائے",
+     "root": "ذ ه ب",
+     "tr": "yadhhaba",
+     "form": "present verb · he, after أَنْ"
+    }
+   ],
+   "clip": "audio/q-s8.mp3",
+   "from": 3.58,
+   "to": 6.4,
+   "options": [
+    "إِلَى قُبَاءَ",
+    "إِلَى أُحُدٍ",
+    "إِلَى بَدْرٍ",
+    "إِلَى الْفُنْدُقِ"
+   ],
+   "answer": 2,
+   "explain": "The question: “Where does Yusuf not want to go?” لَا أُرِيدُ أَنْ أَذْهَبَ إِلَى بَدْرٍ: I do not want to go to Badr."
+  },
+  {
+   "ar": "كَمْ دَفَعَ يُوسُفُ لِلسَّائِقِ؟",
+   "words": [
+    {
+     "w": "كَمْ",
+     "key": "كَمْ",
+     "en": "how many?",
+     "base": null,
+     "baseEn": null,
+     "note": "Question word for number. The noun after it is singular and ends in ـًا.",
+     "ur": "کتنے؟",
+     "root": null,
+     "tr": "kam",
+     "form": "question word"
+    },
+    {
+     "w": "دَفَعَ",
+     "key": "دَفَعَ",
+     "en": "paid",
+     "base": "دَفَعَ",
+     "baseEn": "he paid",
+     "note": "Past-tense verb in its basic “he” form, so nothing is added.",
+     "ur": "ادا کیا",
+     "root": "د ف ع",
+     "tr": "dafaʿa",
+     "form": "past verb · he"
+    },
+    {
+     "w": "يُوسُفُ",
+     "key": "يُوسُفُ",
+     "en": "Yusuf",
+     "base": null,
+     "baseEn": null,
+     "note": "A man’s name. Names like this take no tanwīn. Ḍammah because he is the one being talked about or doing the action.",
+     "ur": "یوسف",
+     "root": null,
+     "tr": "yūsufu",
+     "form": "name · subject"
+    },
+    {
+     "w": "لِلسَّائِقِ؟",
+     "key": "لِلسَّائِقِ",
+     "en": "to the driver",
+     "base": "سَائِقٌ",
+     "baseEn": "driver",
+     "note": "لِـ (to) + السَّائِق. The alif of الـ is not written after لِـ.",
+     "ur": "ڈرائیور سے",
+     "root": "س و ق",
+     "tr": "lis-sāʾiqi",
+     "form": "to + noun"
+    }
+   ],
+   "clip": "audio/q-s8.mp3",
+   "from": 6.42,
+   "to": 8.72,
+   "options": [
+    "مِئَةَ رِيَالٍ",
+    "خَمْسِينَ رِيَالًا",
+    "سِتِّينَ رِيَالًا",
+    "ثَمَانِينَ رِيَالًا"
+   ],
+   "answer": 3,
+   "explain": "The question: “How much did Yusuf pay the driver?” هٰذِهِ ثَمَانُونَ رِيَالًا: this is eighty riyals."
+  },
+  {
+   "ar": "مَاذَا فَعَلَا فِي مَسْجِدِ قُبَاءَ؟",
+   "words": [
+    {
+     "w": "مَاذَا",
+     "key": "مَاذَا",
+     "en": "what? (before a verb)",
+     "base": null,
+     "baseEn": null,
+     "note": "Question word, used before a verb.",
+     "ur": "کیا",
+     "root": null,
+     "tr": "mādhā",
+     "form": "question word"
+    },
+    {
+     "w": "فَعَلَا",
+     "key": "فَعَلَا",
+     "en": "the two of them did",
+     "base": "فَعَلَ",
+     "baseEn": "he did",
+     "note": "فَعَلَ + ـَا. The added alif shows that two people did it.",
+     "ur": "ان دونوں نے کیا",
+     "root": "ف ع ل",
+     "tr": "faʿalā",
+     "form": "past verb · they two"
+    },
+    {
+     "w": "فِي",
+     "key": "فِي",
+     "en": "in",
+     "base": null,
+     "baseEn": null,
+     "note": "Preposition. The noun after it ends in kasrah.",
+     "ur": "میں",
+     "root": null,
+     "tr": "fī",
+     "form": "preposition"
+    },
+    {
+     "w": "مَسْجِدِ",
+     "key": "مَسْجِدِ",
+     "en": "the mosque of",
+     "base": "مَسْجِدٌ",
+     "baseEn": "mosque",
+     "note": "Kasrah after the preposition. No الـ and no tanwīn because it is the first word of a pair: مَسْجِدِ عَائِشَةَ.",
+     "ur": "مسجد",
+     "root": "س ج د",
+     "tr": "masjidi",
+     "form": "noun · first of a pair"
+    },
+    {
+     "w": "قُبَاءَ؟",
+     "key": "قُبَاءَ",
+     "en": "Quba",
+     "base": null,
+     "baseEn": null,
+     "note": "مَسْجِدُ قُبَاءَ is the first mosque built in Islam, in Madinah. The name takes fatḥah instead of kasrah.",
+     "ur": "قبا",
+     "root": null,
+     "tr": "qubāʾa",
+     "form": "place name · second of a pair"
+    }
+   ],
+   "clip": "audio/q-s8.mp3",
+   "from": 8.75,
+   "to": 10.96,
+   "options": [
+    "صَلَّيَا رَكْعَتَيْنِ",
+    "أَكَلَا الطَّعَامَ",
+    "اِشْتَرَيَا الْإِحْرَامَ",
+    "نَامَا"
+   ],
+   "answer": 0,
+   "explain": "The question: “What did they do at Masjid Quba?” صَلَّيَا رَكْعَتَيْنِ: they prayed two rakʿahs."
+  }
+ ],
+ "sayIt": "Say aloud where you want to go: أُرِيدُ أَنْ أَذْهَبَ إِلَى مَسْجِدِ قُبَاءَ. Then where you do not: لَا أُرِيدُ أَنْ أَذْهَبَ إِلَى بَدْرٍ."
+}

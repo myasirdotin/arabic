@@ -1,0 +1,2019 @@
+{
+ "id": 12,
+ "title": "Where is my father?",
+ "titleAr": "أَيْنَ أَبِي؟",
+ "intro": "Yusuf loses his father in the crowd and asks for help. Listen for سَاعِدْنِي (help me), لَا أَجِدُ (I cannot find) and صَيْدَلِيَّة (a pharmacy). The recording for this story is being added; until it is here, the play buttons stay silent.",
+ "audio": "audio/s12.mp3",
+ "lines": [
+  {
+   "t": 0,
+   "ar": "بَعْدَ صَلَاةِ الْعِشَاءِ كَانَ الْحَرَمُ مُزْدَحِمًا جِدًّا.",
+   "en": "After the Isha prayer the Haram was very crowded.",
+   "ur": "عشاء کی نماز کے بعد حرم میں بہت بھیڑ تھی۔",
+   "words": [
+    {
+     "w": "بَعْدَ",
+     "key": "بَعْدَ",
+     "en": "after",
+     "base": null,
+     "baseEn": null,
+     "note": "A time word. The noun after it ends in kasrah.",
+     "ur": "کے بعد",
+     "root": null,
+     "tr": "baʿda",
+     "form": "time word"
+    },
+    {
+     "w": "صَلَاةِ",
+     "key": "صَلَاةِ",
+     "en": "the prayer of",
+     "base": "صَلَاةٌ",
+     "baseEn": "prayer",
+     "note": "Kasrah because it follows قَبْلَ or بَعْدَ. No tanwīn because it is the first word of a pair: صَلَاةِ الظُّهْرِ.",
+     "ur": "نماز",
+     "root": "ص ل و",
+     "tr": "ṣalāti",
+     "form": "noun · first of a pair"
+    },
+    {
+     "w": "الْعِشَاءِ",
+     "key": "الْعِشَاءِ",
+     "en": "Isha, the night prayer",
+     "base": "عِشَاءٌ",
+     "baseEn": "evening",
+     "note": "صَلَاةُ الْعِشَاءِ = the night prayer. Kasrah because it is the second word of a pair.",
+     "ur": "عشاء",
+     "root": "ع ش و",
+     "tr": "al-ʿishāʾi",
+     "form": "noun · second of a pair"
+    },
+    {
+     "w": "كَانَ",
+     "key": "كَانَ",
+     "en": "was",
+     "base": "كَانَ",
+     "baseEn": "he was",
+     "note": "Past-tense verb in its basic “he” form, so nothing is added. With another verb after it (كَانَ يَفْعَلُ) it means “was doing”.",
+     "ur": "تھا",
+     "root": "ك و ن",
+     "tr": "kāna",
+     "form": "past verb · he"
+    },
+    {
+     "w": "الْحَرَمُ",
+     "key": "الْحَرَمُ",
+     "en": "the Haram",
+     "base": "حَرَمٌ",
+     "baseEn": "sanctuary",
+     "note": "الْحَرَم is the everyday name for the Sacred Mosque. Ḍammah because it is the thing being talked about.",
+     "ur": "حرم",
+     "root": "ح ر م",
+     "tr": "al-ḥaramu",
+     "form": "noun · subject"
+    },
+    {
+     "w": "مُزْدَحِمًا",
+     "key": "مُزْدَحِمًا",
+     "en": "crowded",
+     "base": "مُزْدَحِمٌ",
+     "baseEn": "crowded",
+     "note": "It ends in ـًا because it tells what the Haram was, after كَانَ.",
+     "ur": "پُرہجوم",
+     "root": "ز ح م",
+     "tr": "muzdaḥiman",
+     "form": "adjective · after kāna"
+    },
+    {
+     "w": "جِدًّا.",
+     "key": "جِدًّا",
+     "en": "very",
+     "base": null,
+     "baseEn": null,
+     "note": "Comes after the word it strengthens: صَغِيرٌ جِدًّا = very small.",
+     "ur": "بہت",
+     "root": "ج د د",
+     "tr": "jiddan",
+     "form": "adverb"
+    }
+   ]
+  },
+  {
+   "t": 4.44,
+   "ar": "نَظَرَ يُوسُفُ حَوْلَهُ، فَلَمْ يَجِدْ أَبَاهُ.",
+   "en": "Yusuf looked around him, and he did not find his father.",
+   "ur": "یوسف نے اپنے اردگرد دیکھا، تو اسے اپنے ابو نہیں ملے۔",
+   "words": [
+    {
+     "w": "نَظَرَ",
+     "key": "نَظَرَ",
+     "en": "looked",
+     "base": "نَظَرَ",
+     "baseEn": "he looked",
+     "note": "Past-tense verb in its basic “he” form, so nothing is added.",
+     "ur": "دیکھا",
+     "root": "ن ظ ر",
+     "tr": "naẓara",
+     "form": "past verb · he"
+    },
+    {
+     "w": "يُوسُفُ",
+     "key": "يُوسُفُ",
+     "en": "Yusuf",
+     "base": null,
+     "baseEn": null,
+     "note": "A man’s name. Names like this take no tanwīn. Ḍammah because he is the one being talked about or doing the action.",
+     "ur": "یوسف",
+     "root": null,
+     "tr": "yūsufu",
+     "form": "name · subject"
+    },
+    {
+     "w": "حَوْلَهُ،",
+     "key": "حَوْلَهُ",
+     "en": "around him",
+     "base": null,
+     "baseEn": null,
+     "note": "حَوْلَ (around) + ـهُ (him).",
+     "ur": "اپنے اردگرد",
+     "root": "ح و ل",
+     "tr": "ḥawlahu",
+     "form": "place word + him"
+    },
+    {
+     "w": "فَلَمْ",
+     "key": "فَلَمْ",
+     "en": "and so (he) did not",
+     "base": null,
+     "baseEn": null,
+     "note": "فَـ (and so) + لَمْ. After لَمْ the present verb ends in sukūn and the meaning is past.",
+     "ur": "تو نہیں",
+     "root": null,
+     "tr": "fa-lam",
+     "form": "so + negative word"
+    },
+    {
+     "w": "يَجِدْ",
+     "key": "يَجِدْ",
+     "en": "find",
+     "base": "وَجَدَ",
+     "baseEn": "he found",
+     "note": "Present tense يَجِدُ. After لَمْ the ending becomes sukūn, and the meaning is past: “did not find”.",
+     "ur": "پایا",
+     "root": "و ج د",
+     "tr": "yajid",
+     "form": "present verb · he, after لَمْ"
+    },
+    {
+     "w": "أَبَاهُ.",
+     "key": "أَبَاهُ",
+     "en": "his father",
+     "base": "أَبٌ",
+     "baseEn": "father",
+     "note": "أَب + ـهُ (his). As the object, أَبُو becomes أَبَا.",
+     "ur": "اپنے ابو کو",
+     "root": "ء ب و",
+     "tr": "abāhu",
+     "form": "noun + his · object"
+    }
+   ]
+  },
+  {
+   "t": 7.8,
+   "ar": "قَالَ لِلشُّرْطِيِّ: سَاعِدْنِي مِنْ فَضْلِكَ. لَا أَجِدُ أَبِي.",
+   "en": "He said to the policeman, “Help me, please. I cannot find my father.”",
+   "ur": "اس نے پولیس والے سے کہا: براہِ کرم میری مدد کریں۔ مجھے میرے ابو نہیں مل رہے۔",
+   "words": [
+    {
+     "w": "قَالَ",
+     "key": "قَالَ",
+     "en": "said",
+     "base": "قَالَ",
+     "baseEn": "he said",
+     "note": "Past-tense verb in its basic “he” form, so nothing is added.",
+     "ur": "کہا",
+     "root": "ق و ل",
+     "tr": "qāla",
+     "form": "past verb · he"
+    },
+    {
+     "w": "لِلشُّرْطِيِّ:",
+     "key": "لِلشُّرْطِيِّ",
+     "en": "to the policeman",
+     "base": "شُرْطِيٌّ",
+     "baseEn": "policeman",
+     "note": "لِـ (to) + الشُّرْطِيّ. The alif of الـ is not written after لِـ.",
+     "ur": "پولیس والے سے",
+     "root": "ش ر ط",
+     "tr": "lish-shurṭiyyi",
+     "form": "to + noun"
+    },
+    {
+     "w": "سَاعِدْنِي",
+     "key": "سَاعِدْنِي",
+     "en": "help me",
+     "base": "سَاعَدَ",
+     "baseEn": "he helped",
+     "note": "A command to one man (سَاعِدْ) + ـنِي (me).",
+     "ur": "میری مدد کرو",
+     "root": "س ع د",
+     "tr": "sāʿidnī",
+     "form": "command · you (m.) + me"
+    },
+    {
+     "w": "مِنْ",
+     "key": "مِنْ",
+     "en": "from",
+     "base": null,
+     "baseEn": null,
+     "note": "Preposition. The noun after it ends in kasrah.",
+     "ur": "سے",
+     "root": null,
+     "tr": "min",
+     "form": "preposition"
+    },
+    {
+     "w": "فَضْلِكَ.",
+     "key": "فَضْلِكَ",
+     "en": "your kindness",
+     "base": "فَضْلٌ",
+     "baseEn": "kindness, favour",
+     "note": "مِنْ فَضْلِكَ = “from your kindness”: the usual way to say “please” to a man.",
+     "ur": "آپ کی مہربانی",
+     "root": "ف ض ل",
+     "tr": "faḍlika",
+     "form": "noun + your (m.) · after preposition"
+    },
+    {
+     "w": "لَا",
+     "key": "لَا",
+     "en": "not",
+     "base": null,
+     "baseEn": null,
+     "note": "Before a present-tense verb it means “does not” or “cannot”.",
+     "ur": "نہیں",
+     "root": null,
+     "tr": "lā",
+     "form": "negative word"
+    },
+    {
+     "w": "أَجِدُ",
+     "key": "أَجِدُ",
+     "en": "I find",
+     "base": "وَجَدَ",
+     "baseEn": "he found",
+     "note": "Present tense. The أَ at the front means “I”. أَيْنَ أَجِدُ = where can I find?",
+     "ur": "مجھے ملے گا / میں پاؤں",
+     "root": "و ج د",
+     "tr": "ajidu",
+     "form": "present verb · I"
+    },
+    {
+     "w": "أَبِي.",
+     "key": "أَبِي",
+     "en": "my father",
+     "base": "أَبٌ",
+     "baseEn": "father",
+     "note": "أَب + ـِي (my).",
+     "ur": "میرے ابو",
+     "root": "ء ب و",
+     "tr": "abī",
+     "form": "noun + my · called"
+    }
+   ]
+  },
+  {
+   "t": 12.16,
+   "ar": "سَأَلَ الشُّرْطِيُّ: مَا اسْمُهُ؟ وَكَمْ عُمْرُهُ؟",
+   "en": "The policeman asked, “What is his name? And how old is he?”",
+   "ur": "پولیس والے نے پوچھا: ان کا نام کیا ہے؟ اور ان کی عمر کتنی ہے؟",
+   "words": [
+    {
+     "w": "سَأَلَ",
+     "key": "سَأَلَ",
+     "en": "asked",
+     "base": "سَأَلَ",
+     "baseEn": "he asked",
+     "note": "Past-tense verb in its basic “he” form, so nothing is added.",
+     "ur": "پوچھا",
+     "root": "س ء ل",
+     "tr": "saʾala",
+     "form": "past verb · he"
+    },
+    {
+     "w": "الشُّرْطِيُّ:",
+     "key": "الشُّرْطِيُّ",
+     "en": "the policeman",
+     "base": "شُرْطِيٌّ",
+     "baseEn": "policeman",
+     "note": "الـ (the) is added at the front. Ḍammah because he is the one speaking.",
+     "ur": "پولیس والا",
+     "root": "ش ر ط",
+     "tr": "ash-shurṭiyyu",
+     "form": "noun · subject"
+    },
+    {
+     "w": "مَا",
+     "key": "مَا",
+     "en": "what?",
+     "base": null,
+     "baseEn": null,
+     "note": "As a question it means “what?” and is followed by a noun. In the middle of a sentence it means “the thing that”.",
+     "ur": "کیا",
+     "root": null,
+     "tr": "mā",
+     "form": "question word"
+    },
+    {
+     "w": "اسْمُهُ؟",
+     "key": "اسْمُهُ",
+     "en": "his name",
+     "base": "اِسْمٌ",
+     "baseEn": "name",
+     "note": "اِسْم + ـهُ (his). Its first alif is not pronounced after مَا.",
+     "ur": "اس کا نام",
+     "root": "س م و",
+     "tr": "ismuhu",
+     "form": "noun + his"
+    },
+    {
+     "w": "وَكَمْ",
+     "key": "وَكَمْ",
+     "en": "and how much?",
+     "base": null,
+     "baseEn": null,
+     "note": "وَ (and) + كَمْ. كَمْ عُمْرُهُ = how old is he?",
+     "ur": "اور کتنی؟",
+     "root": null,
+     "tr": "wa-kam",
+     "form": "and + question word"
+    },
+    {
+     "w": "عُمْرُهُ؟",
+     "key": "عُمْرُهُ",
+     "en": "his age",
+     "base": "عُمْرٌ",
+     "baseEn": "age, lifetime",
+     "note": "عُمْر + ـهُ (his).",
+     "ur": "اس کی عمر",
+     "root": "ع م ر",
+     "tr": "ʿumruhu",
+     "form": "noun + his"
+    }
+   ]
+  },
+  {
+   "t": 15.56,
+   "ar": "قَالَ يُوسُفُ: اِسْمُهُ إِبْرَاهِيمُ، وَعُمْرُهُ سَبْعُونَ سَنَةً.",
+   "en": "Yusuf said, “His name is Ibrahim, and he is seventy years old.”",
+   "ur": "یوسف نے کہا: ان کا نام ابراہیم ہے، اور ان کی عمر ستر سال ہے۔",
+   "words": [
+    {
+     "w": "قَالَ",
+     "key": "قَالَ",
+     "en": "said",
+     "base": "قَالَ",
+     "baseEn": "he said",
+     "note": "Past-tense verb in its basic “he” form, so nothing is added.",
+     "ur": "کہا",
+     "root": "ق و ل",
+     "tr": "qāla",
+     "form": "past verb · he"
+    },
+    {
+     "w": "يُوسُفُ:",
+     "key": "يُوسُفُ",
+     "en": "Yusuf",
+     "base": null,
+     "baseEn": null,
+     "note": "A man’s name. Names like this take no tanwīn. Ḍammah because he is the one being talked about or doing the action.",
+     "ur": "یوسف",
+     "root": null,
+     "tr": "yūsufu",
+     "form": "name · subject"
+    },
+    {
+     "w": "اِسْمُهُ",
+     "key": "اِسْمُهُ",
+     "en": "his name",
+     "base": "اِسْمٌ",
+     "baseEn": "name",
+     "note": "اِسْم + ـهُ (his).",
+     "ur": "اس کا نام",
+     "root": "س م و",
+     "tr": "ismuhu",
+     "form": "noun + his · subject"
+    },
+    {
+     "w": "إِبْرَاهِيمُ،",
+     "key": "إِبْرَاهِيمُ",
+     "en": "Ibrahim",
+     "base": null,
+     "baseEn": null,
+     "note": "A man’s name. Names like this take no tanwīn.",
+     "ur": "ابراہیم",
+     "root": null,
+     "tr": "ibrāhīmu",
+     "form": "name"
+    },
+    {
+     "w": "وَعُمْرُهُ",
+     "key": "وَعُمْرُهُ",
+     "en": "and his age",
+     "base": "عُمْرٌ",
+     "baseEn": "age, lifetime",
+     "note": "وَ (and) + عُمْر + ـهُ (his).",
+     "ur": "اور اس کی عمر",
+     "root": "ع م ر",
+     "tr": "wa-ʿumruhu",
+     "form": "and + noun + his"
+    },
+    {
+     "w": "سَبْعُونَ",
+     "key": "سَبْعُونَ",
+     "en": "seventy",
+     "base": "سَبْعُونَ",
+     "baseEn": "seventy",
+     "note": "The numbers 20, 30 … 90 end in ـُونَ, and the thing counted after them is singular with ـً.",
+     "ur": "ستر",
+     "root": "س ب ع",
+     "tr": "sabʿūna",
+     "form": "number"
+    },
+    {
+     "w": "سَنَةً.",
+     "key": "سَنَةً",
+     "en": "year",
+     "base": "سَنَةٌ",
+     "baseEn": "year",
+     "note": "Singular with ـً because it is counted after سَبْعُونَ.",
+     "ur": "سال",
+     "root": "س ن و",
+     "tr": "sanatan",
+     "form": "noun · counted thing"
+    }
+   ]
+  },
+  {
+   "t": 20.44,
+   "ar": "سَأَلَ الشُّرْطِيُّ: هَلْ مَعَهُ هَاتِفٌ؟",
+   "en": "The policeman asked, “Does he have a phone with him?”",
+   "ur": "پولیس والے نے پوچھا: کیا ان کے پاس فون ہے؟",
+   "words": [
+    {
+     "w": "سَأَلَ",
+     "key": "سَأَلَ",
+     "en": "asked",
+     "base": "سَأَلَ",
+     "baseEn": "he asked",
+     "note": "Past-tense verb in its basic “he” form, so nothing is added.",
+     "ur": "پوچھا",
+     "root": "س ء ل",
+     "tr": "saʾala",
+     "form": "past verb · he"
+    },
+    {
+     "w": "الشُّرْطِيُّ:",
+     "key": "الشُّرْطِيُّ",
+     "en": "the policeman",
+     "base": "شُرْطِيٌّ",
+     "baseEn": "policeman",
+     "note": "الـ (the) is added at the front. Ḍammah because he is the one speaking.",
+     "ur": "پولیس والا",
+     "root": "ش ر ط",
+     "tr": "ash-shurṭiyyu",
+     "form": "noun · subject"
+    },
+    {
+     "w": "هَلْ",
+     "key": "هَلْ",
+     "en": "(starts a yes/no question)",
+     "base": null,
+     "baseEn": null,
+     "note": "Put at the start of a sentence to make it a yes-or-no question.",
+     "ur": "کیا",
+     "root": null,
+     "tr": "hal",
+     "form": "question word"
+    },
+    {
+     "w": "مَعَهُ",
+     "key": "مَعَهُ",
+     "en": "with him",
+     "base": null,
+     "baseEn": null,
+     "note": "مَعَ (with) + ـهُ (him). هَلْ مَعَهُ = does he have with him?",
+     "ur": "اس کے پاس",
+     "root": null,
+     "tr": "maʿahu",
+     "form": "preposition + him"
+    },
+    {
+     "w": "هَاتِفٌ؟",
+     "key": "هَاتِفٌ",
+     "en": "a phone",
+     "base": "هَاتِفٌ",
+     "baseEn": "phone",
+     "note": "No الـ, so it ends in tanwīn (ـٌ) and means “a phone”.",
+     "ur": "فون",
+     "root": "ه ت ف",
+     "tr": "hātifun",
+     "form": "noun · subject"
+    }
+   ]
+  },
+  {
+   "t": 23.387,
+   "ar": "قَالَ يُوسُفُ: لَا، هَاتِفُهُ فِي الْفُنْدُقِ.",
+   "en": "Yusuf said, “No, his phone is at the hotel.”",
+   "ur": "یوسف نے کہا: نہیں، ان کا فون ہوٹل میں ہے۔",
+   "words": [
+    {
+     "w": "قَالَ",
+     "key": "قَالَ",
+     "en": "said",
+     "base": "قَالَ",
+     "baseEn": "he said",
+     "note": "Past-tense verb in its basic “he” form, so nothing is added.",
+     "ur": "کہا",
+     "root": "ق و ل",
+     "tr": "qāla",
+     "form": "past verb · he"
+    },
+    {
+     "w": "يُوسُفُ:",
+     "key": "يُوسُفُ",
+     "en": "Yusuf",
+     "base": null,
+     "baseEn": null,
+     "note": "A man’s name. Names like this take no tanwīn. Ḍammah because he is the one being talked about or doing the action.",
+     "ur": "یوسف",
+     "root": null,
+     "tr": "yūsufu",
+     "form": "name · subject"
+    },
+    {
+     "w": "لَا،",
+     "key": "لَا",
+     "en": "not",
+     "base": null,
+     "baseEn": null,
+     "note": "Before a present-tense verb it means “does not” or “cannot”.",
+     "ur": "نہیں",
+     "root": null,
+     "tr": "lā",
+     "form": "negative word"
+    },
+    {
+     "w": "هَاتِفُهُ",
+     "key": "هَاتِفُهُ",
+     "en": "his phone",
+     "base": "هَاتِفٌ",
+     "baseEn": "phone",
+     "note": "هَاتِف + ـهُ (his).",
+     "ur": "اس کا فون",
+     "root": "ه ت ف",
+     "tr": "hātifuhu",
+     "form": "noun + his · subject"
+    },
+    {
+     "w": "فِي",
+     "key": "فِي",
+     "en": "in",
+     "base": null,
+     "baseEn": null,
+     "note": "Preposition. The noun after it ends in kasrah.",
+     "ur": "میں",
+     "root": null,
+     "tr": "fī",
+     "form": "preposition"
+    },
+    {
+     "w": "الْفُنْدُقِ.",
+     "key": "الْفُنْدُقِ",
+     "en": "the hotel",
+     "base": "فُنْدُقٌ",
+     "baseEn": "hotel",
+     "note": "الـ (the) is added at the front. Kasrah because it follows a preposition.",
+     "ur": "ہوٹل",
+     "root": null,
+     "tr": "al-funduqi",
+     "form": "noun · after preposition"
+    }
+   ]
+  },
+  {
+   "t": 27,
+   "ar": "قَالَ الشُّرْطِيُّ: مَا اسْمُ الْفُنْدُقِ؟ وَمِنْ أَيِّ بَابٍ دَخَلْتُمَا؟",
+   "en": "The policeman said, “What is the name of the hotel? And from which gate did you two enter?”",
+   "ur": "پولیس والے نے کہا: ہوٹل کا نام کیا ہے؟ اور آپ دونوں کس دروازے سے داخل ہوئے؟",
+   "words": [
+    {
+     "w": "قَالَ",
+     "key": "قَالَ",
+     "en": "said",
+     "base": "قَالَ",
+     "baseEn": "he said",
+     "note": "Past-tense verb in its basic “he” form, so nothing is added.",
+     "ur": "کہا",
+     "root": "ق و ل",
+     "tr": "qāla",
+     "form": "past verb · he"
+    },
+    {
+     "w": "الشُّرْطِيُّ:",
+     "key": "الشُّرْطِيُّ",
+     "en": "the policeman",
+     "base": "شُرْطِيٌّ",
+     "baseEn": "policeman",
+     "note": "الـ (the) is added at the front. Ḍammah because he is the one speaking.",
+     "ur": "پولیس والا",
+     "root": "ش ر ط",
+     "tr": "ash-shurṭiyyu",
+     "form": "noun · subject"
+    },
+    {
+     "w": "مَا",
+     "key": "مَا",
+     "en": "what?",
+     "base": null,
+     "baseEn": null,
+     "note": "As a question it means “what?” and is followed by a noun. In the middle of a sentence it means “the thing that”.",
+     "ur": "کیا",
+     "root": null,
+     "tr": "mā",
+     "form": "question word"
+    },
+    {
+     "w": "اسْمُ",
+     "key": "اسْمُ",
+     "en": "the name of",
+     "base": "اِسْمٌ",
+     "baseEn": "name",
+     "note": "No tanwīn because it is the first word of a pair: اِسْمُ الْفُنْدُقِ = the name of the hotel.",
+     "ur": "نام",
+     "root": "س م و",
+     "tr": "ismu",
+     "form": "noun · first of a pair"
+    },
+    {
+     "w": "الْفُنْدُقِ؟",
+     "key": "الْفُنْدُقِ",
+     "en": "the hotel",
+     "base": "فُنْدُقٌ",
+     "baseEn": "hotel",
+     "note": "الـ (the) is added at the front. Kasrah because it follows a preposition.",
+     "ur": "ہوٹل",
+     "root": null,
+     "tr": "al-funduqi",
+     "form": "noun · after preposition"
+    },
+    {
+     "w": "وَمِنْ",
+     "key": "وَمِنْ",
+     "en": "and from",
+     "base": null,
+     "baseEn": null,
+     "note": "وَ (and) + مِنْ (from).",
+     "ur": "اور سے",
+     "root": null,
+     "tr": "wa-min",
+     "form": "and + preposition"
+    },
+    {
+     "w": "أَيِّ",
+     "key": "أَيِّ",
+     "en": "which",
+     "base": "أَيٌّ",
+     "baseEn": "which",
+     "note": "Kasrah because it follows a preposition. The noun after it is singular with tanwīn kasrah.",
+     "ur": "کون سا / کس",
+     "root": null,
+     "tr": "ayyi",
+     "form": "question word · after preposition"
+    },
+    {
+     "w": "بَابٍ",
+     "key": "بَابٍ",
+     "en": "door, gate",
+     "base": "بَابٌ",
+     "baseEn": "door, gate",
+     "note": "Tanwīn kasrah because it follows أَيِّ.",
+     "ur": "دروازہ",
+     "root": "ب و ب",
+     "tr": "bābin",
+     "form": "noun · after أَيِّ"
+    },
+    {
+     "w": "دَخَلْتُمَا؟",
+     "key": "دَخَلْتُمَا",
+     "en": "you (two) entered",
+     "base": "دَخَلَ",
+     "baseEn": "he entered",
+     "note": "Past tense. The ـْتُمَا at the end means “you two”.",
+     "ur": "تم دونوں داخل ہوئے",
+     "root": "د خ ل",
+     "tr": "dakhaltumā",
+     "form": "past verb · you two"
+    }
+   ]
+  },
+  {
+   "t": 31.24,
+   "ar": "قَالَ يُوسُفُ: دَخَلْنَا مِنْ بَابِ الْمَلِكِ فَهْدٍ.",
+   "en": "Yusuf said, “We entered from King Fahd Gate.”",
+   "ur": "یوسف نے کہا: ہم بابِ ملک فہد سے داخل ہوئے۔",
+   "words": [
+    {
+     "w": "قَالَ",
+     "key": "قَالَ",
+     "en": "said",
+     "base": "قَالَ",
+     "baseEn": "he said",
+     "note": "Past-tense verb in its basic “he” form, so nothing is added.",
+     "ur": "کہا",
+     "root": "ق و ل",
+     "tr": "qāla",
+     "form": "past verb · he"
+    },
+    {
+     "w": "يُوسُفُ:",
+     "key": "يُوسُفُ",
+     "en": "Yusuf",
+     "base": null,
+     "baseEn": null,
+     "note": "A man’s name. Names like this take no tanwīn. Ḍammah because he is the one being talked about or doing the action.",
+     "ur": "یوسف",
+     "root": null,
+     "tr": "yūsufu",
+     "form": "name · subject"
+    },
+    {
+     "w": "دَخَلْنَا",
+     "key": "دَخَلْنَا",
+     "en": "we entered",
+     "base": "دَخَلَ",
+     "baseEn": "he entered",
+     "note": "Past tense. The ـْنَا at the end means “we”.",
+     "ur": "ہم داخل ہوئے",
+     "root": "د خ ل",
+     "tr": "dakhalnā",
+     "form": "past verb · we"
+    },
+    {
+     "w": "مِنْ",
+     "key": "مِنْ",
+     "en": "from",
+     "base": null,
+     "baseEn": null,
+     "note": "Preposition. The noun after it ends in kasrah.",
+     "ur": "سے",
+     "root": null,
+     "tr": "min",
+     "form": "preposition"
+    },
+    {
+     "w": "بَابِ",
+     "key": "بَابِ",
+     "en": "the gate of",
+     "base": "بَابٌ",
+     "baseEn": "door, gate",
+     "note": "Kasrah after مِنْ. No tanwīn because it is the first word of a pair.",
+     "ur": "دروازہ",
+     "root": "ب و ب",
+     "tr": "bābi",
+     "form": "noun · first of a pair"
+    },
+    {
+     "w": "الْمَلِكِ",
+     "key": "الْمَلِكِ",
+     "en": "the king",
+     "base": "مَلِكٌ",
+     "baseEn": "king",
+     "note": "بَابُ الْمَلِكِ فَهْدٍ = King Fahd Gate, one of the main gates of the Sacred Mosque.",
+     "ur": "بادشاہ",
+     "root": "م ل ك",
+     "tr": "al-maliki",
+     "form": "noun · second of a pair"
+    },
+    {
+     "w": "فَهْدٍ.",
+     "key": "فَهْدٍ",
+     "en": "Fahd",
+     "base": null,
+     "baseEn": null,
+     "note": "A man’s name, here the name of the gate.",
+     "ur": "فہد",
+     "root": null,
+     "tr": "fahdin",
+     "form": "name"
+    }
+   ]
+  },
+  {
+   "t": 35.04,
+   "ar": "ذَهَبَا إِلَى الْبَابِ، فَوَجَدَا الْأَبَ جَالِسًا هُنَاكَ.",
+   "en": "They went to the gate, and they found the father sitting there.",
+   "ur": "وہ دونوں دروازے پر گئے، تو انہوں نے ابو کو وہاں بیٹھا پایا۔",
+   "words": [
+    {
+     "w": "ذَهَبَا",
+     "key": "ذَهَبَا",
+     "en": "they (two) went",
+     "base": "ذَهَبَ",
+     "baseEn": "he went",
+     "note": "Past tense. The ـَا at the end means two people did it.",
+     "ur": "وہ دونوں گئے",
+     "root": "ذ ه ب",
+     "tr": "dhahabā",
+     "form": "past verb · they two"
+    },
+    {
+     "w": "إِلَى",
+     "key": "إِلَى",
+     "en": "to",
+     "base": null,
+     "baseEn": null,
+     "note": "Preposition. The noun after it ends in kasrah.",
+     "ur": "کی طرف، تک",
+     "root": null,
+     "tr": "ilā",
+     "form": "preposition"
+    },
+    {
+     "w": "الْبَابِ،",
+     "key": "الْبَابِ",
+     "en": "the door, the gate",
+     "base": "بَابٌ",
+     "baseEn": "door, gate",
+     "note": "الـ (the) is added at the front. Kasrah because it comes after بِجَانِبِ.",
+     "ur": "دروازہ",
+     "root": "ب و ب",
+     "tr": "al-bābi",
+     "form": "noun · second of a pair"
+    },
+    {
+     "w": "فَوَجَدَا",
+     "key": "فَوَجَدَا",
+     "en": "and so they (two) found",
+     "base": "وَجَدَ",
+     "baseEn": "he found",
+     "note": "فَـ (and so) + وَجَدَا. The ـَا at the end means two people.",
+     "ur": "تو ان دونوں نے پایا",
+     "root": "و ج د",
+     "tr": "fa-wajadā",
+     "form": "so + past verb · they two"
+    },
+    {
+     "w": "الْأَبَ",
+     "key": "الْأَبَ",
+     "en": "the father",
+     "base": "أَبٌ",
+     "baseEn": "father",
+     "note": "الـ (the) is added at the front. Fatḥah because it is the object.",
+     "ur": "ابو کو",
+     "root": "ء ب و",
+     "tr": "al-aba",
+     "form": "noun · object"
+    },
+    {
+     "w": "جَالِسًا",
+     "key": "جَالِسًا",
+     "en": "sitting",
+     "base": "جَالِسٌ",
+     "baseEn": "sitting",
+     "note": "It ends in ـًا because it tells the state he was found in.",
+     "ur": "بیٹھا ہوا",
+     "root": "ج ل س",
+     "tr": "jālisan",
+     "form": "adjective · state (ḥāl)"
+    },
+    {
+     "w": "هُنَاكَ.",
+     "key": "هُنَاكَ",
+     "en": "there, over there",
+     "base": null,
+     "baseEn": null,
+     "note": "Points to a place away from the speaker. Its ending never changes.",
+     "ur": "وہاں",
+     "root": null,
+     "tr": "hunāka",
+     "form": "place word"
+    }
+   ]
+  },
+  {
+   "t": 38.6,
+   "ar": "قَالَ الْأَبُ: أَنَا بِخَيْرٍ يَا بُنَيَّ، وَلٰكِنَّنِي تَعْبَانُ، وَعِنْدِي صُدَاعٌ.",
+   "en": "The father said, “I am fine, my dear son, but I am tired, and I have a headache.”",
+   "ur": "ابو نے کہا: میں ٹھیک ہوں بیٹا، لیکن میں تھکا ہوا ہوں، اور میرے سر میں درد ہے۔",
+   "words": [
+    {
+     "w": "قَالَ",
+     "key": "قَالَ",
+     "en": "said",
+     "base": "قَالَ",
+     "baseEn": "he said",
+     "note": "Past-tense verb in its basic “he” form, so nothing is added.",
+     "ur": "کہا",
+     "root": "ق و ل",
+     "tr": "qāla",
+     "form": "past verb · he"
+    },
+    {
+     "w": "الْأَبُ:",
+     "key": "الْأَبُ",
+     "en": "the father",
+     "base": "أَبٌ",
+     "baseEn": "father",
+     "note": "الـ (the) is added at the front. It ends in ḍammah (ـُ) because it is the one doing the action, or the thing being talked about.",
+     "ur": "ابو، والد",
+     "root": "ء ب و",
+     "tr": "al-abu",
+     "form": "noun · subject"
+    },
+    {
+     "w": "أَنَا",
+     "key": "أَنَا",
+     "en": "I",
+     "base": null,
+     "baseEn": null,
+     "note": "Pronoun. Its ending never changes.",
+     "ur": "میں",
+     "root": null,
+     "tr": "anā",
+     "form": "pronoun"
+    },
+    {
+     "w": "بِخَيْرٍ",
+     "key": "بِخَيْرٍ",
+     "en": "well, fine",
+     "base": "خَيْرٌ",
+     "baseEn": "good",
+     "note": "بِـ (with) + خَيْر. أَنَا بِخَيْرٍ = I am fine.",
+     "ur": "خیریت سے",
+     "root": "خ ي ر",
+     "tr": "bi-khayrin",
+     "form": "with + noun"
+    },
+    {
+     "w": "يَا",
+     "key": "يَا",
+     "en": "O … (calling someone)",
+     "base": null,
+     "baseEn": null,
+     "note": "Calling word placed before the person you are speaking to.",
+     "ur": "اے",
+     "root": null,
+     "tr": "yā",
+     "form": "calling word"
+    },
+    {
+     "w": "بُنَيَّ،",
+     "key": "بُنَيَّ",
+     "en": "my dear son",
+     "base": "اِبْنٌ",
+     "baseEn": "son",
+     "note": "A loving “small” form of اِبْن (son) with “my” built in: “my little son”.",
+     "ur": "میرے پیارے بیٹے",
+     "root": "ب ن ي",
+     "tr": "bunayya",
+     "form": "noun + my · called"
+    },
+    {
+     "w": "وَلٰكِنَّنِي",
+     "key": "وَلٰكِنَّنِي",
+     "en": "but I",
+     "base": null,
+     "baseEn": null,
+     "note": "وَ (and) + لٰكِنَّ (but) + ـنِي (me).",
+     "ur": "لیکن میں",
+     "root": null,
+     "tr": "wa-lākinnanī",
+     "form": "but + I"
+    },
+    {
+     "w": "تَعْبَانُ،",
+     "key": "تَعْبَانُ",
+     "en": "tired",
+     "base": "تَعْبَانُ",
+     "baseEn": "tired",
+     "note": "Words of this shape take no tanwīn. A woman says تَعْبَانَةٌ.",
+     "ur": "تھکا ہوا",
+     "root": "ت ع ب",
+     "tr": "taʿbānu",
+     "form": "adjective · what is said about it"
+    },
+    {
+     "w": "وَعِنْدِي",
+     "key": "وَعِنْدِي",
+     "en": "and I have",
+     "base": null,
+     "baseEn": null,
+     "note": "وَ (and) + عِنْدَ + ـِي (me) = and I have.",
+     "ur": "اور میرے پاس / مجھے",
+     "root": "ع ن د",
+     "tr": "wa-ʿindī",
+     "form": "and + place word + me"
+    },
+    {
+     "w": "صُدَاعٌ.",
+     "key": "صُدَاعٌ",
+     "en": "a headache",
+     "base": "صُدَاعٌ",
+     "baseEn": "headache",
+     "note": "No الـ. عِنْدِي صُدَاعٌ = I have a headache.",
+     "ur": "سر درد",
+     "root": "ص د ع",
+     "tr": "ṣudāʿun",
+     "form": "noun · subject"
+    }
+   ]
+  },
+  {
+   "t": 44.4,
+   "ar": "شَكَرَ يُوسُفُ الشُّرْطِيَّ، ثُمَّ سَأَلَهُ: أَيْنَ أَقْرَبُ صَيْدَلِيَّةٍ؟",
+   "en": "Yusuf thanked the policeman, then asked him, “Where is the nearest pharmacy?”",
+   "ur": "یوسف نے پولیس والے کا شکریہ ادا کیا، پھر اس سے پوچھا: سب سے قریبی دوا خانہ کہاں ہے؟",
+   "words": [
+    {
+     "w": "شَكَرَ",
+     "key": "شَكَرَ",
+     "en": "thanked",
+     "base": "شَكَرَ",
+     "baseEn": "he thanked",
+     "note": "Past-tense verb in its basic “he” form, so nothing is added.",
+     "ur": "شکریہ ادا کیا",
+     "root": "ش ك ر",
+     "tr": "shakara",
+     "form": "past verb · he"
+    },
+    {
+     "w": "يُوسُفُ",
+     "key": "يُوسُفُ",
+     "en": "Yusuf",
+     "base": null,
+     "baseEn": null,
+     "note": "A man’s name. Names like this take no tanwīn. Ḍammah because he is the one being talked about or doing the action.",
+     "ur": "یوسف",
+     "root": null,
+     "tr": "yūsufu",
+     "form": "name · subject"
+    },
+    {
+     "w": "الشُّرْطِيَّ،",
+     "key": "الشُّرْطِيَّ",
+     "en": "the policeman",
+     "base": "شُرْطِيٌّ",
+     "baseEn": "policeman",
+     "note": "الـ (the) is added at the front. Fatḥah because he is the one who was thanked.",
+     "ur": "پولیس والے کا",
+     "root": "ش ر ط",
+     "tr": "ash-shurṭiyya",
+     "form": "noun · object"
+    },
+    {
+     "w": "ثُمَّ",
+     "key": "ثُمَّ",
+     "en": "then",
+     "base": null,
+     "baseEn": null,
+     "note": "Joining word: “then, after that”. Its ending never changes.",
+     "ur": "پھر",
+     "root": null,
+     "tr": "thumma",
+     "form": "linking word"
+    },
+    {
+     "w": "سَأَلَهُ:",
+     "key": "سَأَلَهُ",
+     "en": "asked him",
+     "base": "سَأَلَ",
+     "baseEn": "he asked",
+     "note": "سَأَلَ + ـهُ (him).",
+     "ur": "اس سے پوچھا",
+     "root": "س ء ل",
+     "tr": "saʾalahu",
+     "form": "past verb · he + him"
+    },
+    {
+     "w": "أَيْنَ",
+     "key": "أَيْنَ",
+     "en": "where?",
+     "base": null,
+     "baseEn": null,
+     "note": "Question word. Its ending never changes.",
+     "ur": "کہاں",
+     "root": null,
+     "tr": "ayna",
+     "form": "question word"
+    },
+    {
+     "w": "أَقْرَبُ",
+     "key": "أَقْرَبُ",
+     "en": "the nearest",
+     "base": "قَرِيبٌ",
+     "baseEn": "near",
+     "note": "The أَفْعَل pattern. Before a singular noun with tanwīn kasrah it means “the nearest …”.",
+     "ur": "سب سے قریبی",
+     "root": "ق ر ب",
+     "tr": "aqrabu",
+     "form": "superlative · first of a pair"
+    },
+    {
+     "w": "صَيْدَلِيَّةٍ؟",
+     "key": "صَيْدَلِيَّةٍ",
+     "en": "pharmacy",
+     "base": "صَيْدَلِيَّةٌ",
+     "baseEn": "pharmacy",
+     "note": "Tanwīn kasrah because it follows أَقْرَبُ.",
+     "ur": "دوا خانہ",
+     "root": "ص ي د ل",
+     "tr": "ṣaydaliyyatin",
+     "form": "noun · second of a pair"
+    }
+   ]
+  },
+  {
+   "t": 49.067,
+   "ar": "قَالَ الشُّرْطِيُّ: الصَّيْدَلِيَّةُ فِي ذٰلِكَ الشَّارِعِ، بِجَانِبِ الْمَطْعَمِ.",
+   "en": "The policeman said, “The pharmacy is in that street, beside the restaurant.”",
+   "ur": "پولیس والے نے کہا: دوا خانہ اُس سڑک پر ہے، ریستوران کے ساتھ۔",
+   "words": [
+    {
+     "w": "قَالَ",
+     "key": "قَالَ",
+     "en": "said",
+     "base": "قَالَ",
+     "baseEn": "he said",
+     "note": "Past-tense verb in its basic “he” form, so nothing is added.",
+     "ur": "کہا",
+     "root": "ق و ل",
+     "tr": "qāla",
+     "form": "past verb · he"
+    },
+    {
+     "w": "الشُّرْطِيُّ:",
+     "key": "الشُّرْطِيُّ",
+     "en": "the policeman",
+     "base": "شُرْطِيٌّ",
+     "baseEn": "policeman",
+     "note": "الـ (the) is added at the front. Ḍammah because he is the one speaking.",
+     "ur": "پولیس والا",
+     "root": "ش ر ط",
+     "tr": "ash-shurṭiyyu",
+     "form": "noun · subject"
+    },
+    {
+     "w": "الصَّيْدَلِيَّةُ",
+     "key": "الصَّيْدَلِيَّةُ",
+     "en": "the pharmacy",
+     "base": "صَيْدَلِيَّةٌ",
+     "baseEn": "pharmacy",
+     "note": "الـ (the) is added at the front. Ḍammah because it is the thing being talked about.",
+     "ur": "دوا خانہ",
+     "root": "ص ي د ل",
+     "tr": "aṣ-ṣaydaliyyatu",
+     "form": "noun · subject"
+    },
+    {
+     "w": "فِي",
+     "key": "فِي",
+     "en": "in",
+     "base": null,
+     "baseEn": null,
+     "note": "Preposition. The noun after it ends in kasrah.",
+     "ur": "میں",
+     "root": null,
+     "tr": "fī",
+     "form": "preposition"
+    },
+    {
+     "w": "ذٰلِكَ",
+     "key": "ذٰلِكَ",
+     "en": "that",
+     "base": null,
+     "baseEn": null,
+     "note": "Pointing word for something far or already mentioned.",
+     "ur": "وہ",
+     "root": null,
+     "tr": "dhālika",
+     "form": "pointing word (m.)"
+    },
+    {
+     "w": "الشَّارِعِ،",
+     "key": "الشَّارِعِ",
+     "en": "the street",
+     "base": "شَارِعٌ",
+     "baseEn": "street",
+     "note": "الـ (the) is added at the front. Kasrah because it follows a preposition.",
+     "ur": "سڑک",
+     "root": "ش ر ع",
+     "tr": "ash-shāriʿi",
+     "form": "noun · after preposition"
+    },
+    {
+     "w": "بِجَانِبِ",
+     "key": "بِجَانِبِ",
+     "en": "beside",
+     "base": "جَانِبٌ",
+     "baseEn": "side",
+     "note": "بِـ (at) + جَانِب (side) = beside. The noun after it ends in kasrah.",
+     "ur": "کے ساتھ، پہلو میں",
+     "root": "ج ن ب",
+     "tr": "bi-jānibi",
+     "form": "at + noun · first of a pair"
+    },
+    {
+     "w": "الْمَطْعَمِ.",
+     "key": "الْمَطْعَمِ",
+     "en": "the restaurant",
+     "base": "مَطْعَمٌ",
+     "baseEn": "restaurant",
+     "note": "الـ (the) is added at the front. Kasrah because it comes after بِجَانِبِ.",
+     "ur": "ریستوران",
+     "root": "ط ع م",
+     "tr": "al-maṭʿami",
+     "form": "noun · second of a pair"
+    }
+   ]
+  },
+  {
+   "t": 53.947,
+   "ar": "فِي الصَّيْدَلِيَّةِ قَالَ يُوسُفُ: أُرِيدُ دَوَاءً لِلصُّدَاعِ، مِنْ فَضْلِكَ.",
+   "en": "In the pharmacy Yusuf said, “I would like a medicine for headache, please.”",
+   "ur": "دوا خانے میں یوسف نے کہا: مجھے سر درد کی دوا چاہیے، براہِ کرم۔",
+   "words": [
+    {
+     "w": "فِي",
+     "key": "فِي",
+     "en": "in",
+     "base": null,
+     "baseEn": null,
+     "note": "Preposition. The noun after it ends in kasrah.",
+     "ur": "میں",
+     "root": null,
+     "tr": "fī",
+     "form": "preposition"
+    },
+    {
+     "w": "الصَّيْدَلِيَّةِ",
+     "key": "الصَّيْدَلِيَّةِ",
+     "en": "the pharmacy",
+     "base": "صَيْدَلِيَّةٌ",
+     "baseEn": "pharmacy",
+     "note": "الـ (the) is added at the front. Kasrah because it follows a preposition.",
+     "ur": "دوا خانہ",
+     "root": "ص ي د ل",
+     "tr": "aṣ-ṣaydaliyyati",
+     "form": "noun · after preposition"
+    },
+    {
+     "w": "قَالَ",
+     "key": "قَالَ",
+     "en": "said",
+     "base": "قَالَ",
+     "baseEn": "he said",
+     "note": "Past-tense verb in its basic “he” form, so nothing is added.",
+     "ur": "کہا",
+     "root": "ق و ل",
+     "tr": "qāla",
+     "form": "past verb · he"
+    },
+    {
+     "w": "يُوسُفُ:",
+     "key": "يُوسُفُ",
+     "en": "Yusuf",
+     "base": null,
+     "baseEn": null,
+     "note": "A man’s name. Names like this take no tanwīn. Ḍammah because he is the one being talked about or doing the action.",
+     "ur": "یوسف",
+     "root": null,
+     "tr": "yūsufu",
+     "form": "name · subject"
+    },
+    {
+     "w": "أُرِيدُ",
+     "key": "أُرِيدُ",
+     "en": "I want",
+     "base": "أَرَادَ",
+     "baseEn": "he wanted",
+     "note": "Present tense. The أُ at the front means “I”.",
+     "ur": "میں چاہتا ہوں",
+     "root": "ر و د",
+     "tr": "urīdu",
+     "form": "present verb · I"
+    },
+    {
+     "w": "دَوَاءً",
+     "key": "دَوَاءً",
+     "en": "a medicine",
+     "base": "دَوَاءٌ",
+     "baseEn": "medicine",
+     "note": "No الـ, so “a medicine”. It ends in ـً because it is the thing wanted.",
+     "ur": "دوا",
+     "root": "د و ي",
+     "tr": "dawāʾan",
+     "form": "noun · object"
+    },
+    {
+     "w": "لِلصُّدَاعِ،",
+     "key": "لِلصُّدَاعِ",
+     "en": "for headache",
+     "base": "صُدَاعٌ",
+     "baseEn": "headache",
+     "note": "لِـ (for) + الصُّدَاع.",
+     "ur": "سر درد کے لیے",
+     "root": "ص د ع",
+     "tr": "liṣ-ṣudāʿi",
+     "form": "for + noun"
+    },
+    {
+     "w": "مِنْ",
+     "key": "مِنْ",
+     "en": "from",
+     "base": null,
+     "baseEn": null,
+     "note": "Preposition. The noun after it ends in kasrah.",
+     "ur": "سے",
+     "root": null,
+     "tr": "min",
+     "form": "preposition"
+    },
+    {
+     "w": "فَضْلِكَ.",
+     "key": "فَضْلِكَ",
+     "en": "your kindness",
+     "base": "فَضْلٌ",
+     "baseEn": "kindness, favour",
+     "note": "مِنْ فَضْلِكَ = “from your kindness”: the usual way to say “please” to a man.",
+     "ur": "آپ کی مہربانی",
+     "root": "ف ض ل",
+     "tr": "faḍlika",
+     "form": "noun + your (m.) · after preposition"
+    }
+   ]
+  },
+  {
+   "t": 58.6,
+   "ar": "قَالَ الصَّيْدَلِيُّ: تَفَضَّلْ. وَإِذَا لَمْ يَتَحَسَّنْ فَاذْهَبْ بِهِ إِلَى الطَّبِيبِ.",
+   "en": "The pharmacist said, “Here you are. And if he does not get better, take him to the doctor.”",
+   "ur": "دوا فروش نے کہا: یہ لیجیے۔ اور اگر وہ بہتر نہ ہوں تو انہیں ڈاکٹر کے پاس لے جائیں۔",
+   "words": [
+    {
+     "w": "قَالَ",
+     "key": "قَالَ",
+     "en": "said",
+     "base": "قَالَ",
+     "baseEn": "he said",
+     "note": "Past-tense verb in its basic “he” form, so nothing is added.",
+     "ur": "کہا",
+     "root": "ق و ل",
+     "tr": "qāla",
+     "form": "past verb · he"
+    },
+    {
+     "w": "الصَّيْدَلِيُّ:",
+     "key": "الصَّيْدَلِيُّ",
+     "en": "the pharmacist",
+     "base": "صَيْدَلِيٌّ",
+     "baseEn": "pharmacist",
+     "note": "الـ (the) is added at the front. Ḍammah because he is the one speaking.",
+     "ur": "دوا فروش",
+     "root": "ص ي د ل",
+     "tr": "aṣ-ṣaydaliyyu",
+     "form": "noun · subject"
+    },
+    {
+     "w": "تَفَضَّلْ.",
+     "key": "تَفَضَّلْ",
+     "en": "please, go ahead",
+     "base": "تَفَضَّلَ",
+     "baseEn": "he was so kind",
+     "note": "A polite command to one man: “please”, “here you are”, “come in”.",
+     "ur": "تشریف رکھیں، لیجیے",
+     "root": "ف ض ل",
+     "tr": "tafaḍḍal",
+     "form": "command · you (m.)"
+    },
+    {
+     "w": "وَإِذَا",
+     "key": "وَإِذَا",
+     "en": "and if",
+     "base": null,
+     "baseEn": null,
+     "note": "وَ (and) + إِذَا (if, when).",
+     "ur": "اور اگر",
+     "root": null,
+     "tr": "wa-idhā",
+     "form": "and + linking word"
+    },
+    {
+     "w": "لَمْ",
+     "key": "لَمْ",
+     "en": "did not (makes the past negative)",
+     "base": null,
+     "baseEn": null,
+     "note": "Comes before a present-tense verb, gives it a past negative meaning and shortens its ending.",
+     "ur": "نہیں (ماضی)",
+     "root": null,
+     "tr": "lam",
+     "form": "negative word"
+    },
+    {
+     "w": "يَتَحَسَّنْ",
+     "key": "يَتَحَسَّنْ",
+     "en": "gets better",
+     "base": "تَحَسَّنَ",
+     "baseEn": "he got better",
+     "note": "Present tense. After لَمْ the ending becomes sukūn.",
+     "ur": "بہتر ہو",
+     "root": "ح س ن",
+     "tr": "yataḥassan",
+     "form": "present verb · he, after لَمْ"
+    },
+    {
+     "w": "فَاذْهَبْ",
+     "key": "فَاذْهَبْ",
+     "en": "then go",
+     "base": "ذَهَبَ",
+     "baseEn": "he went",
+     "note": "فَـ (then) + اِذْهَبْ, a command to one man. اِذْهَبْ بِهِ = take him.",
+     "ur": "تو جاؤ",
+     "root": "ذ ه ب",
+     "tr": "fadhhab",
+     "form": "then + command · you (m.)"
+    },
+    {
+     "w": "بِهِ",
+     "key": "بِهِ",
+     "en": "with him",
+     "base": null,
+     "baseEn": null,
+     "note": "بِـ (with) + ـهِ (him). اِذْهَبْ بِهِ = go with him, take him.",
+     "ur": "اس کے ساتھ / اسے",
+     "root": null,
+     "tr": "bihi",
+     "form": "preposition + him"
+    },
+    {
+     "w": "إِلَى",
+     "key": "إِلَى",
+     "en": "to",
+     "base": null,
+     "baseEn": null,
+     "note": "Preposition. The noun after it ends in kasrah.",
+     "ur": "کی طرف، تک",
+     "root": null,
+     "tr": "ilā",
+     "form": "preposition"
+    },
+    {
+     "w": "الطَّبِيبِ.",
+     "key": "الطَّبِيبِ",
+     "en": "the doctor",
+     "base": "طَبِيبٌ",
+     "baseEn": "doctor",
+     "note": "الـ (the) is added at the front. Kasrah because it follows a preposition.",
+     "ur": "ڈاکٹر",
+     "root": "ط ب ب",
+     "tr": "aṭ-ṭabībi",
+     "form": "noun · after preposition"
+    }
+   ]
+  },
+  {
+   "t": 63.96,
+   "ar": "شَرِبَ الْأَبُ مَاءً وَأَخَذَ الدَّوَاءَ، ثُمَّ نَامَ.",
+   "en": "The father drank water and took the medicine, then he slept.",
+   "ur": "ابو نے پانی پیا اور دوا لی، پھر سو گئے۔",
+   "words": [
+    {
+     "w": "شَرِبَ",
+     "key": "شَرِبَ",
+     "en": "drank",
+     "base": "شَرِبَ",
+     "baseEn": "he drank",
+     "note": "Past-tense verb in its basic “he” form, so nothing is added.",
+     "ur": "پیا",
+     "root": "ش ر ب",
+     "tr": "shariba",
+     "form": "past verb · he"
+    },
+    {
+     "w": "الْأَبُ",
+     "key": "الْأَبُ",
+     "en": "the father",
+     "base": "أَبٌ",
+     "baseEn": "father",
+     "note": "الـ (the) is added at the front. It ends in ḍammah (ـُ) because it is the one doing the action, or the thing being talked about.",
+     "ur": "ابو، والد",
+     "root": "ء ب و",
+     "tr": "al-abu",
+     "form": "noun · subject"
+    },
+    {
+     "w": "مَاءً",
+     "key": "مَاءً",
+     "en": "with water",
+     "base": "مَاءٌ",
+     "baseEn": "water",
+     "note": "مَاء + ـً. The ending shows what it was filled with.",
+     "ur": "پانی",
+     "root": "م و ه",
+     "tr": "māʾan",
+     "form": "noun · object"
+    },
+    {
+     "w": "وَأَخَذَ",
+     "key": "وَأَخَذَ",
+     "en": "and took",
+     "base": "أَخَذَ",
+     "baseEn": "he took",
+     "note": "وَ (and) is joined to the front of أَخَذَ.",
+     "ur": "اور لیا",
+     "root": "ء خ ذ",
+     "tr": "wa-akhadha",
+     "form": "and + past verb · he"
+    },
+    {
+     "w": "الدَّوَاءَ،",
+     "key": "الدَّوَاءَ",
+     "en": "the medicine",
+     "base": "دَوَاءٌ",
+     "baseEn": "medicine",
+     "note": "الـ (the) is added at the front. Fatḥah because it is the object.",
+     "ur": "دوا",
+     "root": "د و ي",
+     "tr": "ad-dawāʾa",
+     "form": "noun · object"
+    },
+    {
+     "w": "ثُمَّ",
+     "key": "ثُمَّ",
+     "en": "then",
+     "base": null,
+     "baseEn": null,
+     "note": "Joining word: “then, after that”. Its ending never changes.",
+     "ur": "پھر",
+     "root": null,
+     "tr": "thumma",
+     "form": "linking word"
+    },
+    {
+     "w": "نَامَ.",
+     "key": "نَامَ",
+     "en": "slept",
+     "base": "نَامَ",
+     "baseEn": "he slept",
+     "note": "Past-tense verb in its basic “he” form, so nothing is added.",
+     "ur": "سو گیا",
+     "root": "ن و م",
+     "tr": "nāma",
+     "form": "past verb · he"
+    }
+   ]
+  },
+  {
+   "t": 67.627,
+   "ar": "فِي الصَّبَاحِ قَالَ: الْحَمْدُ لِلّٰهِ، أَنَا بِخَيْرٍ الْآنَ.",
+   "en": "In the morning he said, “All praise is for Allah, I am fine now.”",
+   "ur": "صبح انہوں نے کہا: الحمد للہ، اب میں ٹھیک ہوں۔",
+   "words": [
+    {
+     "w": "فِي",
+     "key": "فِي",
+     "en": "in",
+     "base": null,
+     "baseEn": null,
+     "note": "Preposition. The noun after it ends in kasrah.",
+     "ur": "میں",
+     "root": null,
+     "tr": "fī",
+     "form": "preposition"
+    },
+    {
+     "w": "الصَّبَاحِ",
+     "key": "الصَّبَاحِ",
+     "en": "the morning",
+     "base": "صَبَاحٌ",
+     "baseEn": "morning",
+     "note": "الـ (the) is added at the front. It ends in kasrah (ـِ) because it comes after a preposition.",
+     "ur": "صبح",
+     "root": "ص ب ح",
+     "tr": "aṣ-ṣabāḥi",
+     "form": "noun · after preposition"
+    },
+    {
+     "w": "قَالَ:",
+     "key": "قَالَ",
+     "en": "said",
+     "base": "قَالَ",
+     "baseEn": "he said",
+     "note": "Past-tense verb in its basic “he” form, so nothing is added.",
+     "ur": "کہا",
+     "root": "ق و ل",
+     "tr": "qāla",
+     "form": "past verb · he"
+    },
+    {
+     "w": "الْحَمْدُ",
+     "key": "الْحَمْدُ",
+     "en": "praise",
+     "base": "حَمْدٌ",
+     "baseEn": "praise",
+     "note": "الْحَمْدُ لِلّٰهِ = all praise is for Allah.",
+     "ur": "تعریف، حمد",
+     "root": "ح م د",
+     "tr": "al-ḥamdu",
+     "form": "noun · subject"
+    },
+    {
+     "w": "لِلّٰهِ،",
+     "key": "لِلّٰهِ",
+     "en": "for Allah",
+     "base": null,
+     "baseEn": null,
+     "note": "لِـ (for) + the name of Allah.",
+     "ur": "اللہ کے لیے",
+     "root": null,
+     "tr": "lillāhi",
+     "form": "for + the name of Allah"
+    },
+    {
+     "w": "أَنَا",
+     "key": "أَنَا",
+     "en": "I",
+     "base": null,
+     "baseEn": null,
+     "note": "Pronoun. Its ending never changes.",
+     "ur": "میں",
+     "root": null,
+     "tr": "anā",
+     "form": "pronoun"
+    },
+    {
+     "w": "بِخَيْرٍ",
+     "key": "بِخَيْرٍ",
+     "en": "well, fine",
+     "base": "خَيْرٌ",
+     "baseEn": "good",
+     "note": "بِـ (with) + خَيْر. أَنَا بِخَيْرٍ = I am fine.",
+     "ur": "خیریت سے",
+     "root": "خ ي ر",
+     "tr": "bi-khayrin",
+     "form": "with + noun"
+    },
+    {
+     "w": "الْآنَ.",
+     "key": "الْآنَ",
+     "en": "now",
+     "base": null,
+     "baseEn": null,
+     "note": "A time word. Its ending never changes.",
+     "ur": "اب، ابھی",
+     "root": null,
+     "tr": "al-āna",
+     "form": "time word"
+    }
+   ]
+  }
+ ],
+ "scenes": [],
+ "vocab": [
+  {
+   "ar": "مُزْدَحِمٌ",
+   "en": "crowded"
+  },
+  {
+   "ar": "شُرْطِيٌّ",
+   "en": "policeman"
+  },
+  {
+   "ar": "سَاعِدْنِي",
+   "en": "help me"
+  },
+  {
+   "ar": "عُمْرٌ",
+   "en": "age"
+  },
+  {
+   "ar": "سَنَةٌ",
+   "en": "year"
+  },
+  {
+   "ar": "هَاتِفٌ",
+   "en": "phone"
+  },
+  {
+   "ar": "تَعْبَانُ",
+   "en": "tired"
+  },
+  {
+   "ar": "صُدَاعٌ",
+   "en": "headache"
+  },
+  {
+   "ar": "صَيْدَلِيَّةٌ",
+   "en": "pharmacy"
+  },
+  {
+   "ar": "شَارِعٌ",
+   "en": "street"
+  },
+  {
+   "ar": "دَوَاءٌ",
+   "en": "medicine"
+  },
+  {
+   "ar": "طَبِيبٌ",
+   "en": "doctor"
+  }
+ ],
+ "questions": [
+  {
+   "ar": "مَنْ سَاعَدَ يُوسُفَ؟",
+   "words": [
+    {
+     "w": "مَنْ",
+     "key": "مَنْ",
+     "en": "who?",
+     "base": null,
+     "baseEn": null,
+     "note": "Question word for people (“who?”). At the start of a saying it can also mean “whoever”.",
+     "ur": "کون",
+     "root": null,
+     "tr": "man",
+     "form": "question word"
+    },
+    {
+     "w": "سَاعَدَ",
+     "key": "سَاعَدَ",
+     "en": "helped",
+     "base": "سَاعَدَ",
+     "baseEn": "he helped",
+     "note": "Past-tense verb in its basic “he” form, so nothing is added.",
+     "ur": "مدد کی",
+     "root": "س ع د",
+     "tr": "sāʿada",
+     "form": "past verb · he"
+    },
+    {
+     "w": "يُوسُفَ؟",
+     "key": "يُوسُفَ",
+     "en": "Yusuf",
+     "base": null,
+     "baseEn": null,
+     "note": "Names like this take fatḥah instead of kasrah, and also when they are the object.",
+     "ur": "یوسف",
+     "root": null,
+     "tr": "yūsufa",
+     "form": "name"
+    }
+   ],
+   "clip": "audio/q-s10-13.mp3",
+   "from": 18.26,
+   "to": 19.92,
+   "options": [
+    "السَّائِقُ",
+    "الشُّرْطِيُّ",
+    "النَّادِلُ",
+    "الْحَلَّاقُ"
+   ],
+   "answer": 1,
+   "explain": "The question: “Who helped Yusuf?” الشُّرْطِيُّ: the policeman."
+  },
+  {
+   "ar": "كَمْ عُمْرُ الْأَبِ؟",
+   "words": [
+    {
+     "w": "كَمْ",
+     "key": "كَمْ",
+     "en": "how many?",
+     "base": null,
+     "baseEn": null,
+     "note": "Question word for number. The noun after it is singular and ends in ـًا.",
+     "ur": "کتنے؟",
+     "root": null,
+     "tr": "kam",
+     "form": "question word"
+    },
+    {
+     "w": "عُمْرُ",
+     "key": "عُمْرُ",
+     "en": "the age of",
+     "base": "عُمْرٌ",
+     "baseEn": "age, lifetime",
+     "note": "No tanwīn because it is the first word of a pair: عُمْرُ الْأَبِ.",
+     "ur": "عمر",
+     "root": "ع م ر",
+     "tr": "ʿumru",
+     "form": "noun · first of a pair"
+    },
+    {
+     "w": "الْأَبِ؟",
+     "key": "الْأَبِ",
+     "en": "the father",
+     "base": "أَبٌ",
+     "baseEn": "father",
+     "note": "الـ (the) is added at the front. Kasrah because it is the last word of a pair.",
+     "ur": "ابو، والد",
+     "root": "ء ب و",
+     "tr": "al-abi",
+     "form": "noun · second of a pair"
+    }
+   ],
+   "clip": "audio/q-s10-13.mp3",
+   "from": 19.94,
+   "to": 21.36,
+   "options": [
+    "خَمْسُونَ سَنَةً",
+    "سِتُّونَ سَنَةً",
+    "سَبْعُونَ سَنَةً",
+    "ثَمَانُونَ سَنَةً"
+   ],
+   "answer": 2,
+   "explain": "The question: “How old is the father?” عُمْرُهُ سَبْعُونَ سَنَةً: he is seventy years old."
+  },
+  {
+   "ar": "أَيْنَ هَاتِفُ الْأَبِ؟",
+   "words": [
+    {
+     "w": "أَيْنَ",
+     "key": "أَيْنَ",
+     "en": "where?",
+     "base": null,
+     "baseEn": null,
+     "note": "Question word. Its ending never changes.",
+     "ur": "کہاں",
+     "root": null,
+     "tr": "ayna",
+     "form": "question word"
+    },
+    {
+     "w": "هَاتِفُ",
+     "key": "هَاتِفُ",
+     "en": "the phone of",
+     "base": "هَاتِفٌ",
+     "baseEn": "phone",
+     "note": "No tanwīn because it is the first word of a pair: هَاتِفُ الْأَبِ.",
+     "ur": "فون",
+     "root": "ه ت ف",
+     "tr": "hātifu",
+     "form": "noun · first of a pair"
+    },
+    {
+     "w": "الْأَبِ؟",
+     "key": "الْأَبِ",
+     "en": "the father",
+     "base": "أَبٌ",
+     "baseEn": "father",
+     "note": "الـ (the) is added at the front. Kasrah because it is the last word of a pair.",
+     "ur": "ابو، والد",
+     "root": "ء ب و",
+     "tr": "al-abi",
+     "form": "noun · second of a pair"
+    }
+   ],
+   "clip": "audio/q-s10-13.mp3",
+   "from": 21.38,
+   "to": 22.96,
+   "options": [
+    "فِي الْفُنْدُقِ",
+    "فِي الْحَافِلَةِ",
+    "مَعَ يُوسُفَ",
+    "فِي الْمَطْعَمِ"
+   ],
+   "answer": 0,
+   "explain": "The question: “Where is the father’s phone?” هَاتِفُهُ فِي الْفُنْدُقِ: his phone is at the hotel."
+  },
+  {
+   "ar": "أَيْنَ وَجَدَا الْأَبَ؟",
+   "words": [
+    {
+     "w": "أَيْنَ",
+     "key": "أَيْنَ",
+     "en": "where?",
+     "base": null,
+     "baseEn": null,
+     "note": "Question word. Its ending never changes.",
+     "ur": "کہاں",
+     "root": null,
+     "tr": "ayna",
+     "form": "question word"
+    },
+    {
+     "w": "وَجَدَا",
+     "key": "وَجَدَا",
+     "en": "they (two) found",
+     "base": "وَجَدَ",
+     "baseEn": "he found",
+     "note": "Past tense. The ـَا at the end means two people did it.",
+     "ur": "ان دونوں نے پایا",
+     "root": "و ج د",
+     "tr": "wajadā",
+     "form": "past verb · they two"
+    },
+    {
+     "w": "الْأَبَ؟",
+     "key": "الْأَبَ",
+     "en": "the father",
+     "base": "أَبٌ",
+     "baseEn": "father",
+     "note": "الـ (the) is added at the front. Fatḥah because it is the object.",
+     "ur": "ابو کو",
+     "root": "ء ب و",
+     "tr": "al-aba",
+     "form": "noun · object"
+    }
+   ],
+   "clip": "audio/q-s10-13.mp3",
+   "from": 22.98,
+   "to": 24.48,
+   "options": [
+    "فِي الصَّيْدَلِيَّةِ",
+    "فِي الْفُنْدُقِ",
+    "فِي السُّوقِ",
+    "عِنْدَ الْبَابِ"
+   ],
+   "answer": 3,
+   "explain": "The question: “Where did they find the father?” ذَهَبَا إِلَى الْبَابِ، فَوَجَدَا الْأَبَ جَالِسًا هُنَاكَ: they went to the gate and found him sitting there."
+  },
+  {
+   "ar": "مَاذَا اشْتَرَى يُوسُفُ مِنَ الصَّيْدَلِيَّةِ؟",
+   "words": [
+    {
+     "w": "مَاذَا",
+     "key": "مَاذَا",
+     "en": "what? (before a verb)",
+     "base": null,
+     "baseEn": null,
+     "note": "Question word, used before a verb.",
+     "ur": "کیا",
+     "root": null,
+     "tr": "mādhā",
+     "form": "question word"
+    },
+    {
+     "w": "اشْتَرَى",
+     "key": "اشْتَرَى",
+     "en": "bought",
+     "base": "اِشْتَرَى",
+     "baseEn": "he bought",
+     "note": "Past-tense verb in its “he” form. Its first alif is not pronounced after another word.",
+     "ur": "خریدا",
+     "root": "ش ر ي",
+     "tr": "ishtarā",
+     "form": "past verb · he"
+    },
+    {
+     "w": "يُوسُفُ",
+     "key": "يُوسُفُ",
+     "en": "Yusuf",
+     "base": null,
+     "baseEn": null,
+     "note": "A man’s name. Names like this take no tanwīn. Ḍammah because he is the one being talked about or doing the action.",
+     "ur": "یوسف",
+     "root": null,
+     "tr": "yūsufu",
+     "form": "name · subject"
+    },
+    {
+     "w": "مِنَ",
+     "key": "مِنَ",
+     "en": "from",
+     "base": null,
+     "baseEn": null,
+     "note": "The preposition مِنْ. Its end becomes ـَ only to join smoothly to الـ in the next word.",
+     "ur": "سے",
+     "root": null,
+     "tr": "mina",
+     "form": "preposition"
+    },
+    {
+     "w": "الصَّيْدَلِيَّةِ؟",
+     "key": "الصَّيْدَلِيَّةِ",
+     "en": "the pharmacy",
+     "base": "صَيْدَلِيَّةٌ",
+     "baseEn": "pharmacy",
+     "note": "الـ (the) is added at the front. Kasrah because it follows a preposition.",
+     "ur": "دوا خانہ",
+     "root": "ص ي د ل",
+     "tr": "aṣ-ṣaydaliyyati",
+     "form": "noun · after preposition"
+    }
+   ],
+   "clip": "audio/q-s10-13.mp3",
+   "from": 24.54,
+   "to": 27.04,
+   "options": [
+    "مَاءً",
+    "دَوَاءً لِلصُّدَاعِ",
+    "خُبْزًا",
+    "إِحْرَامًا"
+   ],
+   "answer": 1,
+   "explain": "The question: “What did Yusuf buy from the pharmacy?” دَوَاءً لِلصُّدَاعِ: a medicine for headache."
+  }
+ ],
+ "sayIt": "Say aloud: سَاعِدْنِي مِنْ فَضْلِكَ. (Help me, please.) Then ask: أَيْنَ أَقْرَبُ صَيْدَلِيَّةٍ؟ (Where is the nearest pharmacy?)"
+}
