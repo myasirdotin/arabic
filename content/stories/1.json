@@ -4,6 +4,27 @@
  "titleAr": "الْأَسَدُ وَالْفَأْرُ",
  "intro": "A small favour comes back when it is needed most. Mostly past-tense verbs.",
  "audio": "audio/s1.mp3",
+ "audioUr": "audio/u1.mp3",
+ "urTimes": [
+  0,
+  2.62,
+  5.83,
+  9.27,
+  13.02,
+  15.62,
+  20.52,
+  25.29,
+  28.23,
+  32.67,
+  36.41,
+  40.19,
+  42.56,
+  46.86,
+  52.32,
+  56.17,
+  60.42,
+  63.92
+ ],
  "lines": [
   {
    "t": 0,

@@ -656,6 +656,9 @@ body:has(.stepbar:not([hidden])) .site-foot { padding-bottom: 110px; }
 .story .s-line { margin: 0; padding: 10px 12px; border-radius: 10px; border-right: 3px solid transparent; cursor: pointer; }
 .story .s-line + .s-line { border-top: 1px dashed var(--line); }
 .story .s-line.now { background: var(--brand-soft); border-right-color: var(--brand); }
+/* Urdu voice is reading this sentence: the Urdu line stands out (and shows even when Urdu text is hidden). */
+.story .s-line.ur-now .ur { display: block; color: var(--brand); font-weight: 600; }
+.story .s-line.ur-now .ar { opacity: .55; }
 .story .s-line .ar { display: block; text-align: right; font-size: 1.6em; line-height: 2; }
 .story .s-line .en { display: block; color: var(--ink-soft); font-size: .95rem; }
 .no-en .story .s-line .en { display: none; }
@@ -1347,20 +1350,24 @@ body[data-page="assess"] .q-text .ar-say { display: block; margin: 0 0 6px auto;
 @media (max-height: 480px) { .reel-pic { display: none; } .reel-txt .ar { font-size: min(calc(2rem * var(--ar-scale, 1)), 8vh); } .reel-txt .en { font-size: 1rem; } }
 
 /* Story controls within thumb reach: bottom dock and settings sheet */
-.story-dock { position: fixed; right: 12px; bottom: 12px; z-index: 47; display: flex; gap: 4px; padding: 5px; border-radius: 999px; background: var(--surface); border: 1px solid var(--line); box-shadow: 0 6px 24px rgba(0, 0, 0, .22); direction: ltr; }
-.story-dock button { position: relative; width: 46px; height: 46px; border: 0; border-radius: 50%; background: transparent; color: var(--ink); font-size: 1.15rem; cursor: pointer; }
+.story-dock { position: fixed; left: 0; right: 0; bottom: 0; z-index: 47; display: flex; align-items: center; justify-content: center; gap: clamp(4px, 4vw, 26px); padding: 7px 12px calc(7px + env(safe-area-inset-bottom, 0px)); background: var(--surface); border-top: 1px solid var(--line); box-shadow: 0 -4px 14px rgba(0, 0, 0, .07); direction: ltr; }
+.story-dock.stacked { padding-bottom: 7px; box-shadow: none; }
+.story-dock .d-prog { position: absolute; left: 0; right: 0; top: -1px; height: 3px; pointer-events: none; }
+.story-dock .d-prog i { display: block; width: 0; height: 100%; background: var(--brand); border-radius: 0 3px 3px 0; }
+.story-dock button { position: relative; flex: 0 0 auto; width: 46px; height: 46px; border: 0; border-radius: 50%; background: transparent; color: var(--ink); font-size: 1.15rem; cursor: pointer; }
 .story-dock button:hover { background: var(--surface-2); }
-.story-dock .d-play { background: var(--brand); color: #fff; font-size: 1.3rem; }
+.story-dock .d-play { width: 52px; height: 52px; margin: 0 4px; background: var(--brand); color: #fff; font-size: 1.35rem; }
 .story-dock .d-play:hover { background: var(--brand); filter: brightness(1.08); }
 .story-dock .d-rep.on { background: var(--surface-2); box-shadow: inset 0 0 0 2px var(--brand); }
-.story-dock .d-rep[data-n]:not([data-n=""])::after { content: attr(data-n); position: absolute; right: -2px; top: -4px; min-width: 18px; padding: 0 4px; border-radius: 9px; background: var(--brand); color: #fff; font-size: .68rem; font-weight: 700; line-height: 18px; }
+.story-dock .d-rep[data-n]:not([data-n=""])::after { content: attr(data-n); position: absolute; right: -4px; top: 0; min-width: 18px; padding: 0 4px; border-radius: 9px; background: var(--brand); color: #fff; font-size: .68rem; font-weight: 700; line-height: 18px; }
 .story-sheet { position: fixed; right: 8px; bottom: 76px; z-index: 56; width: min(360px, calc(100vw - 16px)); max-height: min(70vh, 560px); overflow-y: auto; margin: 0; background: var(--surface); box-shadow: 0 12px 40px rgba(0, 0, 0, .28); }
+@media (min-width: 700px) { .story-sheet:not(.on-reel) { right: auto; left: 50%; transform: translateX(-50%); } }
 .story-sheet .sh-head { display: flex; align-items: center; justify-content: space-between; }
 .story-sheet .sh-x { width: 36px; height: 36px; border: 0; border-radius: 50%; background: var(--surface-2); color: var(--ink); cursor: pointer; }
 .seg { display: flex; flex-wrap: wrap; gap: 6px; }
 .seg button { flex: 1 1 auto; min-height: 40px; padding: 6px 10px; border: 1px solid var(--line); border-radius: 10px; background: var(--surface-2); color: var(--ink); font: inherit; font-size: .9rem; cursor: pointer; }
 .seg button[aria-pressed="true"] { background: var(--brand); border-color: var(--brand); color: #fff; font-weight: 600; }
-body.has-dock .story-page { padding-bottom: 80px; }
+body.has-dock .story-page { padding-bottom: 92px; }
 .reel-lock .story-dock { display: none; }
 .reel-lock .story-sheet:not(.on-reel) { display: none; }
 .story-sheet.on-reel { z-index: 260; bottom: 110px !important; left: 50%; right: auto; transform: translateX(-50%); }

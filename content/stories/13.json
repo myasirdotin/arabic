@@ -2,8 +2,28 @@
  "id": 13,
  "title": "Phone and money",
  "titleAr": "الْهَاتِفُ وَالنُّقُودُ",
- "intro": "Yusuf buys a SIM card and changes money. Listen for شَرِيحَة (a SIM card), أُغَيِّرُ النُّقُودَ (I change money) and مَعِي (I have with me). The recording for this story is being added; until it is here, the play buttons stay silent.",
+ "intro": "Yusuf buys a SIM card and changes money. Listen for شَرِيحَة (a SIM card), أُغَيِّرُ النُّقُودَ (I change money) and مَعِي (I have with me).",
  "audio": "audio/s13.mp3",
+ "audioUr": "audio/u13.mp3",
+ "urTimes": [
+  0,
+  2.76,
+  7.81,
+  11.29,
+  16.88,
+  22.05,
+  25.08,
+  28.61,
+  32.62,
+  35.89,
+  40.42,
+  44.97,
+  48.04,
+  51.29,
+  54.28,
+  57.5,
+  60.51
+ ],
  "lines": [
   {
    "t": 0,
@@ -1534,7 +1554,101 @@
    ]
   }
  ],
- "scenes": [],
+ "scenes": [
+  {
+   "image": "img/s13-1.webp",
+   "alt": "The seller in the phone shop holding up a SIM card",
+   "width": 1200,
+   "height": 800,
+   "pins": [
+    {
+     "x": 77,
+     "y": 13,
+     "ar": "مَحَلُّ الْهَوَاتِفِ",
+     "en": "phone shop"
+    },
+    {
+     "x": 29,
+     "y": 18,
+     "ar": "شَرِيحَةٌ",
+     "en": "SIM card"
+    },
+    {
+     "x": 53,
+     "y": 48,
+     "ar": "بَائِعٌ",
+     "en": "seller"
+    },
+    {
+     "x": 48,
+     "y": 75,
+     "ar": "هَاتِفٌ",
+     "en": "phone"
+    }
+   ],
+   "fromLine": 0
+  },
+  {
+   "image": "img/s13-2.webp",
+   "alt": "The clerk counting money at the exchange office, with rupees and riyals on the counter",
+   "width": 1200,
+   "height": 800,
+   "pins": [
+    {
+     "x": 27,
+     "y": 13,
+     "ar": "مَكْتَبُ الصَّرَافَةِ",
+     "en": "money exchange office"
+    },
+    {
+     "x": 64,
+     "y": 45,
+     "ar": "نُقُودٌ",
+     "en": "money"
+    },
+    {
+     "x": 20,
+     "y": 75,
+     "ar": "رُوبِيَّاتٌ",
+     "en": "rupees"
+    },
+    {
+     "x": 76,
+     "y": 75,
+     "ar": "رِيَالَاتٌ",
+     "en": "riyals"
+    }
+   ],
+   "fromLine": 10
+  },
+  {
+   "image": "img/s13-3.webp",
+   "alt": "A cash machine in front of the office, and Yusuf phoning his mother",
+   "width": 1200,
+   "height": 800,
+   "pins": [
+    {
+     "x": 12,
+     "y": 46,
+     "ar": "مَكْتَبٌ",
+     "en": "office"
+    },
+    {
+     "x": 36,
+     "y": 24,
+     "ar": "صَرَّافٌ آلِيٌّ",
+     "en": "cash machine"
+    },
+    {
+     "x": 76,
+     "y": 62,
+     "ar": "اِتَّصَلَ",
+     "en": "he phoned"
+    }
+   ],
+   "fromLine": 14
+  }
+ ],
  "vocab": [
   {
    "ar": "هَاتِفٌ",

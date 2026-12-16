@@ -2,8 +2,33 @@
  "id": 7,
  "title": "Yusuf’s Umrah",
  "titleAr": "عُمْرَةُ يُوسُفَ",
- "intro": "Yusuf and his father perform Umrah in Makkah. Listen for the questions a pilgrim needs: مِنْ أَيْنَ, بِكَمْ, كَمِ الْأُجْرَةُ and أَيْنَ. The recording for this story is being added; until it is here, the play buttons stay silent.",
+ "intro": "Yusuf and his father perform Umrah in Makkah. Listen for the questions a pilgrim needs: مِنْ أَيْنَ, بِكَمْ, كَمِ الْأُجْرَةُ and أَيْنَ.",
  "audio": "audio/s7.mp3",
+ "audioUr": "audio/u7.mp3",
+ "urTimes": [
+  0,
+  5.64,
+  10.1,
+  15.66,
+  20.77,
+  25.52,
+  30.25,
+  34.34,
+  38.17,
+  43.93,
+  48.71,
+  53.94,
+  59.67,
+  64.21,
+  68.79,
+  73.72,
+  79.52,
+  83.69,
+  90.04,
+  94.88,
+  100.96,
+  106.95
+ ],
  "lines": [
   {
    "t": 0,
@@ -2414,7 +2439,95 @@
    ]
   }
  ],
- "scenes": [],
+ "scenes": [
+  {
+   "image": "img/s7-1.webp",
+   "alt": "The ihram shop: folded white cloths on the shelves and the seller behind the counter",
+   "width": 1200,
+   "height": 800,
+   "pins": [
+    {
+     "x": 55,
+     "y": 12,
+     "ar": "دُكَّانٌ",
+     "en": "shop"
+    },
+    {
+     "x": 33,
+     "y": 48,
+     "ar": "بَائِعٌ",
+     "en": "seller"
+    },
+    {
+     "x": 30,
+     "y": 86,
+     "ar": "إِحْرَامٌ",
+     "en": "ihram"
+    },
+    {
+     "x": 66,
+     "y": 91,
+     "ar": "رِيَالٌ",
+     "en": "riyal"
+    }
+   ],
+   "fromLine": 0
+  },
+  {
+   "image": "img/s7-2.webp",
+   "alt": "A taxi waiting in front of the hotel with its door open",
+   "width": 1200,
+   "height": 800,
+   "pins": [
+    {
+     "x": 17,
+     "y": 9,
+     "ar": "فُنْدُقٌ",
+     "en": "hotel"
+    },
+    {
+     "x": 50,
+     "y": 47,
+     "ar": "سَائِقٌ",
+     "en": "driver"
+    },
+    {
+     "x": 60,
+     "y": 73,
+     "ar": "سَيَّارَةُ الْأُجْرَةِ",
+     "en": "taxi"
+    }
+   ],
+   "fromLine": 8
+  },
+  {
+   "image": "img/s7-3.webp",
+   "alt": "The barber pointing to the empty chair in his shop",
+   "width": 1200,
+   "height": 800,
+   "pins": [
+    {
+     "x": 70,
+     "y": 42,
+     "ar": "حَلَّاقٌ",
+     "en": "barber"
+    },
+    {
+     "x": 37,
+     "y": 58,
+     "ar": "اِجْلِسْ هُنَا",
+     "en": "sit here"
+    },
+    {
+     "x": 85,
+     "y": 50,
+     "ar": "بَابٌ",
+     "en": "door"
+    }
+   ],
+   "fromLine": 17
+  }
+ ],
  "vocab": [
   {
    "ar": "عُمْرَةٌ",

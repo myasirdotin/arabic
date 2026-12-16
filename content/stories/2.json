@@ -4,6 +4,23 @@
  "titleAr": "الْغُرَابُ الْعَطْشَانُ",
  "intro": "A clever bird solves a problem by thinking first.",
  "audio": "audio/s2.mp3",
+ "audioUr": "audio/u2.mp3",
+ "urTimes": [
+  0,
+  3.31,
+  6.02,
+  8.02,
+  11.59,
+  14.96,
+  18.09,
+  20.83,
+  25.38,
+  29.29,
+  33.5,
+  36.57,
+  40.11,
+  44.86
+ ],
  "lines": [
   {
    "t": 0,

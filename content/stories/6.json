@@ -4,6 +4,24 @@
  "titleAr": "الْأَرْنَبُ وَالسُّلَحْفَاةُ",
  "intro": "A story for children: a fast rabbit, a slow tortoise and a race. Listen to how the voices change: laughing, angry, afraid, sorry.",
  "audio": "audio/s6.mp3",
+ "audioUr": "audio/u6.mp3",
+ "urTimes": [
+  0,
+  2.9,
+  5.91,
+  10.93,
+  16.17,
+  19.02,
+  23.34,
+  27.47,
+  32.93,
+  35.61,
+  39.56,
+  44.22,
+  48.44,
+  53.34,
+  60.55
+ ],
  "lines": [
   {
    "t": 0,

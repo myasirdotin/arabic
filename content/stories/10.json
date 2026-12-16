@@ -2,8 +2,28 @@
  "id": 10,
  "title": "At the airport",
  "titleAr": "فِي الْمَطَارِ",
- "intro": "Yusuf and his father land at Jeddah. Listen for جَوَازُ السَّفَرِ (the passport), الْحَقِيبَة (the bag) and الْحَافِلَة (the bus). The recording for this story is being added; until it is here, the play buttons stay silent.",
+ "intro": "Yusuf and his father land at Jeddah. Listen for جَوَازُ السَّفَرِ (the passport), الْحَقِيبَة (the bag) and الْحَافِلَة (the bus).",
  "audio": "audio/s10.mp3",
+ "audioUr": "audio/u10.mp3",
+ "urTimes": [
+  0,
+  4.1,
+  6.67,
+  12.5,
+  15.33,
+  19.6,
+  23.73,
+  28.24,
+  32.1,
+  36.34,
+  41.91,
+  45.35,
+  47.31,
+  50.74,
+  54.89,
+  58.03,
+  61.2
+ ],
  "lines": [
   {
    "t": 0,
@@ -1570,7 +1590,89 @@
    ]
   }
  ],
- "scenes": [],
+ "scenes": [
+  {
+   "image": "img/s10-1.webp",
+   "alt": "The officer at the airport desk at night, with two passports on the counter",
+   "width": 1200,
+   "height": 800,
+   "pins": [
+    {
+     "x": 64,
+     "y": 13,
+     "ar": "لَيْلٌ",
+     "en": "night"
+    },
+    {
+     "x": 31,
+     "y": 46,
+     "ar": "مُوَظَّفٌ",
+     "en": "officer"
+    },
+    {
+     "x": 37,
+     "y": 83,
+     "ar": "جَوَازُ السَّفَرِ",
+     "en": "passport"
+    }
+   ],
+   "fromLine": 0
+  },
+  {
+   "image": "img/s10-2.webp",
+   "alt": "Bags on the airport belt, a big black bag among them, and a worker",
+   "width": 1200,
+   "height": 800,
+   "pins": [
+    {
+     "x": 17,
+     "y": 54,
+     "ar": "حَقَائِبُ",
+     "en": "bags"
+    },
+    {
+     "x": 50,
+     "y": 17,
+     "ar": "حَقِيبَةٌ سَوْدَاءُ كَبِيرَةٌ",
+     "en": "a big black bag"
+    },
+    {
+     "x": 84,
+     "y": 52,
+     "ar": "عَامِلٌ",
+     "en": "worker"
+    }
+   ],
+   "fromLine": 6
+  },
+  {
+   "image": "img/s10-3.webp",
+   "alt": "The bus waiting outside the airport at night",
+   "width": 1200,
+   "height": 800,
+   "pins": [
+    {
+     "x": 11,
+     "y": 28,
+     "ar": "مَطَارٌ",
+     "en": "airport"
+    },
+    {
+     "x": 38,
+     "y": 58,
+     "ar": "حَافِلَةٌ",
+     "en": "bus"
+    },
+    {
+     "x": 79,
+     "y": 29,
+     "ar": "سَائِقٌ",
+     "en": "driver"
+    }
+   ],
+   "fromLine": 12
+  }
+ ],
  "vocab": [
   {
    "ar": "مَطَارٌ",

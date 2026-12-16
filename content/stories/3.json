@@ -4,6 +4,25 @@
  "titleAr": "الرَّاعِي وَالذِّئْبُ",
  "intro": "Why a liar is not believed, even when he tells the truth. Watch the negatives with لَمْ.",
  "audio": "audio/s3.mp3",
+ "audioUr": "audio/u3.mp3",
+ "urTimes": [
+  0,
+  4.09,
+  10.06,
+  14.07,
+  17.42,
+  21.64,
+  25.56,
+  29.04,
+  31.46,
+  35.29,
+  42.09,
+  45.02,
+  48.44,
+  52.88,
+  57.12,
+  60.68
+ ],
  "lines": [
   {
    "t": 0,
