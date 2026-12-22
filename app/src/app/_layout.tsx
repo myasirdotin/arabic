@@ -36,6 +36,12 @@ export default function RootLayout() {
       <Stack screenOptions={{ headerTitleStyle: { fontFamily: Fonts.uiBold }, headerShadowVisible: false, contentStyle: { backgroundColor: c.background } }}>
         <Stack.Screen name="(tabs)" options={{ headerShown: false }} />
         <Stack.Screen name="story/[id]" options={{ title: '' }} />
+        <Stack.Screen name="lesson/[n]" options={{ title: 'Lesson' }} />
+        <Stack.Screen name="words" options={{ title: 'My words' }} />
+        <Stack.Screen name="listen" options={{ title: 'Listening practice' }} />
+        <Stack.Screen name="speak" options={{ title: 'Speaking practice' }} />
+        <Stack.Screen name="level-test" options={{ title: 'Level test' }} />
+        <Stack.Screen name="verb-quiz" options={{ title: 'Verb & noun quiz' }} />
         <Stack.Screen name="quiz/[id]" options={{ title: 'Questions', presentation: 'modal' }} />
         <Stack.Screen name="review" options={{ title: 'Review my words', presentation: 'modal' }} />
       </Stack>

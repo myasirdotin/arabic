@@ -51,10 +51,24 @@ export type SavedWord = {
 
 export type StoryProgress = { best: number; of: number; readAt: number };
 
+export type LessonProgress = { done: boolean; quizBest?: number; quizOf?: number; doneAt?: number };
+
+export type LevelResult = {
+  level: string;
+  label: string;
+  start: number;
+  score: number;
+  total: number;
+  weak: string[];
+  date: string;
+};
+
 export type AppState = {
   settings: Settings;
   words: Record<string, SavedWord>;
   progress: Record<number, StoryProgress>;
+  lessonsDone: Record<number, LessonProgress>;
+  levelResult: LevelResult | null;
   /** days the learner practised, as local yyyy-mm-dd */
   days: string[];
 };
@@ -65,7 +79,7 @@ export const DEFAULT_SETTINGS: Settings = {
 };
 
 const KEY = 'arabic-app-v1';
-let state: AppState = { settings: DEFAULT_SETTINGS, words: {}, progress: {}, days: [] };
+let state: AppState = { settings: DEFAULT_SETTINGS, words: {}, progress: {}, lessonsDone: {}, levelResult: null, days: [] };
 let loaded = false;
 const listeners = new Set<() => void>();
 
@@ -83,6 +97,8 @@ export async function loadStore(): Promise<void> {
         settings: { ...DEFAULT_SETTINGS, ...(s.settings || {}) },
         words: s.words || {},
         progress: s.progress || {},
+        lessonsDone: s.lessonsDone || {},
+        levelResult: s.levelResult || null,
         days: s.days || [],
       };
     }
@@ -176,4 +192,41 @@ export function saveQuizScore(story: number, score: number, of: number) {
   state = { ...state, progress: { ...state.progress, [story]: { best: Math.max(score, prev?.best ?? 0), of, readAt: Date.now() } } };
   emit();
   markPractised();
+}
+
+// ---- grammar lessons & level test ----
+
+export function toggleLessonDone(n: number) {
+  const prev = state.lessonsDone[n];
+  const done = !prev?.done;
+  state = {
+    ...state,
+    lessonsDone: { ...state.lessonsDone, [n]: { ...prev, done, doneAt: done ? Date.now() : undefined } },
+  };
+  emit();
+  if (done) markPractised();
+}
+
+export function saveLessonQuiz(n: number, score: number, of: number) {
+  const prev = state.lessonsDone[n];
+  const best = Math.max(score, prev?.quizBest ?? 0);
+  state = {
+    ...state,
+    lessonsDone: { ...state.lessonsDone, [n]: { ...prev, done: true, quizBest: best, quizOf: of, doneAt: Date.now() } },
+  };
+  emit();
+  markPractised();
+}
+
+export function saveLevelResult(result: Omit<LevelResult, 'date'>) {
+  state = { ...state, levelResult: { ...result, date: today() } };
+  emit();
+  markPractised();
+}
+
+export function nextLessonNumber(lessonsDone: Record<number, LessonProgress>, levelResult: LevelResult | null, total = 20): number {
+  const start = levelResult?.start ?? 1;
+  for (let i = start; i <= total; i++) if (!lessonsDone[i]?.done) return i;
+  for (let i = 1; i <= total; i++) if (!lessonsDone[i]?.done) return i;
+  return start;
 }

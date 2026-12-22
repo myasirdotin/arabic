@@ -21,8 +21,9 @@ export default function TabsLayout() {
       headerTitleStyle: { fontFamily: Fonts.uiBold, color: c.text },
     }}>
       <Tabs.Screen name="index" options={{ title: 'Home', headerShown: false, tabBarIcon: ({ color, size, focused }) => <Ionicons name={focused ? 'home' : 'home-outline'} color={color as string} size={size} /> }} />
+      <Tabs.Screen name="lessons" options={{ title: 'Lessons', tabBarIcon: ({ color, size, focused }) => <Ionicons name={focused ? 'school' : 'school-outline'} color={color as string} size={size} /> }} />
       <Tabs.Screen name="stories" options={{ title: 'Stories', tabBarIcon: ({ color, size, focused }) => <Ionicons name={focused ? 'book' : 'book-outline'} color={color as string} size={size} /> }} />
-      <Tabs.Screen name="words" options={{ title: 'My words', tabBarIcon: ({ color, size, focused }) => <Ionicons name={focused ? 'star' : 'star-outline'} color={color as string} size={size} />, tabBarBadge: due || undefined, tabBarBadgeStyle: { backgroundColor: c.accent, color: '#fff', fontFamily: Fonts.uiBold, fontSize: 10 } }} />
+      <Tabs.Screen name="practice" options={{ title: 'Practice', tabBarIcon: ({ color, size, focused }) => <Ionicons name={focused ? 'fitness' : 'fitness-outline'} color={color as string} size={size} />, tabBarBadge: due || undefined, tabBarBadgeStyle: { backgroundColor: c.accent, color: '#fff', fontFamily: Fonts.uiBold, fontSize: 10 } }} />
       <Tabs.Screen name="settings" options={{ title: 'Settings', tabBarIcon: ({ color, size, focused }) => <Ionicons name={focused ? 'settings' : 'settings-outline'} color={color as string} size={size} /> }} />
     </Tabs>
   );

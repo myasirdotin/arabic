@@ -1,0 +1,348 @@
+// Exports the 20 grammar lessons and all practice tools (Listen, Speak, Level Test, Verb/Noun Quiz)
+// into clean JSON files for the Expo app: content/lessons.json, content/practice.json, and app/content/.
+// Run: node tools/export-course.mjs   (from the repository root).
+import fs from 'node:fs';
+import path from 'node:path';
+
+const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
+const read = (f) => fs.readFileSync(path.join(ROOT, f), 'utf8');
+
+const decode = (s) =>
+  s
+    .replace(/&amp;/g, '&')
+    .replace(/&lt;/g, '<')
+    .replace(/&gt;/g, '>')
+    .replace(/&quot;/g, '"')
+    .replace(/&#39;/g, "'")
+    .replace(/&nbsp;/g, ' ')
+    .replace(/&#(\d+);/g, (_, n) => String.fromCharCode(+n));
+
+const stripTags = (s) => decode(s.replace(/<br\s*\/?>/gi, '\n').replace(/<[^>]+>/g, '')).replace(/[ \t]+/g, ' ').trim();
+
+// Extract inline spans so Arabic renders in Amiri font inline inside English text.
+// Returns compact string when no special inline tags exist, or array of { t, v } segments.
+function parseInline(html) {
+  const cleaned = html.replace(/<br\s*\/?>/gi, '\n').replace(/\s+/g, ' ').trim();
+  if (!/<(span|strong|b|em|i)\b/i.test(cleaned)) {
+    return stripTags(cleaned);
+  }
+  const segs = [];
+  let pos = 0;
+  const re = /<(span|strong|b|em|i)([^>]*)>([\s\S]*?)<\/\1>/gi;
+  let m;
+  while ((m = re.exec(cleaned)) !== null) {
+    if (m.index > pos) {
+      const pre = stripTags(cleaned.slice(pos, m.index));
+      if (pre) segs.push({ t: 'text', v: pre });
+    }
+    const tag = m[1].toLowerCase();
+    const attrs = m[2] || '';
+    const inner = stripTags(m[3]);
+    if (inner) {
+      if (/\bclass="[^"]*\bar\b/.test(attrs) || /\bdir="rtl"/.test(attrs)) segs.push({ t: 'ar', v: inner });
+      else if (/\bclass="[^"]*\btr\b/.test(attrs)) segs.push({ t: 'tr', v: inner });
+      else if (/\bclass="[^"]*\bhl\b/.test(attrs)) segs.push({ t: 'hl', v: inner });
+      else if (tag === 'strong' || tag === 'b') segs.push({ t: 'b', v: inner });
+      else if (tag === 'em' || tag === 'i') segs.push({ t: 'em', v: inner });
+      else segs.push({ t: 'text', v: inner });
+    }
+    pos = re.lastIndex;
+  }
+  if (pos < cleaned.length) {
+    const tail = stripTags(cleaned.slice(pos));
+    if (tail) segs.push({ t: 'text', v: tail });
+  }
+  return segs.length === 1 && segs[0].t === 'text' ? segs[0].v : segs;
+}
+
+// Parse balanced HTML elements at the top level of a container snippet.
+function splitTopLevelBlocks(html) {
+  const VOID = new Set(['br', 'hr', 'img', 'input', 'meta', 'link']);
+  const blocks = [];
+  let i = 0;
+  while (i < html.length) {
+    const open = html.indexOf('<', i);
+    if (open < 0) break;
+    if (html.startsWith('<!--', open)) {
+      const close = html.indexOf('-->', open + 4);
+      i = close < 0 ? html.length : close + 3;
+      continue;
+    }
+    const m = /^<([a-zA-Z0-9]+)([^>]*)>/.exec(html.slice(open));
+    if (!m) { i = open + 1; continue; }
+    const tag = m[1].toLowerCase();
+    const attrs = m[2] || '';
+    const afterOpen = open + m[0].length;
+    if (VOID.has(tag) || /\/\s*$/.test(attrs)) {
+      i = afterOpen;
+      continue;
+    }
+    let depth = 1;
+    let cur = afterOpen;
+    const tagRe = new RegExp(`<(/?)${tag}\\b[^>]*>`, 'gi');
+    tagRe.lastIndex = afterOpen;
+    let tm;
+    let end = html.length;
+    let innerEnd = html.length;
+    while ((tm = tagRe.exec(html)) !== null) {
+      if (tm[1] === '/') {
+        depth--;
+        if (depth === 0) {
+          innerEnd = tm.index;
+          end = tagRe.lastIndex;
+          break;
+        }
+      } else if (!/\/\s*$/.test(tm[0])) {
+        depth++;
+      }
+      cur = tagRe.lastIndex;
+    }
+    blocks.push({ tag, attrs, inner: html.slice(afterOpen, innerEnd), raw: html.slice(open, end) });
+    i = end;
+  }
+  return blocks;
+}
+
+const getClass = (attrs) => (/\bclass="([^"]*)"/.exec(attrs) || [])[1] || '';
+const hasClass = (attrs, cls) => getClass(attrs).split(/\s+/).includes(cls);
+
+function parseQuizQuestions(html) {
+  return splitTopLevelBlocks(html)
+    .filter((b) => b.tag === 'div' && hasClass(b.attrs, 'q'))
+    .map((b) => {
+      const ans = Number((/data-answer="(\d+)"/.exec(b.attrs) || [])[1] || 1) - 1;
+      const clip = (/data-clip="([^"]+)"/.exec(b.attrs) || [])[1] || null;
+      const from = (/data-from="([\d.]+)"/.exec(b.attrs) || [])[1];
+      const to = (/data-to="([\d.]+)"/.exec(b.attrs) || [])[1];
+      const kids = splitTopLevelBlocks(b.inner);
+      const qEl = kids.find((k) => hasClass(k.attrs, 'q-text'));
+      const optEl = kids.find((k) => hasClass(k.attrs, 'q-options'));
+      const exEl = kids.find((k) => hasClass(k.attrs, 'q-explain'));
+      const options = optEl ? [...optEl.inner.matchAll(/<li[^>]*>([\s\S]*?)<\/li>/gi)].map((x) => parseInline(x[1])) : [];
+      const item = {
+        q: qEl ? parseInline(qEl.inner) : '',
+        options,
+        answer: Math.max(0, ans),
+        explain: exEl ? parseInline(exEl.inner) : '',
+      };
+      if (clip) {
+        item.clip = clip.split('?')[0];
+        if (from != null) item.from = +from;
+        if (to != null) item.to = +to;
+      }
+      return item;
+    });
+}
+
+function parseLessonBlocks(html) {
+  const out = [];
+  for (const b of splitTopLevelBlocks(html)) {
+    const cls = getClass(b.attrs);
+    if (b.tag === 'header' || b.tag === 'script') continue;
+    if (b.tag === 'h2') { out.push({ type: 'h2', text: stripTags(b.inner) }); continue; }
+    if (b.tag === 'h3') { out.push({ type: 'h3', text: stripTags(b.inner) }); continue; }
+    if (b.tag === 'p') {
+      const text = parseInline(b.inner);
+      if (text && (!Array.isArray(text) || text.length)) out.push({ type: 'p', text });
+      continue;
+    }
+    if (b.tag === 'ul' || b.tag === 'ol') {
+      const items = [...b.inner.matchAll(/<li[^>]*>([\s\S]*?)<\/li>/gi)].map((x) => parseInline(x[1]));
+      if (items.length) out.push({ type: 'list', ordered: b.tag === 'ol', items });
+      continue;
+    }
+    if (b.tag === 'table') {
+      const thead = (/<thead[^>]*>([\s\S]*?)<\/thead>/i.exec(b.inner) || [])[1] || '';
+      const tbody = (/<tbody[^>]*>([\s\S]*?)<\/tbody>/i.exec(b.inner) || [])[1] || b.inner;
+      const headRow = [...thead.matchAll(/<th[^>]*>([\s\S]*?)<\/th>/gi)].map((x) => stripTags(x[1]));
+      const rows = [...tbody.matchAll(/<tr[^>]*>([\s\S]*?)<\/tr>/gi)]
+        .map((tr) => [...tr[1].matchAll(/<t[dh][^>]*>([\s\S]*?)<\/t[dh]>/gi)].map((c) => {
+          const isAr = /\bclass="[^"]*\bar\b/.test(c[0]);
+          const content = parseInline(c[1]);
+          return isAr && typeof content === 'string' ? [{ t: 'ar', v: content }] : content;
+        }))
+        .filter((r) => r.length);
+      if (headRow.length || rows.length) out.push({ type: 'table', head: headRow, rows });
+      continue;
+    }
+    if (hasClass(b.attrs, 'vocab-grid')) {
+      const items = splitTopLevelBlocks(b.inner)
+        .filter((c) => hasClass(c.attrs, 'vocab'))
+        .map((c) => ({
+          ar: stripTags((/<span class="ar"[^>]*>([\s\S]*?)<\/span>/i.exec(c.inner) || [])[1] || ''),
+          tr: stripTags((/<span class="tr"[^>]*>([\s\S]*?)<\/span>/i.exec(c.inner) || [])[1] || ''),
+          en: stripTags((/<span class="en"[^>]*>([\s\S]*?)<\/span>/i.exec(c.inner) || [])[1] || ''),
+        }))
+        .filter((x) => x.ar || x.en);
+      if (items.length) out.push({ type: 'vocab', items });
+      continue;
+    }
+    if (hasClass(b.attrs, 'ex-grid')) {
+      const items = splitTopLevelBlocks(b.inner)
+        .filter((c) => hasClass(c.attrs, 'ex'))
+        .map((c) => ({
+          ar: stripTags((/<span class="ar"[^>]*>([\s\S]*?)<\/span>/i.exec(c.inner) || [])[1] || ''),
+          tr: stripTags((/<span class="tr"[^>]*>([\s\S]*?)<\/span>/i.exec(c.inner) || [])[1] || ''),
+          en: stripTags((/<span class="en"[^>]*>([\s\S]*?)<\/span>/i.exec(c.inner) || [])[1] || ''),
+          why: stripTags((/<span class="why"[^>]*>([\s\S]*?)<\/span>/i.exec(c.inner) || [])[1] || ''),
+        }))
+        .filter((x) => x.ar || x.en);
+      if (items.length) out.push({ type: 'examples', items });
+      continue;
+    }
+    if (hasClass(b.attrs, 'ex')) {
+      out.push({
+        type: 'examples',
+        items: [{
+          ar: stripTags((/<span class="ar"[^>]*>([\s\S]*?)<\/span>/i.exec(b.inner) || [])[1] || ''),
+          tr: stripTags((/<span class="tr"[^>]*>([\s\S]*?)<\/span>/i.exec(b.inner) || [])[1] || ''),
+          en: stripTags((/<span class="en"[^>]*>([\s\S]*?)<\/span>/i.exec(b.inner) || [])[1] || ''),
+          why: stripTags((/<span class="why"[^>]*>([\s\S]*?)<\/span>/i.exec(b.inner) || [])[1] || ''),
+        }],
+      });
+      continue;
+    }
+    if (b.tag === 'section' && hasClass(b.attrs, 'quiz')) {
+      const questions = parseQuizQuestions(b.inner);
+      if (questions.length) out.push({ type: 'quiz', questions });
+      continue;
+    }
+    if (b.tag === 'details') {
+      const sum = (/<summary[^>]*>([\s\S]*?)<\/summary>/i.exec(b.inner) || [])[1] || 'Show answer';
+      const rest = b.inner.replace(/<summary[^>]*>[\s\S]*?<\/summary>/i, '');
+      out.push({ type: 'reveal', title: stripTags(sum), body: parseLessonBlocks(rest) });
+      continue;
+    }
+    if (/\b(goals|note|tip|warn|summary|resources)\b/.test(cls)) {
+      const kind = ['goals', 'note', 'tip', 'warn', 'summary', 'resources'].find((k) => hasClass(b.attrs, k));
+      out.push({ type: 'box', kind, blocks: parseLessonBlocks(b.inner) });
+      continue;
+    }
+    // Generic wrapper div/section: recurse cleanly.
+    if (b.tag === 'div' || b.tag === 'section') {
+      out.push(...parseLessonBlocks(b.inner));
+    }
+  }
+  return out;
+}
+
+// 1. Load LESSONS and PARTS directly from js/site.js so metadata stays single-source-of-truth.
+const siteJs = read('js/site.js');
+const lStart = siteJs.indexOf('var LESSONS = [');
+const pEnd = siteJs.indexOf('var LEVEL =');
+const { LESSONS, PARTS } = new Function(siteJs.slice(lStart, pEnd) + '\nreturn { LESSONS: LESSONS, PARTS: PARTS };')();
+
+const lessons = LESSONS.map((meta) => {
+  const h = read(meta.file);
+  const mainMatch = /<main[^>]*>([\s\S]*)<\/main>/i.exec(h);
+  const main = mainMatch ? mainMatch[1] : h;
+  const lead = stripTags((/<p class="lead"[^>]*>([\s\S]*?)<\/p>/i.exec(main) || [])[1] || meta.desc);
+  const blocks = parseLessonBlocks(main);
+  const quizCount = blocks.reduce((acc, bl) => {
+    if (bl.type === 'quiz') return acc + bl.questions.length;
+    if (bl.type === 'box') return acc + bl.blocks.reduce((a, c) => a + (c.type === 'quiz' ? c.questions.length : 0), 0);
+    return acc;
+  }, 0);
+  const partIndex = PARTS.findIndex((p) => meta.n >= p.from && meta.n <= p.to);
+  return {
+    n: meta.n,
+    file: meta.file,
+    title: meta.title,
+    ar: meta.ar,
+    level: meta.level,
+    desc: meta.desc,
+    lead,
+    part: partIndex + 1,
+    quizCount,
+    blocks,
+  };
+});
+
+// 2. Listen conversations (listen.html)
+const listenHtml = (/<main[^>]*>([\s\S]*)<\/main>/i.exec(read('listen.html')) || [])[1] || '';
+const listenClips = [];
+const listenParts = listenHtml.split(/(?=<h2[^>]*>\d+\.)/).slice(1);
+for (const part of listenParts) {
+  const title = stripTags((/<h2[^>]*>([\s\S]*?)<\/h2>/i.exec(part) || [])[1] || '');
+  const desc = stripTags((/<p>([\s\S]*?)<\/p>/i.exec(part) || [])[1] || '');
+  const lines = [...part.matchAll(/<p class="line" data-src="([^"]+)">[\s\S]*?<span class="who">([\s\S]*?)<\/span>[\s\S]*?<span class="ar"[^>]*>([\s\S]*?)<\/span>[\s\S]*?<span class="en">([\s\S]*?)<\/span>/gi)]
+    .map((m) => ({ audio: m[1].split('?')[0], who: stripTags(m[2]), ar: stripTags(m[3]), en: stripTags(m[4]) }));
+  const qMatch = /<section class="quiz">([\s\S]*?)<\/section>/i.exec(part);
+  const questions = qMatch ? parseQuizQuestions(qMatch[1]) : [];
+  const level = listenClips.length === 2 || listenClips.length === 5 ? 'Medium' : 'Easy';
+  listenClips.push({ id: listenClips.length + 1, title: title.replace(/^\d+\.\s*/, ''), desc, level, lines, questions });
+}
+
+// 3. Speak prompts (js/speak.js)
+const speakJs = read('js/speak.js');
+const sStart = speakJs.indexOf('var SETS = {');
+const sEnd = speakJs.indexOf('};', speakJs.indexOf('intermediate:', sStart));
+const speakSets = new Function(speakJs.slice(sStart, sEnd + 2) + '\nreturn SETS;')();
+
+// 4. Placement / Level test (assess.html)
+const assessHtml = read('assess.html');
+const sectionNames = {
+  reading: 'Reading',
+  vocabulary: 'Vocabulary',
+  verbs: 'Verbs',
+  structure: 'Sentences',
+  translation: 'Translation',
+  listening: 'Listening',
+};
+const levelSections = [];
+for (const m of assessHtml.matchAll(/<section class="quiz" data-section="([^"]+)">([\s\S]*?)<\/section>/gi)) {
+  const key = m[1];
+  const questions = parseQuizQuestions(m[2]);
+  // Check preceding audio lines inside the listening step if present
+  levelSections.push({ key, name: sectionNames[key] || key, questions });
+}
+const assessDialogues = [...assessHtml.matchAll(/<p class="line" data-src="([^"]+)">[\s\S]*?<span class="who">([\s\S]*?)<\/span>[\s\S]*?<span class="ar"[^>]*>([\s\S]*?)<\/span>[\s\S]*?<span class="en">([\s\S]*?)<\/span>/gi)]
+  .map((m) => ({ audio: m[1].split('?')[0], who: stripTags(m[2]), ar: stripTags(m[3]), en: stripTags(m[4]) }));
+
+// 5. Verb & Noun conjugation quiz data
+const verbData = JSON.parse(read('quiz/data/verb.json'));
+const nounData = JSON.parse(read('quiz/data/noun.json'));
+
+const lessonsPayload = {
+  version: 1,
+  generated: new Date().toISOString().slice(0, 10),
+  parts: PARTS,
+  lessons,
+};
+
+const practicePayload = {
+  version: 1,
+  generated: new Date().toISOString().slice(0, 10),
+  listen: listenClips,
+  speak: speakSets,
+  levelTest: {
+    sections: levelSections,
+    dialogues: assessDialogues,
+    advice: {
+      reading: 'Reading was your weakest area, so the course starts you at the beginning. Read every example aloud with its vowel marks.',
+      vocabulary: 'Build vocabulary: learn the word cards in each lesson and say each new word aloud in a sentence of your own.',
+      verbs: 'Verbs need work: Lesson 10 (conjugation) is essential before the advanced lessons.',
+      structure: 'Sentence building needs work: Lessons 6, 7 and 13 cover phrases and sentence types.',
+      translation: 'Translation needs work: do the reading practice in Lesson 18 after each part of the course.',
+      listening: 'Listening needs work: use Listen daily and play each clip slowly first.',
+    },
+  },
+  verbs: verbData.verbs || [],
+  nouns: nounData.nouns || [],
+};
+
+const outDir = path.join(ROOT, 'content');
+const appOutDir = path.join(ROOT, 'app', 'content');
+fs.mkdirSync(outDir, { recursive: true });
+fs.mkdirSync(appOutDir, { recursive: true });
+
+fs.writeFileSync(path.join(outDir, 'lessons.json'), JSON.stringify(lessonsPayload) + '\n');
+fs.writeFileSync(path.join(outDir, 'practice.json'), JSON.stringify(practicePayload) + '\n');
+fs.copyFileSync(path.join(outDir, 'lessons.json'), path.join(appOutDir, 'lessons.json'));
+fs.copyFileSync(path.join(outDir, 'practice.json'), path.join(appOutDir, 'practice.json'));
+
+const totalQ = lessons.reduce((a, l) => a + l.quizCount, 0);
+const speakTotal = Object.values(speakSets).reduce((a, arr) => a + arr.length, 0);
+const levelQ = levelSections.reduce((a, s) => a + s.questions.length, 0);
+console.log(`lessons.json: ${lessons.length} lessons across ${PARTS.length} parts, ${totalQ} quiz questions (${Math.round(fs.statSync(path.join(outDir, 'lessons.json')).size / 1024)} KB)`);
+console.log(`practice.json: ${listenClips.length} listen clips, ${speakTotal} speak prompts, ${levelSections.length} level-test sections (${levelQ} qs), ${(verbData.verbs || []).length} verbs, ${(nounData.nouns || []).length} nouns (${Math.round(fs.statSync(path.join(outDir, 'practice.json')).size / 1024)} KB)`);
