@@ -79,6 +79,18 @@ function parseInline(html) {
   return segs.length === 1 && segs[0].t === 'text' ? segs[0].v : segs;
 }
 
+// The text of a card's part (ar, tr, en, why). The pages write a part as <p class="ar"> or <span class="ar">.
+function partText(html, cls) {
+  return splitTopLevelBlocks(html)
+    .filter((b) => (b.tag === 'p' || b.tag === 'span') && hasClass(b.attrs, cls))
+    .map((b) => {
+      const text = parseInline(b.inner);
+      return typeof text === 'string' ? text : text.map((x) => x.v).join('');
+    })
+    .join('\n');
+}
+const parseExample = (html) => ({ ar: partText(html, 'ar'), tr: partText(html, 'tr'), en: partText(html, 'en'), why: partText(html, 'why') });
+
 // Parse balanced HTML elements at the top level of a container snippet.
 function splitTopLevelBlocks(html) {
   const VOID = new Set(['br', 'hr', 'img', 'input', 'meta', 'link']);
@@ -204,26 +216,14 @@ function parseLessonBlocks(html) {
     if (hasClass(b.attrs, 'ex-grid')) {
       const items = splitTopLevelBlocks(b.inner)
         .filter((c) => hasClass(c.attrs, 'ex'))
-        .map((c) => ({
-          ar: stripTags((/<span class="ar"[^>]*>([\s\S]*?)<\/span>/i.exec(c.inner) || [])[1] || ''),
-          tr: stripTags((/<span class="tr"[^>]*>([\s\S]*?)<\/span>/i.exec(c.inner) || [])[1] || ''),
-          en: stripTags((/<span class="en"[^>]*>([\s\S]*?)<\/span>/i.exec(c.inner) || [])[1] || ''),
-          why: stripTags((/<span class="why"[^>]*>([\s\S]*?)<\/span>/i.exec(c.inner) || [])[1] || ''),
-        }))
+        .map((c) => parseExample(c.inner))
         .filter((x) => x.ar || x.en);
       if (items.length) out.push({ type: 'examples', items });
       continue;
     }
     if (hasClass(b.attrs, 'ex')) {
-      out.push({
-        type: 'examples',
-        items: [{
-          ar: stripTags((/<span class="ar"[^>]*>([\s\S]*?)<\/span>/i.exec(b.inner) || [])[1] || ''),
-          tr: stripTags((/<span class="tr"[^>]*>([\s\S]*?)<\/span>/i.exec(b.inner) || [])[1] || ''),
-          en: stripTags((/<span class="en"[^>]*>([\s\S]*?)<\/span>/i.exec(b.inner) || [])[1] || ''),
-          why: stripTags((/<span class="why"[^>]*>([\s\S]*?)<\/span>/i.exec(b.inner) || [])[1] || ''),
-        }],
-      });
+      const item = parseExample(b.inner);
+      if (item.ar || item.en) out.push({ type: 'examples', items: [item] });
       continue;
     }
     if (b.tag === 'section' && hasClass(b.attrs, 'quiz')) {
