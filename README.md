@@ -4,7 +4,7 @@
 
 A free, static Arabic grammar course: 20 lessons from nouns to full sentences with a placement test, listening practice and free in-browser speaking practice.
 
-Live site: https://arabic-phi.vercel.app
+Live site: https://khadeejahlearnsarabic.vercel.app
 
 ## Pages
 
