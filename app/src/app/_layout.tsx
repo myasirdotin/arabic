@@ -1,6 +1,8 @@
 // The app's frame: fonts, saved settings, colours (light or dark) and the screens.
-import { Amiri_400Regular, Amiri_700Bold } from '@expo-google-fonts/amiri';
-import { Inter_500Medium, Inter_700Bold } from '@expo-google-fonts/inter';
+import { Amiri_400Regular } from '@expo-google-fonts/amiri/400Regular';
+import { Amiri_700Bold } from '@expo-google-fonts/amiri/700Bold';
+import { Inter_500Medium } from '@expo-google-fonts/inter/500Medium';
+import { Inter_700Bold } from '@expo-google-fonts/inter/700Bold';
 import { useFonts } from 'expo-font';
 import { DarkTheme, DefaultTheme, Stack, ThemeProvider } from 'expo-router';
 import * as SplashScreen from 'expo-splash-screen';

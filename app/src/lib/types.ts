@@ -17,6 +17,8 @@ export type Word = {
   baseEn: string | null;
   /** why the word looks like this here */
   note: string | null;
+  /** recorded single-word pronunciation path, e.g. "audio/w/012.mp3" */
+  audio?: string | null;
 };
 
 export type Line = { t: number; ar: string; en: string; ur: string | null; words: Word[] };
@@ -43,6 +45,8 @@ export type Story = {
   titleAr: string;
   intro: string;
   audio: string;
+  audioUr?: string | null;
+  urTimes?: number[];
   lines: Line[];
   scenes: Scene[];
   vocab: { ar: string; en: string }[];

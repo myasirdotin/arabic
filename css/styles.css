@@ -1389,3 +1389,14 @@ body.has-dock .story-page { padding-bottom: 92px; }
 .hw-pop .tr { font: italic .85rem/1.3 Inter, system-ui, sans-serif; color: #cfe9de; }
 .hw-pop .ur { font-size: 1.05rem; line-height: 1.9; color: #fff; }
 .hw-pop .meta { margin-top: 2px; font: .75rem/1.35 Inter, system-ui, sans-serif; color: #b8c7c0; }
+
+/* Android app download card */
+.app-dl { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 18px; padding: 18px 20px; border: 1px solid var(--line); border-radius: 16px; background: var(--brand-soft); }
+.app-dl-icon { width: 56px; height: 56px; border-radius: 14px; flex: 0 0 auto; box-shadow: 0 4px 12px rgba(0, 0, 0, .12); }
+.app-dl-body { flex: 1 1 240px; min-width: 0; }
+.app-dl-body h2 { display: flex; align-items: center; gap: 8px; margin: 0 0 4px; font-size: 1.15rem; }
+.app-dl-tag { padding: 2px 8px; border-radius: 999px; background: var(--surface); border: 1px solid var(--line); color: var(--brand); font-size: .72rem; font-weight: 700; letter-spacing: .02em; text-transform: uppercase; }
+.app-dl-body p { margin: 0 0 4px; font-size: .95rem; color: var(--ink); line-height: 1.45; }
+.app-dl-body small { color: var(--ink-soft); font-size: .82rem; }
+.app-dl-btn { flex: 0 0 auto; white-space: nowrap; }
+@media (max-width: 560px) { .app-dl-btn { width: 100%; justify-content: center; text-align: center; } }

@@ -5,9 +5,9 @@ import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { Button, Segments, T, Toggle } from '@/components/ui';
 import { Radius, Spacing } from '@/constants/theme';
 import { useTheme } from '@/hooks/use-theme';
-import { setSettings, useStore, type After } from '@/lib/store';
+import { ARABIC_SIZES, setSettings, useStore, type After } from '@/lib/store';
 
-export function StorySettings({ open, onClose, onSpeed }: { open: boolean; onClose: () => void; onSpeed?: () => void }) {
+export function StorySettings({ open, onClose, onSpeed, hasUrdu }: { open: boolean; onClose: () => void; onSpeed?: () => void; hasUrdu?: boolean }) {
   const c = useTheme();
   const insets = useSafeAreaInsets();
   const s = useStore((x) => x.settings);
@@ -35,14 +35,16 @@ export function StorySettings({ open, onClose, onSpeed }: { open: boolean; onClo
           <View>
             <Toggle label="English translation" value={s.showEn} onChange={(showEn) => setSettings({ showEn })} />
             <Toggle label="Urdu translation · اردو" value={s.showUr} onChange={(showUr) => setSettings({ showUr })} />
+            {hasUrdu !== false ? (
+              <Toggle label="Urdu voice after each sentence" hint="Reads the Urdu meaning aloud after the Arabic" value={s.urVoice} onChange={(urVoice) => setSettings({ urVoice })} />
+            ) : null}
             <Toggle label="Meaning under every word" value={s.showWords} onChange={(showWords) => setSettings({ showWords })} />
             <Toggle label="Light up each word as it is read" value={s.karaoke} onChange={(karaoke) => setSettings({ karaoke })} />
           </View>
           <T kind="muted">Turn off both translations to read the Arabic on its own. Tap any word for its meaning.</T>
 
           <T kind="label">Arabic size</T>
-          <Segments value={s.arabicSize} onChange={(arabicSize) => setSettings({ arabicSize })}
-            options={[{ value: 0.85, label: 'Small' }, { value: 1, label: 'Normal' }, { value: 1.2, label: 'Large' }, { value: 1.4, label: 'Extra large' }]} />
+          <Segments value={s.arabicSize} onChange={(arabicSize) => setSettings({ arabicSize })} options={ARABIC_SIZES} />
 
           <Button label="Done" onPress={onClose} style={{ marginTop: Spacing.sm }} />
         </ScrollView>

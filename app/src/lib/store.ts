@@ -5,9 +5,18 @@ import { useSyncExternalStore } from 'react';
 
 export type After = 'go' | 'gap' | 'stop';
 
+export const ARABIC_SIZES = [
+  { value: 0.85, label: 'Small' },
+  { value: 1, label: 'Normal' },
+  { value: 1.2, label: 'Large' },
+  { value: 1.45, label: 'Huge' },
+];
+
 export type Settings = {
   showEn: boolean;
   showUr: boolean;
+  /** play the Urdu voice reading each sentence's meaning after the Arabic */
+  urVoice: boolean;
   /** show each word's meaning under it */
   showWords: boolean;
   /** light up each word as it is read */
@@ -29,6 +38,7 @@ export type SavedWord = {
   ur: string | null;
   tr: string | null;
   root: string | null;
+  audio?: string | null;
   /** the sentence it came from */
   example: { ar: string; en: string; story: number } | null;
   box: number;
@@ -45,12 +55,12 @@ export type AppState = {
   settings: Settings;
   words: Record<string, SavedWord>;
   progress: Record<number, StoryProgress>;
-  /** days the learner practised, as yyyy-mm-dd */
+  /** days the learner practised, as local yyyy-mm-dd */
   days: string[];
 };
 
 export const DEFAULT_SETTINGS: Settings = {
-  showEn: true, showUr: true, showWords: false, karaoke: true,
+  showEn: true, showUr: true, urVoice: false, showWords: false, karaoke: true,
   rep: 1, after: 'go', slow: false, theme: 'system', arabicSize: 1,
 };
 
@@ -98,7 +108,14 @@ export function setSettings(patch: Partial<Settings>) {
   emit();
 }
 
-const today = () => new Date().toISOString().slice(0, 10);
+function localDayKey(d: Date): string {
+  const y = d.getFullYear();
+  const m = String(d.getMonth() + 1).padStart(2, '0');
+  const day = String(d.getDate()).padStart(2, '0');
+  return `${y}-${m}-${day}`;
+}
+
+const today = () => localDayKey(new Date());
 
 export function markPractised() {
   const d = today();
@@ -111,9 +128,9 @@ export function markPractised() {
 export function streak(days: string[]): number {
   const set = new Set(days);
   const day = new Date();
-  if (!set.has(day.toISOString().slice(0, 10))) day.setDate(day.getDate() - 1);
+  if (!set.has(localDayKey(day))) day.setDate(day.getDate() - 1);
   let n = 0;
-  while (set.has(day.toISOString().slice(0, 10))) { n++; day.setDate(day.getDate() - 1); }
+  while (set.has(localDayKey(day))) { n++; day.setDate(day.getDate() - 1); }
   return n;
 }
 
@@ -133,11 +150,16 @@ export function toggleWord(w: Omit<SavedWord, 'box' | 'due' | 'added' | 'seen' |
   return on;
 }
 
+export function restoreWord(word: SavedWord) {
+  state = { ...state, words: { ...state.words, [word.ar]: word } };
+  emit();
+}
+
 export function reviewWord(ar: string, knew: boolean) {
   const w = state.words[ar];
   if (!w) return;
   const box = knew ? Math.min(5, w.box + 1) : 0;
-  // a word the learner got wrong comes back in the same session (10 minutes), then by its box
+  // a word the learner got wrong is scheduled for 10 minutes later (and re-queued in the current review session)
   const due = Date.now() + (knew ? GAP_DAYS[box] * DAY : 10 * 60 * 1000);
   state = { ...state, words: { ...state.words, [ar]: { ...w, box, due, seen: w.seen + 1, wrong: w.wrong + (knew ? 0 : 1) } } };
   emit();
