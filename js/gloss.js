@@ -320,6 +320,7 @@
     // Root families: every story word built on the same root letters (ك ت ب → كِتَابٌ، كَتَبَ، مَكْتَبٌ),
     // listed once in its dictionary form with the stories it comes from. Made on first use.
     var famAll = null;
+    function rootKey(r) { return r.replace(/[أإآ]/g, 'ء'); } // a hamzah root letter is written ء or أ in the story data; they are one root
     function rootFamilies() {
       if (famAll) return famAll;
       var all = {}, SWs = window.ArabicStoryWords || {};
@@ -330,7 +331,7 @@
           if (!d[1]) return;
           var ar = g[1] || key, en = g[1] ? g[2] : (d[4] || g[0]);
           if (!en) return;
-          var list = all[d[1]] || (all[d[1]] = []), hit = null;
+          var rk = rootKey(d[1]), list = all[rk] || (all[rk] = []), hit = null;
           list.forEach(function (x) { if (x.ar === ar) hit = x; });
           if (hit) { if (hit.stories.indexOf(sid) < 0) hit.stories.push(sid); } else list.push({ ar: ar, en: en, stories: [sid] });
         });
@@ -340,7 +341,7 @@
       return famAll;
     }
     function showFamily(root) {
-      var fam = rootFamilies()[root]; if (!fam) return;
+      var fam = rootFamilies()[rootKey(root)]; if (!fam) return;
       var box = document.createElement('div'); box.className = 'root-fam';
       var intro = document.createElement('p'); intro.textContent = 'These words from the stories are all built on the same three letters, so their meanings are related.';
       box.appendChild(intro);
@@ -382,7 +383,7 @@
         add('meta', d[3]);
         if (d[1]) {
           // The root can be tapped when other story words are built on it.
-          var fam = rootFamilies()[d[1]], rb = document.createElement(fam ? 'button' : 'span');
+          var fam = rootFamilies()[rootKey(d[1])], rb = document.createElement(fam ? 'button' : 'span');
           rb.className = 'root-chip'; rb.textContent = 'Root \u2068' + d[1] + '\u2069' + (fam ? ' · ' + fam.length + ' words ›' : ''); // the marks keep the number out of the right-to-left letters
           if (fam) { rb.type = 'button'; rb.addEventListener('click', function () { var r = d[1]; hideTip(); showFamily(r); }); }
           tip.appendChild(rb);

@@ -81,7 +81,8 @@ let rootsAsked = false;
 /** The other story words built on this root, or null when there are none. Works offline from the copy in the app. */
 export function rootFamily(root: string | null | undefined): RootWord[] | null {
   if (!rootsAsked) { rootsAsked = true; void refreshRoots(); }
-  return (root && roots[root]) || null;
+  // a hamzah root letter is written ء or أ in the story data; the families are filed under ء
+  return (root && roots[root.replace(/[أإآ]/g, 'ء')]) || null;
 }
 
 // the saved copy first, then a newer one from the server for the next time a word is opened

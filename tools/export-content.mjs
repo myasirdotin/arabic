@@ -101,7 +101,8 @@ for (const sid of Object.keys(SW).map(Number).sort((a, b) => a - b)) {
     const g = G[key] || [];
     const ar = g[1] || key, en = g[1] ? g[2] : d[4] || g[0];
     if (!en) continue;
-    const list = (fam[d[1]] ||= []);
+    // the story data writes a hamzah root letter as ء or أ; they are one root
+    const list = (fam[d[1].replace(/[أإآ]/g, 'ء')] ||= []);
     const hit = list.find((x) => x.ar === ar);
     if (hit) { if (!hit.stories.includes(sid)) hit.stories.push(sid); } else list.push({ ar, en, stories: [sid] });
   }
