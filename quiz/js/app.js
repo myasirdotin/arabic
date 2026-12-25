@@ -28,14 +28,14 @@
 
         const conjugationRules = {
             "sound_verb_general": {
-                "en": "Sound verbs (like كتب - kataba) follow standard conjugation patterns without weak letters or hamza affecting the root significantly.",
-                "ar": "الأفعال الصحيحة (مثل كتب) تتبع أنماط تصريف قياسية دون حروف علة أو همزة تؤثر على الجذر بشكل كبير.",
-                "ur": "صحیح افعال (جیسے كتب) بغیر کسی کمزور حرف یا ہمزہ کے جو جڑ کو نمایاں طور پر متاثر کرے، معیاری گردان کے نمونوں کی پیروی کرتے ہیں۔"
+                "en": "Sound verbs (like كَتَبَ - kataba) follow standard conjugation patterns without weak letters or hamza affecting the root significantly.",
+                "ar": "الأفعال الصحيحة (مثل كَتَبَ) تتبع أنماط تصريف قياسية دون حروف علة أو همزة تؤثر على الجذر بشكل كبير.",
+                "ur": "صحیح افعال (جیسے كَتَبَ) بغیر کسی کمزور حرف یا ہمزہ کے جو جڑ کو نمایاں طور پر متاثر کرے، معیاری گردان کے نمونوں کی پیروی کرتے ہیں۔"
             },
             "hollow_verb_past_present": {
-                "en": "Hollow verbs (like قال - qāla) have a weak middle root letter that often disappears or changes in conjugation, especially with vowelled suffixes in the past tense (e.g., قلتُ - qultu) and in the jussive/imperative forms of the present tense (e.g. لم يَقُلْ - lam yaqul, قُلْ - qul).",
-                "ar": "الأفعال الجوفاء (مثل قال) لها حرف علة في الوسط غالباً ما يختفي أو يتغير في التصريف، خاصة مع الضمائر المتصلة المتحركة في الماضي (مثل قلتُ) وفي صيغ الجزم والأمر في المضارع (مثل لم يَقُلْ، قُلْ).",
-                "ur": "اجوف افعال (جیسے قال) میں ایک کمزور درمیانی حرف ہوتا ہے جو گردان میں اکثر غائب یا تبدیل ہو جاتا ہے، خاص طور پر ماضی میں متحرک لاحقوں کے ساتھ (جیسے قلتُ) اور مضارع کے مجزوم/امر صیغوں میں (جیسے لم يَقُلْ، قُلْ)۔"
+                "en": "Hollow verbs (like قَالَ - qāla) have a weak middle root letter that often disappears or changes in conjugation, especially with vowelled suffixes in the past tense (e.g., قُلْتُ - qultu) and in the jussive/imperative forms of the present tense (e.g. لَمْ يَقُلْ - lam yaqul, قُلْ - qul).",
+                "ar": "الأفعال الجوفاء (مثل قَالَ) لها حرف علة في الوسط غالباً ما يختفي أو يتغير في التصريف، خاصة مع الضمائر المتصلة المتحركة في الماضي (مثل قُلْتُ) وفي صيغ الجزم والأمر في المضارع (مثل لَمْ يَقُلْ، قُلْ).",
+                "ur": "اجوف افعال (جیسے قَالَ) میں ایک کمزور درمیانی حرف ہوتا ہے جو گردان میں اکثر غائب یا تبدیل ہو جاتا ہے، خاص طور پر ماضی میں متحرک لاحقوں کے ساتھ (جیسے قُلْتُ) اور مضارع کے مجزوم/امر صیغوں میں (جیسے لَمْ يَقُلْ، قُلْ)۔"
             },
             "hamzated_first": {
                 "en": "Verbs that start with hamzah (like أَكَلَ) are regular, with two things to remember: “I” in the present is written with آ (آكُلُ), and the command of أَكَلَ, أَخَذَ and أَمَرَ drops the hamzah (كُلْ، خُذْ، مُرْ).",
@@ -412,8 +412,12 @@
             const savedLang = localStorage.getItem(LS_LANGUAGE);
             if (savedLang) currentLanguage = savedLang;
 
-            const savedDarkMode = localStorage.getItem(LS_DARK_MODE);
-            isDarkMode = savedDarkMode === 'true';
+            // Light or dark follows the rest of the site (the choice made with its 🌙 button), then the phone's setting.
+            let siteTheme = null;
+            try { siteTheme = (JSON.parse(localStorage.getItem('arabic-lessons-v1')) || {}).theme || null; } catch (e) { /* no saved choice */ }
+            isDarkMode = siteTheme ? siteTheme === 'dark'
+                : localStorage.getItem(LS_DARK_MODE) !== null ? localStorage.getItem(LS_DARK_MODE) === 'true'
+                : !!(window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches);
             if (isDarkMode) dom.body.classList.add('dark-mode');
 
             updateOverallProgress(); // Will use localStorage implicitly
@@ -493,10 +497,14 @@
             if (quizCompleted) showResultUI();
         }
 
+        let applyingSavedTheme = false;
         function toggleDarkMode() {
             isDarkMode = !isDarkMode;
             dom.body.classList.toggle('dark-mode', isDarkMode);
             localStorage.setItem(LS_DARK_MODE, isDarkMode);
+            if (!applyingSavedTheme) { // a real tap: the rest of the site takes the same theme
+                try { const st = JSON.parse(localStorage.getItem('arabic-lessons-v1')) || {}; st.theme = isDarkMode ? 'dark' : 'light'; localStorage.setItem('arabic-lessons-v1', JSON.stringify(st)); } catch (e) { /* private mode */ }
+            }
             dom.darkModeBtn.setAttribute('aria-label', getTranslation(isDarkMode ? 'darkModeOn' : 'darkModeOff'));
             dom.darkModeStatusText.textContent = getTranslation(isDarkMode ? 'darkModeOn' : 'darkModeOff');
             // Update icon
@@ -1078,7 +1086,7 @@
             cacheDomElements();
             loadDataFromLocalStorage(); // Load language and dark mode preferences
             updateMuteButtonUI(); // Set initial icon for mute button
-            toggleDarkMode(); toggleDarkMode(); // Apply dark mode correctly on load
+            applyingSavedTheme = true; toggleDarkMode(); toggleDarkMode(); applyingSavedTheme = false; // Apply dark mode correctly on load
             setLanguage(currentLanguage); // This will also call translateUI
             setupEventListeners();
             resetQuizState(); // Initial setup of the view
