@@ -56,12 +56,21 @@ self.addEventListener('fetch', function (e) {
   if (own && url.pathname.endsWith('/' + LIST)) return;
   var media = font || /\/(audio|fonts)\//.test(url.pathname);
   if (media) {
-    // saved copy first; the saved copy is whole, so cut out the part a player asks for
-    e.respondWith(caches.match(req, { ignoreSearch: own }).then(function (hit) {
+    // Saved copy first. For versioned own-origin URLs (e.g. ?v=3), match the exact URL first so
+    // updated recordings are fetched fresh; fall back to an unversioned cached copy when offline.
+    var hasVersion = own && !!url.search;
+    e.respondWith(caches.match(req, { ignoreSearch: own && !hasVersion }).then(function (hit) {
       if (hit) return ranged(req, hit);
       return fetch(req).then(function (r) {
         if (r.status === 200 || r.type === 'opaque') { var copy = r.clone(); caches.open(MEDIA).then(function (c) { c.put(req, copy); }); }
         return r;
+      }).catch(function () {
+        if (hasVersion) {
+          return caches.match(req, { ignoreSearch: true }).then(function (fallback) {
+            return fallback ? ranged(req, fallback) : Response.error();
+          });
+        }
+        return Response.error();
       });
     }));
     return;

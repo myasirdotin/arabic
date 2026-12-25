@@ -40,7 +40,8 @@
      "ur": "نکلا",
      "root": "خ ر ج",
      "tr": "kharaja",
-     "form": "past verb · he"
+     "form": "past verb · he",
+     "audio": "audio/w/068.mp3"
     },
     {
      "w": "جُحَا",
@@ -52,7 +53,8 @@
      "ur": "جحا (ایک نام)",
      "root": null,
      "tr": "Juḥā",
-     "form": "name · subject"
+     "form": "name · subject",
+     "audio": "audio/w/110.mp3"
     },
     {
      "w": "مَعَ",
@@ -64,7 +66,8 @@
      "ur": "کے ساتھ",
      "root": null,
      "tr": "maʿa",
-     "form": "preposition-like word (with)"
+     "form": "preposition-like word (with)",
+     "audio": "audio/w/246.mp3"
     },
     {
      "w": "ابْنِهِ",
@@ -76,7 +79,8 @@
      "ur": "اپنے بیٹے (اس کا بیٹا)",
      "root": "ب ن و",
      "tr": "ibnihi",
-     "form": "noun + his · after مَعَ / إِلَى"
+     "form": "noun + his · after مَعَ / إِلَى",
+     "audio": "audio/w/247.mp3"
     },
     {
      "w": "إِلَى",
@@ -88,7 +92,8 @@
      "ur": "کی طرف، تک",
      "root": null,
      "tr": "ilā",
-     "form": "preposition"
+     "form": "preposition",
+     "audio": "audio/w/028.mp3"
     },
     {
      "w": "السُّوقِ،",
@@ -100,7 +105,8 @@
      "ur": "بازار",
      "root": "س و ق",
      "tr": "as-sūqi",
-     "form": "noun · after preposition"
+     "form": "noun · after preposition",
+     "audio": "audio/w/248.mp3"
     },
     {
      "w": "وَمَعَهُمَا",
@@ -112,7 +118,8 @@
      "ur": "اور ان دونوں کے ساتھ",
      "root": null,
      "tr": "wa-maʿahumā",
-     "form": "and + with + them two"
+     "form": "and + with + them two",
+     "audio": "audio/w/250.mp3"
     },
     {
      "w": "حِمَارٌ.",
@@ -124,7 +131,8 @@
      "ur": "ایک گدھا",
      "root": "ح م ر",
      "tr": "ḥimārun",
-     "form": "noun · subject"
+     "form": "noun · subject",
+     "audio": "audio/w/105.mp3"
     }
    ]
   },
@@ -144,7 +152,8 @@
      "ur": "تھا",
      "root": "ك و ن",
      "tr": "kāna",
-     "form": "past verb · he"
+     "form": "past verb · he",
+     "audio": "audio/w/040.mp3"
     },
     {
      "w": "الطَّرِيقُ",
@@ -156,7 +165,8 @@
      "ur": "راستہ",
      "root": "ط ر ق",
      "tr": "aṭ-ṭarīqu",
-     "form": "noun · subject of كَانَ"
+     "form": "noun · subject of كَانَ",
+     "audio": "audio/w/403.mp3"
     },
     {
      "w": "طَوِيلًا،",
@@ -168,7 +178,8 @@
      "ur": "لمبا",
      "root": "ط و ل",
      "tr": "ṭawīlan",
-     "form": "adjective · after كَانَ"
+     "form": "adjective · after كَانَ",
+     "audio": "audio/w/404.mp3"
     },
     {
      "w": "وَكَانَتِ",
@@ -180,7 +191,8 @@
      "ur": "اور تھا (مؤنث کے لیے)",
      "root": "ك و ن",
      "tr": "wa-kānati",
-     "form": "and + past verb · she"
+     "form": "and + past verb · she",
+     "audio": "audio/w/635.mp3"
     },
     {
      "w": "الشَّمْسُ",
@@ -192,7 +204,8 @@
      "ur": "سورج",
      "root": "ش م س",
      "tr": "ash-shamsu",
-     "form": "noun (feminine) · subject of كَانَتْ"
+     "form": "noun (feminine) · subject of كَانَتْ",
+     "audio": "audio/w/406.mp3"
     },
     {
      "w": "حَارَّةً.",
@@ -204,7 +217,8 @@
      "ur": "گرم",
      "root": "ح ر ر",
      "tr": "ḥārratan",
-     "form": "adjective (feminine) · after كَانَتْ"
+     "form": "adjective (feminine) · after كَانَتْ",
+     "audio": "audio/w/408.mp3"
     }
    ]
   },
@@ -224,7 +238,8 @@
      "ur": "سوار ہوا",
      "root": "ر ك ب",
      "tr": "rakiba",
-     "form": "past verb · he"
+     "form": "past verb · he",
+     "audio": "audio/w/063.mp3"
     },
     {
      "w": "جُحَا",
@@ -236,7 +251,8 @@
      "ur": "جحا (ایک نام)",
      "root": null,
      "tr": "Juḥā",
-     "form": "name · subject"
+     "form": "name · subject",
+     "audio": "audio/w/110.mp3"
     },
     {
      "w": "الْحِمَارَ،",
@@ -248,7 +264,8 @@
      "ur": "گدھے پر (گدھا)",
      "root": "ح م ر",
      "tr": "al-ḥimāra",
-     "form": "noun · object"
+     "form": "noun · object",
+     "audio": "audio/w/104.mp3"
     },
     {
      "w": "وَمَشَى",
@@ -260,7 +277,8 @@
      "ur": "اور پیدل چلا",
      "root": "م ش ي",
      "tr": "wa-mashā",
-     "form": "and + past verb · he"
+     "form": "and + past verb · he",
+     "audio": "audio/w/251.mp3"
     },
     {
      "w": "ابْنُهُ",
@@ -272,7 +290,8 @@
      "ur": "اس کا بیٹا",
      "root": "ب ن و",
      "tr": "ibnuhu",
-     "form": "noun + his · subject"
+     "form": "noun + his · subject",
+     "audio": "audio/w/253.mp3"
     },
     {
      "w": "خَلْفَهُ.",
@@ -284,7 +303,8 @@
      "ur": "اس کے پیچھے",
      "root": "خ ل ف",
      "tr": "khalfahu",
-     "form": "place word + him"
+     "form": "place word + him",
+     "audio": "audio/w/254.mp3"
     }
    ]
   },
@@ -304,7 +324,8 @@
      "ur": "وہ دونوں گزرے",
      "root": "م ر ر",
      "tr": "marrā",
-     "form": "past verb · they two"
+     "form": "past verb · they two",
+     "audio": "audio/w/409.mp3"
     },
     {
      "w": "بِنَاسٍ",
@@ -316,7 +337,8 @@
      "ur": "کچھ لوگوں کے پاس سے",
      "root": "أ ن س",
      "tr": "bi-nāsin",
-     "form": "preposition + noun"
+     "form": "preposition + noun",
+     "audio": "audio/w/411.mp3"
     },
     {
      "w": "يَجْلِسُونَ",
@@ -328,7 +350,8 @@
      "ur": "بیٹھے ہیں (وہ بیٹھتے ہیں)",
      "root": "ج ل س",
      "tr": "yajlisūna",
-     "form": "present verb · they"
+     "form": "present verb · they",
+     "audio": "audio/w/412.mp3"
     },
     {
      "w": "أَمَامَ",
@@ -340,7 +363,8 @@
      "ur": "کے سامنے",
      "root": "أ م م",
      "tr": "amāma",
-     "form": "place word (in front of)"
+     "form": "place word (in front of)",
+     "audio": "audio/w/413.mp3"
     },
     {
      "w": "بَيْتٍ.",
@@ -352,7 +376,8 @@
      "ur": "ایک گھر",
      "root": "ب ي ت",
      "tr": "baytin",
-     "form": "noun · after أَمَامَ"
+     "form": "noun · after أَمَامَ",
+     "audio": "audio/w/576.mp3"
     }
    ]
   },
@@ -372,7 +397,8 @@
      "ur": "کہا",
      "root": "ق و ل",
      "tr": "qāla",
-     "form": "past verb · he"
+     "form": "past verb · he",
+     "audio": "audio/w/062.mp3"
     },
     {
      "w": "النَّاسُ:",
@@ -384,7 +410,8 @@
      "ur": "لوگ",
      "root": "أ ن س",
      "tr": "an-nāsu",
-     "form": "noun · subject"
+     "form": "noun · subject",
+     "audio": "audio/w/103.mp3"
     },
     {
      "w": "اُنْظُرُوا!",
@@ -396,7 +423,8 @@
      "ur": "دیکھو! (کئی لوگوں سے)",
      "root": "ن ظ ر",
      "tr": "unẓurū",
-     "form": "command · you (plural)"
+     "form": "command · you (plural)",
+     "audio": "audio/w/255.mp3"
     },
     {
      "w": "الْأَبُ",
@@ -408,7 +436,8 @@
      "ur": "باپ",
      "root": "أ ب و",
      "tr": "al-ʾabu",
-     "form": "noun · subject"
+     "form": "noun · subject",
+     "audio": "audio/w/257.mp3"
     },
     {
      "w": "يَرْكَبُ",
@@ -420,7 +449,8 @@
      "ur": "سوار ہوتا ہے / سوار ہے",
      "root": "ر ك ب",
      "tr": "yarkabu",
-     "form": "present verb · he"
+     "form": "present verb · he",
+     "audio": "audio/w/258.mp3"
     },
     {
      "w": "وَالْوَلَدُ",
@@ -432,7 +462,8 @@
      "ur": "اور لڑکا",
      "root": "و ل د",
      "tr": "wa-l-waladu",
-     "form": "and + noun · subject"
+     "form": "and + noun · subject",
+     "audio": "audio/w/259.mp3"
     },
     {
      "w": "الصَّغِيرُ",
@@ -444,7 +475,8 @@
      "ur": "چھوٹا",
      "root": "ص غ ر",
      "tr": "aṣ-ṣaghīru",
-     "form": "adjective"
+     "form": "adjective",
+     "audio": "audio/w/260.mp3"
     },
     {
      "w": "يَمْشِي.",
@@ -456,7 +488,8 @@
      "ur": "پیدل چلتا ہے",
      "root": "م ش ي",
      "tr": "yamshī",
-     "form": "present verb · he"
+     "form": "present verb · he",
+     "audio": "audio/w/261.mp3"
     }
    ]
   },
@@ -476,7 +509,8 @@
      "ur": "شرمندہ ہوا",
      "root": "خ ج ل",
      "tr": "khajila",
-     "form": "past verb · he"
+     "form": "past verb · he",
+     "audio": "audio/w/414.mp3"
     },
     {
      "w": "جُحَا",
@@ -488,7 +522,8 @@
      "ur": "جحا (ایک نام)",
      "root": null,
      "tr": "Juḥā",
-     "form": "name · subject"
+     "form": "name · subject",
+     "audio": "audio/w/110.mp3"
     },
     {
      "w": "مِنْ",
@@ -500,7 +535,8 @@
      "ur": "سے",
      "root": null,
      "tr": "min",
-     "form": "preposition"
+     "form": "preposition",
+     "audio": "audio/w/607.mp3"
     },
     {
      "w": "كَلَامِهِمْ.",
@@ -512,7 +548,8 @@
      "ur": "ان کی بات",
      "root": "ك ل م",
      "tr": "kalāmihim",
-     "form": "noun + their · after preposition"
+     "form": "noun + their · after preposition",
+     "audio": "audio/w/415.mp3"
     }
    ]
   },
@@ -532,7 +569,8 @@
      "ur": "تو وہ اتر گیا",
      "root": "ن ز ل",
      "tr": "fa-nazala",
-     "form": "so + past verb · he"
+     "form": "so + past verb · he",
+     "audio": "audio/w/262.mp3"
     },
     {
      "w": "جُحَا",
@@ -544,7 +582,8 @@
      "ur": "جحا (ایک نام)",
      "root": null,
      "tr": "Juḥā",
-     "form": "name · subject"
+     "form": "name · subject",
+     "audio": "audio/w/110.mp3"
     },
     {
      "w": "وَرَكِبَ",
@@ -556,7 +595,8 @@
      "ur": "اور سوار ہوا",
      "root": "ر ك ب",
      "tr": "wa-rakiba",
-     "form": "and + past verb · he"
+     "form": "and + past verb · he",
+     "audio": "audio/w/263.mp3"
     },
     {
      "w": "ابْنُهُ.",
@@ -568,7 +608,8 @@
      "ur": "اس کا بیٹا",
      "root": "ب ن و",
      "tr": "ibnuhu",
-     "form": "noun + his · subject"
+     "form": "noun + his · subject",
+     "audio": "audio/w/253.mp3"
     }
    ]
   },
@@ -588,7 +629,8 @@
      "ur": "کے بعد",
      "root": "ب ع د",
      "tr": "baʿda",
-     "form": "time word (after)"
+     "form": "time word (after)",
+     "audio": "audio/w/030.mp3"
     },
     {
      "w": "قَلِيلٍ",
@@ -600,7 +642,8 @@
      "ur": "تھوڑی (دیر)",
      "root": "ق ل ل",
      "tr": "qalīlin",
-     "form": "adjective · after بَعْدَ"
+     "form": "adjective · after بَعْدَ",
+     "audio": "audio/w/417.mp3"
     },
     {
      "w": "مَرَّا",
@@ -612,7 +655,8 @@
      "ur": "وہ دونوں گزرے",
      "root": "م ر ر",
      "tr": "marrā",
-     "form": "past verb · they two"
+     "form": "past verb · they two",
+     "audio": "audio/w/409.mp3"
     },
     {
      "w": "بِنَاسٍ",
@@ -624,7 +668,8 @@
      "ur": "کچھ لوگوں کے پاس سے",
      "root": "أ ن س",
      "tr": "bi-nāsin",
-     "form": "preposition + noun"
+     "form": "preposition + noun",
+     "audio": "audio/w/411.mp3"
     },
     {
      "w": "آخَرِينَ.",
@@ -636,7 +681,8 @@
      "ur": "دوسرے، اور",
      "root": "أ خ ر",
      "tr": "ākharīna",
-     "form": "adjective · plural"
+     "form": "adjective · plural",
+     "audio": "audio/w/418.mp3"
     }
    ]
   },
@@ -656,7 +702,8 @@
      "ur": "کہا",
      "root": "ق و ل",
      "tr": "qāla",
-     "form": "past verb · he"
+     "form": "past verb · he",
+     "audio": "audio/w/062.mp3"
     },
     {
      "w": "النَّاسُ:",
@@ -668,7 +715,8 @@
      "ur": "لوگ",
      "root": "أ ن س",
      "tr": "an-nāsu",
-     "form": "noun · subject"
+     "form": "noun · subject",
+     "audio": "audio/w/103.mp3"
     },
     {
      "w": "الْوَلَدُ",
@@ -680,7 +728,8 @@
      "ur": "لڑکا",
      "root": "و ل د",
      "tr": "al-waladu",
-     "form": "noun · subject"
+     "form": "noun · subject",
+     "audio": "audio/w/013.mp3"
     },
     {
      "w": "يَرْكَبُ",
@@ -692,7 +741,8 @@
      "ur": "سوار ہوتا ہے / سوار ہے",
      "root": "ر ك ب",
      "tr": "yarkabu",
-     "form": "present verb · he"
+     "form": "present verb · he",
+     "audio": "audio/w/258.mp3"
     },
     {
      "w": "وَأَبُوهُ",
@@ -704,7 +754,8 @@
      "ur": "اور اس کا باپ",
      "root": "أ ب و",
      "tr": "wa-ʾabūhu",
-     "form": "and + noun + his · subject"
+     "form": "and + noun + his · subject",
+     "audio": "audio/w/264.mp3"
     },
     {
      "w": "الْكَبِيرُ",
@@ -716,7 +767,8 @@
      "ur": "بوڑھا، بڑا",
      "root": "ك ب ر",
      "tr": "al-kabīru",
-     "form": "adjective"
+     "form": "adjective",
+     "audio": "audio/w/265.mp3"
     },
     {
      "w": "يَمْشِي!",
@@ -728,7 +780,8 @@
      "ur": "پیدل چلتا ہے",
      "root": "م ش ي",
      "tr": "yamshī",
-     "form": "present verb · he"
+     "form": "present verb · he",
+     "audio": "audio/w/261.mp3"
     }
    ]
   },
@@ -748,7 +801,8 @@
      "ur": "تو وہ دونوں سوار ہو گئے",
      "root": "ر ك ب",
      "tr": "fa-rakibā",
-     "form": "so + past verb · they two"
+     "form": "so + past verb · they two",
+     "audio": "audio/w/267.mp3"
     },
     {
      "w": "الْحِمَارَ",
@@ -760,7 +814,8 @@
      "ur": "گدھے پر (گدھا)",
      "root": "ح م ر",
      "tr": "al-ḥimāra",
-     "form": "noun · object"
+     "form": "noun · object",
+     "audio": "audio/w/104.mp3"
     },
     {
      "w": "مَعًا.",
@@ -772,7 +827,8 @@
      "ur": "اکٹھے، ایک ساتھ",
      "root": null,
      "tr": "maʿan",
-     "form": "adverb (together)"
+     "form": "adverb (together)",
+     "audio": "audio/w/035.mp3"
     }
    ]
   },
@@ -792,7 +848,8 @@
      "ur": "کہا",
      "root": "ق و ل",
      "tr": "qāla",
-     "form": "past verb · he"
+     "form": "past verb · he",
+     "audio": "audio/w/062.mp3"
     },
     {
      "w": "النَّاسُ:",
@@ -804,7 +861,8 @@
      "ur": "لوگ",
      "root": "أ ن س",
      "tr": "an-nāsu",
-     "form": "noun · subject"
+     "form": "noun · subject",
+     "audio": "audio/w/103.mp3"
     },
     {
      "w": "مِسْكِينٌ",
@@ -816,7 +874,8 @@
      "ur": "بے چارہ",
      "root": "س ك ن",
      "tr": "miskīnun",
-     "form": "adjective · said about the subject"
+     "form": "adjective · said about the subject",
+     "audio": "audio/w/268.mp3"
     },
     {
      "w": "هٰذَا",
@@ -828,7 +887,8 @@
      "ur": "یہ",
      "root": null,
      "tr": "hādhā",
-     "form": "pointing word · this (m.)"
+     "form": "pointing word · this (m.)",
+     "audio": "audio/w/269.mp3"
     },
     {
      "w": "الْحِمَارُ!",
@@ -840,7 +900,8 @@
      "ur": "گدھا",
      "root": "ح م ر",
      "tr": "al-ḥimāru",
-     "form": "noun · subject"
+     "form": "noun · subject",
+     "audio": "audio/w/270.mp3"
     }
    ]
   },
@@ -860,7 +921,8 @@
      "ur": "تو وہ دونوں اتر گئے",
      "root": "ن ز ل",
      "tr": "fa-nazalā",
-     "form": "so + past verb · they two"
+     "form": "so + past verb · they two",
+     "audio": "audio/w/271.mp3"
     },
     {
      "w": "وَمَشَيَا.",
@@ -872,7 +934,8 @@
      "ur": "اور وہ دونوں پیدل چلے",
      "root": "م ش ي",
      "tr": "wa-mashayā",
-     "form": "and + past verb · they two"
+     "form": "and + past verb · they two",
+     "audio": "audio/w/272.mp3"
     }
    ]
   },
@@ -892,7 +955,8 @@
      "ur": "ہنسا / ہنسے",
      "root": "ض ح ك",
      "tr": "ḍaḥika",
-     "form": "past verb · he"
+     "form": "past verb · he",
+     "audio": "audio/w/154.mp3"
     },
     {
      "w": "النَّاسُ",
@@ -904,7 +968,8 @@
      "ur": "لوگ",
      "root": "أ ن س",
      "tr": "an-nāsu",
-     "form": "noun · subject"
+     "form": "noun · subject",
+     "audio": "audio/w/103.mp3"
     },
     {
      "w": "وَقَالُوا:",
@@ -916,7 +981,8 @@
      "ur": "اور انہوں نے کہا",
      "root": "ق و ل",
      "tr": "wa-qālū",
-     "form": "and + past verb · they"
+     "form": "and + past verb · they",
+     "audio": "audio/w/273.mp3"
     },
     {
      "w": "عِنْدَهُمَا",
@@ -928,7 +994,8 @@
      "ur": "ان دونوں کے پاس ہے",
      "root": null,
      "tr": "ʿindahumā",
-     "form": "place word + them two (they have)"
+     "form": "place word + them two (they have)",
+     "audio": "audio/w/274.mp3"
     },
     {
      "w": "حِمَارٌ",
@@ -940,7 +1007,8 @@
      "ur": "ایک گدھا",
      "root": "ح م ر",
      "tr": "ḥimārun",
-     "form": "noun · subject"
+     "form": "noun · subject",
+     "audio": "audio/w/105.mp3"
     },
     {
      "w": "وَلَا",
@@ -952,7 +1020,8 @@
      "ur": "اور نہیں / اور نہ",
      "root": null,
      "tr": "wa-lā",
-     "form": "and + particle (not)"
+     "form": "and + particle (not)",
+     "audio": "audio/w/275.mp3"
     },
     {
      "w": "يَرْكَبَانِهِ!",
@@ -964,7 +1033,8 @@
      "ur": "وہ دونوں اس پر سوار ہوتے ہیں",
      "root": "ر ك ب",
      "tr": "yarkabānihi",
-     "form": "present verb · they two + it"
+     "form": "present verb · they two + it",
+     "audio": "audio/w/276.mp3"
     }
    ]
   },
@@ -984,7 +1054,8 @@
      "ur": "رک گیا، کھڑا ہوا",
      "root": "و ق ف",
      "tr": "waqafa",
-     "form": "past verb · he"
+     "form": "past verb · he",
+     "audio": "audio/w/419.mp3"
     },
     {
      "w": "جُحَا",
@@ -996,7 +1067,8 @@
      "ur": "جحا (ایک نام)",
      "root": null,
      "tr": "Juḥā",
-     "form": "name · subject"
+     "form": "name · subject",
+     "audio": "audio/w/110.mp3"
     },
     {
      "w": "وَنَظَرَ",
@@ -1008,7 +1080,8 @@
      "ur": "اور اس نے دیکھا",
      "root": "ن ظ ر",
      "tr": "wa-naẓara",
-     "form": "and + past verb · he"
+     "form": "and + past verb · he",
+     "audio": "audio/w/420.mp3"
     },
     {
      "w": "إِلَى",
@@ -1020,7 +1093,8 @@
      "ur": "کی طرف، تک",
      "root": null,
      "tr": "ilā",
-     "form": "preposition"
+     "form": "preposition",
+     "audio": "audio/w/028.mp3"
     },
     {
      "w": "ابْنِهِ.",
@@ -1032,7 +1106,8 @@
      "ur": "اپنے بیٹے (اس کا بیٹا)",
      "root": "ب ن و",
      "tr": "ibnihi",
-     "form": "noun + his · after مَعَ / إِلَى"
+     "form": "noun + his · after مَعَ / إِلَى",
+     "audio": "audio/w/247.mp3"
     }
    ]
   },
@@ -1052,7 +1127,8 @@
      "ur": "کہا",
      "root": "ق و ل",
      "tr": "qāla",
-     "form": "past verb · he"
+     "form": "past verb · he",
+     "audio": "audio/w/062.mp3"
     },
     {
      "w": "جُحَا",
@@ -1064,7 +1140,8 @@
      "ur": "جحا (ایک نام)",
      "root": null,
      "tr": "Juḥā",
-     "form": "name · subject"
+     "form": "name · subject",
+     "audio": "audio/w/110.mp3"
     },
     {
      "w": "لِابْنِهِ:",
@@ -1076,7 +1153,8 @@
      "ur": "اپنے بیٹے سے",
      "root": "ب ن و",
      "tr": "li-bnihi",
-     "form": "preposition + noun + his"
+     "form": "preposition + noun + his",
+     "audio": "audio/w/277.mp3"
     },
     {
      "w": "يَا",
@@ -1088,7 +1166,8 @@
      "ur": "اے",
      "root": null,
      "tr": "yā",
-     "form": "calling particle"
+     "form": "calling particle",
+     "audio": "audio/w/172.mp3"
     },
     {
      "w": "بُنَيَّ،",
@@ -1100,7 +1179,8 @@
      "ur": "میرے پیارے بیٹے",
      "root": "ب ن و",
      "tr": "bunayya",
-     "form": "noun (small form) + my · person called"
+     "form": "noun (small form) + my · person called",
+     "audio": "audio/w/278.mp3"
     },
     {
      "w": "رِضَا",
@@ -1112,7 +1192,8 @@
      "ur": "رضا، خوشنودی (راضی ہونا)",
      "root": "ر ض و",
      "tr": "riḍā",
-     "form": "noun · subject, first of a possessive pair"
+     "form": "noun · subject, first of a possessive pair",
+     "audio": "audio/w/279.mp3"
     },
     {
      "w": "النَّاسِ",
@@ -1124,7 +1205,8 @@
      "ur": "لوگوں کی",
      "root": "أ ن س",
      "tr": "an-nāsi",
-     "form": "noun · second of a possessive pair"
+     "form": "noun · second of a possessive pair",
+     "audio": "audio/w/281.mp3"
     },
     {
      "w": "غَايَةٌ",
@@ -1136,7 +1218,8 @@
      "ur": "ایک مقصد، منزل",
      "root": "غ ي ي",
      "tr": "ghāyatun",
-     "form": "noun (feminine) · said about the subject"
+     "form": "noun (feminine) · said about the subject",
+     "audio": "audio/w/282.mp3"
     },
     {
      "w": "لَا",
@@ -1148,7 +1231,8 @@
      "ur": "نہیں",
      "root": null,
      "tr": "lā",
-     "form": "particle (not)"
+     "form": "particle (not)",
+     "audio": "audio/w/547.mp3"
     },
     {
      "w": "تُدْرَكُ.",
@@ -1160,7 +1244,8 @@
      "ur": "حاصل کیا جاتا ہے، پایا جاتا ہے",
      "root": "د ر ك",
      "tr": "tudraku",
-     "form": "present passive verb · she/it"
+     "form": "present passive verb · she/it",
+     "audio": "audio/w/283.mp3"
     }
    ]
   },
@@ -1180,7 +1265,8 @@
      "ur": "کرو!",
      "root": "ف ع ل",
      "tr": "ifʿal",
-     "form": "command · you (m.)"
+     "form": "command · you (m.)",
+     "audio": "audio/w/421.mp3"
     },
     {
      "w": "مَا",
@@ -1192,7 +1278,8 @@
      "ur": "جو، جو چیز (سوال میں: کیا؟)",
      "root": null,
      "tr": "mā",
-     "form": "linking word (what, that which) / question word"
+     "form": "linking word (what, that which) / question word",
+     "audio": "audio/w/019.mp3"
     },
     {
      "w": "تَرَاهُ",
@@ -1204,7 +1291,8 @@
      "ur": "تم اسے دیکھتے ہو، سمجھتے ہو",
      "root": "ر أ ي",
      "tr": "tarāhu",
-     "form": "present verb · you (m.) + it"
+     "form": "present verb · you (m.) + it",
+     "audio": "audio/w/422.mp3"
     },
     {
      "w": "صَوَابًا،",
@@ -1216,7 +1304,8 @@
      "ur": "صحیح، درست",
      "root": "ص و ب",
      "tr": "ṣawāban",
-     "form": "noun · second object (as right)"
+     "form": "noun · second object (as right)",
+     "audio": "audio/w/423.mp3"
     },
     {
      "w": "وَلَا",
@@ -1228,7 +1317,8 @@
      "ur": "اور نہیں / اور نہ",
      "root": null,
      "tr": "wa-lā",
-     "form": "and + particle (not)"
+     "form": "and + particle (not)",
+     "audio": "audio/w/275.mp3"
     },
     {
      "w": "تَسْمَعْ",
@@ -1240,7 +1330,8 @@
      "ur": "سنو (لَا کے ساتھ: مت سنو)",
      "root": "س م ع",
      "tr": "tasmaʿ",
-     "form": "present verb · you (m.), after لَا (do not)"
+     "form": "present verb · you (m.), after لَا (do not)",
+     "audio": "audio/w/425.mp3"
     },
     {
      "w": "كُلَّ",
@@ -1252,7 +1343,8 @@
      "ur": "ہر",
      "root": "ك ل ل",
      "tr": "kulla",
-     "form": "noun · object, first of a possessive pair"
+     "form": "noun · object, first of a possessive pair",
+     "audio": "audio/w/322.mp3"
     },
     {
      "w": "كَلَامٍ.",
@@ -1264,7 +1356,8 @@
      "ur": "بات",
      "root": "ك ل م",
      "tr": "kalāmin",
-     "form": "noun · second of a possessive pair"
+     "form": "noun · second of a possessive pair",
+     "audio": "audio/w/426.mp3"
     }
    ]
   }
@@ -1426,7 +1519,8 @@
      "ur": "کون؟ / کس نے؟",
      "root": null,
      "tr": "man",
-     "form": "question word"
+     "form": "question word",
+     "audio": "audio/w/020.mp3"
     },
     {
      "w": "رَكِبَ",
@@ -1438,7 +1532,8 @@
      "ur": "سوار ہوا",
      "root": "ر ك ب",
      "tr": "rakiba",
-     "form": "past verb · he"
+     "form": "past verb · he",
+     "audio": "audio/w/063.mp3"
     },
     {
      "w": "الْحِمَارَ",
@@ -1450,7 +1545,8 @@
      "ur": "گدھے پر (گدھا)",
      "root": "ح م ر",
      "tr": "al-ḥimāra",
-     "form": "noun · object"
+     "form": "noun · object",
+     "audio": "audio/w/104.mp3"
     },
     {
      "w": "أَوَّلًا؟",
@@ -1462,7 +1558,8 @@
      "ur": "پہلے، سب سے پہلے",
      "root": "أ و ل",
      "tr": "awwalan",
-     "form": "adverb (first)"
+     "form": "adverb (first)",
+     "audio": "audio/w/036.mp3"
     }
    ],
    "clip": "audio/q-s4.mp3",
@@ -1490,7 +1587,8 @@
      "ur": "کیا؟",
      "root": null,
      "tr": "mādhā",
-     "form": "question word"
+     "form": "question word",
+     "audio": "audio/w/018.mp3"
     },
     {
      "w": "قَالَ",
@@ -1502,7 +1600,8 @@
      "ur": "کہا",
      "root": "ق و ل",
      "tr": "qāla",
-     "form": "past verb · he"
+     "form": "past verb · he",
+     "audio": "audio/w/062.mp3"
     },
     {
      "w": "النَّاسُ",
@@ -1514,7 +1613,8 @@
      "ur": "لوگ",
      "root": "أ ن س",
      "tr": "an-nāsu",
-     "form": "noun · subject"
+     "form": "noun · subject",
+     "audio": "audio/w/103.mp3"
     },
     {
      "w": "عِنْدَمَا",
@@ -1526,7 +1626,8 @@
      "ur": "جب",
      "root": null,
      "tr": "ʿindamā",
-     "form": "time word (when)"
+     "form": "time word (when)",
+     "audio": "audio/w/031.mp3"
     },
     {
      "w": "رَكِبَا",
@@ -1538,7 +1639,8 @@
      "ur": "وہ دونوں سوار ہوئے",
      "root": "ر ك ب",
      "tr": "rakibā",
-     "form": "past verb · they two"
+     "form": "past verb · they two",
+     "audio": "audio/w/064.mp3"
     },
     {
      "w": "مَعًا؟",
@@ -1550,7 +1652,8 @@
      "ur": "اکٹھے، ایک ساتھ",
      "root": null,
      "tr": "maʿan",
-     "form": "adverb (together)"
+     "form": "adverb (together)",
+     "audio": "audio/w/035.mp3"
     }
    ],
    "clip": "audio/q-s4.mp3",
@@ -1578,7 +1681,8 @@
      "ur": "جو، جو چیز (سوال میں: کیا؟)",
      "root": null,
      "tr": "mā",
-     "form": "linking word (what, that which) / question word"
+     "form": "linking word (what, that which) / question word",
+     "audio": "audio/w/019.mp3"
     },
     {
      "w": "دَرْسُ",
@@ -1590,7 +1694,8 @@
      "ur": "سبق",
      "root": "د ر س",
      "tr": "darsu",
-     "form": "noun · first of a possessive pair"
+     "form": "noun · first of a possessive pair",
+     "audio": "audio/w/106.mp3"
     },
     {
      "w": "الْقِصَّةِ؟",
@@ -1602,7 +1707,8 @@
      "ur": "کہانی کا",
      "root": "ق ص ص",
      "tr": "al-qiṣṣati",
-     "form": "noun · second of a possessive pair"
+     "form": "noun · second of a possessive pair",
+     "audio": "audio/w/108.mp3"
     }
    ],
    "clip": "audio/q-s4.mp3",
@@ -1630,7 +1736,8 @@
      "ur": "کی طرف، تک",
      "root": null,
      "tr": "ilā",
-     "form": "preposition"
+     "form": "preposition",
+     "audio": "audio/w/028.mp3"
     },
     {
      "w": "أَيْنَ",
@@ -1642,7 +1749,8 @@
      "ur": "کہاں؟",
      "root": null,
      "tr": "ayna",
-     "form": "question word"
+     "form": "question word",
+     "audio": "audio/w/016.mp3"
     },
     {
      "w": "ذَهَبَ",
@@ -1654,7 +1762,8 @@
      "ur": "گیا",
      "root": "ذ ه ب",
      "tr": "dhahaba",
-     "form": "past verb · he"
+     "form": "past verb · he",
+     "audio": "audio/w/065.mp3"
     },
     {
      "w": "جُحَا",
@@ -1666,7 +1775,8 @@
      "ur": "جحا (ایک نام)",
      "root": null,
      "tr": "Juḥā",
-     "form": "name · subject"
+     "form": "name · subject",
+     "audio": "audio/w/110.mp3"
     },
     {
      "w": "وَابْنُهُ؟",
@@ -1678,7 +1788,8 @@
      "ur": "اور اس کا بیٹا",
      "root": "ب ن و",
      "tr": "wa-bnuhu",
-     "form": "and + noun + his · subject"
+     "form": "and + noun + his · subject",
+     "audio": "audio/w/111.mp3"
     }
    ],
    "clip": "audio/q-s4.mp3",
@@ -1706,7 +1817,8 @@
      "ur": "کیا؟",
      "root": null,
      "tr": "mādhā",
-     "form": "question word"
+     "form": "question word",
+     "audio": "audio/w/018.mp3"
     },
     {
      "w": "فَعَلَا",
@@ -1718,7 +1830,8 @@
      "ur": "ان دونوں نے کیا",
      "root": "ف ع ل",
      "tr": "faʿalā",
-     "form": "past verb · they two"
+     "form": "past verb · they two",
+     "audio": "audio/w/045.mp3"
     },
     {
      "w": "فِي",
@@ -1730,7 +1843,8 @@
      "ur": "میں",
      "root": null,
      "tr": "fī",
-     "form": "preposition"
+     "form": "preposition",
+     "audio": "audio/w/026.mp3"
     },
     {
      "w": "الْآخِرِ؟",
@@ -1742,7 +1856,8 @@
      "ur": "آخر",
      "root": "أ خ ر",
      "tr": "al-ʾākhiri",
-     "form": "noun · after preposition"
+     "form": "noun · after preposition",
+     "audio": "audio/w/113.mp3"
     }
    ],
    "clip": "audio/q-s4.mp3",

@@ -16,28 +16,40 @@ export function RecordCompare({ lineKey, onNarrator, beforeRecord }: { lineKey: 
   const [mine, setMine] = useState<string | null>(null);
   const [msg, setMsg] = useState('');
   const playerRef = useRef<AudioPlayer | null>(null);
+  const recordingRef = useRef(false);
 
   useEffect(() => { setMine(takes.current.get(lineKey) ?? null); setMsg(''); }, [lineKey]);
-  useEffect(() => () => { playerRef.current?.remove(); }, []);
+  useEffect(() => () => {
+    playerRef.current?.remove();
+    if (recordingRef.current) {
+      recordingRef.current = false;
+      void recorder.stop().catch(() => {});
+      void setAudioModeAsync({ allowsRecording: false, playsInSilentMode: true, interruptionMode: 'duckOthers', shouldPlayInBackground: false }).catch(() => {});
+    }
+  }, [recorder]);
 
   async function start() {
     try {
       const perm = await requestRecordingPermissionsAsync();
       if (!perm.granted) { setMsg('Allow the microphone in your phone settings to record.'); return; }
       beforeRecord();
-      await setAudioModeAsync({ allowsRecording: true, playsInSilentMode: true });
+      await setAudioModeAsync({ allowsRecording: true, playsInSilentMode: true, interruptionMode: 'duckOthers', shouldPlayInBackground: false });
       await recorder.prepareToRecordAsync();
       recorder.record();
+      recordingRef.current = true;
       setMsg('');
     } catch {
+      recordingRef.current = false;
+      void setAudioModeAsync({ allowsRecording: false, playsInSilentMode: true, interruptionMode: 'duckOthers', shouldPlayInBackground: false }).catch(() => {});
       setMsg('Recording could not start on this phone.');
     }
   }
 
   async function finish() {
     try {
+      recordingRef.current = false;
       await recorder.stop();
-      await setAudioModeAsync({ allowsRecording: false, playsInSilentMode: true });
+      await setAudioModeAsync({ allowsRecording: false, playsInSilentMode: true, interruptionMode: 'duckOthers', shouldPlayInBackground: false });
       if (recorder.uri) { takes.current.set(lineKey, recorder.uri); setMine(recorder.uri); }
     } catch { setMsg('The recording could not be saved.'); }
   }

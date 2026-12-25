@@ -53,13 +53,13 @@ export function Card({ children, style, onPress }: { children: ReactNode; style?
   );
 }
 
-export function Button({ label, onPress, kind = 'primary', icon, style, disabled, accessibilityLabel }: {
+export function Button({ label, onPress, kind = 'primary', icon, style, disabled, accessibilityLabel, textColor }: {
   label?: string; onPress: () => void; kind?: 'primary' | 'soft' | 'ghost'; icon?: ReactNode;
-  style?: StyleProp<ViewStyle>; disabled?: boolean; accessibilityLabel?: string;
+  style?: StyleProp<ViewStyle>; disabled?: boolean; accessibilityLabel?: string; textColor?: string;
 }) {
   const c = useTheme();
   const bg = kind === 'primary' ? c.brand : kind === 'soft' ? c.brandSoft : 'transparent';
-  const fg = kind === 'primary' ? c.onBrand : c.brand;
+  const fg = textColor ?? (kind === 'primary' ? c.onBrand : c.brand);
   return (
     <Pressable
       accessibilityRole="button"

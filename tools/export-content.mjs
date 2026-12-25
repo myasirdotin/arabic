@@ -14,6 +14,8 @@ const { G, W } = new Function(gloss.slice(start, end + 1).join('\n') + '\nreturn
 const win = {};
 new Function('window', read('js/story-words.js'))(win);
 const SW = win.ArabicStoryWords;
+new Function('window', read('js/word-audio.js'))(win);
+const WA = win.ArabicWordAudio || {};
 
 const decode = (s) => s.replace(/&amp;/g, '&').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"').replace(/&#39;/g, "'");
 const text = (s) => decode(s.replace(/<[^>]+>/g, '')).trim();
@@ -27,12 +29,14 @@ function story(n) {
     const key = raw.replace(PUNCT, '');
     const g = G[key] || [];
     const d = sw[key] || [];
+    const wa = WA[key];
     return {
       w: raw, key,
       en: d[4] || g[0] || null,
       base: g[1] || null, baseEn: g[2] || null,
       note: d[5] || W[key] || null,
       ur: d[0] || null, root: d[1] || null, tr: d[2] || null, form: d[3] || null,
+      audio: wa ? `audio/w/${String(wa).padStart(3, '0')}.mp3` : null,
     };
   };
   const box = h.slice(h.indexOf('<div class="story"'), h.indexOf('<h3>Words from the story'));
@@ -91,3 +95,34 @@ for (const [, num, teaser, level] of cards) {
   console.log(`story ${num}: ${s.lines.length} lines, ${s.scenes.length} pictures, ${s.questions.length} questions, ${s.vocab.length} words, words without meaning: ${missing.length ? missing.join(' ') : 'none'}`);
 }
 fs.writeFileSync(path.join(ROOT, 'content', 'index.json'), JSON.stringify(index, null, 1) + '\n');
+
+// Root families: every story word that shares a root, e.g. ك ت ب → كِتَابٌ، كَتَبَ، مَكْتَبٌ. Words are listed once,
+// in their dictionary form where one is known, with the stories they come from. Only roots with two or more words are kept.
+const fam = {};
+for (const sid of Object.keys(SW).map(Number).sort((a, b) => a - b)) {
+  for (const [key, d] of Object.entries(SW[String(sid)])) {
+    if (!d[1]) continue;
+    const g = G[key] || [];
+    const ar = g[1] || key, en = g[1] ? g[2] : d[4] || g[0];
+    if (!en) continue;
+    // the story data writes a hamzah root letter as ء or أ; they are one root
+    const list = (fam[d[1].replace(/[أإآ]/g, 'ء')] ||= []);
+    const hit = list.find((x) => x.ar === ar);
+    if (hit) { if (!hit.stories.includes(sid)) hit.stories.push(sid); } else list.push({ ar, en, stories: [sid] });
+  }
+}
+const roots = Object.fromEntries(Object.entries(fam).filter(([, l]) => l.length > 1).sort(([a], [b]) => a.localeCompare(b, 'ar')));
+fs.writeFileSync(path.join(ROOT, 'content', 'roots.json'), JSON.stringify(roots) + '\n');
+console.log(`roots: ${Object.keys(roots).length} families with two or more words`);
+
+// Keep the app's built-in offline copy in sync with the exported stories and root families.
+const appContentDir = path.join(ROOT, 'app', 'content');
+if (fs.existsSync(appContentDir)) {
+  fs.copyFileSync(path.join(ROOT, 'content', 'index.json'), path.join(appContentDir, 'index.json'));
+  fs.copyFileSync(path.join(ROOT, 'content', 'roots.json'), path.join(appContentDir, 'roots.json'));
+  for (const n of [1, 2]) {
+    const src = path.join(outDir, `${n}.json`);
+    if (fs.existsSync(src)) fs.copyFileSync(src, path.join(appContentDir, `story-${n}.json`));
+  }
+  console.log('synced app/content/ (index.json, roots.json, story-1.json, story-2.json)');
+}

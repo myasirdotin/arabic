@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <link rel="manifest" href="manifest.webmanifest">
+  <meta name="theme-color" content="#0f5c45">
+  <link rel="apple-touch-icon" href="icons/icon-192.png">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Umrah &amp; Hajj phrasebook – Arabic Lessons</title>
+  <meta name="description" content="Arabic phrases for the airport, hotel, taxi, Haram, restaurant, pharmacy and phone shop, with sound and a large card to show a driver or shopkeeper. Works offline.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css?v=32">
+  <script src="js/site.js?v=32"></script>
+  <script src="js/phrasebook.js?v=32"></script>
+</head>
+<body data-page="phrasebook">
+<main class="page narrow pb-page">
+  <div class="section-title" style="margin-top:34px"><h1>Umrah &amp; Hajj phrasebook</h1></div>
+  <p class="lead">Phrases from the travel stories, ready when you need them. Tap 🔊 to hear the sentence in the story, or <b>Show</b> to fill the screen with the Arabic and hold it up to a driver or shopkeeper.</p>
+  <div class="filters pb-search">
+    <input type="search" id="pb-q" placeholder="Search: taxi, how much, کہاں, أَيْنَ" aria-label="Search phrases">
+  </div>
+  <div class="pb-topics" id="pb-topics" role="group" aria-label="Topics"></div>
+  <p class="pb-count" id="pb-count" aria-live="polite"></p>
+  <div id="pb-list"></div>
+  <p class="pb-empty" id="pb-empty" hidden>No phrase matches. Try a shorter word, or choose <b>All</b>.</p>
+</main>
+</body>
+</html>

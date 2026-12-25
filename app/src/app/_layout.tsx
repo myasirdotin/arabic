@@ -1,6 +1,8 @@
 // The app's frame: fonts, saved settings, colours (light or dark) and the screens.
-import { Amiri_400Regular, Amiri_700Bold } from '@expo-google-fonts/amiri';
-import { Inter_500Medium, Inter_700Bold } from '@expo-google-fonts/inter';
+import { Amiri_400Regular } from '@expo-google-fonts/amiri/400Regular';
+import { Amiri_700Bold } from '@expo-google-fonts/amiri/700Bold';
+import { Inter_500Medium } from '@expo-google-fonts/inter/500Medium';
+import { Inter_700Bold } from '@expo-google-fonts/inter/700Bold';
 import { useFonts } from 'expo-font';
 import { DarkTheme, DefaultTheme, Stack, ThemeProvider } from 'expo-router';
 import * as SplashScreen from 'expo-splash-screen';
@@ -34,6 +36,13 @@ export default function RootLayout() {
       <Stack screenOptions={{ headerTitleStyle: { fontFamily: Fonts.uiBold }, headerShadowVisible: false, contentStyle: { backgroundColor: c.background } }}>
         <Stack.Screen name="(tabs)" options={{ headerShown: false }} />
         <Stack.Screen name="story/[id]" options={{ title: '' }} />
+        <Stack.Screen name="lesson/[n]" options={{ title: 'Lesson' }} />
+        <Stack.Screen name="words" options={{ title: 'My words' }} />
+        <Stack.Screen name="listen" options={{ title: 'Listening practice' }} />
+        <Stack.Screen name="speak" options={{ title: 'Speaking practice' }} />
+        <Stack.Screen name="level-test" options={{ title: 'Level test' }} />
+        <Stack.Screen name="verb-quiz" options={{ title: 'Verb & noun quiz' }} />
+        <Stack.Screen name="phrasebook" options={{ title: 'Umrah & Hajj Phrasebook' }} />
         <Stack.Screen name="quiz/[id]" options={{ title: 'Questions', presentation: 'modal' }} />
         <Stack.Screen name="review" options={{ title: 'Review my words', presentation: 'modal' }} />
       </Stack>

@@ -5,9 +5,10 @@ import { Directory, File, Paths } from 'expo-file-system';
 import { Platform } from 'react-native';
 
 import bundledIndex from '../../content/index.json';
+import bundledRoots from '../../content/roots.json';
 import story1 from '../../content/story-1.json';
 import story2 from '../../content/story-2.json';
-import type { ContentIndex, Story } from './types';
+import type { ContentIndex, RootFamilies, RootWord, Story } from './types';
 
 const BUNDLED: Record<number, Story> = { 1: story1 as Story, 2: story2 as Story };
 
@@ -71,6 +72,31 @@ export async function loadStory(id: number): Promise<Story> {
   }
 }
 
+// ---- root families: the story words that share a root (ك ت ب → كِتَابٌ، كَتَبَ، مَكْتَبٌ) ----
+
+const K_ROOTS = 'content:roots';
+let roots: RootFamilies = bundledRoots as RootFamilies;
+let rootsAsked = false;
+
+/** The other story words built on this root, or null when there are none. Works offline from the copy in the app. */
+export function rootFamily(root: string | null | undefined): RootWord[] | null {
+  if (!rootsAsked) { rootsAsked = true; void refreshRoots(); }
+  // a hamzah root letter is written ء or أ in the story data; the families are filed under ء
+  return (root && roots[root.replace(/[أإآ]/g, 'ء')]) || null;
+}
+
+// the saved copy first, then a newer one from the server for the next time a word is opened
+async function refreshRoots(): Promise<void> {
+  try {
+    const saved = await AsyncStorage.getItem(K_ROOTS);
+    if (saved) roots = JSON.parse(saved) as RootFamilies;
+  } catch { /* keep the bundled list */ }
+  try {
+    const fresh = await getJson<RootFamilies>('content/roots.json');
+    if (fresh && typeof fresh === 'object' && !Array.isArray(fresh)) { roots = fresh; await AsyncStorage.setItem(K_ROOTS, JSON.stringify(fresh)); }
+  } catch { /* offline */ }
+}
+
 // ---- pictures and sound: played from the phone once downloaded, from the server until then ----
 
 const isWeb = Platform.OS === 'web';
@@ -83,9 +109,9 @@ export function mediaUri(path: string): string {
   if (isWeb) return CONTENT_BASE + path;
   try {
     const f = localFile(path);
-    if (f.exists) return f.uri;
+    if (f.exists && (f.size ?? 1) > 0) return f.uri;
   } catch { /* use the server */ }
-  void downloadMedia(path);
+  void downloadMedia(path).catch(() => {});
   return CONTENT_BASE + path;
 }
 
@@ -97,10 +123,13 @@ export function downloadMedia(path: string): Promise<void> {
     const dir = mediaDir();
     if (!dir.exists) dir.create({ intermediates: true });
     const f = localFile(path);
-    if (f.exists) return;
-    await File.downloadFileAsync(CONTENT_BASE + path, f, { idempotent: true });
+    if (f.exists && (f.size ?? 1) > 0) return;
+    const saved = await File.downloadFileAsync(CONTENT_BASE + path, f, { idempotent: true });
+    if (!saved.exists || (saved.size ?? 0) === 0) {
+      try { if (f.exists) f.delete(); } catch { /* ignore cleanup error */ }
+      throw new Error(`Could not save ${path}`);
+    }
   })()
-    .catch(() => {})
     .finally(() => pending.delete(path));
   pending.set(path, job);
   return job;
@@ -110,14 +139,46 @@ export function downloadMedia(path: string): Promise<void> {
 export function isStoryOffline(files: string[]): boolean {
   if (isWeb) return false;
   try {
-    return files.filter((p) => !p.endsWith('.json')).every((p) => localFile(p).exists);
+    return files.filter((p) => !p.endsWith('.json')).every((p) => {
+      const f = localFile(p);
+      return f.exists && (f.size ?? 1) > 0;
+    });
   } catch {
     return false;
   }
 }
 
-/** Saves a whole story (text, sound and pictures) for offline use. */
+/** Saves a whole story (text, sound and pictures) for offline use. Throws if any file fails to download. */
 export async function saveStoryOffline(id: number, files: string[]): Promise<void> {
   await loadStory(id);
-  await Promise.all(files.filter((p) => !p.endsWith('.json')).map(downloadMedia));
+  const media = files.filter((p) => !p.endsWith('.json'));
+  const results = await Promise.allSettled(media.map(downloadMedia));
+  const failed = results.filter((r) => r.status === 'rejected').length;
+  if (failed > 0) throw new Error(`${failed} file${failed === 1 ? '' : 's'} could not be downloaded.`);
+}
+
+/** Returns count and approximate byte size of cached offline media files. */
+export function mediaCacheInfo(): { files: number; bytes: number } {
+  if (isWeb) return { files: 0, bytes: 0 };
+  try {
+    const dir = mediaDir();
+    if (!dir.exists) return { files: 0, bytes: 0 };
+    const entries = dir.list();
+    let files = 0, bytes = 0;
+    for (const item of entries) {
+      if (item instanceof File) { files++; bytes += item.size ?? 0; }
+    }
+    return { files, bytes };
+  } catch {
+    return { files: 0, bytes: 0 };
+  }
+}
+
+/** Deletes downloaded pictures and audio to free space. Keeps saved words, settings and progress. */
+export function clearMediaCache(): void {
+  if (isWeb) return;
+  try {
+    const dir = mediaDir();
+    if (dir.exists) dir.delete();
+  } catch { /* ignore */ }
 }

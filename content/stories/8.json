@@ -43,7 +43,8 @@
      "ur": "سفر کیا",
      "root": "س ف ر",
      "tr": "sāfara",
-     "form": "past verb · he"
+     "form": "past verb · he",
+     "audio": null
     },
     {
      "w": "يُوسُفُ",
@@ -55,7 +56,8 @@
      "ur": "یوسف",
      "root": null,
      "tr": "yūsufu",
-     "form": "name · subject"
+     "form": "name · subject",
+     "audio": null
     },
     {
      "w": "وَأَبُوهُ",
@@ -67,7 +69,8 @@
      "ur": "اور اس کے ابو",
      "root": "ء ب و",
      "tr": "wa-abūhu",
-     "form": "and + noun + his · subject"
+     "form": "and + noun + his · subject",
+     "audio": "audio/w/264.mp3"
     },
     {
      "w": "مِنْ",
@@ -79,7 +82,8 @@
      "ur": "سے",
      "root": null,
      "tr": "min",
-     "form": "preposition"
+     "form": "preposition",
+     "audio": "audio/w/607.mp3"
     },
     {
      "w": "مَكَّةَ",
@@ -91,7 +95,8 @@
      "ur": "مکہ",
      "root": null,
      "tr": "makkata",
-     "form": "place name · after preposition"
+     "form": "place name · after preposition",
+     "audio": null
     },
     {
      "w": "إِلَى",
@@ -103,7 +108,8 @@
      "ur": "کی طرف، تک",
      "root": null,
      "tr": "ilā",
-     "form": "preposition"
+     "form": "preposition",
+     "audio": "audio/w/028.mp3"
     },
     {
      "w": "الْمَدِينَةِ",
@@ -115,7 +121,8 @@
      "ur": "مدینہ",
      "root": "م د ن",
      "tr": "al-madīnati",
-     "form": "place name · after preposition"
+     "form": "place name · after preposition",
+     "audio": null
     },
     {
      "w": "بِالْقِطَارِ.",
@@ -127,7 +134,8 @@
      "ur": "ٹرین سے",
      "root": "ق ط ر",
      "tr": "bil-qiṭāri",
-     "form": "by + noun"
+     "form": "by + noun",
+     "audio": null
     }
    ]
   },
@@ -147,7 +155,8 @@
      "ur": "ان دونوں نے نماز پڑھی",
      "root": "ص ل و",
      "tr": "ṣallayā",
-     "form": "past verb · they two"
+     "form": "past verb · they two",
+     "audio": null
     },
     {
      "w": "فِي",
@@ -159,7 +168,8 @@
      "ur": "میں",
      "root": null,
      "tr": "fī",
-     "form": "preposition"
+     "form": "preposition",
+     "audio": "audio/w/026.mp3"
     },
     {
      "w": "الْمَسْجِدِ",
@@ -171,7 +181,8 @@
      "ur": "مسجد",
      "root": "س ج د",
      "tr": "al-masjidi",
-     "form": "noun · after preposition"
+     "form": "noun · after preposition",
+     "audio": "audio/w/612.mp3"
     },
     {
      "w": "النَّبَوِيِّ،",
@@ -183,7 +194,8 @@
      "ur": "نبوی",
      "root": "ن ب ء",
      "tr": "an-nabawiyyi",
-     "form": "adjective"
+     "form": "adjective",
+     "audio": null
     },
     {
      "w": "وَفَرِحَا",
@@ -195,7 +207,8 @@
      "ur": "اور وہ دونوں خوش ہوئے",
      "root": "ف ر ح",
      "tr": "wa-fariḥā",
-     "form": "and + past verb · they two"
+     "form": "and + past verb · they two",
+     "audio": null
     },
     {
      "w": "كَثِيرًا.",
@@ -207,7 +220,8 @@
      "ur": "بہت",
      "root": "ك ث ر",
      "tr": "kathīran",
-     "form": "adverb"
+     "form": "adverb",
+     "audio": "audio/w/239.mp3"
     }
    ]
   },
@@ -227,7 +241,8 @@
      "ur": "میں",
      "root": null,
      "tr": "fī",
-     "form": "preposition"
+     "form": "preposition",
+     "audio": "audio/w/026.mp3"
     },
     {
      "w": "الصَّبَاحِ",
@@ -239,7 +254,8 @@
      "ur": "صبح",
      "root": "ص ب ح",
      "tr": "aṣ-ṣabāḥi",
-     "form": "noun · after preposition"
+     "form": "noun · after preposition",
+     "audio": null
     },
     {
      "w": "قَالَ",
@@ -251,7 +267,8 @@
      "ur": "کہا",
      "root": "ق و ل",
      "tr": "qāla",
-     "form": "past verb · he"
+     "form": "past verb · he",
+     "audio": "audio/w/062.mp3"
     },
     {
      "w": "يُوسُفُ",
@@ -263,7 +280,8 @@
      "ur": "یوسف",
      "root": null,
      "tr": "yūsufu",
-     "form": "name · subject"
+     "form": "name · subject",
+     "audio": null
     },
     {
      "w": "لِمُوَظَّفِ",
@@ -275,7 +293,8 @@
      "ur": "ملازم سے",
      "root": "و ظ ف",
      "tr": "li-muwaẓẓafi",
-     "form": "to + noun · first of a pair"
+     "form": "to + noun · first of a pair",
+     "audio": null
     },
     {
      "w": "الْفُنْدُقِ:",
@@ -287,7 +306,8 @@
      "ur": "ہوٹل",
      "root": null,
      "tr": "al-funduqi",
-     "form": "noun · after preposition"
+     "form": "noun · after preposition",
+     "audio": null
     },
     {
      "w": "أَيْنَ",
@@ -299,7 +319,8 @@
      "ur": "کہاں",
      "root": null,
      "tr": "ayna",
-     "form": "question word"
+     "form": "question word",
+     "audio": "audio/w/016.mp3"
     },
     {
      "w": "أَجِدُ",
@@ -311,7 +332,8 @@
      "ur": "مجھے ملے گا / میں پاؤں",
      "root": "و ج د",
      "tr": "ajidu",
-     "form": "present verb · I"
+     "form": "present verb · I",
+     "audio": null
     },
     {
      "w": "سَيَّارَةً",
@@ -323,7 +345,8 @@
      "ur": "ایک گاڑی",
      "root": "س ي ر",
      "tr": "sayyāratan",
-     "form": "noun · object"
+     "form": "noun · object",
+     "audio": null
     },
     {
      "w": "لِلزِّيَارَةِ؟",
@@ -335,7 +358,8 @@
      "ur": "زیارت کے لیے",
      "root": "ز و ر",
      "tr": "liz-ziyārati",
-     "form": "for + noun"
+     "form": "for + noun",
+     "audio": null
     }
    ]
   },
@@ -355,7 +379,8 @@
      "ur": "کہا",
      "root": "ق و ل",
      "tr": "qāla",
-     "form": "past verb · he"
+     "form": "past verb · he",
+     "audio": "audio/w/062.mp3"
     },
     {
      "w": "الْمُوَظَّفُ:",
@@ -367,7 +392,8 @@
      "ur": "ملازم",
      "root": "و ظ ف",
      "tr": "al-muwaẓẓafu",
-     "form": "noun · subject"
+     "form": "noun · subject",
+     "audio": null
     },
     {
      "w": "السَّيَّارَاتُ",
@@ -379,7 +405,8 @@
      "ur": "گاڑیاں",
      "root": "س ي ر",
      "tr": "as-sayyārātu",
-     "form": "noun (pl.) · subject"
+     "form": "noun (pl.) · subject",
+     "audio": null
     },
     {
      "w": "أَمَامَ",
@@ -391,7 +418,8 @@
      "ur": "کے سامنے",
      "root": "ء م م",
      "tr": "amāma",
-     "form": "place word"
+     "form": "place word",
+     "audio": "audio/w/413.mp3"
     },
     {
      "w": "الْفُنْدُقِ،",
@@ -403,7 +431,8 @@
      "ur": "ہوٹل",
      "root": null,
      "tr": "al-funduqi",
-     "form": "noun · after preposition"
+     "form": "noun · after preposition",
+     "audio": null
     },
     {
      "w": "عِنْدَ",
@@ -415,7 +444,8 @@
      "ur": "کے پاس",
      "root": "ع ن د",
      "tr": "ʿinda",
-     "form": "place word"
+     "form": "place word",
+     "audio": null
     },
     {
      "w": "الْبَابِ.",
@@ -427,7 +457,8 @@
      "ur": "دروازہ",
      "root": "ب و ب",
      "tr": "al-bābi",
-     "form": "noun · second of a pair"
+     "form": "noun · second of a pair",
+     "audio": null
     }
    ]
   },
@@ -447,7 +478,8 @@
      "ur": "کہا",
      "root": "ق و ل",
      "tr": "qāla",
-     "form": "past verb · he"
+     "form": "past verb · he",
+     "audio": "audio/w/062.mp3"
     },
     {
      "w": "يُوسُفُ",
@@ -459,7 +491,8 @@
      "ur": "یوسف",
      "root": null,
      "tr": "yūsufu",
-     "form": "name · subject"
+     "form": "name · subject",
+     "audio": null
     },
     {
      "w": "لِلسَّائِقِ:",
@@ -471,7 +504,8 @@
      "ur": "ڈرائیور سے",
      "root": "س و ق",
      "tr": "lis-sāʾiqi",
-     "form": "to + noun"
+     "form": "to + noun",
+     "audio": null
     },
     {
      "w": "أُرِيدُ",
@@ -483,7 +517,8 @@
      "ur": "میں چاہتا ہوں",
      "root": "ر و د",
      "tr": "urīdu",
-     "form": "present verb · I"
+     "form": "present verb · I",
+     "audio": null
     },
     {
      "w": "أَنْ",
@@ -495,7 +530,8 @@
      "ur": "کہ",
      "root": null,
      "tr": "an",
-     "form": "linking word before a verb"
+     "form": "linking word before a verb",
+     "audio": "audio/w/033.mp3"
     },
     {
      "w": "أَذْهَبَ",
@@ -507,7 +543,8 @@
      "ur": "میں جاؤں",
      "root": "ذ ه ب",
      "tr": "adhhaba",
-     "form": "present verb · I, after أَنْ"
+     "form": "present verb · I, after أَنْ",
+     "audio": null
     },
     {
      "w": "إِلَى",
@@ -519,7 +556,8 @@
      "ur": "کی طرف، تک",
      "root": null,
      "tr": "ilā",
-     "form": "preposition"
+     "form": "preposition",
+     "audio": "audio/w/028.mp3"
     },
     {
      "w": "مَسْجِدِ",
@@ -531,7 +569,8 @@
      "ur": "مسجد",
      "root": "س ج د",
      "tr": "masjidi",
-     "form": "noun · first of a pair"
+     "form": "noun · first of a pair",
+     "audio": null
     },
     {
      "w": "قُبَاءَ،",
@@ -543,7 +582,8 @@
      "ur": "قبا",
      "root": null,
      "tr": "qubāʾa",
-     "form": "place name · second of a pair"
+     "form": "place name · second of a pair",
+     "audio": null
     },
     {
      "w": "ثُمَّ",
@@ -555,7 +595,8 @@
      "ur": "پھر",
      "root": null,
      "tr": "thumma",
-     "form": "linking word"
+     "form": "linking word",
+     "audio": "audio/w/187.mp3"
     },
     {
      "w": "إِلَى",
@@ -567,7 +608,8 @@
      "ur": "کی طرف، تک",
      "root": null,
      "tr": "ilā",
-     "form": "preposition"
+     "form": "preposition",
+     "audio": "audio/w/028.mp3"
     },
     {
      "w": "جَبَلِ",
@@ -579,7 +621,8 @@
      "ur": "پہاڑ",
      "root": "ج ب ل",
      "tr": "jabali",
-     "form": "noun · first of a pair"
+     "form": "noun · first of a pair",
+     "audio": null
     },
     {
      "w": "أُحُدٍ.",
@@ -591,7 +634,8 @@
      "ur": "اُحد",
      "root": null,
      "tr": "uḥudin",
-     "form": "place name · second of a pair"
+     "form": "place name · second of a pair",
+     "audio": null
     }
    ]
   },
@@ -611,7 +655,8 @@
      "ur": "پوچھا",
      "root": "س ء ل",
      "tr": "saʾala",
-     "form": "past verb · he"
+     "form": "past verb · he",
+     "audio": "audio/w/072.mp3"
     },
     {
      "w": "السَّائِقُ:",
@@ -623,7 +668,8 @@
      "ur": "ڈرائیور",
      "root": "س و ق",
      "tr": "as-sāʾiqu",
-     "form": "noun · subject"
+     "form": "noun · subject",
+     "audio": null
     },
     {
      "w": "هَلْ",
@@ -635,7 +681,8 @@
      "ur": "کیا",
      "root": null,
      "tr": "hal",
-     "form": "question word"
+     "form": "question word",
+     "audio": "audio/w/628.mp3"
     },
     {
      "w": "تُرِيدُ",
@@ -647,7 +694,8 @@
      "ur": "آپ چاہتے ہیں",
      "root": "ر و د",
      "tr": "turīdu",
-     "form": "present verb · you (m.)"
+     "form": "present verb · you (m.)",
+     "audio": null
     },
     {
      "w": "أَنْ",
@@ -659,7 +707,8 @@
      "ur": "کہ",
      "root": null,
      "tr": "an",
-     "form": "linking word before a verb"
+     "form": "linking word before a verb",
+     "audio": "audio/w/033.mp3"
     },
     {
      "w": "تَذْهَبَ",
@@ -671,7 +720,8 @@
      "ur": "آپ جائیں",
      "root": "ذ ه ب",
      "tr": "tadhhaba",
-     "form": "present verb · you (m.), after أَنْ"
+     "form": "present verb · you (m.), after أَنْ",
+     "audio": null
     },
     {
      "w": "إِلَى",
@@ -683,7 +733,8 @@
      "ur": "کی طرف، تک",
      "root": null,
      "tr": "ilā",
-     "form": "preposition"
+     "form": "preposition",
+     "audio": "audio/w/028.mp3"
     },
     {
      "w": "بَدْرٍ",
@@ -695,7 +746,8 @@
      "ur": "بدر",
      "root": null,
      "tr": "badrin",
-     "form": "place name · after preposition"
+     "form": "place name · after preposition",
+     "audio": null
     },
     {
      "w": "أَيْضًا؟",
@@ -707,7 +759,8 @@
      "ur": "بھی",
      "root": null,
      "tr": "ayḍan",
-     "form": "adverb"
+     "form": "adverb",
+     "audio": "audio/w/664.mp3"
     }
    ]
   },
@@ -727,7 +780,8 @@
      "ur": "کہا",
      "root": "ق و ل",
      "tr": "qāla",
-     "form": "past verb · he"
+     "form": "past verb · he",
+     "audio": "audio/w/062.mp3"
     },
     {
      "w": "يُوسُفُ:",
@@ -739,7 +793,8 @@
      "ur": "یوسف",
      "root": null,
      "tr": "yūsufu",
-     "form": "name · subject"
+     "form": "name · subject",
+     "audio": null
     },
     {
      "w": "لَا،",
@@ -751,7 +806,8 @@
      "ur": "نہیں",
      "root": null,
      "tr": "lā",
-     "form": "negative word"
+     "form": "negative word",
+     "audio": "audio/w/547.mp3"
     },
     {
      "w": "لَا",
@@ -763,7 +819,8 @@
      "ur": "نہیں",
      "root": null,
      "tr": "lā",
-     "form": "negative word"
+     "form": "negative word",
+     "audio": "audio/w/547.mp3"
     },
     {
      "w": "أُرِيدُ",
@@ -775,7 +832,8 @@
      "ur": "میں چاہتا ہوں",
      "root": "ر و د",
      "tr": "urīdu",
-     "form": "present verb · I"
+     "form": "present verb · I",
+     "audio": null
     },
     {
      "w": "أَنْ",
@@ -787,7 +845,8 @@
      "ur": "کہ",
      "root": null,
      "tr": "an",
-     "form": "linking word before a verb"
+     "form": "linking word before a verb",
+     "audio": "audio/w/033.mp3"
     },
     {
      "w": "أَذْهَبَ",
@@ -799,7 +858,8 @@
      "ur": "میں جاؤں",
      "root": "ذ ه ب",
      "tr": "adhhaba",
-     "form": "present verb · I, after أَنْ"
+     "form": "present verb · I, after أَنْ",
+     "audio": null
     },
     {
      "w": "إِلَى",
@@ -811,7 +871,8 @@
      "ur": "کی طرف، تک",
      "root": null,
      "tr": "ilā",
-     "form": "preposition"
+     "form": "preposition",
+     "audio": "audio/w/028.mp3"
     },
     {
      "w": "بَدْرٍ.",
@@ -823,7 +884,8 @@
      "ur": "بدر",
      "root": null,
      "tr": "badrin",
-     "form": "place name · after preposition"
+     "form": "place name · after preposition",
+     "audio": null
     },
     {
      "w": "الطَّرِيقُ",
@@ -835,7 +897,8 @@
      "ur": "راستہ",
      "root": "ط ر ق",
      "tr": "aṭ-ṭarīqu",
-     "form": "noun · subject"
+     "form": "noun · subject",
+     "audio": "audio/w/403.mp3"
     },
     {
      "w": "طَوِيلٌ.",
@@ -847,7 +910,8 @@
      "ur": "لمبا",
      "root": "ط و ل",
      "tr": "ṭawīlun",
-     "form": "adjective · what is said about it"
+     "form": "adjective · what is said about it",
+     "audio": "audio/w/405.mp3"
     }
    ]
   },
@@ -867,7 +931,8 @@
      "ur": "کہا",
      "root": "ق و ل",
      "tr": "qāla",
-     "form": "past verb · he"
+     "form": "past verb · he",
+     "audio": "audio/w/062.mp3"
     },
     {
      "w": "السَّائِقُ:",
@@ -879,7 +944,8 @@
      "ur": "ڈرائیور",
      "root": "س و ق",
      "tr": "as-sāʾiqu",
-     "form": "noun · subject"
+     "form": "noun · subject",
+     "audio": null
     },
     {
      "w": "طَيِّبٌ.",
@@ -891,7 +957,8 @@
      "ur": "ٹھیک ہے، اچھا",
      "root": "ط ي ب",
      "tr": "ṭayyibun",
-     "form": "answer word"
+     "form": "answer word",
+     "audio": null
     },
     {
      "w": "قُبَاءُ",
@@ -903,7 +970,8 @@
      "ur": "قبا",
      "root": null,
      "tr": "qubāʾu",
-     "form": "place name · subject"
+     "form": "place name · subject",
+     "audio": null
     },
     {
      "w": "وَأُحُدٌ",
@@ -915,7 +983,8 @@
      "ur": "اور اُحد",
      "root": null,
      "tr": "wa-uḥudun",
-     "form": "and + place name"
+     "form": "and + place name",
+     "audio": null
     },
     {
      "w": "بِمِئَةِ",
@@ -927,7 +996,8 @@
      "ur": "سو میں",
      "root": "م ء ي",
      "tr": "bi-miʾati",
-     "form": "for + number"
+     "form": "for + number",
+     "audio": null
     },
     {
      "w": "رِيَالٍ.",
@@ -939,7 +1009,8 @@
      "ur": "ریال",
      "root": null,
      "tr": "riyālin",
-     "form": "noun · counted thing"
+     "form": "noun · counted thing",
+     "audio": null
     }
    ]
   },
@@ -959,7 +1030,8 @@
      "ur": "کہا",
      "root": "ق و ل",
      "tr": "qāla",
-     "form": "past verb · he"
+     "form": "past verb · he",
+     "audio": "audio/w/062.mp3"
     },
     {
      "w": "يُوسُفُ:",
@@ -971,7 +1043,8 @@
      "ur": "یوسف",
      "root": null,
      "tr": "yūsufu",
-     "form": "name · subject"
+     "form": "name · subject",
+     "audio": null
     },
     {
      "w": "هٰذَا",
@@ -983,7 +1056,8 @@
      "ur": "یہ",
      "root": null,
      "tr": "hādhā",
-     "form": "pointing word (m.)"
+     "form": "pointing word (m.)",
+     "audio": "audio/w/269.mp3"
     },
     {
      "w": "كَثِيرٌ.",
@@ -995,7 +1069,8 @@
      "ur": "زیادہ",
      "root": "ك ث ر",
      "tr": "kathīrun",
-     "form": "adjective · what is said about it"
+     "form": "adjective · what is said about it",
+     "audio": "audio/w/240.mp3"
     },
     {
      "w": "هَلْ",
@@ -1007,7 +1082,8 @@
      "ur": "کیا",
      "root": null,
      "tr": "hal",
-     "form": "question word"
+     "form": "question word",
+     "audio": "audio/w/628.mp3"
     },
     {
      "w": "تَأْخُذُ",
@@ -1019,7 +1095,8 @@
      "ur": "آپ لیں گے",
      "root": "ء خ ذ",
      "tr": "taʾkhudhu",
-     "form": "present verb · you (m.)"
+     "form": "present verb · you (m.)",
+     "audio": null
     },
     {
      "w": "ثَمَانِينَ؟",
@@ -1031,7 +1108,8 @@
      "ur": "اسّی",
      "root": "ث م ن",
      "tr": "thamānīna",
-     "form": "number · object"
+     "form": "number · object",
+     "audio": null
     }
    ]
   },
@@ -1051,7 +1129,8 @@
      "ur": "ہنسا",
      "root": "ض ح ك",
      "tr": "ḍaḥika",
-     "form": "past verb · he"
+     "form": "past verb · he",
+     "audio": "audio/w/154.mp3"
     },
     {
      "w": "السَّائِقُ",
@@ -1063,7 +1142,8 @@
      "ur": "ڈرائیور",
      "root": "س و ق",
      "tr": "as-sāʾiqu",
-     "form": "noun · subject"
+     "form": "noun · subject",
+     "audio": null
     },
     {
      "w": "وَقَالَ:",
@@ -1075,7 +1155,8 @@
      "ur": "اور کہا",
      "root": "ق و ل",
      "tr": "wa-qāla",
-     "form": "and + past verb · he"
+     "form": "and + past verb · he",
+     "audio": "audio/w/226.mp3"
     },
     {
      "w": "طَيِّبٌ،",
@@ -1087,7 +1168,8 @@
      "ur": "ٹھیک ہے، اچھا",
      "root": "ط ي ب",
      "tr": "ṭayyibun",
-     "form": "answer word"
+     "form": "answer word",
+     "audio": null
     },
     {
      "w": "ثَمَانُونَ",
@@ -1099,7 +1181,8 @@
      "ur": "اسّی",
      "root": "ث م ن",
      "tr": "thamānūna",
-     "form": "number"
+     "form": "number",
+     "audio": null
     },
     {
      "w": "رِيَالًا.",
@@ -1111,7 +1194,8 @@
      "ur": "ریال",
      "root": null,
      "tr": "riyālan",
-     "form": "noun · counted thing"
+     "form": "noun · counted thing",
+     "audio": "audio/w/569.mp3"
     },
     {
      "w": "تَفَضَّلَا.",
@@ -1123,7 +1207,8 @@
      "ur": "تشریف لائیں (دو افراد سے)",
      "root": "ف ض ل",
      "tr": "tafaḍḍalā",
-     "form": "command · you two"
+     "form": "command · you two",
+     "audio": null
     }
    ]
   },
@@ -1143,7 +1228,8 @@
      "ur": "میں",
      "root": null,
      "tr": "fī",
-     "form": "preposition"
+     "form": "preposition",
+     "audio": "audio/w/026.mp3"
     },
     {
      "w": "الطَّرِيقِ",
@@ -1155,7 +1241,8 @@
      "ur": "راستہ",
      "root": "ط ر ق",
      "tr": "aṭ-ṭarīqi",
-     "form": "noun · after preposition"
+     "form": "noun · after preposition",
+     "audio": null
     },
     {
      "w": "سَأَلَ",
@@ -1167,7 +1254,8 @@
      "ur": "پوچھا",
      "root": "س ء ل",
      "tr": "saʾala",
-     "form": "past verb · he"
+     "form": "past verb · he",
+     "audio": "audio/w/072.mp3"
     },
     {
      "w": "الْأَبُ:",
@@ -1179,7 +1267,8 @@
      "ur": "ابو، والد",
      "root": "ء ب و",
      "tr": "al-abu",
-     "form": "noun · subject"
+     "form": "noun · subject",
+     "audio": "audio/w/257.mp3"
     },
     {
      "w": "كَمْ",
@@ -1191,7 +1280,8 @@
      "ur": "کتنے؟",
      "root": null,
      "tr": "kam",
-     "form": "question word"
+     "form": "question word",
+     "audio": "audio/w/022.mp3"
     },
     {
      "w": "دَقِيقَةً",
@@ -1203,7 +1293,8 @@
      "ur": "منٹ",
      "root": "د ق ق",
      "tr": "daqīqatan",
-     "form": "noun · after كَمْ"
+     "form": "noun · after كَمْ",
+     "audio": null
     },
     {
      "w": "إِلَى",
@@ -1215,7 +1306,8 @@
      "ur": "کی طرف، تک",
      "root": null,
      "tr": "ilā",
-     "form": "preposition"
+     "form": "preposition",
+     "audio": "audio/w/028.mp3"
     },
     {
      "w": "مَسْجِدِ",
@@ -1227,7 +1319,8 @@
      "ur": "مسجد",
      "root": "س ج د",
      "tr": "masjidi",
-     "form": "noun · first of a pair"
+     "form": "noun · first of a pair",
+     "audio": null
     },
     {
      "w": "قُبَاءَ؟",
@@ -1239,7 +1332,8 @@
      "ur": "قبا",
      "root": null,
      "tr": "qubāʾa",
-     "form": "place name · second of a pair"
+     "form": "place name · second of a pair",
+     "audio": null
     }
    ]
   },
@@ -1259,7 +1353,8 @@
      "ur": "کہا",
      "root": "ق و ل",
      "tr": "qāla",
-     "form": "past verb · he"
+     "form": "past verb · he",
+     "audio": "audio/w/062.mp3"
     },
     {
      "w": "السَّائِقُ:",
@@ -1271,7 +1366,8 @@
      "ur": "ڈرائیور",
      "root": "س و ق",
      "tr": "as-sāʾiqu",
-     "form": "noun · subject"
+     "form": "noun · subject",
+     "audio": null
     },
     {
      "w": "عَشْرُ",
@@ -1283,7 +1379,8 @@
      "ur": "دس",
      "root": "ع ش ر",
      "tr": "ʿashru",
-     "form": "number"
+     "form": "number",
+     "audio": null
     },
     {
      "w": "دَقَائِقَ",
@@ -1295,7 +1392,8 @@
      "ur": "منٹ (جمع)",
      "root": "د ق ق",
      "tr": "daqāʾiqa",
-     "form": "noun (pl.) · counted thing"
+     "form": "noun (pl.) · counted thing",
+     "audio": null
     },
     {
      "w": "فَقَطْ.",
@@ -1307,7 +1405,8 @@
      "ur": "صرف",
      "root": null,
      "tr": "faqaṭ",
-     "form": "adverb"
+     "form": "adverb",
+     "audio": null
     }
    ]
   },
@@ -1327,7 +1426,8 @@
      "ur": "میں",
      "root": null,
      "tr": "fī",
-     "form": "preposition"
+     "form": "preposition",
+     "audio": "audio/w/026.mp3"
     },
     {
      "w": "مَسْجِدِ",
@@ -1339,7 +1439,8 @@
      "ur": "مسجد",
      "root": "س ج د",
      "tr": "masjidi",
-     "form": "noun · first of a pair"
+     "form": "noun · first of a pair",
+     "audio": null
     },
     {
      "w": "قُبَاءَ",
@@ -1351,7 +1452,8 @@
      "ur": "قبا",
      "root": null,
      "tr": "qubāʾa",
-     "form": "place name · second of a pair"
+     "form": "place name · second of a pair",
+     "audio": null
     },
     {
      "w": "صَلَّيَا",
@@ -1363,7 +1465,8 @@
      "ur": "ان دونوں نے نماز پڑھی",
      "root": "ص ل و",
      "tr": "ṣallayā",
-     "form": "past verb · they two"
+     "form": "past verb · they two",
+     "audio": null
     },
     {
      "w": "رَكْعَتَيْنِ.",
@@ -1375,7 +1478,8 @@
      "ur": "دو رکعتیں",
      "root": "ر ك ع",
      "tr": "rakʿatayni",
-     "form": "noun · dual, object"
+     "form": "noun · dual, object",
+     "audio": null
     }
    ]
   },
@@ -1395,7 +1499,8 @@
      "ur": "پھر",
      "root": null,
      "tr": "thumma",
-     "form": "linking word"
+     "form": "linking word",
+     "audio": "audio/w/187.mp3"
     },
     {
      "w": "ذَهَبَا",
@@ -1407,7 +1512,8 @@
      "ur": "وہ دونوں گئے",
      "root": "ذ ه ب",
      "tr": "dhahabā",
-     "form": "past verb · they two"
+     "form": "past verb · they two",
+     "audio": null
     },
     {
      "w": "إِلَى",
@@ -1419,7 +1525,8 @@
      "ur": "کی طرف، تک",
      "root": null,
      "tr": "ilā",
-     "form": "preposition"
+     "form": "preposition",
+     "audio": "audio/w/028.mp3"
     },
     {
      "w": "جَبَلِ",
@@ -1431,7 +1538,8 @@
      "ur": "پہاڑ",
      "root": "ج ب ل",
      "tr": "jabali",
-     "form": "noun · first of a pair"
+     "form": "noun · first of a pair",
+     "audio": null
     },
     {
      "w": "أُحُدٍ،",
@@ -1443,7 +1551,8 @@
      "ur": "اُحد",
      "root": null,
      "tr": "uḥudin",
-     "form": "place name · second of a pair"
+     "form": "place name · second of a pair",
+     "audio": null
     },
     {
      "w": "وَزَارَا",
@@ -1455,7 +1564,8 @@
      "ur": "اور ان دونوں نے زیارت کی",
      "root": "ز و ر",
      "tr": "wa-zārā",
-     "form": "and + past verb · they two"
+     "form": "and + past verb · they two",
+     "audio": null
     },
     {
      "w": "مَقْبَرَةَ",
@@ -1467,7 +1577,8 @@
      "ur": "قبرستان",
      "root": "ق ب ر",
      "tr": "maqbarata",
-     "form": "noun · object, first of a pair"
+     "form": "noun · object, first of a pair",
+     "audio": null
     },
     {
      "w": "الشُّهَدَاءِ.",
@@ -1479,7 +1590,8 @@
      "ur": "شہداء",
      "root": "ش ه د",
      "tr": "ash-shuhadāʾi",
-     "form": "noun (pl.) · second of a pair"
+     "form": "noun (pl.) · second of a pair",
+     "audio": null
     }
    ]
   },
@@ -1499,7 +1611,8 @@
      "ur": "کہا",
      "root": "ق و ل",
      "tr": "qāla",
-     "form": "past verb · he"
+     "form": "past verb · he",
+     "audio": "audio/w/062.mp3"
     },
     {
      "w": "يُوسُفُ",
@@ -1511,7 +1624,8 @@
      "ur": "یوسف",
      "root": null,
      "tr": "yūsufu",
-     "form": "name · subject"
+     "form": "name · subject",
+     "audio": null
     },
     {
      "w": "لِلسَّائِقِ:",
@@ -1523,7 +1637,8 @@
      "ur": "ڈرائیور سے",
      "root": "س و ق",
      "tr": "lis-sāʾiqi",
-     "form": "to + noun"
+     "form": "to + noun",
+     "audio": null
     },
     {
      "w": "اِنْتَظِرْنَا",
@@ -1535,7 +1650,8 @@
      "ur": "ہمارا انتظار کریں",
      "root": "ن ظ ر",
      "tr": "intaẓirnā",
-     "form": "command · you (m.) + us"
+     "form": "command · you (m.) + us",
+     "audio": null
     },
     {
      "w": "هُنَا",
@@ -1547,7 +1663,8 @@
      "ur": "یہاں",
      "root": null,
      "tr": "hunā",
-     "form": "place word"
+     "form": "place word",
+     "audio": "audio/w/485.mp3"
     },
     {
      "w": "مِنْ",
@@ -1559,7 +1676,8 @@
      "ur": "سے",
      "root": null,
      "tr": "min",
-     "form": "preposition"
+     "form": "preposition",
+     "audio": "audio/w/607.mp3"
     },
     {
      "w": "فَضْلِكَ.",
@@ -1571,7 +1689,8 @@
      "ur": "آپ کی مہربانی",
      "root": "ف ض ل",
      "tr": "faḍlika",
-     "form": "noun + your (m.) · after preposition"
+     "form": "noun + your (m.) · after preposition",
+     "audio": null
     }
    ]
   },
@@ -1591,7 +1710,8 @@
      "ur": "کہا",
      "root": "ق و ل",
      "tr": "qāla",
-     "form": "past verb · he"
+     "form": "past verb · he",
+     "audio": "audio/w/062.mp3"
     },
     {
      "w": "السَّائِقُ:",
@@ -1603,7 +1723,8 @@
      "ur": "ڈرائیور",
      "root": "س و ق",
      "tr": "as-sāʾiqu",
-     "form": "noun · subject"
+     "form": "noun · subject",
+     "audio": null
     },
     {
      "w": "لَا",
@@ -1615,7 +1736,8 @@
      "ur": "نہیں",
      "root": null,
      "tr": "lā",
-     "form": "negative word"
+     "form": "negative word",
+     "audio": "audio/w/547.mp3"
     },
     {
      "w": "مُشْكِلَةَ.",
@@ -1627,7 +1749,8 @@
      "ur": "مسئلہ",
      "root": "ش ك ل",
      "tr": "mushkilata",
-     "form": "noun · after لَا"
+     "form": "noun · after لَا",
+     "audio": null
     },
     {
      "w": "أَنَا",
@@ -1639,7 +1762,8 @@
      "ur": "میں",
      "root": null,
      "tr": "anā",
-     "form": "pronoun"
+     "form": "pronoun",
+     "audio": "audio/w/300.mp3"
     },
     {
      "w": "هُنَا.",
@@ -1651,7 +1775,8 @@
      "ur": "یہاں",
      "root": null,
      "tr": "hunā",
-     "form": "place word"
+     "form": "place word",
+     "audio": "audio/w/485.mp3"
     }
    ]
   },
@@ -1671,7 +1796,8 @@
      "ur": "کے بعد",
      "root": null,
      "tr": "baʿda",
-     "form": "time word"
+     "form": "time word",
+     "audio": "audio/w/030.mp3"
     },
     {
      "w": "الزِّيَارَةِ",
@@ -1683,7 +1809,8 @@
      "ur": "زیارت",
      "root": "ز و ر",
      "tr": "az-ziyārati",
-     "form": "noun · after بَعْدَ"
+     "form": "noun · after بَعْدَ",
+     "audio": null
     },
     {
      "w": "رَجَعَا",
@@ -1695,7 +1822,8 @@
      "ur": "وہ دونوں واپس آئے",
      "root": "ر ج ع",
      "tr": "rajaʿā",
-     "form": "past verb · they two"
+     "form": "past verb · they two",
+     "audio": null
     },
     {
      "w": "إِلَى",
@@ -1707,7 +1835,8 @@
      "ur": "کی طرف، تک",
      "root": null,
      "tr": "ilā",
-     "form": "preposition"
+     "form": "preposition",
+     "audio": "audio/w/028.mp3"
     },
     {
      "w": "الْفُنْدُقِ",
@@ -1719,7 +1848,8 @@
      "ur": "ہوٹل",
      "root": null,
      "tr": "al-funduqi",
-     "form": "noun · after preposition"
+     "form": "noun · after preposition",
+     "audio": null
     },
     {
      "w": "قَبْلَ",
@@ -1731,7 +1861,8 @@
      "ur": "سے پہلے",
      "root": null,
      "tr": "qabla",
-     "form": "time word"
+     "form": "time word",
+     "audio": "audio/w/581.mp3"
     },
     {
      "w": "صَلَاةِ",
@@ -1743,7 +1874,8 @@
      "ur": "نماز",
      "root": "ص ل و",
      "tr": "ṣalāti",
-     "form": "noun · first of a pair"
+     "form": "noun · first of a pair",
+     "audio": null
     },
     {
      "w": "الظُّهْرِ.",
@@ -1755,7 +1887,8 @@
      "ur": "ظہر",
      "root": "ظ ه ر",
      "tr": "aẓ-ẓuhri",
-     "form": "noun · second of a pair"
+     "form": "noun · second of a pair",
+     "audio": null
     }
    ]
   },
@@ -1775,7 +1908,8 @@
      "ur": "کہا",
      "root": "ق و ل",
      "tr": "qāla",
-     "form": "past verb · he"
+     "form": "past verb · he",
+     "audio": "audio/w/062.mp3"
     },
     {
      "w": "يُوسُفُ:",
@@ -1787,7 +1921,8 @@
      "ur": "یوسف",
      "root": null,
      "tr": "yūsufu",
-     "form": "name · subject"
+     "form": "name · subject",
+     "audio": null
     },
     {
      "w": "شُكْرًا",
@@ -1799,7 +1934,8 @@
      "ur": "شکریہ",
      "root": "ش ك ر",
      "tr": "shukran",
-     "form": "thanking word"
+     "form": "thanking word",
+     "audio": "audio/w/169.mp3"
     },
     {
      "w": "لَكَ.",
@@ -1811,7 +1947,8 @@
      "ur": "آپ کا / آپ کے لیے",
      "root": null,
      "tr": "laka",
-     "form": "preposition + you (m.)"
+     "form": "preposition + you (m.)",
+     "audio": "audio/w/171.mp3"
     },
     {
      "w": "تَفَضَّلْ،",
@@ -1823,7 +1960,8 @@
      "ur": "تشریف رکھیں، لیجیے",
      "root": "ف ض ل",
      "tr": "tafaḍḍal",
-     "form": "command · you (m.)"
+     "form": "command · you (m.)",
+     "audio": null
     },
     {
      "w": "هٰذِهِ",
@@ -1835,7 +1973,8 @@
      "ur": "یہ (مؤنث)",
      "root": null,
      "tr": "hādhihi",
-     "form": "pointing word (f.)"
+     "form": "pointing word (f.)",
+     "audio": null
     },
     {
      "w": "ثَمَانُونَ",
@@ -1847,7 +1986,8 @@
      "ur": "اسّی",
      "root": "ث م ن",
      "tr": "thamānūna",
-     "form": "number"
+     "form": "number",
+     "audio": null
     },
     {
      "w": "رِيَالًا.",
@@ -1859,7 +1999,8 @@
      "ur": "ریال",
      "root": null,
      "tr": "riyālan",
-     "form": "noun · counted thing"
+     "form": "noun · counted thing",
+     "audio": "audio/w/569.mp3"
     }
    ]
   },
@@ -1879,7 +2020,8 @@
      "ur": "کہا",
      "root": "ق و ل",
      "tr": "qāla",
-     "form": "past verb · he"
+     "form": "past verb · he",
+     "audio": "audio/w/062.mp3"
     },
     {
      "w": "السَّائِقُ:",
@@ -1891,7 +2033,8 @@
      "ur": "ڈرائیور",
      "root": "س و ق",
      "tr": "as-sāʾiqu",
-     "form": "noun · subject"
+     "form": "noun · subject",
+     "audio": null
     },
     {
      "w": "بَارَكَ",
@@ -1903,7 +2046,8 @@
      "ur": "برکت دے",
      "root": "ب ر ك",
      "tr": "bāraka",
-     "form": "past verb as a prayer"
+     "form": "past verb as a prayer",
+     "audio": null
     },
     {
      "w": "اللّٰهُ",
@@ -1915,7 +2059,8 @@
      "ur": "اللہ",
      "root": null,
      "tr": "allāhu",
-     "form": "the name of Allah · subject"
+     "form": "the name of Allah · subject",
+     "audio": null
     },
     {
      "w": "فِيكَ.",
@@ -1927,7 +2072,8 @@
      "ur": "آپ میں",
      "root": null,
      "tr": "fīka",
-     "form": "preposition + you (m.)"
+     "form": "preposition + you (m.)",
+     "audio": null
     },
     {
      "w": "فِي",
@@ -1939,7 +2085,8 @@
      "ur": "میں",
      "root": null,
      "tr": "fī",
-     "form": "preposition"
+     "form": "preposition",
+     "audio": "audio/w/026.mp3"
     },
     {
      "w": "أَمَانِ",
@@ -1951,7 +2098,8 @@
      "ur": "امان، حفاظت",
      "root": "ء م ن",
      "tr": "amāni",
-     "form": "noun · first of a pair"
+     "form": "noun · first of a pair",
+     "audio": null
     },
     {
      "w": "اللّٰهِ.",
@@ -1963,7 +2111,8 @@
      "ur": "اللہ",
      "root": null,
      "tr": "allāhi",
-     "form": "the name of Allah · second of a pair"
+     "form": "the name of Allah · second of a pair",
+     "audio": null
     }
    ]
   }
@@ -2109,7 +2258,8 @@
      "ur": "کیسے",
      "root": null,
      "tr": "kayfa",
-     "form": "question word"
+     "form": "question word",
+     "audio": "audio/w/017.mp3"
     },
     {
      "w": "سَافَرَا",
@@ -2121,7 +2271,8 @@
      "ur": "ان دونوں نے سفر کیا",
      "root": "س ف ر",
      "tr": "sāfarā",
-     "form": "past verb · they two"
+     "form": "past verb · they two",
+     "audio": null
     },
     {
      "w": "إِلَى",
@@ -2133,7 +2284,8 @@
      "ur": "کی طرف، تک",
      "root": null,
      "tr": "ilā",
-     "form": "preposition"
+     "form": "preposition",
+     "audio": "audio/w/028.mp3"
     },
     {
      "w": "الْمَدِينَةِ؟",
@@ -2145,7 +2297,8 @@
      "ur": "مدینہ",
      "root": "م د ن",
      "tr": "al-madīnati",
-     "form": "place name · after preposition"
+     "form": "place name · after preposition",
+     "audio": null
     }
    ],
    "clip": "audio/q-s8.mp3",
@@ -2173,7 +2326,8 @@
      "ur": "کہاں",
      "root": null,
      "tr": "ayna",
-     "form": "question word"
+     "form": "question word",
+     "audio": "audio/w/016.mp3"
     },
     {
      "w": "السَّيَّارَاتُ؟",
@@ -2185,7 +2339,8 @@
      "ur": "گاڑیاں",
      "root": "س ي ر",
      "tr": "as-sayyārātu",
-     "form": "noun (pl.) · subject"
+     "form": "noun (pl.) · subject",
+     "audio": null
     }
    ],
    "clip": "audio/q-s8.mp3",
@@ -2213,7 +2368,8 @@
      "ur": "کی طرف، تک",
      "root": null,
      "tr": "ilā",
-     "form": "preposition"
+     "form": "preposition",
+     "audio": "audio/w/028.mp3"
     },
     {
      "w": "أَيْنَ",
@@ -2225,7 +2381,8 @@
      "ur": "کہاں",
      "root": null,
      "tr": "ayna",
-     "form": "question word"
+     "form": "question word",
+     "audio": "audio/w/016.mp3"
     },
     {
      "w": "لَا",
@@ -2237,7 +2394,8 @@
      "ur": "نہیں",
      "root": null,
      "tr": "lā",
-     "form": "negative word"
+     "form": "negative word",
+     "audio": "audio/w/547.mp3"
     },
     {
      "w": "يُرِيدُ",
@@ -2249,7 +2407,8 @@
      "ur": "وہ چاہتا ہے",
      "root": "ر و د",
      "tr": "yurīdu",
-     "form": "present verb · he"
+     "form": "present verb · he",
+     "audio": null
     },
     {
      "w": "يُوسُفُ",
@@ -2261,7 +2420,8 @@
      "ur": "یوسف",
      "root": null,
      "tr": "yūsufu",
-     "form": "name · subject"
+     "form": "name · subject",
+     "audio": null
     },
     {
      "w": "أَنْ",
@@ -2273,7 +2433,8 @@
      "ur": "کہ",
      "root": null,
      "tr": "an",
-     "form": "linking word before a verb"
+     "form": "linking word before a verb",
+     "audio": "audio/w/033.mp3"
     },
     {
      "w": "يَذْهَبَ؟",
@@ -2285,7 +2446,8 @@
      "ur": "وہ جائے",
      "root": "ذ ه ب",
      "tr": "yadhhaba",
-     "form": "present verb · he, after أَنْ"
+     "form": "present verb · he, after أَنْ",
+     "audio": null
     }
    ],
    "clip": "audio/q-s8.mp3",
@@ -2313,7 +2475,8 @@
      "ur": "کتنے؟",
      "root": null,
      "tr": "kam",
-     "form": "question word"
+     "form": "question word",
+     "audio": "audio/w/022.mp3"
     },
     {
      "w": "دَفَعَ",
@@ -2325,7 +2488,8 @@
      "ur": "ادا کیا",
      "root": "د ف ع",
      "tr": "dafaʿa",
-     "form": "past verb · he"
+     "form": "past verb · he",
+     "audio": null
     },
     {
      "w": "يُوسُفُ",
@@ -2337,7 +2501,8 @@
      "ur": "یوسف",
      "root": null,
      "tr": "yūsufu",
-     "form": "name · subject"
+     "form": "name · subject",
+     "audio": null
     },
     {
      "w": "لِلسَّائِقِ؟",
@@ -2349,7 +2514,8 @@
      "ur": "ڈرائیور سے",
      "root": "س و ق",
      "tr": "lis-sāʾiqi",
-     "form": "to + noun"
+     "form": "to + noun",
+     "audio": null
     }
    ],
    "clip": "audio/q-s8.mp3",
@@ -2377,7 +2543,8 @@
      "ur": "کیا",
      "root": null,
      "tr": "mādhā",
-     "form": "question word"
+     "form": "question word",
+     "audio": "audio/w/018.mp3"
     },
     {
      "w": "فَعَلَا",
@@ -2389,7 +2556,8 @@
      "ur": "ان دونوں نے کیا",
      "root": "ف ع ل",
      "tr": "faʿalā",
-     "form": "past verb · they two"
+     "form": "past verb · they two",
+     "audio": "audio/w/045.mp3"
     },
     {
      "w": "فِي",
@@ -2401,7 +2569,8 @@
      "ur": "میں",
      "root": null,
      "tr": "fī",
-     "form": "preposition"
+     "form": "preposition",
+     "audio": "audio/w/026.mp3"
     },
     {
      "w": "مَسْجِدِ",
@@ -2413,7 +2582,8 @@
      "ur": "مسجد",
      "root": "س ج د",
      "tr": "masjidi",
-     "form": "noun · first of a pair"
+     "form": "noun · first of a pair",
+     "audio": null
     },
     {
      "w": "قُبَاءَ؟",
@@ -2425,7 +2595,8 @@
      "ur": "قبا",
      "root": null,
      "tr": "qubāʾa",
-     "form": "place name · second of a pair"
+     "form": "place name · second of a pair",
+     "audio": null
     }
    ],
    "clip": "audio/q-s8.mp3",

@@ -83,12 +83,14 @@ function StoryView({ story }: { story: Story }) {
 
   const cycleRep = () => {
     const at = REPS.indexOf(s.rep);
-    setSettings({ rep: REPS[(at + 1) % REPS.length] });
-    if (p.busy) setTimeout(() => p.playFrom(k), 0); // take effect on the sentence being read now
+    const nextRep = REPS[(at + 1) % REPS.length];
+    setSettings({ rep: nextRep });
+    p.updateRepeat(nextRep);
   };
 
   const sceneStarts = new Map(story.scenes.map((sc) => [sc.fromLine, sc]));
-  const barH = 74 + insets.bottom + (mic ? 92 : 0);
+  const progressPct = `${Math.round(((k + 1) / Math.max(1, story.lines.length)) * 100)}%` as const;
+  const barH = 114 + insets.bottom + (mic ? 90 : 0);
 
   return (
     <View style={{ flex: 1, backgroundColor: c.background }}>
@@ -123,12 +125,13 @@ function StoryView({ story }: { story: Story }) {
                   <View style={{ flexDirection: 'row', alignItems: 'center', gap: Spacing.sm }}>
                     <Text style={{ fontFamily: Fonts.uiBold, fontSize: 12, color: c.textSecondary }}>{i + 1}</Text>
                     <View style={{ flex: 1 }} />
+                    {on && p.urPlaying ? <Text style={{ fontFamily: Fonts.uiBold, fontSize: 12, color: c.brand }}>Urdu meaning</Text> : null}
                     {on && p.turn ? <Text style={{ fontFamily: Fonts.uiBold, fontSize: 12, color: c.accent }}>Your turn — say it</Text> : null}
                     <Ionicons name={on && p.busy ? 'volume-high' : 'play-circle-outline'} size={20} color={c.brand} />
                   </View>
                   <Sentence words={l.words} size={26} activeWord={on ? p.word : -1} onWord={(w) => openWord(i, w)} />
                   {s.showEn ? <T kind="muted">{l.en}</T> : null}
-                  {s.showUr && l.ur ? <Ur>{l.ur}</Ur> : null}
+                  {s.showUr && l.ur ? <Ur style={on && p.urPlaying ? { color: c.brand } : undefined}>{l.ur}</Ur> : null}
                 </Pressable>
               </View>
             );
@@ -143,34 +146,56 @@ function StoryView({ story }: { story: Story }) {
           <Card style={{ gap: Spacing.md, paddingVertical: Spacing.xl }}>
             <Sentence words={line.words} size={34} activeWord={p.word} onWord={(w) => openWord(k, w)} center />
             {s.showEn ? <T style={{ textAlign: 'center' }}>{line.en}</T> : null}
-            {s.showUr && line.ur ? <Ur size={19} style={{ textAlign: 'center' }}>{line.ur}</Ur> : null}
+            {s.showUr && line.ur ? <Ur size={19} style={[{ textAlign: 'center' }, p.urPlaying ? { color: c.brand } : undefined]}>{line.ur}</Ur> : null}
+            {p.urPlaying ? <T style={{ textAlign: 'center', color: c.brand, fontFamily: Fonts.uiBold }}>Urdu meaning</T> : null}
             {p.turn ? <T style={{ textAlign: 'center', color: c.accent, fontFamily: Fonts.uiBold }}>Your turn — say it</T> : null}
           </Card>
-          {k === story.lines.length - 1 && !p.busy ? <StoryEnd story={story} /> : null}
+          {k === story.lines.length - 1 ? <StoryEnd story={story} /> : null}
         </ScrollView>
       )}
 
-      {/* the controls, always under the thumb */}
-      <View style={{ position: 'absolute', left: 0, right: 0, bottom: 0, paddingBottom: insets.bottom + Spacing.sm, paddingTop: Spacing.sm,
-        paddingHorizontal: Spacing.lg, backgroundColor: c.card, borderTopWidth: 1, borderColor: c.line, gap: Spacing.sm, ...shadow }}>
-        {mic ? <RecordCompare lineKey={`${story.id}:${k}`} onNarrator={() => p.playOne(k)} beforeRecord={p.stop} /> : null}
-        <View style={{ flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', maxWidth: MaxContentWidth, width: '100%', alignSelf: 'center' }}>
-          <BarButton icon="mic" label="Record" on={mic} onPress={() => setMic((m) => !m)} />
-          <BarButton icon="repeat" label={s.rep === 1 ? 'Repeat' : s.rep === 0 ? 'Repeat ∞' : `Repeat ${s.rep}×`} on={s.rep !== 1} onPress={cycleRep} />
-          <BarButton icon="play-skip-back" label="Back" onPress={() => p.step(-1)} />
-          <Pressable accessibilityRole="button" accessibilityLabel={p.busy ? 'Pause' : 'Play'} onPress={p.toggle}
-            style={({ pressed }) => [{ width: 60, height: 60, borderRadius: 30, backgroundColor: c.brand, alignItems: 'center', justifyContent: 'center' }, pressed && { opacity: 0.85 }]}>
-            {!p.loaded && p.busy ? <ActivityIndicator color={c.onBrand} /> : <Ionicons name={p.busy ? 'pause' : 'play'} size={28} color={c.onBrand} style={{ marginLeft: p.busy ? 0 : 3 }} />}
-          </Pressable>
-          <BarButton icon="play-skip-forward" label="Next" onPress={() => p.step(1)} />
-          <BarButton icon={s.showWords ? 'text' : 'text-outline'} label="Meanings" on={s.showWords} onPress={() => setSettings({ showWords: !s.showWords })} />
-          <BarButton icon="options" label="Settings" onPress={() => setSheet(true)} />
+      {/* slim progress bar + quick toggles + 5 spacious transport controls */}
+      <View style={{ position: 'absolute', left: 0, right: 0, bottom: 0, backgroundColor: c.card, borderTopWidth: 1, borderColor: c.line, ...shadow }}>
+        <View style={{ height: 3, backgroundColor: c.line, width: '100%' }}>
+          <View style={{ height: 3, width: progressPct, backgroundColor: c.brand }} />
+        </View>
+        <View style={{ paddingBottom: Math.max(insets.bottom, Spacing.sm), paddingTop: Spacing.sm, paddingHorizontal: Spacing.lg, gap: Spacing.sm, maxWidth: MaxContentWidth, width: '100%', alignSelf: 'center' }}>
+          {mic ? <RecordCompare lineKey={`${story.id}:${k}`} onNarrator={() => p.playOne(k)} beforeRecord={p.stop} /> : null}
+          <View style={{ flexDirection: 'row', alignItems: 'center', justifyContent: 'center', gap: Spacing.sm }}>
+            <QuickPill icon="repeat" label={s.rep === 1 ? 'Repeat' : s.rep === 0 ? 'Repeat ∞' : `${s.rep}×`} on={s.rep !== 1} onPress={cycleRep} />
+            <QuickPill icon={s.showWords ? 'text' : 'text-outline'} label="Meanings" on={s.showWords} onPress={() => setSettings({ showWords: !s.showWords })} />
+            {p.hasUrdu ? (
+              <QuickPill icon={s.urVoice ? 'volume-high' : 'volume-mute-outline'} label="Urdu voice" on={s.urVoice} onPress={() => setSettings({ urVoice: !s.urVoice })} />
+            ) : null}
+          </View>
+          <View style={{ flexDirection: 'row', alignItems: 'center', justifyContent: 'space-around' }}>
+            <BarButton icon={mic ? 'mic' : 'mic-outline'} label="Record" on={mic} onPress={() => setMic((m) => !m)} />
+            <BarButton icon="play-skip-back" label="Back" onPress={() => p.step(-1)} />
+            <Pressable accessibilityRole="button" accessibilityLabel={p.busy ? 'Pause' : 'Play'} onPress={p.toggle}
+              style={({ pressed }) => [{ width: 60, height: 60, borderRadius: 30, backgroundColor: c.brand, alignItems: 'center', justifyContent: 'center', ...shadow }, pressed && { opacity: 0.85, transform: [{ scale: 0.96 }] }]}>
+              {!p.loaded && p.busy ? <ActivityIndicator color={c.onBrand} /> : <Ionicons name={p.busy ? 'pause' : 'play'} size={28} color={c.onBrand} style={{ marginLeft: p.busy ? 0 : 3 }} />}
+            </Pressable>
+            <BarButton icon="play-skip-forward" label="Next" onPress={() => p.step(1)} />
+            <BarButton icon="options-outline" label="Options" onPress={() => setSheet(true)} />
+          </View>
         </View>
       </View>
 
-      <StorySettings open={sheet} onClose={() => setSheet(false)} onSpeed={p.applyRate} />
+      <StorySettings open={sheet} onClose={() => setSheet(false)} onSpeed={p.applyRate} hasUrdu={p.hasUrdu} />
       <WordSheet ctx={word} onClose={() => setWord(null)} onHearSentence={() => { const at = p.current; setWord(null); p.playOne(Math.max(0, at)); }} />
     </View>
+  );
+}
+
+function QuickPill({ icon, label, onPress, on }: { icon: keyof typeof Ionicons.glyphMap; label: string; onPress: () => void; on?: boolean }) {
+  const c = useTheme();
+  return (
+    <Pressable accessibilityRole="button" accessibilityLabel={label} accessibilityState={{ selected: !!on }} onPress={onPress}
+      style={({ pressed }) => [{ flexDirection: 'row', alignItems: 'center', gap: 5, paddingHorizontal: 12, paddingVertical: 6, borderRadius: Radius.pill,
+        backgroundColor: on ? c.brandSoft : c.cardAlt, borderWidth: 1, borderColor: on ? c.brand : c.line }, pressed && { opacity: 0.75 }]}>
+      <Ionicons name={icon} size={14} color={on ? c.brand : c.textSecondary} />
+      <Text numberOfLines={1} style={{ fontFamily: on ? Fonts.uiBold : Fonts.ui, fontSize: 12, color: on ? c.brand : c.textSecondary }}>{label}</Text>
+    </Pressable>
   );
 }
 
@@ -178,10 +203,10 @@ function BarButton({ icon, label, onPress, on }: { icon: keyof typeof Ionicons.g
   const c = useTheme();
   return (
     <Pressable accessibilityRole="button" accessibilityLabel={label} accessibilityState={{ selected: !!on }} onPress={onPress} hitSlop={4}
-      style={({ pressed }) => [{ alignItems: 'center', justifyContent: 'center', minWidth: 44, minHeight: 48, borderRadius: Radius.sm, paddingHorizontal: 2,
+      style={({ pressed }) => [{ alignItems: 'center', justifyContent: 'center', minWidth: 54, minHeight: 48, borderRadius: Radius.sm, paddingHorizontal: 4,
         backgroundColor: on ? c.brandSoft : 'transparent' }, pressed && { opacity: 0.7 }]}>
-      <Ionicons name={icon} size={22} color={on ? c.brand : c.text} />
-      <Text numberOfLines={1} style={{ fontFamily: Fonts.ui, fontSize: 10, color: on ? c.brand : c.textSecondary, marginTop: 2 }}>{label}</Text>
+      <Ionicons name={icon} size={23} color={on ? c.brand : c.text} />
+      <Text numberOfLines={1} style={{ fontFamily: on ? Fonts.uiBold : Fonts.ui, fontSize: 11, color: on ? c.brand : c.textSecondary, marginTop: 2 }}>{label}</Text>
     </Pressable>
   );
 }

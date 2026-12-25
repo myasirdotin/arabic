@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated": "2026-12-16",
+ "generated": "2026-12-25",
  "base": "https://raw.githubusercontent.com/myasirdotin/arabic/master/",
  "stories": [
   {
@@ -17,6 +17,7 @@
    "files": [
     "content/stories/1.json",
     "audio/s1.mp3",
+    "audio/u1.mp3",
     "audio/q-s1.mp3",
     "img/s1-1.webp",
     "img/s1-2.webp",
@@ -37,6 +38,7 @@
    "files": [
     "content/stories/2.json",
     "audio/s2.mp3",
+    "audio/u2.mp3",
     "audio/q-s2.mp3",
     "img/s2-1.webp",
     "img/s2-2.webp",
@@ -57,6 +59,7 @@
    "files": [
     "content/stories/3.json",
     "audio/s3.mp3",
+    "audio/u3.mp3",
     "audio/q-s3.mp3",
     "img/s3-1.webp",
     "img/s3-2.webp",
@@ -77,6 +80,7 @@
    "files": [
     "content/stories/4.json",
     "audio/s4.mp3",
+    "audio/u4.mp3",
     "audio/q-s4.mp3",
     "img/s4-1.webp",
     "img/s4-2.webp",
@@ -97,6 +101,7 @@
    "files": [
     "content/stories/5.json",
     "audio/s5.mp3",
+    "audio/u5.mp3",
     "audio/q-s5.mp3",
     "img/s5-1.webp",
     "img/s5-2.webp",
@@ -117,10 +122,158 @@
    "files": [
     "content/stories/6.json",
     "audio/s6.mp3",
+    "audio/u6.mp3",
     "audio/q-s6.mp3",
     "img/s6-1.webp",
     "img/s6-2.webp",
     "img/s6-3.webp"
+   ]
+  },
+  {
+   "id": 7,
+   "title": "Yusuf’s Umrah",
+   "titleAr": "عُمْرَةُ يُوسُفَ",
+   "teaser": "For pilgrims: asking the way, prices, a taxi to Masjid Aisha, the washrooms and the barber.",
+   "level": "Medium",
+   "lines": 22,
+   "questions": 5,
+   "seconds": 105,
+   "cover": "img/s7-1.webp",
+   "free": false,
+   "files": [
+    "content/stories/7.json",
+    "audio/s7.mp3",
+    "audio/u7.mp3",
+    "audio/q-s7.mp3",
+    "img/s7-1.webp",
+    "img/s7-2.webp",
+    "img/s7-3.webp"
+   ]
+  },
+  {
+   "id": 8,
+   "title": "A visit to Madinah",
+   "titleAr": "زِيَارَةُ الْمَدِينَةِ",
+   "teaser": "For pilgrims: hiring a car, Masjid Quba, Mount Uhud, agreeing the price and saying where you do not want to go.",
+   "level": "Medium",
+   "lines": 19,
+   "questions": 5,
+   "seconds": 81,
+   "cover": "img/s8-1.webp",
+   "free": false,
+   "files": [
+    "content/stories/8.json",
+    "audio/s8.mp3",
+    "audio/u8.mp3",
+    "audio/q-s8.mp3",
+    "img/s8-1.webp",
+    "img/s8-2.webp",
+    "img/s8-3.webp"
+   ]
+  },
+  {
+   "id": 9,
+   "title": "Lunch at the restaurant",
+   "titleAr": "الْغَدَاءُ فِي الْمَطْعَمِ",
+   "teaser": "For pilgrims: finding cheap food, ordering a meal and drinks, and asking for the bill.",
+   "level": "Easy",
+   "lines": 17,
+   "questions": 5,
+   "seconds": 72,
+   "cover": "img/s9-1.webp",
+   "free": false,
+   "files": [
+    "content/stories/9.json",
+    "audio/s9.mp3",
+    "audio/u9.mp3",
+    "audio/q-s9.mp3",
+    "img/s9-1.webp",
+    "img/s9-2.webp",
+    "img/s9-3.webp"
+   ]
+  },
+  {
+   "id": 10,
+   "title": "At the airport",
+   "titleAr": "فِي الْمَطَارِ",
+   "teaser": "For pilgrims: the passport desk, finding your bags and the bus to Makkah.",
+   "level": "Easy",
+   "lines": 17,
+   "questions": 5,
+   "seconds": 68,
+   "cover": "img/s10-1.webp",
+   "free": false,
+   "files": [
+    "content/stories/10.json",
+    "audio/s10.mp3",
+    "audio/u10.mp3",
+    "audio/q-s10-13.mp3",
+    "img/s10-1.webp",
+    "img/s10-2.webp",
+    "img/s10-3.webp"
+   ]
+  },
+  {
+   "id": 11,
+   "title": "At the hotel",
+   "titleAr": "فِي الْفُنْدُقِ",
+   "teaser": "For pilgrims: your booking, the room and the key, breakfast time, and saying something is not working.",
+   "level": "Medium",
+   "lines": 16,
+   "questions": 5,
+   "seconds": 70,
+   "cover": "img/s11-1.webp",
+   "free": false,
+   "files": [
+    "content/stories/11.json",
+    "audio/s11.mp3",
+    "audio/u11.mp3",
+    "audio/q-s10-13.mp3",
+    "img/s11-1.webp",
+    "img/s11-2.webp",
+    "img/s11-3.webp"
+   ]
+  },
+  {
+   "id": 12,
+   "title": "Where is my father?",
+   "titleAr": "أَيْنَ أَبِي؟",
+   "teaser": "For pilgrims: asking for help when someone is lost, giving a name and age, the pharmacy and the doctor.",
+   "level": "Medium",
+   "lines": 17,
+   "questions": 5,
+   "seconds": 72,
+   "cover": "img/s12-1.webp",
+   "free": false,
+   "files": [
+    "content/stories/12.json",
+    "audio/s12.mp3",
+    "audio/u12.mp3",
+    "audio/q-s10-13.mp3",
+    "img/s12-1.webp",
+    "img/s12-2.webp",
+    "img/s12-3.webp"
+   ]
+  },
+  {
+   "id": 13,
+   "title": "Phone and money",
+   "titleAr": "الْهَاتِفُ وَالنُّقُودُ",
+   "teaser": "For pilgrims: buying a SIM card, changing rupees to riyals and finding a cash machine.",
+   "level": "Medium",
+   "lines": 17,
+   "questions": 5,
+   "seconds": 62,
+   "cover": "img/s13-1.webp",
+   "free": false,
+   "files": [
+    "content/stories/13.json",
+    "audio/s13.mp3",
+    "audio/u13.mp3",
+    "audio/q-s10-13.mp3",
+    "img/s13-1.webp",
+    "img/s13-2.webp",
+    "img/s13-3.webp"
    ]
   }
  ]

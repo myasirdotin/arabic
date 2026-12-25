@@ -2,7 +2,7 @@
   "expo": {
     "name": "Khadeejah Learns Arabic",
     "slug": "khadeejah-learns-arabic",
-    "version": "1.0.0",
+    "version": "1.2.0",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
     "scheme": "khadeejaharabic",
@@ -12,8 +12,9 @@
       "bundleIdentifier": "com.thekhadeejah.arabic"
     },
     "android": {
+      "versionCode": 3,
       "adaptiveIcon": {
-        "backgroundColor": "#f8f4ec",
+        "backgroundColor": "#0c4f3b",
         "foregroundImage": "./assets/images/android-icon-foreground.png",
         "backgroundImage": "./assets/images/android-icon-background.png",
         "monochromeImage": "./assets/images/android-icon-monochrome.png"
@@ -30,11 +31,11 @@
       [
         "expo-splash-screen",
         {
-          "backgroundColor": "#f8f4ec",
+          "backgroundColor": "#0f5c45",
           "image": "./assets/images/splash-icon.png",
-          "imageWidth": 76,
+          "imageWidth": 120,
           "dark": {
-            "backgroundColor": "#0f1614"
+            "backgroundColor": "#0a2e23"
           }
         }
       ],
@@ -43,7 +44,8 @@
         {
           "microphonePermission": "Allow Khadeejah Learns Arabic to record your voice so you can compare it with the narrator."
         }
-      ]
+      ],
+      "expo-asset"
     ],
     "experiments": {
       "typedRoutes": true,
