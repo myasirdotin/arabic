@@ -311,10 +311,53 @@
     function closeRules() { if (dlg.close) dlg.close(); else dlg.removeAttribute('open'); }
     dlg.querySelector('.rules-close').addEventListener('click', closeRules);
     dlg.addEventListener('click', function (e) { if (e.target === dlg) closeRules(); }); // tap outside
-    function showRules(box) {
+    function showRules(box, title) {
       var body = dlg.querySelector('.rules-body');
+      dlg.querySelector('h3').textContent = title || 'Rules in this sentence';
       body.textContent = ''; body.appendChild(box); body.scrollTop = 0;
       if (dlg.showModal) dlg.showModal(); else dlg.setAttribute('open', '');
+    }
+    // Root families: every story word built on the same root letters (ك ت ب → كِتَابٌ، كَتَبَ، مَكْتَبٌ),
+    // listed once in its dictionary form with the stories it comes from. Made on first use.
+    var famAll = null;
+    function rootFamilies() {
+      if (famAll) return famAll;
+      var all = {}, SWs = window.ArabicStoryWords || {};
+      Object.keys(SWs).map(Number).sort(function (a, b) { return a - b; }).forEach(function (sid) {
+        var words = SWs[sid];
+        Object.keys(words).forEach(function (key) {
+          var d = words[key], g = G[key] || [];
+          if (!d[1]) return;
+          var ar = g[1] || key, en = g[1] ? g[2] : (d[4] || g[0]);
+          if (!en) return;
+          var list = all[d[1]] || (all[d[1]] = []), hit = null;
+          list.forEach(function (x) { if (x.ar === ar) hit = x; });
+          if (hit) { if (hit.stories.indexOf(sid) < 0) hit.stories.push(sid); } else list.push({ ar: ar, en: en, stories: [sid] });
+        });
+      });
+      famAll = {};
+      Object.keys(all).forEach(function (r) { if (all[r].length > 1) famAll[r] = all[r]; });
+      return famAll;
+    }
+    function showFamily(root) {
+      var fam = rootFamilies()[root]; if (!fam) return;
+      var box = document.createElement('div'); box.className = 'root-fam';
+      var intro = document.createElement('p'); intro.textContent = 'These words from the stories are all built on the same three letters, so their meanings are related.';
+      box.appendChild(intro);
+      var ul = document.createElement('ul');
+      fam.forEach(function (x) {
+        var li = document.createElement('li');
+        var a = document.createElement('span'); a.className = 'ar'; a.lang = 'ar'; a.dir = 'rtl'; a.textContent = x.ar;
+        var e = document.createElement('span'); e.className = 'en'; e.textContent = x.en;
+        var st = document.createElement('small');
+        x.stories.forEach(function (n, i) {
+          if (i) st.appendChild(document.createTextNode(' · '));
+          var l = document.createElement('a'); l.href = 'story-' + n + '.html'; l.textContent = 'Story ' + n; st.appendChild(l);
+        });
+        li.appendChild(a); li.appendChild(e); li.appendChild(st); ul.appendChild(li);
+      });
+      box.appendChild(ul);
+      showRules(box, 'Root ' + root);
     }
     // One small bubble shows the meaning of the word that was tapped; it stays inside the screen.
     // Tapped (pinned), it also says the word and can save it to the learner's flip cards.
@@ -336,7 +379,14 @@
       if (d) {
         var add = function (cls, txt, ur) { if (!txt) return; var x = document.createElement('span'); x.className = cls; x.textContent = txt; if (ur) { x.lang = 'ur'; x.dir = 'rtl'; } tip.insertBefore(x, cls === 'tr' ? m : null); };
         add('tr', d[2]); add('ur', d[0], 1);
-        add('meta', (d[1] ? 'Root ' + d[1] + ' · ' : '') + (d[3] || ''));
+        add('meta', d[3]);
+        if (d[1]) {
+          // The root can be tapped when other story words are built on it.
+          var fam = rootFamilies()[d[1]], rb = document.createElement(fam ? 'button' : 'span');
+          rb.className = 'root-chip'; rb.textContent = 'Root \u2068' + d[1] + '\u2069' + (fam ? ' · ' + fam.length + ' words ›' : ''); // the marks keep the number out of the right-to-left letters
+          if (fam) { rb.type = 'button'; rb.addEventListener('click', function () { var r = d[1]; hideTip(); showFamily(r); }); }
+          tip.appendChild(rb);
+        }
       }
       if (pin && A) {
         var acts = document.createElement('span'); acts.className = 'hw-acts';

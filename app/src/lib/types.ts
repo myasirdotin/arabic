@@ -65,3 +65,7 @@ export type StoryCard = {
 };
 
 export type ContentIndex = { version: number; generated: string; base: string; stories: StoryCard[] };
+
+/** One word of a root family (content/roots.json): its dictionary form, meaning and the stories it is in. */
+export type RootWord = { ar: string; en: string; stories: number[] };
+export type RootFamilies = Record<string, RootWord[]>;

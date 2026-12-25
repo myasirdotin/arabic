@@ -5,9 +5,10 @@ import { Directory, File, Paths } from 'expo-file-system';
 import { Platform } from 'react-native';
 
 import bundledIndex from '../../content/index.json';
+import bundledRoots from '../../content/roots.json';
 import story1 from '../../content/story-1.json';
 import story2 from '../../content/story-2.json';
-import type { ContentIndex, Story } from './types';
+import type { ContentIndex, RootFamilies, RootWord, Story } from './types';
 
 const BUNDLED: Record<number, Story> = { 1: story1 as Story, 2: story2 as Story };
 
@@ -69,6 +70,30 @@ export async function loadStory(id: number): Promise<Story> {
     if (BUNDLED[id]) return BUNDLED[id];
     throw e;
   }
+}
+
+// ---- root families: the story words that share a root (ك ت ب → كِتَابٌ، كَتَبَ، مَكْتَبٌ) ----
+
+const K_ROOTS = 'content:roots';
+let roots: RootFamilies = bundledRoots as RootFamilies;
+let rootsAsked = false;
+
+/** The other story words built on this root, or null when there are none. Works offline from the copy in the app. */
+export function rootFamily(root: string | null | undefined): RootWord[] | null {
+  if (!rootsAsked) { rootsAsked = true; void refreshRoots(); }
+  return (root && roots[root]) || null;
+}
+
+// the saved copy first, then a newer one from the server for the next time a word is opened
+async function refreshRoots(): Promise<void> {
+  try {
+    const saved = await AsyncStorage.getItem(K_ROOTS);
+    if (saved) roots = JSON.parse(saved) as RootFamilies;
+  } catch { /* keep the bundled list */ }
+  try {
+    const fresh = await getJson<RootFamilies>('content/roots.json');
+    if (fresh && typeof fresh === 'object' && !Array.isArray(fresh)) { roots = fresh; await AsyncStorage.setItem(K_ROOTS, JSON.stringify(fresh)); }
+  } catch { /* offline */ }
 }
 
 // ---- pictures and sound: played from the phone once downloaded, from the server until then ----
