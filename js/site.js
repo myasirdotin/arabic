@@ -132,7 +132,7 @@
     }
     var bar = el('header', { class: 'topbar' },
       (hasSidebar ? '<button class="icon-btn menu-btn" type="button" aria-label="Open lesson list">☰</button>' : '') +
-      '<a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">ع</span><span class="brand-name">Arabic Lessons</span></a>' +
+      '<a class="brand" href="index.html"><img class="brand-mark" src="icons/logo-96.png" width="40" height="40" alt=""><span class="brand-name">Arabic Lessons</span></a>' +
       '<nav aria-label="Main">' +
         link('index.html', 'Home', '🏠') +
         link('contents.html', 'Lessons', '📚') +
