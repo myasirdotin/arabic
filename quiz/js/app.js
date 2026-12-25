@@ -392,6 +392,27 @@
             return array;
         }
 
+        // Recorded pronunciation of a verb form (same clips as the rest of the site, in ../audio/w).
+        let formAudio = null;
+        function formClip(word) {
+            const id = (window.ArabicWordAudio || {})[word];
+            return id ? '../audio/w/' + String(id).padStart(3, '0') + '.mp3' : null;
+        }
+        function sayButton(word) {
+            return formClip(word) ? `<button type="button" class="say-form" data-say="${word}" aria-label="Listen" title="Listen">🔊</button>` : '';
+        }
+        function sayForm(word) {
+            const src = formClip(word);
+            if (!src) return;
+            if (formAudio) formAudio.pause();
+            formAudio = new Audio(src);
+            formAudio.play().catch(() => {});
+        }
+        document.addEventListener('click', e => {
+            const b = e.target.closest && e.target.closest('.say-form');
+            if (b) { e.preventDefault(); sayForm(b.dataset.say); }
+        });
+
         function playSound(soundElement) {
             if (audioEnabled && soundElement) {
                 if (soundElement.readyState < 2) { // HAVE_NOTHING or HAVE_METADATA
@@ -815,6 +836,7 @@
                         <div class="option-item${markClass}">
                             <input type="radio" id="${radioId}" name="answer" value="${option}" ${isChecked ? 'checked' : ''} ${isDisabled ? 'disabled' : ''} aria-labelledby="label-${radioId}">
                             <label for="${radioId}" id="label-${radioId}" class="arabic">${option}</label>
+                            ${isDisabled ? sayButton(option) : ''}
                         </div>
                     `;
                 });

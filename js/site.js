@@ -360,14 +360,60 @@
       var st = e.target.closest('.step'); if (st) go(steps.indexOf(st));
     });
 
-    var toggle = el('button', { type: 'button', class: 'one-page' }, 'Show everything on one page');
-    main.appendChild(toggle);
-    toggle.addEventListener('click', function () {
-      var on = main.classList.toggle('stepped');
-      bar.hidden = !on;
-      toggle.textContent = on ? 'Show everything on one page' : 'Back to step-by-step view';
-      if (on) go(cur);
-    });
+    /* Lessons: a quick-revision box at the top, and "Understood / Remind me later" under each part. */
+    var isLesson = /^l\d+$/.test(key), und = {}, paintUnd = function () {};
+    if (isLesson) {
+      state.und = state.und || {};
+      und = state.und[key] = state.und[key] || {};          // { part title: 'ok' | 'later' }
+      var checkable = steps.map(function (st, i) {
+        return i > 0 && !st.querySelector('.goals, .quiz, .summary, .lesson-end, .resources, .result');
+      });
+      var total = checkable.filter(Boolean).length;
+      var sum = main.querySelector('.summary ul'), goals = steps[0].querySelector('.goals');
+      if (sum && goals) {
+        var rev = el('details', { class: 'quick-rev', open: '' }, '<summary>⚡ Quick revision <small>the whole lesson in a few lines</small></summary>');
+        rev.appendChild(sum.cloneNode(true));
+        goals.parentNode.insertBefore(rev, goals.nextSibling);
+      }
+      var board = total ? el('section', { class: 'und-board' }) : null;
+      if (board) steps[0].appendChild(board);
+      var endBoard = total ? el('section', { class: 'und-board' }) : null, endStep = steps[steps.length - 1];
+      if (endBoard) endStep.insertBefore(endBoard, endStep.firstChild);
+      steps.forEach(function (st, i) {
+        if (!checkable[i]) return;
+        var box = el('div', { class: 'step-check' },
+          '<p class="step-check-q">Did you understand this part?</p>' +
+          '<div class="step-check-btns"><button type="button" class="btn primary ok">✓ Yes, understood</button>' +
+          '<button type="button" class="btn later">↻ Remind me later</button></div><p class="step-check-note" aria-live="polite"></p>');
+        st.appendChild(box);
+        box.addEventListener('click', function (e) {
+          var b = e.target.closest('button'); if (!b) return;
+          und[groups[i].title] = b.classList.contains('ok') ? 'ok' : 'later';
+          save(state); paintUnd();
+          if (i < steps.length - 1) go(i + 1);
+        });
+      });
+      paintUnd = function () {
+        var ok = 0, later = [];
+        steps.forEach(function (st, i) {
+          if (!checkable[i]) return;
+          var v = und[groups[i].title], box = st.querySelector('.step-check');
+          if (v === 'ok') ok++; else if (v === 'later') later.push(i);
+          box.querySelector('.ok').setAttribute('aria-pressed', v === 'ok');
+          box.querySelector('.later').setAttribute('aria-pressed', v === 'later');
+          box.querySelector('.step-check-note').textContent = v === 'ok' ? 'Marked as understood.' : v === 'later' ? 'Saved. You will be reminded to read this part again.' : '';
+          sel.options[i].textContent = (v === 'ok' ? '✓ ' : v === 'later' ? '↻ ' : '') + (i + 1) + '. ' + groups[i].title;
+        });
+        var html = '<h3>Your progress</h3><p class="und-count"><b>' + ok + ' of ' + total + '</b> parts understood' +
+          (later.length ? ' · ' + later.length + ' to read again' : '') + '</p>' +
+          '<div class="und-bar"><span style="width:' + (total ? ok / total * 100 : 0) + '%"></span></div>' +
+          (later.length ? '<p class="und-later-h">↻ Read these again:</p><ul class="und-later">' + later.map(function (i) {
+            return '<li><a href="#step-' + (i + 1) + '">' + groups[i].title.replace(/</g, '&lt;') + '</a></li>';
+          }).join('') + '</ul>' : ok === total ? '<p class="und-later-h">✓ You understood every part. Well done!</p>' : '');
+        [board, endBoard].forEach(function (b) { if (b) b.innerHTML = html; });
+      };
+      paintUnd();
+    }
 
     var m = /^#step-(\d+)$/.exec(location.hash);
     go(m ? parseInt(m[1], 10) - 1 : (state.pos[key] || 0), true);
@@ -1190,7 +1236,7 @@
     });
   }
   var wordAudio = null;
-  (function () { var sc = document.createElement('script'); sc.src = 'js/word-audio.js?v=3'; sc.async = true; document.head.appendChild(sc); })();
+  (function () { var sc = document.createElement('script'); sc.src = 'js/word-audio.js?v=4'; sc.async = true; document.head.appendChild(sc); })();
   function noVoiceNote() {
     if (document.querySelector('.voice-note')) return;
     var n = document.createElement('div');

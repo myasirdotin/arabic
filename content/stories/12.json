@@ -55,7 +55,7 @@
      "root": "ص ل و",
      "tr": "ṣalāti",
      "form": "noun · first of a pair",
-     "audio": null
+     "audio": "audio/w/888.mp3"
     },
     {
      "w": "الْعِشَاءِ",
@@ -68,7 +68,7 @@
      "root": "ع ش و",
      "tr": "al-ʿishāʾi",
      "form": "noun · second of a pair",
-     "audio": null
+     "audio": "audio/w/1021.mp3"
     },
     {
      "w": "كَانَ",
@@ -94,7 +94,7 @@
      "root": "ح ر م",
      "tr": "al-ḥaramu",
      "form": "noun · subject",
-     "audio": null
+     "audio": "audio/w/1000.mp3"
     },
     {
      "w": "مُزْدَحِمًا",
@@ -107,7 +107,7 @@
      "root": "ز ح م",
      "tr": "muzdaḥiman",
      "form": "adjective · after kāna",
-     "audio": null
+     "audio": "audio/w/1022.mp3"
     },
     {
      "w": "جِدًّا.",
@@ -154,7 +154,7 @@
      "root": null,
      "tr": "yūsufu",
      "form": "name · subject",
-     "audio": null
+     "audio": "audio/w/746.mp3"
     },
     {
      "w": "حَوْلَهُ،",
@@ -167,7 +167,7 @@
      "root": "ح و ل",
      "tr": "ḥawlahu",
      "form": "place word + him",
-     "audio": null
+     "audio": "audio/w/1023.mp3"
     },
     {
      "w": "فَلَمْ",
@@ -180,7 +180,7 @@
      "root": null,
      "tr": "fa-lam",
      "form": "so + negative word",
-     "audio": null
+     "audio": "audio/w/1024.mp3"
     },
     {
      "w": "يَجِدْ",
@@ -206,7 +206,7 @@
      "root": "ء ب و",
      "tr": "abāhu",
      "form": "noun + his · object",
-     "audio": null
+     "audio": "audio/w/1025.mp3"
     }
    ]
   },
@@ -240,7 +240,7 @@
      "root": "ش ر ط",
      "tr": "lish-shurṭiyyi",
      "form": "to + noun",
-     "audio": null
+     "audio": "audio/w/1026.mp3"
     },
     {
      "w": "سَاعِدْنِي",
@@ -253,7 +253,7 @@
      "root": "س ع د",
      "tr": "sāʿidnī",
      "form": "command · you (m.) + me",
-     "audio": null
+     "audio": "audio/w/1027.mp3"
     },
     {
      "w": "مِنْ",
@@ -279,7 +279,7 @@
      "root": "ف ض ل",
      "tr": "faḍlika",
      "form": "noun + your (m.) · after preposition",
-     "audio": null
+     "audio": "audio/w/885.mp3"
     },
     {
      "w": "لَا",
@@ -305,7 +305,7 @@
      "root": "و ج د",
      "tr": "ajidu",
      "form": "present verb · I",
-     "audio": null
+     "audio": "audio/w/855.mp3"
     },
     {
      "w": "أَبِي.",
@@ -318,7 +318,7 @@
      "root": "ء ب و",
      "tr": "abī",
      "form": "noun + my · called",
-     "audio": null
+     "audio": "audio/w/841.mp3"
     }
    ]
   },
@@ -352,7 +352,7 @@
      "root": "ش ر ط",
      "tr": "ash-shurṭiyyu",
      "form": "noun · subject",
-     "audio": null
+     "audio": "audio/w/1028.mp3"
     },
     {
      "w": "مَا",
@@ -378,7 +378,7 @@
      "root": "س م و",
      "tr": "ismuhu",
      "form": "noun + his",
-     "audio": null
+     "audio": "audio/w/1029.mp3"
     },
     {
      "w": "وَكَمْ",
@@ -391,7 +391,7 @@
      "root": null,
      "tr": "wa-kam",
      "form": "and + question word",
-     "audio": null
+     "audio": "audio/w/1030.mp3"
     },
     {
      "w": "عُمْرُهُ؟",
@@ -404,7 +404,7 @@
      "root": "ع م ر",
      "tr": "ʿumruhu",
      "form": "noun + his",
-     "audio": null
+     "audio": "audio/w/1031.mp3"
     }
    ]
   },
@@ -438,7 +438,7 @@
      "root": null,
      "tr": "yūsufu",
      "form": "name · subject",
-     "audio": null
+     "audio": "audio/w/746.mp3"
     },
     {
      "w": "اِسْمُهُ",
@@ -451,7 +451,7 @@
      "root": "س م و",
      "tr": "ismuhu",
      "form": "noun + his · subject",
-     "audio": null
+     "audio": "audio/w/1032.mp3"
     },
     {
      "w": "إِبْرَاهِيمُ،",
@@ -464,7 +464,7 @@
      "root": null,
      "tr": "ibrāhīmu",
      "form": "name",
-     "audio": null
+     "audio": "audio/w/1033.mp3"
     },
     {
      "w": "وَعُمْرُهُ",
@@ -477,7 +477,7 @@
      "root": "ع م ر",
      "tr": "wa-ʿumruhu",
      "form": "and + noun + his",
-     "audio": null
+     "audio": "audio/w/1034.mp3"
     },
     {
      "w": "سَبْعُونَ",
@@ -490,7 +490,7 @@
      "root": "س ب ع",
      "tr": "sabʿūna",
      "form": "number",
-     "audio": null
+     "audio": "audio/w/1035.mp3"
     },
     {
      "w": "سَنَةً.",
@@ -503,7 +503,7 @@
      "root": "س ن و",
      "tr": "sanatan",
      "form": "noun · counted thing",
-     "audio": null
+     "audio": "audio/w/1036.mp3"
     }
    ]
   },
@@ -537,7 +537,7 @@
      "root": "ش ر ط",
      "tr": "ash-shurṭiyyu",
      "form": "noun · subject",
-     "audio": null
+     "audio": "audio/w/1028.mp3"
     },
     {
      "w": "هَلْ",
@@ -563,7 +563,7 @@
      "root": null,
      "tr": "maʿahu",
      "form": "preposition + him",
-     "audio": null
+     "audio": "audio/w/1037.mp3"
     },
     {
      "w": "هَاتِفٌ؟",
@@ -576,7 +576,7 @@
      "root": "ه ت ف",
      "tr": "hātifun",
      "form": "noun · subject",
-     "audio": null
+     "audio": "audio/w/1038.mp3"
     }
    ]
   },
@@ -610,7 +610,7 @@
      "root": null,
      "tr": "yūsufu",
      "form": "name · subject",
-     "audio": null
+     "audio": "audio/w/746.mp3"
     },
     {
      "w": "لَا،",
@@ -636,7 +636,7 @@
      "root": "ه ت ف",
      "tr": "hātifuhu",
      "form": "noun + his · subject",
-     "audio": null
+     "audio": "audio/w/1039.mp3"
     },
     {
      "w": "فِي",
@@ -662,7 +662,7 @@
      "root": null,
      "tr": "al-funduqi",
      "form": "noun · after preposition",
-     "audio": null
+     "audio": "audio/w/752.mp3"
     }
    ]
   },
@@ -696,7 +696,7 @@
      "root": "ش ر ط",
      "tr": "ash-shurṭiyyu",
      "form": "noun · subject",
-     "audio": null
+     "audio": "audio/w/1028.mp3"
     },
     {
      "w": "مَا",
@@ -722,7 +722,7 @@
      "root": "س م و",
      "tr": "ismu",
      "form": "noun · first of a pair",
-     "audio": null
+     "audio": "audio/w/1040.mp3"
     },
     {
      "w": "الْفُنْدُقِ؟",
@@ -735,7 +735,7 @@
      "root": null,
      "tr": "al-funduqi",
      "form": "noun · after preposition",
-     "audio": null
+     "audio": "audio/w/752.mp3"
     },
     {
      "w": "وَمِنْ",
@@ -748,7 +748,7 @@
      "root": null,
      "tr": "wa-min",
      "form": "and + preposition",
-     "audio": null
+     "audio": "audio/w/1041.mp3"
     },
     {
      "w": "أَيِّ",
@@ -761,7 +761,7 @@
      "root": null,
      "tr": "ayyi",
      "form": "question word · after preposition",
-     "audio": null
+     "audio": "audio/w/991.mp3"
     },
     {
      "w": "بَابٍ",
@@ -774,7 +774,7 @@
      "root": "ب و ب",
      "tr": "bābin",
      "form": "noun · after أَيِّ",
-     "audio": null
+     "audio": "audio/w/1042.mp3"
     },
     {
      "w": "دَخَلْتُمَا؟",
@@ -787,7 +787,7 @@
      "root": "د خ ل",
      "tr": "dakhaltumā",
      "form": "past verb · you two",
-     "audio": null
+     "audio": "audio/w/1043.mp3"
     }
    ]
   },
@@ -821,7 +821,7 @@
      "root": null,
      "tr": "yūsufu",
      "form": "name · subject",
-     "audio": null
+     "audio": "audio/w/746.mp3"
     },
     {
      "w": "دَخَلْنَا",
@@ -834,7 +834,7 @@
      "root": "د خ ل",
      "tr": "dakhalnā",
      "form": "past verb · we",
-     "audio": null
+     "audio": "audio/w/1044.mp3"
     },
     {
      "w": "مِنْ",
@@ -860,7 +860,7 @@
      "root": "ب و ب",
      "tr": "bābi",
      "form": "noun · first of a pair",
-     "audio": null
+     "audio": "audio/w/1045.mp3"
     },
     {
      "w": "الْمَلِكِ",
@@ -873,7 +873,7 @@
      "root": "م ل ك",
      "tr": "al-maliki",
      "form": "noun · second of a pair",
-     "audio": null
+     "audio": "audio/w/1046.mp3"
     },
     {
      "w": "فَهْدٍ.",
@@ -886,7 +886,7 @@
      "root": null,
      "tr": "fahdin",
      "form": "name",
-     "audio": null
+     "audio": "audio/w/1047.mp3"
     }
    ]
   },
@@ -907,7 +907,7 @@
      "root": "ذ ه ب",
      "tr": "dhahabā",
      "form": "past verb · they two",
-     "audio": null
+     "audio": "audio/w/846.mp3"
     },
     {
      "w": "إِلَى",
@@ -933,7 +933,7 @@
      "root": "ب و ب",
      "tr": "al-bābi",
      "form": "noun · second of a pair",
-     "audio": null
+     "audio": "audio/w/800.mp3"
     },
     {
      "w": "فَوَجَدَا",
@@ -946,7 +946,7 @@
      "root": "و ج د",
      "tr": "fa-wajadā",
      "form": "so + past verb · they two",
-     "audio": null
+     "audio": "audio/w/1048.mp3"
     },
     {
      "w": "الْأَبَ",
@@ -959,7 +959,7 @@
      "root": "ء ب و",
      "tr": "al-aba",
      "form": "noun · object",
-     "audio": null
+     "audio": "audio/w/1049.mp3"
     },
     {
      "w": "جَالِسًا",
@@ -972,7 +972,7 @@
      "root": "ج ل س",
      "tr": "jālisan",
      "form": "adjective · state (ḥāl)",
-     "audio": null
+     "audio": "audio/w/1050.mp3"
     },
     {
      "w": "هُنَاكَ.",
@@ -1045,7 +1045,7 @@
      "root": "خ ي ر",
      "tr": "bi-khayrin",
      "form": "with + noun",
-     "audio": null
+     "audio": "audio/w/1051.mp3"
     },
     {
      "w": "يَا",
@@ -1084,7 +1084,7 @@
      "root": null,
      "tr": "wa-lākinnanī",
      "form": "but + I",
-     "audio": null
+     "audio": "audio/w/1052.mp3"
     },
     {
      "w": "تَعْبَانُ،",
@@ -1097,7 +1097,7 @@
      "root": "ت ع ب",
      "tr": "taʿbānu",
      "form": "adjective · what is said about it",
-     "audio": null
+     "audio": "audio/w/1053.mp3"
     },
     {
      "w": "وَعِنْدِي",
@@ -1110,7 +1110,7 @@
      "root": "ع ن د",
      "tr": "wa-ʿindī",
      "form": "and + place word + me",
-     "audio": null
+     "audio": "audio/w/1054.mp3"
     },
     {
      "w": "صُدَاعٌ.",
@@ -1123,7 +1123,7 @@
      "root": "ص د ع",
      "tr": "ṣudāʿun",
      "form": "noun · subject",
-     "audio": null
+     "audio": "audio/w/1055.mp3"
     }
    ]
   },
@@ -1157,7 +1157,7 @@
      "root": null,
      "tr": "yūsufu",
      "form": "name · subject",
-     "audio": null
+     "audio": "audio/w/746.mp3"
     },
     {
      "w": "الشُّرْطِيَّ،",
@@ -1170,7 +1170,7 @@
      "root": "ش ر ط",
      "tr": "ash-shurṭiyya",
      "form": "noun · object",
-     "audio": null
+     "audio": "audio/w/1056.mp3"
     },
     {
      "w": "ثُمَّ",
@@ -1196,7 +1196,7 @@
      "root": "س ء ل",
      "tr": "saʾalahu",
      "form": "past verb · he + him",
-     "audio": null
+     "audio": "audio/w/1057.mp3"
     },
     {
      "w": "أَيْنَ",
@@ -1222,7 +1222,7 @@
      "root": "ق ر ب",
      "tr": "aqrabu",
      "form": "superlative · first of a pair",
-     "audio": null
+     "audio": "audio/w/1058.mp3"
     },
     {
      "w": "صَيْدَلِيَّةٍ؟",
@@ -1235,7 +1235,7 @@
      "root": "ص ي د ل",
      "tr": "ṣaydaliyyatin",
      "form": "noun · second of a pair",
-     "audio": null
+     "audio": "audio/w/1059.mp3"
     }
    ]
   },
@@ -1269,7 +1269,7 @@
      "root": "ش ر ط",
      "tr": "ash-shurṭiyyu",
      "form": "noun · subject",
-     "audio": null
+     "audio": "audio/w/1028.mp3"
     },
     {
      "w": "الصَّيْدَلِيَّةُ",
@@ -1282,7 +1282,7 @@
      "root": "ص ي د ل",
      "tr": "aṣ-ṣaydaliyyatu",
      "form": "noun · subject",
-     "audio": null
+     "audio": "audio/w/1060.mp3"
     },
     {
      "w": "فِي",
@@ -1321,7 +1321,7 @@
      "root": "ش ر ع",
      "tr": "ash-shāriʿi",
      "form": "noun · after preposition",
-     "audio": null
+     "audio": "audio/w/1061.mp3"
     },
     {
      "w": "بِجَانِبِ",
@@ -1334,7 +1334,7 @@
      "root": "ج ن ب",
      "tr": "bi-jānibi",
      "form": "at + noun · first of a pair",
-     "audio": null
+     "audio": "audio/w/799.mp3"
     },
     {
      "w": "الْمَطْعَمِ.",
@@ -1347,7 +1347,7 @@
      "root": "ط ع م",
      "tr": "al-maṭʿami",
      "form": "noun · second of a pair",
-     "audio": null
+     "audio": "audio/w/1062.mp3"
     }
    ]
   },
@@ -1381,7 +1381,7 @@
      "root": "ص ي د ل",
      "tr": "aṣ-ṣaydaliyyati",
      "form": "noun · after preposition",
-     "audio": null
+     "audio": "audio/w/1063.mp3"
     },
     {
      "w": "قَالَ",
@@ -1407,7 +1407,7 @@
      "root": null,
      "tr": "yūsufu",
      "form": "name · subject",
-     "audio": null
+     "audio": "audio/w/746.mp3"
     },
     {
      "w": "أُرِيدُ",
@@ -1420,7 +1420,7 @@
      "root": "ر و د",
      "tr": "urīdu",
      "form": "present verb · I",
-     "audio": null
+     "audio": "audio/w/822.mp3"
     },
     {
      "w": "دَوَاءً",
@@ -1433,7 +1433,7 @@
      "root": "د و ي",
      "tr": "dawāʾan",
      "form": "noun · object",
-     "audio": null
+     "audio": "audio/w/1064.mp3"
     },
     {
      "w": "لِلصُّدَاعِ،",
@@ -1446,7 +1446,7 @@
      "root": "ص د ع",
      "tr": "liṣ-ṣudāʿi",
      "form": "for + noun",
-     "audio": null
+     "audio": "audio/w/1065.mp3"
     },
     {
      "w": "مِنْ",
@@ -1472,7 +1472,7 @@
      "root": "ف ض ل",
      "tr": "faḍlika",
      "form": "noun + your (m.) · after preposition",
-     "audio": null
+     "audio": "audio/w/885.mp3"
     }
    ]
   },
@@ -1506,7 +1506,7 @@
      "root": "ص ي د ل",
      "tr": "aṣ-ṣaydaliyyu",
      "form": "noun · subject",
-     "audio": null
+     "audio": "audio/w/1066.mp3"
     },
     {
      "w": "تَفَضَّلْ.",
@@ -1519,7 +1519,7 @@
      "root": "ف ض ل",
      "tr": "tafaḍḍal",
      "form": "command · you (m.)",
-     "audio": null
+     "audio": "audio/w/828.mp3"
     },
     {
      "w": "وَإِذَا",
@@ -1532,7 +1532,7 @@
      "root": null,
      "tr": "wa-idhā",
      "form": "and + linking word",
-     "audio": null
+     "audio": "audio/w/1067.mp3"
     },
     {
      "w": "لَمْ",
@@ -1558,7 +1558,7 @@
      "root": "ح س ن",
      "tr": "yataḥassan",
      "form": "present verb · he, after لَمْ",
-     "audio": null
+     "audio": "audio/w/1068.mp3"
     },
     {
      "w": "فَاذْهَبْ",
@@ -1571,7 +1571,7 @@
      "root": "ذ ه ب",
      "tr": "fadhhab",
      "form": "then + command · you (m.)",
-     "audio": null
+     "audio": "audio/w/1069.mp3"
     },
     {
      "w": "بِهِ",
@@ -1584,7 +1584,7 @@
      "root": null,
      "tr": "bihi",
      "form": "preposition + him",
-     "audio": null
+     "audio": "audio/w/1070.mp3"
     },
     {
      "w": "إِلَى",
@@ -1610,7 +1610,7 @@
      "root": "ط ب ب",
      "tr": "aṭ-ṭabībi",
      "form": "noun · after preposition",
-     "audio": null
+     "audio": "audio/w/1071.mp3"
     }
    ]
   },
@@ -1670,7 +1670,7 @@
      "root": "ء خ ذ",
      "tr": "wa-akhadha",
      "form": "and + past verb · he",
-     "audio": null
+     "audio": "audio/w/936.mp3"
     },
     {
      "w": "الدَّوَاءَ،",
@@ -1683,7 +1683,7 @@
      "root": "د و ي",
      "tr": "ad-dawāʾa",
      "form": "noun · object",
-     "audio": null
+     "audio": "audio/w/1072.mp3"
     },
     {
      "w": "ثُمَّ",
@@ -1709,7 +1709,7 @@
      "root": "ن و م",
      "tr": "nāma",
      "form": "past verb · he",
-     "audio": null
+     "audio": "audio/w/720.mp3"
     }
    ]
   },
@@ -1743,7 +1743,7 @@
      "root": "ص ب ح",
      "tr": "aṣ-ṣabāḥi",
      "form": "noun · after preposition",
-     "audio": null
+     "audio": "audio/w/705.mp3"
     },
     {
      "w": "قَالَ:",
@@ -1769,7 +1769,7 @@
      "root": "ح م د",
      "tr": "al-ḥamdu",
      "form": "noun · subject",
-     "audio": null
+     "audio": "audio/w/835.mp3"
     },
     {
      "w": "لِلّٰهِ،",
@@ -1782,7 +1782,7 @@
      "root": null,
      "tr": "lillāhi",
      "form": "for + the name of Allah",
-     "audio": null
+     "audio": "audio/w/836.mp3"
     },
     {
      "w": "أَنَا",
@@ -1808,7 +1808,7 @@
      "root": "خ ي ر",
      "tr": "bi-khayrin",
      "form": "with + noun",
-     "audio": null
+     "audio": "audio/w/1051.mp3"
     },
     {
      "w": "الْآنَ.",
@@ -1821,7 +1821,7 @@
      "root": null,
      "tr": "al-āna",
      "form": "time word",
-     "audio": null
+     "audio": "audio/w/1013.mp3"
     }
    ]
   }
@@ -2000,7 +2000,7 @@
      "root": null,
      "tr": "yūsufa",
      "form": "name",
-     "audio": null
+     "audio": "audio/w/988.mp3"
     }
    ],
    "clip": "audio/q-s10-13.mp3",
@@ -2042,7 +2042,7 @@
      "root": "ع م ر",
      "tr": "ʿumru",
      "form": "noun · first of a pair",
-     "audio": null
+     "audio": "audio/w/1073.mp3"
     },
     {
      "w": "الْأَبِ؟",
@@ -2055,7 +2055,7 @@
      "root": "ء ب و",
      "tr": "al-abi",
      "form": "noun · second of a pair",
-     "audio": null
+     "audio": "audio/w/984.mp3"
     }
    ],
    "clip": "audio/q-s10-13.mp3",
@@ -2097,7 +2097,7 @@
      "root": "ه ت ف",
      "tr": "hātifu",
      "form": "noun · first of a pair",
-     "audio": null
+     "audio": "audio/w/1074.mp3"
     },
     {
      "w": "الْأَبِ؟",
@@ -2110,7 +2110,7 @@
      "root": "ء ب و",
      "tr": "al-abi",
      "form": "noun · second of a pair",
-     "audio": null
+     "audio": "audio/w/984.mp3"
     }
    ],
    "clip": "audio/q-s10-13.mp3",
@@ -2152,7 +2152,7 @@
      "root": "و ج د",
      "tr": "wajadā",
      "form": "past verb · they two",
-     "audio": null
+     "audio": "audio/w/1075.mp3"
     },
     {
      "w": "الْأَبَ؟",
@@ -2165,7 +2165,7 @@
      "root": "ء ب و",
      "tr": "al-aba",
      "form": "noun · object",
-     "audio": null
+     "audio": "audio/w/1049.mp3"
     }
    ],
    "clip": "audio/q-s10-13.mp3",
@@ -2207,7 +2207,7 @@
      "root": "ش ر ي",
      "tr": "ishtarā",
      "form": "past verb · he",
-     "audio": null
+     "audio": "audio/w/772.mp3"
     },
     {
      "w": "يُوسُفُ",
@@ -2220,7 +2220,7 @@
      "root": null,
      "tr": "yūsufu",
      "form": "name · subject",
-     "audio": null
+     "audio": "audio/w/746.mp3"
     },
     {
      "w": "مِنَ",
@@ -2246,7 +2246,7 @@
      "root": "ص ي د ل",
      "tr": "aṣ-ṣaydaliyyati",
      "form": "noun · after preposition",
-     "audio": null
+     "audio": "audio/w/1063.mp3"
     }
    ],
    "clip": "audio/q-s10-13.mp3",
