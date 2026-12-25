@@ -360,6 +360,31 @@
             border-color: var(--primary-green-dark);
         }
 
+        /* After the answer is checked: the right form is green, a wrong pick is red (these win over the "selected" look). */
+        .option-item.is-right label,
+        .option-item.is-right input[type="radio"]:checked + label {
+            background-color: var(--light-green);
+            border-color: var(--correct-color);
+            font-weight: bold;
+        }
+        .option-item.is-wrong label,
+        .option-item.is-wrong input[type="radio"]:checked + label {
+            background-color: #fde8e6;
+            border-color: var(--incorrect-color);
+            color: #b3261e;
+            font-weight: bold;
+        }
+        body.dark-mode .option-item.is-right label,
+        body.dark-mode .option-item.is-right input[type="radio"]:checked + label {
+            background-color: var(--light-green-dark);
+            border-color: var(--correct-color);
+        }
+        body.dark-mode .option-item.is-wrong label,
+        body.dark-mode .option-item.is-wrong input[type="radio"]:checked + label {
+            background-color: #4a1f1c;
+            border-color: var(--incorrect-color);
+            color: #ffb4ab;
+        }
 
         .question-feedback {
             margin-top: 10px;
@@ -678,3 +703,76 @@
             font-weight: bold;
         }
    
+
+/* ==========================================================
+   Site theme. The quiz used its own bright green look; from here down it takes the
+   colours, fonts and shapes of the rest of Arabic Lessons (css/styles.css), light and dark.
+   ========================================================== */
+:root {
+    --primary-green: #0f5c45; --dark-green: #0a4735; --light-green: #e3f1ea;
+    --primary-yellow: #0f5c45; --dark-yellow: #0a4735;
+    --text-color: #1d2733; --card-bg: #ffffff; --border-color: #e6dfd0;
+    --correct-color: #0f5c45; --incorrect-color: #b4423a; --button-text-color: #ffffff;
+    --q-bg: #faf6ee; --q-surface-2: #f4efe3; --q-soft: #55606e; --q-rose-soft: #fbe9e6; --q-on-brand: #ffffff;
+    --q-shadow: 0 1px 2px rgba(29, 39, 51, .05), 0 8px 24px rgba(29, 39, 51, .06);
+}
+body.dark-mode {
+    --primary-green: #5fc7a2; --dark-green: #86dcbb; --light-green: #173329;
+    --primary-yellow: #5fc7a2; --dark-yellow: #86dcbb;
+    --text-color: #e8ecef; --card-bg: #182127; --border-color: #2b3840;
+    --correct-color: #5fc7a2; --incorrect-color: #f08d84; --button-text-color: #0c1a15;
+    --q-bg: #10171c; --q-surface-2: #1f2a31; --q-soft: #a3aeb8; --q-rose-soft: #3a1d1a; --q-on-brand: #0c1a15;
+    --q-shadow: 0 1px 2px rgba(0, 0, 0, .3), 0 8px 24px rgba(0, 0, 0, .25);
+}
+body { font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; font-size: 17px; line-height: 1.7; background-color: var(--q-bg); -webkit-font-smoothing: antialiased; }
+.arabic { font-family: 'Amiri', 'Noto Naskh Arabic', 'Traditional Arabic', serif; font-size: 1.35em; line-height: 1.8; }
+.urdu { font-family: 'Noto Nastaliq Urdu', 'Jameel Noori Nastaleeq', 'Amiri', serif; }
+body[dir="rtl"] { font-family: 'Amiri', 'Noto Naskh Arabic', 'Inter', system-ui, sans-serif; font-size: 19px; }
+
+/* top bar: white with a hairline, like the site's */
+.app-header { background: var(--card-bg); color: var(--text-color); border-bottom: 1px solid var(--border-color); box-shadow: none; padding: 12px 0 14px; }
+.back-link { display: inline-block; min-height: 32px; color: var(--primary-green); font-weight: 600; font-size: .9rem; text-decoration: none; }
+.back-link:hover { text-decoration: underline; }
+.logo-container h1 { font-size: 1.45rem; line-height: 1.25; letter-spacing: -.01em; }
+.logo-container p { color: var(--q-soft); opacity: 1; }
+.language-switcher button, .dark-mode-toggle button { min-height: 40px; padding: 6px 14px; border: 1px solid var(--border-color); border-radius: 999px; background: var(--card-bg); color: var(--text-color); font: inherit; font-size: .9rem; }
+.language-switcher button:hover:not(.active), .language-switcher button:focus:not(.active), .dark-mode-toggle button:hover, .dark-mode-toggle button:focus { background-color: var(--q-surface-2); }
+.language-switcher button.active, body.dark-mode .language-switcher button.active { background-color: var(--primary-green); border-color: var(--primary-green); color: var(--q-on-brand); }
+
+/* cards and headings */
+.card { border-radius: 14px; box-shadow: var(--q-shadow); }
+.section-title { color: var(--text-color); }
+.quiz-question { border-radius: 14px; }
+
+/* buttons */
+.btn { min-height: 46px; border-radius: 10px; font: inherit; font-weight: 600; border: 1px solid transparent; }
+.btn-primary, body.dark-mode .btn-primary, .btn-success { background-color: var(--primary-green); color: var(--q-on-brand); }
+.btn-primary:hover:not(:disabled), .btn-success:hover:not(:disabled) { background-color: var(--dark-green); }
+.btn-danger, body.dark-mode .btn-danger { background-color: var(--card-bg); border-color: var(--incorrect-color); color: var(--incorrect-color); }
+.btn-danger:hover:not(:disabled) { background-color: var(--q-rose-soft); }
+.btn-warning, body.dark-mode .btn-warning { background-color: var(--card-bg); border-color: var(--border-color); color: var(--text-color); }
+.btn-warning:hover, body.dark-mode .btn-warning:hover { background-color: var(--q-surface-2); }
+.btn:focus { outline-color: var(--primary-green); }
+
+/* answers */
+.option-item label, body.dark-mode .option-item label { min-height: 52px; padding: 6px 14px; border: 1px solid var(--border-color); border-radius: 12px; background-color: var(--q-surface-2); color: var(--text-color); }
+.option-item label:hover, body.dark-mode .option-item label:hover { background-color: var(--light-green); border-color: var(--primary-green); }
+.option-item input[type="radio"] { accent-color: var(--primary-green); }
+.option-item.is-wrong label, .option-item.is-wrong input[type="radio"]:checked + label,
+body.dark-mode .option-item.is-wrong label, body.dark-mode .option-item.is-wrong input[type="radio"]:checked + label { background-color: var(--q-rose-soft); border-color: var(--incorrect-color); color: var(--incorrect-color); }
+.question-feedback { border-radius: 12px; }
+.question-feedback.correct, body.dark-mode .question-feedback.correct { background-color: var(--light-green); border-color: var(--primary-green); color: var(--primary-green); }
+.question-feedback.incorrect, body.dark-mode .question-feedback.incorrect { background-color: var(--q-rose-soft); border-color: var(--incorrect-color); color: var(--incorrect-color); }
+.educational-content, body.dark-mode .educational-content { background-color: var(--q-surface-2); border-color: var(--border-color); border-radius: 12px; }
+.result-item { border-radius: 12px; }
+.result-item.correct, body.dark-mode .result-item.correct { background-color: var(--light-green); }
+.result-item.incorrect, body.dark-mode .result-item.incorrect { background-color: var(--q-rose-soft); }
+.progress-bar-outer, body.dark-mode .progress-bar-outer { background: var(--border-color); }
+.modal-content { border-radius: 14px; }
+.skip-link { top: -120px; background: var(--primary-green); color: var(--q-on-brand); border-radius: 0 0 10px 0; }
+.skip-link:focus { top: 0; }
+
+/* Speaker button beside each verb form once the answer is checked */
+.option-item { position: relative; }
+.say-form { position: absolute; inset-inline-end: 8px; top: 50%; transform: translateY(-50%); width: 40px; height: 40px; border-radius: 50%; border: 1px solid var(--border-color); background: var(--card-bg, var(--q-bg)); font-size: 1.05rem; line-height: 1; cursor: pointer; padding: 0; }
+.say-form:active { transform: translateY(-50%) scale(.94); }

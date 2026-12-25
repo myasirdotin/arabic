@@ -1448,3 +1448,28 @@ html[data-theme="dark"] .pb-who { background: rgba(255, 255, 255, .1); color: in
 .pb-show-btns .btn { min-height: 48px; min-width: 110px; background: #fff; color: #111; border-color: #bbb; }
 .pb-show-btns .btn.primary { background: #0f5c45; border-color: #0f5c45; color: #fff; }
 body.pb-showing { overflow: hidden; }
+
+/* ---------- Lessons: quick revision, "understood / remind me later", progress ---------- */
+.quick-rev { margin: 18px 0; padding: 14px 18px; border-radius: var(--radius, 14px); background: var(--surface); border: 1px solid var(--line); }
+.quick-rev summary { cursor: pointer; font-weight: 700; color: var(--brand-strong); }
+.quick-rev summary small { display: block; font-weight: 500; color: var(--ink-soft); font-size: .82rem; margin-top: 2px; }
+.quick-rev ul { margin: 12px 0 2px; padding-inline-start: 1.2em; }
+.quick-rev li { margin: .45em 0; }
+.step-check { margin: 34px 0 8px; padding: 18px; border-radius: 16px; background: var(--brand-soft); text-align: center; }
+.step-check-q { margin: 0 0 12px; font-weight: 700; color: var(--brand-strong); }
+.step-check-btns { display: flex; gap: 10px; flex-wrap: wrap; justify-content: center; }
+.step-check-btns .btn { flex: 1 1 150px; max-width: 260px; min-height: 48px; }
+.step-check-btns .later { background: var(--surface); }
+.step-check-btns .later[aria-pressed="true"] { border-color: var(--gold); box-shadow: inset 0 0 0 1.5px var(--gold); }
+.step-check-btns .ok[aria-pressed="true"]::after { content: " ✓"; }
+.step-check-note { margin: 10px 0 0; min-height: 1.2em; font-size: .85rem; color: var(--ink-soft); }
+.und-board { margin: 22px 0; padding: 16px 18px; border-radius: 16px; background: var(--surface-2); }
+.und-board:empty { display: none; }
+.und-board h3 { margin: 0 0 6px; font-size: .78rem; text-transform: uppercase; letter-spacing: .07em; color: var(--ink-soft); }
+.und-count { margin: 0 0 10px; }
+.und-bar { height: 8px; border-radius: 99px; background: var(--line); overflow: hidden; }
+.und-bar span { display: block; height: 100%; border-radius: 99px; background: var(--brand); transition: width .3s ease; }
+.und-later-h { margin: 14px 0 4px; font-weight: 600; }
+.und-later { margin: 0; padding-inline-start: 1.2em; }
+.und-later li { margin: .3em 0; }
+@media print { .step-check, .und-board { display: none !important; } }
