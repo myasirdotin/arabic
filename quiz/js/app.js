@@ -800,9 +800,11 @@
                     const radioId = `q${index}-option${optIndex}`;
                     const isChecked = question.userAnswer === option;
                     const isDisabled = questionsAnsweredStates[index]; // Disable if feedback is shown
+                    // Once answered: the right form turns green, and a wrong pick turns red.
+                    const markClass = !isDisabled ? '' : option === question.correctAnswer ? ' is-right' : isChecked ? ' is-wrong' : '';
 
                     questionHtml += `
-                        <div class="option-item">
+                        <div class="option-item${markClass}">
                             <input type="radio" id="${radioId}" name="answer" value="${option}" ${isChecked ? 'checked' : ''} ${isDisabled ? 'disabled' : ''} aria-labelledby="label-${radioId}">
                             <label for="${radioId}" id="label-${radioId}" class="arabic">${option}</label>
                         </div>

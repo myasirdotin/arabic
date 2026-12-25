@@ -360,6 +360,31 @@
             border-color: var(--primary-green-dark);
         }
 
+        /* After the answer is checked: the right form is green, a wrong pick is red (these win over the "selected" look). */
+        .option-item.is-right label,
+        .option-item.is-right input[type="radio"]:checked + label {
+            background-color: var(--light-green);
+            border-color: var(--correct-color);
+            font-weight: bold;
+        }
+        .option-item.is-wrong label,
+        .option-item.is-wrong input[type="radio"]:checked + label {
+            background-color: #fde8e6;
+            border-color: var(--incorrect-color);
+            color: #b3261e;
+            font-weight: bold;
+        }
+        body.dark-mode .option-item.is-right label,
+        body.dark-mode .option-item.is-right input[type="radio"]:checked + label {
+            background-color: var(--light-green-dark);
+            border-color: var(--correct-color);
+        }
+        body.dark-mode .option-item.is-wrong label,
+        body.dark-mode .option-item.is-wrong input[type="radio"]:checked + label {
+            background-color: #4a1f1c;
+            border-color: var(--incorrect-color);
+            color: #ffb4ab;
+        }
 
         .question-feedback {
             margin-top: 10px;
