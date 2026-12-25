@@ -3,8 +3,9 @@
 // Run: node tools/export-course.mjs   (from the repository root).
 import fs from 'node:fs';
 import path from 'node:path';
+import { fileURLToPath } from 'node:url';
 
-const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
+const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const read = (f) => fs.readFileSync(path.join(ROOT, f), 'utf8');
 
 const decode = (s) =>
@@ -19,41 +20,76 @@ const decode = (s) =>
 
 const stripTags = (s) => decode(s.replace(/<br\s*\/?>/gi, '\n').replace(/<[^>]+>/g, '')).replace(/[ \t]+/g, ' ').trim();
 
+// Which kind of text an inline tag holds; null = same as the text around it.
+function inlineKind(tag, attrs) {
+  const cls = getClass(attrs).split(/\s+/);
+  if (cls.includes('ar') || /\bdir="rtl"/.test(attrs)) return 'ar';
+  if (cls.includes('tr')) return 'tr';
+  if (cls.includes('hl')) return 'hl';
+  if (tag === 'strong' || tag === 'b') return 'b';
+  if (tag === 'em' || tag === 'i') return 'em';
+  return null;
+}
+
 // Extract inline spans so Arabic renders in Amiri font inline inside English text.
+// Spaces are kept exactly as the web page shows them: a run of spaces is one space, <br> is a new line,
+// and pieces with no space between them (a coloured ending inside one Arabic word) stay joined.
 // Returns compact string when no special inline tags exist, or array of { t, v } segments.
 function parseInline(html) {
-  const cleaned = html.replace(/<br\s*\/?>/gi, '\n').replace(/\s+/g, ' ').trim();
-  if (!/<(span|strong|b|em|i)\b/i.test(cleaned)) {
-    return stripTags(cleaned);
-  }
   const segs = [];
-  let pos = 0;
-  const re = /<(span|strong|b|em|i)([^>]*)>([\s\S]*?)<\/\1>/gi;
-  let m;
-  while ((m = re.exec(cleaned)) !== null) {
-    if (m.index > pos) {
-      const pre = stripTags(cleaned.slice(pos, m.index));
-      if (pre) segs.push({ t: 'text', v: pre });
+  const stack = [];
+  const add = (raw) => {
+    let v = decode(raw);
+    const last = segs[segs.length - 1];
+    if (!last || /\s$/.test(last.v)) v = v.replace(/^ +/, '');
+    if (!v) return;
+    // Inside Arabic everything stays Arabic, so one word is never split between two fonts.
+    const kinds = stack.map((x) => x.kind).filter(Boolean);
+    const t = kinds.includes('ar') ? 'ar' : kinds[kinds.length - 1] || 'text';
+    if (last && last.t === t) last.v += v;
+    else segs.push({ t, v });
+  };
+  const newLine = () => {
+    const last = segs[segs.length - 1];
+    if (!last) return;
+    last.v = last.v.replace(/ +$/, '');
+    if (!last.v) segs.pop();
+    if (segs.length && !segs[segs.length - 1].v.endsWith('\n')) segs[segs.length - 1].v += '\n';
+  };
+  for (const part of html.replace(/<!--[\s\S]*?-->/g, '').replace(/\s+/g, ' ').split(/(<[^>]+>)/)) {
+    const m = /^<(\/?)([a-zA-Z0-9]+)([^>]*)>$/.exec(part);
+    if (!m) { if (part) add(part); continue; }
+    const tag = m[2].toLowerCase();
+    if (tag === 'br') { newLine(); continue; }
+    if (m[1]) {
+      const at = stack.map((x) => x.tag).lastIndexOf(tag);
+      if (at >= 0) stack.length = at;
+    } else {
+      if (tag === 'small') newLine(); // the page shows <small> on its own line
+      stack.push({ tag, kind: inlineKind(tag, m[3]) });
     }
-    const tag = m[1].toLowerCase();
-    const attrs = m[2] || '';
-    const inner = stripTags(m[3]);
-    if (inner) {
-      if (/\bclass="[^"]*\bar\b/.test(attrs) || /\bdir="rtl"/.test(attrs)) segs.push({ t: 'ar', v: inner });
-      else if (/\bclass="[^"]*\btr\b/.test(attrs)) segs.push({ t: 'tr', v: inner });
-      else if (/\bclass="[^"]*\bhl\b/.test(attrs)) segs.push({ t: 'hl', v: inner });
-      else if (tag === 'strong' || tag === 'b') segs.push({ t: 'b', v: inner });
-      else if (tag === 'em' || tag === 'i') segs.push({ t: 'em', v: inner });
-      else segs.push({ t: 'text', v: inner });
-    }
-    pos = re.lastIndex;
   }
-  if (pos < cleaned.length) {
-    const tail = stripTags(cleaned.slice(pos));
-    if (tail) segs.push({ t: 'text', v: tail });
+  while (segs.length) {
+    const last = segs[segs.length - 1];
+    last.v = last.v.replace(/\s+$/, '');
+    if (last.v) break;
+    segs.pop();
   }
+  if (!segs.length) return '';
   return segs.length === 1 && segs[0].t === 'text' ? segs[0].v : segs;
 }
+
+// The text of a card's part (ar, tr, en, why). The pages write a part as <p class="ar"> or <span class="ar">.
+function partText(html, cls) {
+  return splitTopLevelBlocks(html)
+    .filter((b) => (b.tag === 'p' || b.tag === 'span') && hasClass(b.attrs, cls))
+    .map((b) => {
+      const text = parseInline(b.inner);
+      return typeof text === 'string' ? text : text.map((x) => x.v).join('');
+    })
+    .join('\n');
+}
+const parseExample = (html) => ({ ar: partText(html, 'ar'), tr: partText(html, 'tr'), en: partText(html, 'en'), why: partText(html, 'why') });
 
 // Parse balanced HTML elements at the top level of a container snippet.
 function splitTopLevelBlocks(html) {
@@ -180,26 +216,14 @@ function parseLessonBlocks(html) {
     if (hasClass(b.attrs, 'ex-grid')) {
       const items = splitTopLevelBlocks(b.inner)
         .filter((c) => hasClass(c.attrs, 'ex'))
-        .map((c) => ({
-          ar: stripTags((/<span class="ar"[^>]*>([\s\S]*?)<\/span>/i.exec(c.inner) || [])[1] || ''),
-          tr: stripTags((/<span class="tr"[^>]*>([\s\S]*?)<\/span>/i.exec(c.inner) || [])[1] || ''),
-          en: stripTags((/<span class="en"[^>]*>([\s\S]*?)<\/span>/i.exec(c.inner) || [])[1] || ''),
-          why: stripTags((/<span class="why"[^>]*>([\s\S]*?)<\/span>/i.exec(c.inner) || [])[1] || ''),
-        }))
+        .map((c) => parseExample(c.inner))
         .filter((x) => x.ar || x.en);
       if (items.length) out.push({ type: 'examples', items });
       continue;
     }
     if (hasClass(b.attrs, 'ex')) {
-      out.push({
-        type: 'examples',
-        items: [{
-          ar: stripTags((/<span class="ar"[^>]*>([\s\S]*?)<\/span>/i.exec(b.inner) || [])[1] || ''),
-          tr: stripTags((/<span class="tr"[^>]*>([\s\S]*?)<\/span>/i.exec(b.inner) || [])[1] || ''),
-          en: stripTags((/<span class="en"[^>]*>([\s\S]*?)<\/span>/i.exec(b.inner) || [])[1] || ''),
-          why: stripTags((/<span class="why"[^>]*>([\s\S]*?)<\/span>/i.exec(b.inner) || [])[1] || ''),
-        }],
-      });
+      const item = parseExample(b.inner);
+      if (item.ar || item.en) out.push({ type: 'examples', items: [item] });
       continue;
     }
     if (b.tag === 'section' && hasClass(b.attrs, 'quiz')) {
