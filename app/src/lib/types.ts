@@ -70,6 +70,35 @@ export type StoryCard = {
 
 export type ContentIndex = { version: number; generated: string; base: string; stories: StoryCard[] };
 
+/** One word of a root family (content/roots.json): its dictionary form, meaning and the stories it is in. */
+export type RootWord = { ar: string; en: string; stories: number[] };
+export type RootFamilies = Record<string, RootWord[]>;
+
+// ---- Umrah & Hajj phrasebook (content/phrasebook.json) ----
+
+export type Phrase = {
+  who: 'hear' | 'say';
+  ar: string;
+  en: string;
+  ur: string;
+  tr: string;
+  story: number;
+  audio: string;
+  from: number;
+  to: number | null;
+};
+
+export type PhraseTopic = {
+  id: string;
+  title: string;
+  icon: string;
+  story: number;
+  storyTitle: string;
+  phrases: Phrase[];
+};
+
+export type PhrasebookData = { version: number; topics: PhraseTopic[] };
+
 // ---- Grammar lessons & Practice tools (made by tools/export-course.mjs) ----
 
 export type InlineSeg = { t: 'text' | 'ar' | 'tr' | 'hl' | 'b' | 'em'; v: string };
@@ -131,8 +160,14 @@ export type LevelSection = { key: string; name: string; questions: QuizQuestion[
 export type VerbEntry = {
   arabic: string;
   root: string;
-  translation: { en: string; ur: string };
-  conjugations: Record<string, Record<string, Record<string, string>>>;
+  meaning_en: string;
+  meaning_ar: string;
+  meaning_ur: string;
+  type: string;
+  past: (string | null)[];
+  present: (string | null)[];
+  imperative: (string | null)[];
+  rule?: string;
 };
 
 export type NounEntry = {
@@ -148,6 +183,8 @@ export type PracticeData = {
   listen: ListenClip[];
   speak: Record<'beginner' | 'elementary' | 'intermediate', SpeakItem[]>;
   levelTest: { sections: LevelSection[]; dialogues: DialogueLine[]; advice: Record<string, string> };
+  pronouns: string[];
+  verbRules: Record<string, string>;
   verbs: VerbEntry[];
   nouns: NounEntry[];
 };

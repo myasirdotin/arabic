@@ -1400,3 +1400,51 @@ body.has-dock .story-page { padding-bottom: 92px; }
 .app-dl-body small { color: var(--ink-soft); font-size: .82rem; }
 .app-dl-btn { flex: 0 0 auto; white-space: nowrap; }
 @media (max-width: 560px) { .app-dl-btn { width: 100%; justify-content: center; text-align: center; } }
+
+/* Root families: the root in a word bubble can be tapped to see the other story words built on it. */
+.hw-pop .root-chip { margin-top: 5px; padding: 3px 10px; border: 1px solid rgba(255, 255, 255, .3); border-radius: 999px; background: none; color: #cfe9de; font: 600 .78rem/1.4 Inter, system-ui, sans-serif; }
+.hw-pop button.root-chip { min-height: 32px; background: rgba(255, 255, 255, .12); color: #fff; cursor: pointer; }
+.root-fam p { margin: 0 0 10px; color: var(--ink-soft); font-size: .92rem; }
+.root-fam ul { list-style: none; margin: 0; padding: 0; }
+.root-fam li { display: grid; grid-template-columns: 1fr auto; gap: 0 12px; align-items: center; padding: 8px 0; border-top: 1px solid var(--line); }
+.root-fam li .ar { grid-row: span 2; grid-column: 2; font-size: 1.6rem; line-height: 1.9; color: var(--brand); }
+.root-fam li .en { font-weight: 600; }
+.root-fam li small a { color: var(--ink-soft); }
+
+/* Umrah & Hajj phrasebook */
+.pb-search { margin: 16px 0 10px; }
+.pb-search input { flex: 1; min-width: 0; }
+.pb-topics { display: flex; gap: 8px; overflow-x: auto; padding: 2px 0 8px; scrollbar-width: none; -webkit-overflow-scrolling: touch; }
+.pb-topics::-webkit-scrollbar { display: none; }
+.pb-topics .btn { flex: none; min-height: 44px; white-space: nowrap; }
+.pb-topics .btn[aria-pressed="true"] { background: var(--brand); border-color: var(--brand); color: #fff; }
+html[data-theme="dark"] .pb-topics .btn[aria-pressed="true"] { color: #0c1a15; }
+.pb-count { margin: 4px 0 0; color: var(--ink-soft); font-size: .9rem; }
+.pb-topic { margin-top: 22px; }
+.pb-topic .home-head { align-items: baseline; }
+.pb-topic h2 { margin: 0; font-size: 1.15rem; }
+.pb-story { font-size: .88rem; white-space: nowrap; }
+.pb-card { margin-top: 10px; padding: 14px 16px; border: 1px solid var(--line); border-radius: 14px; background: var(--surface); }
+.pb-card p { margin: 0; }
+.pb-card .ar { font-size: 1.7rem; line-height: 2; color: var(--brand); }
+.pb-card .tr { font-style: italic; color: var(--ink-soft); font-size: .9rem; }
+.pb-card .en { margin-top: 4px; font-weight: 600; }
+.pb-card .ur { font-size: 1.1rem; line-height: 2; }
+.no-ur .pb-card .ur { display: none; }
+.pb-who { display: inline-block; padding: 2px 9px; border-radius: 999px; background: var(--brand-soft); color: var(--brand); font: 600 .72rem/1.5 Inter, system-ui, sans-serif; text-transform: uppercase; letter-spacing: .04em; }
+.pb-who.hear { background: var(--gold-soft); color: var(--gold); }
+html[data-theme="dark"] .pb-who { background: rgba(255, 255, 255, .1); color: inherit; }
+.pb-acts { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+.pb-acts .btn { min-height: 44px; }
+.pb-acts .btn.playing, .pb-show .btn.playing { background: var(--brand); border-color: var(--brand); color: #fff; }
+.pb-keep[aria-pressed="true"] { color: var(--gold); border-color: var(--gold); }
+.pb-empty { margin-top: 24px; color: var(--ink-soft); }
+/* The card to hold up: black on white at full size whatever the theme, so it reads easily in sunlight. */
+.pb-show { position: fixed; inset: 0; z-index: 1000; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 14px; padding: 24px 18px calc(24px + env(safe-area-inset-bottom)); background: #fff; color: #111; text-align: center; overflow-y: auto; }
+.pb-show[hidden] { display: none; }
+.pb-show .ar { margin: auto 0 0; line-height: 1.9; font-weight: 700; color: #111; }
+.pb-show .en { margin: 0; color: #555; font-size: 1rem; }
+.pb-show-btns { display: flex; gap: 10px; margin: auto 0 0; }
+.pb-show-btns .btn { min-height: 48px; min-width: 110px; background: #fff; color: #111; border-color: #bbb; }
+.pb-show-btns .btn.primary { background: #0f5c45; border-color: #0f5c45; color: #fff; }
+body.pb-showing { overflow: hidden; }

@@ -21,13 +21,20 @@ export default function PracticeScreen() {
   return (
     <ScrollView contentContainerStyle={{ padding: Spacing.lg, gap: Spacing.md, maxWidth: MaxContentWidth, width: '100%', alignSelf: 'center' }}>
       <Card style={{ gap: Spacing.sm, backgroundColor: c.brandSoft, borderColor: c.line, borderWidth: 1 }}>
-        <T kind="h2">Six ways to practise</T>
+        <T kind="h2">Seven ways to practise</T>
         <T kind="muted">Use what you read in the 20 grammar lessons and 13 stories — all working offline right on your phone.</T>
         {due ? (
           <Button label={`Review ${due} due word${due === 1 ? '' : 's'}`} icon={<Ionicons name="layers" size={18} color={c.onBrand} />} onPress={() => router.push('/review')} style={{ marginTop: 4 }} />
         ) : null}
       </Card>
 
+      <ToolCard
+        icon="airplane"
+        title="Umrah & Hajj Phrasebook"
+        meta="131 phrases · 7 topics"
+        desc="Airport, hotel, Umrah, Madinah, restaurant, help, and phone/money phrases with audio, search, and a full-screen card to show someone."
+        onPress={() => router.push('/phrasebook')}
+      />
       <ToolCard
         icon="layers"
         title="Words"
@@ -64,7 +71,7 @@ export default function PracticeScreen() {
         icon="flash"
         title="Verb & noun quiz"
         meta={`${PRACTICE_DATA.verbs.length} verbs · ${PRACTICE_DATA.nouns.length} nouns`}
-        desc="Drill past and present verb conjugations and noun case endings (raf‘, naṣb, jarr)."
+        desc="Drill past, present, and command verb forms (with weak-verb rules) plus noun case endings."
         onPress={() => router.push('/verb-quiz')}
       />
       <ToolCard

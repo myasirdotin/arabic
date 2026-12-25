@@ -299,8 +299,47 @@ for (const m of assessHtml.matchAll(/<section class="quiz" data-section="([^"]+)
 const assessDialogues = [...assessHtml.matchAll(/<p class="line" data-src="([^"]+)">[\s\S]*?<span class="who">([\s\S]*?)<\/span>[\s\S]*?<span class="ar"[^>]*>([\s\S]*?)<\/span>[\s\S]*?<span class="en">([\s\S]*?)<\/span>/gi)]
   .map((m) => ({ audio: m[1].split('?')[0], who: stripTags(m[2]), ar: stripTags(m[3]), en: stripTags(m[4]) }));
 
-// 5. Verb & Noun conjugation quiz data
-const verbData = JSON.parse(read('quiz/data/verb.json'));
+// 5. Verb & Noun conjugation quiz data (52-verb map from PR #8's tools/make-verbs.mjs)
+const rawVerbData = JSON.parse(read('quiz/data/verb.json'));
+const verbs = Array.isArray(rawVerbData.verbs)
+  ? rawVerbData.verbs
+  : Object.entries(rawVerbData).map(([arabic, v]) => ({
+      arabic,
+      root: v.root || '',
+      meaning_en: v.meaning_en || '',
+      meaning_ar: v.meaning_ar || '',
+      meaning_ur: v.meaning_ur || '',
+      type: v.type || 'sound',
+      past: v.past || [],
+      present: v.present || [],
+      imperative: v.imperative || [],
+      ...(v.rule ? { rule: v.rule } : {}),
+    }));
+
+const PRONOUN_LABELS = [
+  'He (هُوَ)',
+  'They 2 m. (هُمَا)',
+  'They pl. m. (هُمْ)',
+  'She (هِيَ)',
+  'They 2 f. (هُمَا)',
+  'They pl. f. (هُنَّ)',
+  'You m. (أَنْتَ)',
+  'You 2 (أَنْتُمَا)',
+  'You pl. m. (أَنْتُمْ)',
+  'You f. (أَنْتِ)',
+  'You pl. f. (أَنْتُنَّ)',
+  'I (أَنَا)',
+  'We (نَحْنُ)',
+];
+
+const VERB_RULES = {
+  sound: 'Sound verbs (like كَتَبَ) follow standard patterns without weak letters or hamzah changing the stem.',
+  hollow_waw: 'Hollow verbs (like قَالَ) have a weak middle letter that shortens with vowelled endings (قُلْتُ) and in the command (قُلْ).',
+  hamzated_first: 'Hamzah-initial verbs (like أَكَلَ) write “I” in the present with آ (آكُلُ); أَكَلَ، أَخَذَ and أَمَرَ drop the hamzah in the command (كُلْ، خُذْ، مُرْ).',
+  hamzated_last: 'Hamzah-final verbs (like قَرَأَ) follow the regular pattern; only the seat of the hamzah shifts with the vowel around it.',
+  assimilated: 'و-initial verbs (like وَصَلَ) are regular in the past, then drop the و in the present and command (يَصِلُ، صِلْ).',
+};
+
 const nounData = JSON.parse(read('quiz/data/noun.json'));
 
 const lessonsPayload = {
@@ -311,7 +350,7 @@ const lessonsPayload = {
 };
 
 const practicePayload = {
-  version: 1,
+  version: 2,
   generated: new Date().toISOString().slice(0, 10),
   listen: listenClips,
   speak: speakSets,
@@ -327,7 +366,9 @@ const practicePayload = {
       listening: 'Listening needs work: use Listen daily and play each clip slowly first.',
     },
   },
-  verbs: verbData.verbs || [],
+  pronouns: PRONOUN_LABELS,
+  verbRules: VERB_RULES,
+  verbs,
   nouns: nounData.nouns || [],
 };
 
@@ -340,9 +381,12 @@ fs.writeFileSync(path.join(outDir, 'lessons.json'), JSON.stringify(lessonsPayloa
 fs.writeFileSync(path.join(outDir, 'practice.json'), JSON.stringify(practicePayload) + '\n');
 fs.copyFileSync(path.join(outDir, 'lessons.json'), path.join(appOutDir, 'lessons.json'));
 fs.copyFileSync(path.join(outDir, 'practice.json'), path.join(appOutDir, 'practice.json'));
+if (fs.existsSync(path.join(outDir, 'phrasebook.json'))) {
+  fs.copyFileSync(path.join(outDir, 'phrasebook.json'), path.join(appOutDir, 'phrasebook.json'));
+}
 
 const totalQ = lessons.reduce((a, l) => a + l.quizCount, 0);
 const speakTotal = Object.values(speakSets).reduce((a, arr) => a + arr.length, 0);
 const levelQ = levelSections.reduce((a, s) => a + s.questions.length, 0);
 console.log(`lessons.json: ${lessons.length} lessons across ${PARTS.length} parts, ${totalQ} quiz questions (${Math.round(fs.statSync(path.join(outDir, 'lessons.json')).size / 1024)} KB)`);
-console.log(`practice.json: ${listenClips.length} listen clips, ${speakTotal} speak prompts, ${levelSections.length} level-test sections (${levelQ} qs), ${(verbData.verbs || []).length} verbs, ${(nounData.nouns || []).length} nouns (${Math.round(fs.statSync(path.join(outDir, 'practice.json')).size / 1024)} KB)`);
+console.log(`practice.json: ${listenClips.length} listen clips, ${speakTotal} speak prompts, ${levelSections.length} level-test sections (${levelQ} qs), ${verbs.length} verbs, ${(nounData.nouns || []).length} nouns (${Math.round(fs.statSync(path.join(outDir, 'practice.json')).size / 1024)} KB)`);

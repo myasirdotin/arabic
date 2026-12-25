@@ -69,6 +69,7 @@ export type AppState = {
   progress: Record<number, StoryProgress>;
   lessonsDone: Record<number, LessonProgress>;
   levelResult: LevelResult | null;
+  savedPhrases: string[];
   /** days the learner practised, as local yyyy-mm-dd */
   days: string[];
 };
@@ -79,7 +80,7 @@ export const DEFAULT_SETTINGS: Settings = {
 };
 
 const KEY = 'arabic-app-v1';
-let state: AppState = { settings: DEFAULT_SETTINGS, words: {}, progress: {}, lessonsDone: {}, levelResult: null, days: [] };
+let state: AppState = { settings: DEFAULT_SETTINGS, words: {}, progress: {}, lessonsDone: {}, levelResult: null, savedPhrases: [], days: [] };
 let loaded = false;
 const listeners = new Set<() => void>();
 
@@ -99,6 +100,7 @@ export async function loadStore(): Promise<void> {
         progress: s.progress || {},
         lessonsDone: s.lessonsDone || {},
         levelResult: s.levelResult || null,
+        savedPhrases: s.savedPhrases || [],
         days: s.days || [],
       };
     }
@@ -229,4 +231,13 @@ export function nextLessonNumber(lessonsDone: Record<number, LessonProgress>, le
   for (let i = start; i <= total; i++) if (!lessonsDone[i]?.done) return i;
   for (let i = 1; i <= total; i++) if (!lessonsDone[i]?.done) return i;
   return start;
+}
+
+export function toggleSavedPhrase(key: string) {
+  const has = state.savedPhrases.includes(key);
+  state = {
+    ...state,
+    savedPhrases: has ? state.savedPhrases.filter((k) => k !== key) : [...state.savedPhrases, key],
+  };
+  emit();
 }

@@ -1,4 +1,4 @@
-// Native Verb Conjugation & Noun Case Quiz (using quiz/data/verb.json and quiz/data/noun.json).
+// Native Verb Conjugation & Noun Case Quiz (uses the full 52-verb bank from PR #8 plus noun cases).
 import { Ionicons } from '@expo/vector-icons';
 import * as Haptics from 'expo-haptics';
 import { useMemo, useState } from 'react';
@@ -9,9 +9,9 @@ import { Ar, Button, Card, Chip, Segments, T, Ur } from '@/components/ui';
 import { Fonts, MaxContentWidth, Radius, Spacing } from '@/constants/theme';
 import { useTheme } from '@/hooks/use-theme';
 import { PRACTICE_DATA } from '@/lib/course';
-import { markPractised } from '@/lib/store';
+import { markPractised, useStore } from '@/lib/store';
 
-type Mode = 'mixed' | 'verbs' | 'nouns';
+type Mode = 'mixed' | 'verbs' | 'imperative' | 'nouns';
 
 type DrillQ = {
   kind: 'verb' | 'noun';
@@ -20,8 +20,17 @@ type DrillQ = {
   en: string;
   ur: string;
   meta: string;
+  rule?: string;
   answer: string;
   options: string[];
+};
+
+const TYPE_LABEL: Record<string, string> = {
+  sound: 'Sound verb',
+  hollow_waw: 'Hollow verb',
+  hamzated_first: 'Hamzah-initial',
+  hamzated_last: 'Hamzah-final',
+  assimilated: 'و-initial verb',
 };
 
 function shuffle<T>(arr: T[]): T[] {
@@ -35,33 +44,44 @@ function shuffle<T>(arr: T[]): T[] {
 
 function buildPool(mode: Mode): DrillQ[] {
   const qs: DrillQ[] = [];
-  if (mode === 'verbs' || mode === 'mixed') {
+  const pronouns = PRACTICE_DATA.pronouns ?? [];
+  const rules = PRACTICE_DATA.verbRules ?? {};
+
+  if (mode === 'verbs' || mode === 'imperative' || mode === 'mixed') {
+    const tenses: ('past' | 'present' | 'imperative')[] =
+      mode === 'imperative' ? ['imperative'] : mode === 'verbs' ? ['past', 'present', 'imperative'] : ['past', 'present'];
+
     for (const v of PRACTICE_DATA.verbs) {
-      const forms: { label: string; value: string }[] = [];
-      for (const [tense, genders] of Object.entries(v.conjugations)) {
-        for (const [gender, nums] of Object.entries(genders)) {
-          for (const [num, ar] of Object.entries(nums)) {
-            forms.push({ label: `${tense} · ${gender} ${num}`, value: ar });
-          }
-        }
+      const tenseVals: string[] = [];
+      for (const t of ['past', 'present', 'imperative'] as const) {
+        for (const f of v[t] ?? []) if (f) tenseVals.push(f);
       }
-      const uniqueVals = [...new Set(forms.map((f) => f.value))];
-      for (const f of forms) {
-        const distractors = shuffle(uniqueVals.filter((x) => x !== f.value)).slice(0, 3);
-        if (distractors.length < 3) continue;
-        qs.push({
-          kind: 'verb',
-          prompt: `Choose the ${f.label} form`,
-          base: v.arabic,
-          en: v.translation.en,
-          ur: v.translation.ur,
-          meta: `Root ${v.root}`,
-          answer: f.value,
-          options: shuffle([f.value, ...distractors]),
+      const uniqueVals = [...new Set(tenseVals)];
+      const ruleText = v.rule || (v.type !== 'sound' ? rules[v.type] : undefined);
+
+      for (const t of tenses) {
+        const arr = v[t] ?? [];
+        const label = t === 'past' ? 'Past (الْمَاضِي)' : t === 'present' ? 'Present (الْمُضَارِعُ)' : 'Command (الْأَمْرُ)';
+        arr.forEach((form, i) => {
+          if (!form) return;
+          const distractors = shuffle(uniqueVals.filter((x) => x !== form)).slice(0, 3);
+          if (distractors.length < 3) return;
+          qs.push({
+            kind: 'verb',
+            prompt: `${label} · ${pronouns[i] ?? ''}`,
+            base: v.arabic,
+            en: v.meaning_en,
+            ur: v.meaning_ur,
+            meta: `Root ${v.root} · ${TYPE_LABEL[v.type] ?? v.type}`,
+            rule: ruleText,
+            answer: form,
+            options: shuffle([form, ...distractors]),
+          });
         });
       }
     }
   }
+
   if (mode === 'nouns' || mode === 'mixed') {
     for (const n of PRACTICE_DATA.nouns) {
       const forms: { label: string; value: string }[] = [];
@@ -88,14 +108,15 @@ function buildPool(mode: Mode): DrillQ[] {
       }
     }
   }
+
   return shuffle(qs);
 }
 
 export default function VerbQuizScreen() {
   const c = useTheme();
   const insets = useSafeAreaInsets();
-  const showUr = true;
-  const [mode, setMode] = useState<Mode>('mixed');
+  const showUr = useStore((s) => s.settings.showUr);
+  const [mode, setMode] = useState<Mode>('verbs');
   const [round, setRound] = useState(0);
   const pool = useMemo(() => buildPool(mode), [mode, round]); // eslint-disable-line react-hooks/exhaustive-deps
   const [idx, setIdx] = useState(0);
@@ -143,23 +164,23 @@ export default function VerbQuizScreen() {
         value={mode}
         onChange={reset}
         options={[
-          { value: 'mixed', label: 'Mixed' },
-          { value: 'verbs', label: 'Verbs' },
+          { value: 'verbs', label: `Verbs (${PRACTICE_DATA.verbs.length})` },
+          { value: 'imperative', label: 'Command' },
           { value: 'nouns', label: 'Nouns' },
+          { value: 'mixed', label: 'Mixed' },
         ]}
       />
 
-      <View style={{ flexDirection: 'row', gap: Spacing.sm }}>
+      <View style={{ flexDirection: 'row', gap: Spacing.sm, flexWrap: 'wrap' }}>
         <Chip label={`Score ${correct}/${answered}`} tone="soft" />
         <Chip label={`Streak ${run}`} tone={run >= 3 ? 'good' : 'accent'} />
       </View>
 
       <Card style={{ gap: Spacing.sm, alignItems: 'center', paddingVertical: Spacing.xl }}>
-        <Chip label={q.kind === 'verb' ? 'Verb conjugation' : 'Noun case'} />
+        <Chip label={q.kind === 'verb' ? q.meta : `Noun case · ${q.meta}`} />
         <Ar size={44} style={{ color: c.brand, textAlign: 'center' }}>{q.base}</Ar>
         <T kind="h2" style={{ textAlign: 'center' }}>{q.en}</T>
         {showUr ? <Ur size={18} style={{ textAlign: 'center' }}>{q.ur}</Ur> : null}
-        <T kind="muted" style={{ fontSize: 13 }}>{q.meta}</T>
         <View style={{ marginTop: Spacing.sm, backgroundColor: c.cardAlt, borderRadius: Radius.md, paddingHorizontal: Spacing.md, paddingVertical: Spacing.sm }}>
           <T style={{ fontFamily: Fonts.uiBold, textAlign: 'center' }}>{q.prompt}</T>
         </View>
@@ -186,6 +207,7 @@ export default function VerbQuizScreen() {
           <Text style={{ fontFamily: Fonts.uiBold, fontSize: 16, color: isRight ? c.good : c.bad }}>
             {isRight ? 'Correct!' : `Answer: ${q.answer}`}
           </Text>
+          {q.rule ? <T kind="muted" style={{ fontSize: 13 }}>{q.rule}</T> : null}
           <Button label="Next question →" onPress={next} />
         </Card>
       ) : null}

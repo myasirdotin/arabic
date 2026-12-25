@@ -50,7 +50,7 @@ export default function Home() {
           <View style={{ flex: 1 }}>
             <T kind="label" style={{ color: c.brand }}>Khadeejah Learns Arabic</T>
             <T kind="title">Arabic, step by step</T>
-            <T kind="muted">{levelResult ? `${levelResult.label} · recommended start Lesson ${levelResult.start}` : '20 grammar lessons · 13 stories · 6 practice tools'}</T>
+            <T kind="muted">{levelResult ? `${levelResult.label} · recommended start Lesson ${levelResult.start}` : '20 grammar lessons · 13 stories · 7 practice tools'}</T>
           </View>
           <Ar size={22} style={{ color: c.brand }}>السَّلَامُ عَلَيْكُمْ</Ar>
         </View>
@@ -88,7 +88,7 @@ export default function Home() {
         <Stat icon="checkmark-circle" tint={c.good} value={String(wordsKnown || wordsSaved)} label={wordsKnown ? 'words known' : 'words saved'} />
       </View>
 
-      {/* Practise — 6 tiles matching the website */}
+      {/* Practise — 6 tiles + Umrah & Hajj Phrasebook card */}
       <View style={{ gap: Spacing.sm }}>
         <View style={{ flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between' }}>
           <T kind="h2">Practise</T>
@@ -101,9 +101,19 @@ export default function Home() {
           <PracticeTile icon="headset" label="Listen" sub="6 dialogues" onPress={() => router.push('/listen')} />
           <PracticeTile icon="mic" label="Speak" sub="Say it aloud" onPress={() => router.push('/speak')} />
           <PracticeTile icon="compass" label="Level test" sub={levelResult ? levelResult.label : 'Placement'} onPress={() => router.push('/level-test')} />
-          <PracticeTile icon="flash" label="Verb quiz" sub="Conjugation" onPress={() => router.push('/verb-quiz')} />
+          <PracticeTile icon="flash" label="Verb quiz" sub="52 verbs" onPress={() => router.push('/verb-quiz')} />
           <PracticeTile icon="trophy" label="Final test" sub="36 questions" onPress={() => router.push('/lesson/20')} />
         </View>
+        <Card onPress={() => router.push('/phrasebook')} style={{ flexDirection: 'row', alignItems: 'center', gap: Spacing.md }}>
+          <View style={{ width: 44, height: 44, borderRadius: Radius.md, backgroundColor: c.brandSoft, alignItems: 'center', justifyContent: 'center' }}>
+            <Ionicons name="airplane" size={22} color={c.brand} />
+          </View>
+          <View style={{ flex: 1 }}>
+            <T kind="h2" style={{ fontSize: 16 }}>Umrah &amp; Hajj Phrasebook</T>
+            <T kind="muted" style={{ fontSize: 13 }}>131 travel phrases with audio &amp; full-screen show card</T>
+          </View>
+          <Ionicons name="chevron-forward" size={20} color={c.textSecondary} />
+        </Card>
       </View>
 
       {/* Stories shelf */}

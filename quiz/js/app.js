@@ -2,107 +2,29 @@
 // Quiz Application for Arabic Verb Conjugation
         // --- DATA MODULE ---
         const pronouns = [
-            { key: "huwa", en: "He", ar: "هو", ur: "وہ (مذکر)", person: 3, number: "singular", gender: "masculine" },
-            { key: "huma_m", en: "They (2 m.)", ar: "هما", ur: "وہ دو (مذکر)", person: 3, number: "dual", gender: "masculine" },
-            { key: "hum", en: "They (pl. m.)", ar: "هم", ur: "وہ سب (مذکر)", person: 3, number: "plural", gender: "masculine" },
-            { key: "hiya", en: "She", ar: "هي", ur: "وہ (مونث)", person: 3, number: "singular", gender: "feminine" },
-            { key: "huma_f", en: "They (2 f.)", ar: "هما", ur: "وہ دو (مونث)", person: 3, number: "dual", gender: "feminine" },
-            { key: "hunna", en: "They (pl. f.)", ar: "هن", ur: "وہ سب (مونث)", person: 3, number: "plural", gender: "feminine" },
-            { key: "anta", en: "You (m.)", ar: "أنتَ", ur: "تم (مذکر)", person: 2, number: "singular", gender: "masculine" },
-            { key: "antuma", en: "You (2 m/f)", ar: "أنتما", ur: "تم دو", person: 2, number: "dual", gender: "any" },
-            { key: "antum", en: "You (pl. m.)", ar: "أنتم", ur: "تم سب (مذکر)", person: 2, number: "plural", gender: "masculine" },
-            { key: "anti", en: "You (f.)", ar: "أنتِ", ur: "تم (مونث)", person: 2, number: "singular", gender: "feminine" },
-            { key: "antunna", en: "You (pl. f.)", ar: "أنتنّ", ur: "تم سب (مونث)", person: 2, number: "plural", gender: "feminine" },
-            { key: "ana", en: "I", ar: "أنا", ur: "میں", person: 1, number: "singular", gender: "any" },
-            { key: "nahnu", en: "We", ar: "نحن", ur: "ہم", person: 1, number: "plural", gender: "any" }
+            { key: "huwa", en: "He", ar: "هُوَ", ur: "وہ (مذکر)", person: 3, number: "singular", gender: "masculine" },
+            { key: "huma_m", en: "They (2 m.)", ar: "هُمَا", ur: "وہ دو (مذکر)", person: 3, number: "dual", gender: "masculine" },
+            { key: "hum", en: "They (pl. m.)", ar: "هُمْ", ur: "وہ سب (مذکر)", person: 3, number: "plural", gender: "masculine" },
+            { key: "hiya", en: "She", ar: "هِيَ", ur: "وہ (مونث)", person: 3, number: "singular", gender: "feminine" },
+            { key: "huma_f", en: "They (2 f.)", ar: "هُمَا", ur: "وہ دو (مونث)", person: 3, number: "dual", gender: "feminine" },
+            { key: "hunna", en: "They (pl. f.)", ar: "هُنَّ", ur: "وہ سب (مونث)", person: 3, number: "plural", gender: "feminine" },
+            { key: "anta", en: "You (m.)", ar: "أَنْتَ", ur: "تم (مذکر)", person: 2, number: "singular", gender: "masculine" },
+            { key: "antuma", en: "You (2 m/f)", ar: "أَنْتُمَا", ur: "تم دو", person: 2, number: "dual", gender: "any" },
+            { key: "antum", en: "You (pl. m.)", ar: "أَنْتُمْ", ur: "تم سب (مذکر)", person: 2, number: "plural", gender: "masculine" },
+            { key: "anti", en: "You (f.)", ar: "أَنْتِ", ur: "تم (مونث)", person: 2, number: "singular", gender: "feminine" },
+            { key: "antunna", en: "You (pl. f.)", ar: "أَنْتُنَّ", ur: "تم سب (مونث)", person: 2, number: "plural", gender: "feminine" },
+            { key: "ana", en: "I", ar: "أَنَا", ur: "میں", person: 1, number: "singular", gender: "any" },
+            { key: "nahnu", en: "We", ar: "نَحْنُ", ur: "ہم", person: 1, number: "plural", gender: "any" }
         ];
 
         const tensesData = [
-            { key: "past", en: "Past (الماضي)", ar: "الماضي", ur: "ماضی" },
-            { key: "present", en: "Present (المضارع)", ar: "المضارع", ur: "مضارع" },
-            { key: "imperative", en: "Imperative (الأمر)", ar: "الأمر", ur: "امر", secondPersonOnly: true }
+            { key: "past", en: "Past (الْمَاضِي)", ar: "الْمَاضِي", ur: "ماضی" },
+            { key: "present", en: "Present (الْمُضَارِعُ)", ar: "الْمُضَارِعُ", ur: "مضارع" },
+            { key: "imperative", en: "Imperative (الْأَمْرُ)", ar: "الْأَمْرُ", ur: "امر", secondPersonOnly: true }
         ];
 
-        const conjugationsData = {
-            // ... (Existing verbs: كتب, ذهب, أكل, شرب, درس, عمل, قرأ, بحث, فهم, فتح)
-            // Keep existing data here, I'm adding one irregular example below
-             "كتب": {
-                "meaning_en": "to write", "meaning_ar": "الكتابة", "meaning_ur": "لکھنا", "type": "sound",
-                "past": ["كتب", "كتبا", "كتبوا", "كتبت", "كتبتا", "كتبن", "كتبتَ", "كتبتما", "كتبتم", "كتبتِ", "كتبتنّ", "كتبتُ", "كتبنا"],
-                "present": ["يكتبُ", "يكتبانِ", "يكتبونَ", "تكتبُ", "تكتبانِ", "يكتبْنَ", "تكتبُ", "تكتبانِ", "تكتبونَ", "تكتبينَ", "تكتبْنَ", "أكتبُ", "نكتبُ"],
-                "imperative": [null, null, null, null, null, null, "اكتبْ", "اكتبا", "اكتبوا", "اكتبي", "اكتبنّ", null, null],
-                "rule_key": "sound_verb_general",
-                "example_sentences": {
-                    "past_huwa": { "ar": "هو كتب الدرس.", "en": "He wrote the lesson." },
-                    "present_ana": { "ar": "أنا أكتب رسالة.", "en": "I am writing a letter." }
-                }
-            },
-            "ذهب": {
-                "meaning_en": "to go", "meaning_ar": "الذهاب", "meaning_ur": "جانا", "type": "sound",
-                "past": ["ذهب", "ذهبا", "ذهبوا", "ذهبت", "ذهبتا", "ذهبن", "ذهبتَ", "ذهبتما", "ذهبتم", "ذهبتِ", "ذهبتنّ", "ذهبتُ", "ذهبنا"],
-                "present": ["يذهبُ", "يذهبانِ", "يذهبونَ", "تذهبُ", "تذهبانِ", "يذهبنَ", "تذهبُ", "تذهبانِ", "تذهبونَ", "تذهبينَ", "تذهبنَ", "أذهبُ", "نذهبُ"],
-                "imperative": [null, null, null, null, null, null, "اذهبْ", "اذهبا", "اذهبوا", "اذهبي", "اذهبنَ", null, null]
-            },
-             "أكل": {
-                "meaning_en": "to eat", "meaning_ar": "الأكل", "meaning_ur": "کھانا", "type": "hamzated_first",
-                "past": ["أكل", "أكلا", "أكلوا", "أكلت", "أكلتا", "أكلن", "أكلتَ", "أكلتما", "أكلتم", "أكلتِ", "أكلتنّ", "أكلتُ", "أكلنا"],
-                "present": ["يأكلُ", "يأكلانِ", "يأكلونَ", "تأكلُ", "تأكلانِ", "يأكلْنَ", "تأكلُ", "تأكلانِ", "تأكلونَ", "تأكلينَ", "تأكلْنَ", "آكلُ", "نأكلُ"], // Note: آكلُ for ana
-                "imperative": [null, null, null, null, null, null, "كُلْ", "كُلا", "كُلُوا", "كُلِي", "كُلْنَ", null, null]
-            },
-             "شرب": {
-                "meaning_en": "to drink", "meaning_ar": "الشرب", "meaning_ur": "پینا", "type": "sound",
-                "past": ["شرب", "شربا", "شربوا", "شربت", "شربتا", "شربن", "شربتَ", "شربتما", "شربتم", "شربتِ", "شربتنّ", "شربتُ", "شربنا"],
-                "present": ["يشربُ", "يشربانِ", "يشربون", "تشربُ", "تشربانِ", "يشربنَ", "تشربُ", "تشربانِ", "تشربون", "تشربينَ", "تشربنَ", "أشربُ", "نشربُ"],
-                "imperative": [null, null, null, null, null, null, "اشربْ", "اشربا", "اشربوا", "اشربي", "اشربنَ", null, null]
-            },
-            "درس": {
-                "meaning_en": "to study", "meaning_ar": "الدراسة", "meaning_ur": "پڑھنا", "type": "sound",
-                "past": ["درس", "درسا", "درسوا", "درست", "درستا", "درسن", "درستَ", "درستما", "درستم", "درستِ", "درستنّ", "درستُ", "درسنا"],
-                "present": ["يدرسُ", "يدرسانِ", "يدرسونَ", "تدرسُ", "تدرسانِ", "يدرسْنَ", "تدرسُ", "تدرسانِ", "تدرسونَ", "تدرسينَ", "تدرسْنَ", "أدرسُ", "ندرسُ"],
-                "imperative": [null, null, null, null, null, null, "ادرسْ", "ادرسا", "ادرسوا", "ادرسي", "ادرسنَ", null, null]
-            },
-            "عمل": {
-                "meaning_en": "to work", "meaning_ar": "العمل", "meaning_ur": "کام کرنا", "type": "sound",
-                "past": ["عمل", "عملا", "عملوا", "عملت", "عملتا", "عملن", "عملتَ", "عملتما", "عملتم", "عملتِ", "عملتنّ", "عملتُ", "عملنا"],
-                "present": ["يعملُ", "يعملانِ", "يعملونَ", "تعملُ", "تعملانِ", "يعملْنَ", "تعملُ", "تعملانِ", "تعملونَ", "تعملينَ", "تعملْنَ", "أعملُ", "نعملُ"],
-                "imperative": [null, null, null, null, null, null, "اعملْ", "اعملا", "اعملوا", "اعملي", "اعملنَ", null, null]
-            },
-            "قرأ": {
-                "meaning_en": "to read", "meaning_ar": "القراءة", "meaning_ur": "پڑھنا", "type": "hamzated_last",
-                "past": ["قرأ", "قرآ", "قرؤوا", "قرأت", "قرأتا", "قرأن", "قرأتَ", "قرأتما", "قرأتم", "قرأتِ", "قرأتنّ", "قرأتُ", "قرأنا"],
-                "present": ["يقرأُ", "يقرآنِ", "يقرؤونَ", "تقرأُ", "تقرآنِ", "يقرأنَ", "تقرأُ", "تقرآنِ", "تقرؤونَ", "تقرئينَ", "تقرأنَ", "أقرأُ", "نقرأُ"],
-                "imperative": [null, null, null, null, null, null, "اقرأْ", "اقرأا", "اقرؤوا", "اقرأي", "اقرأنَ", null, null]
-            },
-            "بحث": {
-                "meaning_en": "to search", "meaning_ar": "البحث", "meaning_ur": "تلاش کرنا", "type": "sound",
-                "past": ["بحث", "بحثا", "بحثوا", "بحثَت", "بحثتا", "بحثن", "بحثْتَ", "بحثتما", "بحثتم", "بحثْتِ", "بحثتنّ", "بحثْتُ", "بحثنا"],
-                "present": ["يبحثُ", "يبحثانِ", "يبحثونَ", "تبحثُ", "تبحثانِ", "يبحثْنَ", "تبحثُ", "تبحثانِ", "تبحثونَ", "تبحثينَ", "تبحثْنَ", "أبحثُ", "نبحثُ"],
-                "imperative": [null, null, null, null, null, null, "ابحثْ", "ابحثا", "ابحثوا", "ابحثي", "ابحثنَ", null, null]
-            },
-            "فهم": {
-                "meaning_en": "to understand", "meaning_ar": "الفهم", "meaning_ur": "سمجھنا", "type": "sound",
-                "past": ["فهم", "فهما", "فهموا", "فهمت", "فهمتا", "فهمن", "فهمتَ", "فهمتما", "فهمتم", "فهمتِ", "فهمتنّ", "فهمتُ", "فهمنا"],
-                "present": ["يفهمُ", "يفهمانِ", "يفهمونَ", "تفهمُ", "تفهمانِ", "يفهمْنَ", "تفهمُ", "تفهمانِ", "تفهمونَ", "تفهمينَ", "تفهمْنَ", "أفهمُ", "نفهمُ"],
-                "imperative": [null, null, null, null, null, null, "افهمْ", "افهما", "افهموا", "افهمي", "افهمنَ", null, null]
-            },
-            "فتح": {
-                "meaning_en": "to open", "meaning_ar": "الفتح", "meaning_ur": "کھولنا", "type": "sound",
-                "past": ["فتح", "فتحا", "فتحوا", "فتحت", "فتحتا", "فتحن", "فتحتَ", "فتحتما", "فتحتم", "فتحتِ", "فتحتنّ", "فتحتُ", "فتحنا"],
-                "present": ["يفتحُ", "يفتحانِ", "يفتحونَ", "تفتحُ", "تفتحانِ", "يفتحنَ", "تفتحُ", "تفتحانِ", "تفتحونَ", "تفتحينَ", "تفتحنَ", "أفتحُ", "نفتحُ"],
-                "imperative": [null, null, null, null, null, null, "افتحْ", "افتحا", "افتحوا", "افتحي", "افتحنَ", null, null]
-            },
-            "قال": { // Example Hollow Verb (أجوف)
-                "meaning_en": "to say", "meaning_ar": "القول", "meaning_ur": "کہنا", "type": "hollow_waw",
-                "past": ["قال", "قالا", "قالوا", "قالت", "قالتا", "قُلْنَ", "قلتَ", "قلتما", "قلتم", "قلتِ", "قلتنّ", "قلتُ", "قلنا"],
-                "present": ["يقولُ", "يقولانِ", "يقولونَ", "تقولُ", "تقولانِ", "يَقُلْنَ", "تقولُ", "تقولانِ", "تقولونَ", "تقولينَ", "تَقُلْنَ", "أقولُ", "نقولُ"],
-                "imperative": [null, null, null, null, null, null, "قُلْ", "قولا", "قولوا", "قولي", "قُلْنَ", null, null],
-                "rule_key": "hollow_verb_past_present",
-                "example_sentences": {
-                    "past_hiya": { "ar": "هي قالت الحقيقة.", "en": "She said the truth." },
-                    "present_hum": { "ar": "هم يقولون الشعر.", "en": "They (m. pl.) recite poetry." }
-                }
-            }
-        };
+        // The verb bank is quiz/data/verb.json (made by tools/make-verbs.mjs); it is loaded before the quiz starts.
+        let conjugationsData = {};
 
         const conjugationRules = {
             "sound_verb_general": {
@@ -115,7 +37,21 @@
                 "ar": "الأفعال الجوفاء (مثل قال) لها حرف علة في الوسط غالباً ما يختفي أو يتغير في التصريف، خاصة مع الضمائر المتصلة المتحركة في الماضي (مثل قلتُ) وفي صيغ الجزم والأمر في المضارع (مثل لم يَقُلْ، قُلْ).",
                 "ur": "اجوف افعال (جیسے قال) میں ایک کمزور درمیانی حرف ہوتا ہے جو گردان میں اکثر غائب یا تبدیل ہو جاتا ہے، خاص طور پر ماضی میں متحرک لاحقوں کے ساتھ (جیسے قلتُ) اور مضارع کے مجزوم/امر صیغوں میں (جیسے لم يَقُلْ، قُلْ)۔"
             },
-            // Add more rules for different verb types (hamzated, weak, doubled, etc.)
+            "hamzated_first": {
+                "en": "Verbs that start with hamzah (like أَكَلَ) are regular, with two things to remember: “I” in the present is written with آ (آكُلُ), and the command of أَكَلَ, أَخَذَ and أَمَرَ drops the hamzah (كُلْ، خُذْ، مُرْ).",
+                "ar": "الْفِعْلُ الْمَهْمُوزُ الْأَوَّلِ (مِثْلُ أَكَلَ): تُكْتَبُ الْهَمْزَتَانِ مَدَّةً مَعَ «أَنَا» (آكُلُ)، وَتُحْذَفُ الْهَمْزَةُ فِي الْأَمْرِ مِنْ أَكَلَ وَأَخَذَ وَأَمَرَ (كُلْ، خُذْ، مُرْ).",
+                "ur": "جو افعال ہمزہ سے شروع ہوتے ہیں (جیسے أَكَلَ) وہ باقاعدہ ہیں، بس دو باتیں یاد رکھیں: مضارع میں «میں» کے ساتھ آ لکھا جاتا ہے (آكُلُ)، اور أَكَلَ، أَخَذَ اور أَمَرَ کے امر میں ہمزہ گر جاتا ہے (كُلْ، خُذْ، مُرْ)۔"
+            },
+            "hamzated_last": {
+                "en": "Verbs that end in hamzah (like قَرَأَ) follow the regular pattern; only the seat of the hamzah changes with the vowel around it: قَرَأْتُ, قَرَؤُوا, تَقْرَئِينَ, and أَ + ا is written آ (قَرَآ).",
+                "ar": "الْفِعْلُ الْمَهْمُوزُ الْآخِرِ (مِثْلُ قَرَأَ) قِيَاسِيٌّ، وَإِنَّمَا يَتَغَيَّرُ كُرْسِيُّ الْهَمْزَةِ بِحَسَبِ الْحَرَكَةِ: قَرَأْتُ، قَرَؤُوا، تَقْرَئِينَ، قَرَآ.",
+                "ur": "جو افعال ہمزہ پر ختم ہوتے ہیں (جیسے قَرَأَ) وہ باقاعدہ ہیں؛ صرف ہمزہ کی کرسی حرکت کے مطابق بدلتی ہے: قَرَأْتُ، قَرَؤُوا، تَقْرَئِينَ، قَرَآ۔"
+            },
+            "assimilated": {
+                "en": "Verbs that start with و (like وَصَلَ) are regular in the past. In the present and the command the و drops out: يَصِلُ, صِلْ.",
+                "ar": "الْفِعْلُ الْمِثَالُ (مِثْلُ وَصَلَ) قِيَاسِيٌّ فِي الْمَاضِي، وَتُحْذَفُ الْوَاوُ فِي الْمُضَارِعِ وَالْأَمْرِ: يَصِلُ، صِلْ.",
+                "ur": "جو افعال و سے شروع ہوتے ہیں (جیسے وَصَلَ) ماضی میں باقاعدہ ہیں۔ مضارع اور امر میں و گر جاتا ہے: يَصِلُ، صِلْ۔"
+            },
         };
 
 
@@ -655,6 +591,10 @@
             isPracticeMode = dom.practiceModeToggle.checked;
             isTimerMode = dom.timerModeToggle.checked;
 
+            if (!Object.keys(conjugationsData).length) { // the verbs are still on their way (slow connection)
+                loadVerbs().then(() => { if (Object.keys(conjugationsData).length) startQuiz(); else alert("The verbs could not be loaded. Check your connection and try again."); });
+                return;
+            }
             if (!generateQuizQuestions()) return; // Stop if no questions
 
             currentQuestionIndex = 0;
@@ -1140,5 +1080,14 @@
             setLanguage(currentLanguage); // This will also call translateUI
             setupEventListeners();
             resetQuizState(); // Initial setup of the view
+            loadVerbs();
         });
+
+        // Reads the verb bank. The Start button waits for it.
+        function loadVerbs() {
+            return fetch('data/verb.json')
+                .then(r => { if (!r.ok) throw new Error('verb.json ' + r.status); return r.json(); })
+                .then(data => { conjugationsData = data; })
+                .catch(err => { console.error('Could not load the verbs.', err); });
+        }
 

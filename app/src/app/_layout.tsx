@@ -42,6 +42,7 @@ export default function RootLayout() {
         <Stack.Screen name="speak" options={{ title: 'Speaking practice' }} />
         <Stack.Screen name="level-test" options={{ title: 'Level test' }} />
         <Stack.Screen name="verb-quiz" options={{ title: 'Verb & noun quiz' }} />
+        <Stack.Screen name="phrasebook" options={{ title: 'Umrah & Hajj Phrasebook' }} />
         <Stack.Screen name="quiz/[id]" options={{ title: 'Questions', presentation: 'modal' }} />
         <Stack.Screen name="review" options={{ title: 'Review my words', presentation: 'modal' }} />
       </Stack>

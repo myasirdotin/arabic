@@ -2,7 +2,7 @@
   "expo": {
     "name": "Khadeejah Learns Arabic",
     "slug": "khadeejah-learns-arabic",
-    "version": "1.1.0",
+    "version": "1.2.0",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
     "scheme": "khadeejaharabic",
@@ -12,7 +12,7 @@
       "bundleIdentifier": "com.thekhadeejah.arabic"
     },
     "android": {
-      "versionCode": 2,
+      "versionCode": 3,
       "adaptiveIcon": {
         "backgroundColor": "#0c4f3b",
         "foregroundImage": "./assets/images/android-icon-foreground.png",
