@@ -1,0 +1,342 @@
+@14
+# yes/no questions | Arabic yes no questions hal and a hamza
+E: Take a normal sentence and put [هَلْ] in front. Nothing else moves. [الطَّالِبُ مُجْتَهِدٌ] becomes [هَلِ الطَّالِبُ مُجْتَهِدٌ؟]. The small [أَ] does the same work and joins the next word. In Urdu we do this with “کیا”.
+U: عام جملہ لیں اور شروع میں [هَلْ] لگا دیں، جیسے اردو میں “کیا”۔ باقی کچھ نہیں بدلتا۔ [الطَّالِبُ مُجْتَهِدٌ] سے [هَلِ الطَّالِبُ مُجْتَهِدٌ؟]۔ چھوٹا [أَ] بھی یہی کام کرتا ہے اور اگلے لفظ کے ساتھ آتا ہے۔
+A: نَضَعُ «هَلْ» أَوْ «أَ» فِي أَوَّلِ الْجُمْلَةِ فَتَصِيرُ سُؤَالًا، وَلَا يَتَغَيَّرُ شَيْءٌ آخَرُ: هَلْ تَفْهَمُ الدَّرْسَ؟ أَأَنْتَ طَالِبٌ؟
+# answering yes or no | naam la bala difference Arabic
+E: [نَعَمْ] is yes, [لَا] is no. [بَلَى] is a special yes. Use it when the question has “not” in it: “Are you not a student?” [أَلَسْتَ طَالِبًا؟] If you are one, say [بَلَى]. It means “Yes, I am!”
+U: [نَعَمْ] ہاں، [لَا] نہیں۔ [بَلَى] خاص “ہاں” ہے۔ یہ تب آتا ہے جب سوال میں “نہیں” ہو: کیا آپ طالب علم نہیں؟ [أَلَسْتَ طَالِبًا؟] اگر آپ ہیں تو کہیں [بَلَى]، یعنی “کیوں نہیں، ہوں”۔
+A: نُجِيبُ بِـ «نَعَمْ» أَوْ «لَا». وَإِذَا كَانَ السُّؤَالُ مَنْفِيًّا وَأَرَدْنَا الْإِثْبَاتَ قُلْنَا «بَلَى»: أَلَسْتَ طَالِبًا؟ بَلَى، أَنَا طَالِبٌ.
+# the question words | Arabic question words man ma mata ayna kayfa limadha
+E: Each word opens one kind of answer. [مَنْ] wants a person. [مَا] and [مَاذَا] want a thing. [أَيْنَ] wants a place. [مَتَى] wants a time. [كَيْفَ] wants a manner. [لِمَاذَا] wants a reason. Put it first, and leave the rest of the sentence as it is.
+U: ہر لفظ ایک خاص جواب چاہتا ہے۔ [مَنْ] کون: انسان۔ [مَا] اور [مَاذَا] کیا: چیز۔ [أَيْنَ] کہاں: جگہ۔ [مَتَى] کب: وقت۔ [كَيْفَ] کیسے: حال۔ [لِمَاذَا] کیوں: وجہ۔ یہ شروع میں آتا ہے، باقی جملہ ویسا ہی رہتا ہے۔
+A: «مَنْ» لِلْعَاقِلِ، وَ«مَا» وَ«مَاذَا» لِلْأَشْيَاءِ، وَ«أَيْنَ» لِلْمَكَانِ، وَ«مَتَى» لِلزَّمَانِ، وَ«كَيْفَ» لِلْحَالِ، وَ«لِمَاذَا» لِلسَّبَبِ.
+# how many? | kam istifhamiyyah how many Arabic
+E: After [كَمْ], say one thing, not many, and end it with fatḥah: [كَمْ كِتَابًا؟], word for word “how many book?” The question is about many books, but the word stays singular. Remember the three: singular, no [الـ], fatḥah.
+U: [كَمْ] کے بعد چیز واحد آتی ہے، جمع نہیں، اور اس پر زبر کی تنوین ہوتی ہے: [كَمْ كِتَابًا؟] کتنی کتابیں؟ تین باتیں یاد رکھیں: واحد، [الـ] نہیں، نصب۔
+A: الِاسْمُ بَعْدَ «كَمْ» فِي السُّؤَالِ مُفْرَدٌ نَكِرَةٌ مَنْصُوبٌ: كَمْ كِتَابًا قَرَأْتَ؟
+# which? | ayyu which Arabic question ayy
+E: [أَيُّ] holds hands with the noun after it, so that noun takes kasrah: [أَيُّ كِتَابٍ؟] (which book?). But [أَيّ] itself changes with its job: as a doer [أَيُّ], as an object [أَيَّ], after a preposition [أَيِّ].
+U: [أَيُّ] اگلے اسم کے ساتھ مضاف بن کر آتا ہے، اس لیے اس اسم پر زیر ہوتی ہے: [أَيُّ كِتَابٍ؟] کون سی کتاب؟ خود [أَيّ] اپنے کام سے بدلتا ہے: فاعل ہو تو [أَيُّ]، مفعول ہو تو [أَيَّ]، حرفِ جر کے بعد [أَيِّ]۔
+A: «أَيّ» مُضَافٌ، وَالِاسْمُ بَعْدَهُ مَجْرُورٌ. وَهُوَ مُعْرَبٌ: أَيُّ طَالِبٍ حَضَرَ؟ أَيَّ كِتَابٍ قَرَأْتَ؟ فِي أَيِّ بَيْتٍ تَسْكُنُ؟
+# prepositions with question | min ayna ila ayna liman Arabic prepositions questions
+E: In English the small word may be left at the end: “Where are you from?” In Arabic it comes first, joined to the question: [مِنْ أَيْنَ أَنْتَ؟], “From where are you?” Some pairs melt into one word: [عَنْ] and [مَا] become [عَمَّ].
+U: حرفِ جر سوال کے لفظ سے پہلے آتا ہے، اور دونوں مل کر جملے کے شروع میں: [مِنْ أَيْنَ أَنْتَ؟] آپ کہاں سے ہیں؟ کچھ جوڑے مل کر ایک لفظ بن جاتے ہیں: [عَنْ] اور [مَا] سے [عَمَّ]۔
+A: يَأْتِي حَرْفُ الْجَرِّ قَبْلَ كَلِمَةِ السُّؤَالِ: مِنْ أَيْنَ أَنْتَ؟ إِلَى أَيْنَ تَذْهَبُ؟ لِمَنْ هٰذَا الْقَلَمُ؟
+# answer with the same | answering Arabic questions with prepositions
+E: Listen for the small word in the question, and give it back. Asked [مِنْ أَيْنَ؟], answer with [مِنْ]: [مِنَ الْهِنْدِ]. Asked [لِمَنْ؟], answer with [لِـ]: [لِلْمُعَلِّمِ].
+U: سوال میں جو چھوٹا لفظ ہے، جواب میں وہی لوٹائیں۔ [مِنْ أَيْنَ؟] کا جواب [مِنْ] سے: [مِنَ الْهِنْدِ]۔ [لِمَنْ؟] کا جواب [لِـ] سے: [لِلْمُعَلِّمِ]۔
+A: نُعِيدُ فِي الْجَوَابِ حَرْفَ الْجَرِّ الَّذِي فِي السُّؤَالِ: مِنْ أَيْنَ أَنْتَ؟ أَنَا مِنَ الْهِنْدِ.
+# a short dialogue | simple Arabic conversation dialogue beginners introduction
+E: Read it three times. First only listen to yourself. Then point at the question word in each line. The third time, be Yūsuf: put your own name and your own country in the answers.
+U: تین بار پڑھیں۔ پہلی بار صرف آواز سنیں۔ دوسری بار ہر سطر میں سوال کا لفظ ڈھونڈیں۔ تیسری بار خود یوسف بنیں: جواب میں اپنا نام اور اپنا ملک بولیں۔
+A: اِقْرَأِ الْحِوَارَ ثَلَاثَ مَرَّاتٍ. ثُمَّ أَجِبْ أَنْتَ بِاسْمِكَ وَبَلَدِكَ: اِسْمِي ... ، أَنَا مِنْ ...
+@15
+# present: | la nafiyah present tense negation Arabic
+E: Say the verb as usual and put [لَا] before it. [أَفْهَمُ] I understand, [لَا أَفْهَمُ] I do not understand. The ḍammah stays. This is for now, for habits and for things that are never so.
+U: فعل جیسا ہے ویسا رکھیں اور پہلے [لَا] لگائیں۔ [أَفْهَمُ] میں سمجھتا ہوں، [لَا أَفْهَمُ] میں نہیں سمجھتا۔ پیش رہتی ہے۔ یہ اب کی بات یا عادت کے لیے ہے۔
+A: لِنَفْيِ الْمُضَارِعِ نَضَعُ «لَا» قَبْلَهُ، وَيَبْقَى مَرْفُوعًا: لَا أَفْهَمُ، لَا يَكْتُبُ.
+# past: | ma nafiyah past tense negation Arabic
+E: This is the simple way to say “did not”. Keep the past verb and put [مَا] before it. [كَتَبْتُ] I wrote, [مَا كَتَبْتُ] I did not write. Nothing changes in the verb.
+U: “نہیں کیا” کہنے کا آسان طریقہ۔ ماضی کا فعل ویسا ہی رکھیں اور پہلے [مَا] لگائیں۔ [كَتَبْتُ] میں نے لکھا، [مَا كَتَبْتُ] میں نے نہیں لکھا۔ فعل نہیں بدلتا۔
+A: لِنَفْيِ الْمَاضِي نَضَعُ «مَا» قَبْلَهُ، وَلَا يَتَغَيَّرُ الْفِعْلُ: مَا كَتَبْتُ، مَا ذَهَبَ.
+# past again | lam with majzum verb past negation Arabic
+E: [لَمْ] is a little strange: the verb looks present, but the meaning is past. [يَكْتُبُ] he writes, [لَمْ يَكْتُبْ] he did not write. Two steps: put [لَمْ] first, then make the end quiet. With “they”, drop the [ن]: [لَمْ يَكْتُبُوا].
+U: [لَمْ] تھوڑا الگ ہے: فعل مضارع کا ہے مگر مطلب ماضی کا۔ [يَكْتُبُ] وہ لکھتا ہے، [لَمْ يَكْتُبْ] اس نے نہیں لکھا۔ دو قدم: پہلے [لَمْ]، پھر آخر پر سکون۔ “انہوں نے” ہو تو [ن] گرا دیں: [لَمْ يَكْتُبُوا]۔
+A: «لَمْ» تَدْخُلُ عَلَى الْمُضَارِعِ فَتَجْزِمُهُ، وَيَصِيرُ مَعْنَاهُ مَاضِيًا: لَمْ يَكْتُبْ، لَمْ يَكْتُبُوا.
+# future: | lan with mansub verb future negation Arabic
+E: [لَنْ] means “will not”. It already has the future inside it, so take [سَـ] away. The verb ends in fatḥah: [سَأَذْهَبُ] I will go, [لَنْ أَذْهَبَ] I will not go.
+U: [لَنْ] کا مطلب ہے “نہیں کرے گا”۔ مستقبل اس کے اندر ہے، اس لیے [سَـ] ہٹا دیں۔ فعل پر زبر آتی ہے: [سَأَذْهَبُ] میں جاؤں گا، [لَنْ أَذْهَبَ] میں نہیں جاؤں گا۔
+A: لِنَفْيِ الْمُسْتَقْبَلِ نَسْتَعْمِلُ «لَنْ»، وَالْفِعْلُ بَعْدَهَا مَنْصُوبٌ: لَنْ أَذْهَبَ. وَلَا نَجْمَعُ «لَنْ» مَعَ «سَـ».
+# do not! | la nahiyah prohibition do not Arabic
+E: To stop someone, take “you write”, [تَكْتُبُ], put [لَا] before it and make the end quiet: [لَا تَكْتُبْ] (do not write!). Only the last vowel separates two meanings: [لَا تَكْتُبُ] is “you do not write”, and [لَا تَكْتُبْ] is “do not write!”
+U: کسی کو روکنے کے لیے [تَكْتُبُ] لیں، پہلے [لَا] لگائیں اور آخر پر سکون: [لَا تَكْتُبْ] مت لکھو! صرف آخری حرکت سے فرق ہے: [لَا تَكْتُبُ] تم نہیں لکھتے، [لَا تَكْتُبْ] مت لکھو۔
+A: «لَا» النَّاهِيَةُ تَجْزِمُ الْمُضَارِعَ: لَا تَكْتُبْ. وَ«لَا» النَّافِيَةُ لَا تُغَيِّرُهُ: لَا تَكْتُبُ.
+# is not | laysa Arabic negation nominal sentence
+E: [لَيْسَ] is for sentences with no verb. Put it in front, and the news word changes to fatḥah: [الْبَيْتُ كَبِيرٌ], [لَيْسَ الْبَيْتُ كَبِيرًا] (the house is not big). It changes for the person too: [لَسْتُ] I am not, [لَيْسَتْ] she is not.
+U: [لَيْسَ] اس جملے کے لیے ہے جس میں فعل نہ ہو۔ شروع میں رکھیں، اور خبر پر زبر آ جاتی ہے: [الْبَيْتُ كَبِيرٌ] سے [لَيْسَ الْبَيْتُ كَبِيرًا] (گھر بڑا نہیں)۔ شخص کے ساتھ بھی بدلتا ہے: [لَسْتُ] میں نہیں ہوں، [لَيْسَتْ] وہ (عورت) نہیں ہے۔
+A: «لَيْسَ» تَنْفِي الْجُمْلَةَ الِاسْمِيَّةَ، فَيَبْقَى الِاسْمُ مَرْفُوعًا وَيُنْصَبُ الْخَبَرُ: لَيْسَ الْبَيْتُ كَبِيرًا.
+# the khabar with | laysa with bi khabar Arabic
+E: You may add [بِـ] to the news word after [لَيْسَ]. Then it takes kasrah, because [بِـ] is a preposition. [لَسْتُ مُعَلِّمًا] and [لَسْتُ بِمُعَلِّمٍ] both mean “I am not a teacher.” The second is a little stronger.
+U: [لَيْسَ] کی خبر پر [بِـ] لگا سکتے ہیں۔ تب زیر آتی ہے، کیونکہ [بِـ] حرفِ جر ہے۔ [لَسْتُ مُعَلِّمًا] اور [لَسْتُ بِمُعَلِّمٍ] دونوں کا مطلب ہے “میں استاد نہیں ہوں”۔ دوسرے میں تھوڑا زور ہے۔
+A: قَدْ تَدْخُلُ الْبَاءُ عَلَى خَبَرِ «لَيْسَ» لِلتَّوْكِيدِ، فَيُجَرُّ: لَسْتُ بِمُعَلِّمٍ.
+# there is no | la nafiyah lil jins la shakka Arabic
+E: This [لَا] stands before a noun and closes the door completely: “none at all”. The noun has no [الـ] and only one fatḥah: [لَا شَكَّ] (no doubt at all), [لَا رَجُلَ فِي الْبَيْتِ] (there is no man in the house).
+U: یہ [لَا] اسم سے پہلے آتا ہے اور پوری نفی کرتا ہے: “کوئی بھی نہیں”۔ اسم پر نہ [الـ] ہے نہ تنوین، صرف ایک زبر: [لَا شَكَّ] (کوئی شک نہیں)، [لَا رَجُلَ فِي الْبَيْتِ] (گھر میں کوئی آدمی نہیں)۔
+A: «لَا» النَّافِيَةُ لِلْجِنْسِ تَنْفِي الْكُلَّ، وَاسْمُهَا نَكِرَةٌ مَبْنِيٌّ عَلَى الْفَتْحِ: لَا شَكَّ، لَا رَجُلَ فِي الْبَيْتِ.
+# un- | ghayr Arabic meaning not un usage
+E: [غَيْر] turns a describing word around, like “un-” in “unclear”. [صَحِيحٌ] correct, [غَيْرُ صَحِيحٍ] incorrect. It is a noun and the first word of an iḍāfah, so the word after it takes kasrah.
+U: [غَيْر] صفت کو الٹ دیتا ہے، جیسے اردو میں “غیر ضروری”۔ [صَحِيحٌ] درست، [غَيْرُ صَحِيحٍ] غلط۔ یہ خود اسم ہے اور مضاف ہے، اس لیے اگلے لفظ پر زیر آتی ہے۔
+A: «غَيْر» اسْمٌ مُضَافٌ، وَمَا بَعْدَهُ مَجْرُورٌ: هٰذَا غَيْرُ صَحِيحٍ. وَإِعْرَابُهُ بِحَسَبِ مَوْقِعِهِ.
+# which one do i use | Arabic negation la ma lam lan laysa difference
+E: First ask: is there a verb? If not, use [لَيْسَ]. If yes, ask when. Now: [لَا]. Past: [مَا] or [لَمْ]. Future: [لَنْ]. If you are telling someone to stop: [لَا] with a quiet ending.
+U: پہلے پوچھیں: فعل ہے؟ نہیں تو [لَيْسَ]۔ ہے تو پوچھیں کب؟ اب: [لَا]۔ ماضی: [مَا] یا [لَمْ]۔ مستقبل: [لَنْ]۔ کسی کو منع کرنا ہو تو [لَا] اور آخر پر سکون۔
+A: لِلْجُمْلَةِ الِاسْمِيَّةِ «لَيْسَ»، وَلِلْحَاضِرِ «لَا»، وَلِلْمَاضِي «مَا» أَوْ «لَمْ»، وَلِلْمُسْتَقْبَلِ «لَنْ»، وَلِلنَّهْيِ «لَا» مَعَ الْجَزْمِ.
+# three jobs for | three types of la in Arabic
+E: One small word, three jobs. Look at what follows. Verb with ḍammah: “does not”, [لَا يَكْتُبُ]. Verb with sukūn: “do not!”, [لَا تَكْتُبْ]. Noun with one fatḥah: “there is no”, [لَا شَكَّ].
+U: ایک چھوٹا لفظ، تین کام۔ اس کے بعد کیا ہے، یہ دیکھیں۔ فعل پر پیش: “نہیں کرتا”، [لَا يَكْتُبُ]۔ فعل پر سکون: “مت کرو”، [لَا تَكْتُبْ]۔ اسم پر ایک زبر: “کوئی نہیں”، [لَا شَكَّ]۔
+A: «لَا» ثَلَاثَةُ أَنْوَاعٍ: نَافِيَةٌ: لَا يَكْتُبُ، وَنَاهِيَةٌ: لَا تَكْتُبْ، وَنَافِيَةٌ لِلْجِنْسِ: لَا شَكَّ.
+@16
+# idea of verb forms | Arabic verb forms 1 to 10 explained awzan
+E: Think of the root as dough and the form as a mould. The same dough [ع ل م] gives [عَلِمَ] he knew, [عَلَّمَ] he taught, [تَعَلَّمَ] he learned. Each mould adds its own small meaning. Learn the mould once, and you can use it with many roots.
+U: اصل حروف کو آٹا سمجھیں اور وزن کو سانچا۔ ایک ہی آٹے [ع ل م] سے [عَلِمَ] اس نے جانا، [عَلَّمَ] اس نے سکھایا، [تَعَلَّمَ] اس نے سیکھا۔ ہر سانچا تھوڑا سا نیا مطلب دیتا ہے۔ سانچا ایک بار سیکھیں، بہت سے لفظوں میں کام آئے گا۔
+A: الْجَذْرُ وَاحِدٌ وَالْأَوْزَانُ كَثِيرَةٌ، وَكُلُّ وَزْنٍ يَزِيدُ مَعْنًى: عَلِمَ، عَلَّمَ، تَعَلَّمَ.
+# the arabic names | mujarrad mazid fih Arabic terms sarf
+E: Only two names matter most. [مُجَرَّدٌ] means “bare”: just the root letters. [مَزِيدٌ فِيهِ] means “something was added”. If a teacher says one of these, ask yourself: did we add a letter or not?
+U: دو نام سب سے اہم ہیں۔ [مُجَرَّدٌ] یعنی خالی: صرف اصل حروف۔ [مَزِيدٌ فِيهِ] یعنی جس میں کچھ بڑھایا گیا۔ استاد یہ نام لے تو سوچیں: کوئی حرف بڑھا ہے یا نہیں؟
+A: الْمُجَرَّدُ حُرُوفُهُ كُلُّهَا أَصْلِيَّةٌ: كَتَبَ. وَالْمَزِيدُ فِيهِ زِيدَ عَلَى أُصُولِهِ حَرْفٌ أَوْ أَكْثَرُ: عَلَّمَ.
+# form ii: | verb form 2 fa''ala Arabic taf'il
+E: Press the middle letter: put a shaddah on it. [عَلِمَ] becomes [عَلَّمَ]. Present: [يُعَلِّمُ]. The name of the action: [تَعْلِيمٌ]. Say the three together as one line until they come by themselves.
+U: بیچ کے حرف پر شد لگائیں۔ [عَلِمَ] سے [عَلَّمَ]۔ مضارع: [يُعَلِّمُ]۔ کام کا نام (مصدر): [تَعْلِيمٌ]۔ تینوں ایک ساتھ بار بار بولیں، خود یاد ہو جائیں گے۔
+A: وَزْنُ «فَعَّلَ» بِتَشْدِيدِ الْحَرْفِ الْأَوْسَطِ: عَلَّمَ، يُعَلِّمُ، تَعْلِيمٌ.
+# what form ii means | meaning of form 2 verbs Arabic causative
+E: Usually it means “make someone do it”. [عَلِمَ] he knew, [عَلَّمَ] he made someone know: he taught. Sometimes it means doing it strongly or many times: [كَسَرَ] he broke, [كَسَّرَ] he smashed to pieces.
+U: اکثر مطلب ہوتا ہے “کسی سے کام کروانا”۔ [عَلِمَ] جانا، [عَلَّمَ] دوسرے کو علم دیا، یعنی سکھایا۔ کبھی مطلب ہوتا ہے زور سے یا بار بار: [كَسَرَ] توڑا، [كَسَّرَ] ٹکڑے ٹکڑے کر دیا۔
+A: مِنْ مَعَانِي «فَعَّلَ» التَّعْدِيَةُ: عَلِمَ، عَلَّمَ. وَمِنْهَا التَّكْثِيرُ: كَسَرَ، كَسَّرَ.
+# words you already know | mu'allim mudarris active participle form 2
+E: You already use Form II. [مُعَلِّمٌ] is someone who teaches, from [عَلَّمَ]. Do you hear the doubled letter? The [مُـ] in front often means “the one who does it”.
+U: آپ پہلے سے یہ وزن استعمال کرتے ہیں۔ [مُعَلِّمٌ] یعنی سکھانے والا، [عَلَّمَ] سے۔ شد سنائی دیتی ہے؟ شروع کا [مُـ] اکثر “کرنے والا” بتاتا ہے۔
+A: «مُعَلِّمٌ» مِنْ «عَلَّمَ»، وَ«مُدَرِّسٌ» مِنْ «دَرَّسَ». وَالْمِيمُ الْمَضْمُومَةُ هُنَا لِمَنْ يَقُومُ بِالْفِعْلِ.
+# conjugating ع | conjugation of form 2 allama yuallimu
+E: Good news: the tails are the old ones. [كَتَبْتُ] I wrote, [عَلَّمْتُ] I taught. [يَكْتُبُونَ] they write, [يُعَلِّمُونَ] they teach. Keep the shaddah in the middle and change only the ends.
+U: خوش خبری: آخر وہی پرانے ہیں۔ [كَتَبْتُ] میں نے لکھا، [عَلَّمْتُ] میں نے سکھایا۔ [يَكْتُبُونَ] وہ لکھتے ہیں، [يُعَلِّمُونَ] وہ سکھاتے ہیں۔ بیچ کی شد رکھیں، صرف آخر بدلیں۔
+A: النِّهَايَاتُ هِيَ نِهَايَاتُ «كَتَبَ»: عَلَّمْتُ، عَلَّمْنَا، يُعَلِّمُونَ. وَتَبْقَى الشَّدَّةُ.
+# form iv: | verb form 4 af'ala Arabic if'al
+E: Put a hamzah in front and make the first root letter quiet. [نَزَلَ] becomes [أَنْزَلَ]. Present: [يُنْزِلُ]. Action name: [إِنْزَالٌ]. Notice that the action name begins with “i”, not “a”.
+U: شروع میں ہمزہ لگائیں اور پہلے اصل حرف پر سکون۔ [نَزَلَ] سے [أَنْزَلَ]۔ مضارع: [يُنْزِلُ]۔ مصدر: [إِنْزَالٌ]۔ دیکھیں، مصدر کے ہمزہ کے نیچے زیر ہے۔
+A: وَزْنُ «أَفْعَلَ» بِزِيَادَةِ هَمْزَةٍ فِي أَوَّلِهِ: أَرْسَلَ، يُرْسِلُ، إِرْسَالٌ.
+# what form iv means | meaning of form 4 verbs Arabic causative
+E: It also means “make it happen”. [خَرَجَ] he went out, [أَخْرَجَ] he took something out. [جَلَسَ] he sat, [أَجْلَسَ] he seated someone. Now there is a second person or thing in the sentence, and it takes fatḥah.
+U: اس کا مطلب بھی “کام کروانا” ہے۔ [خَرَجَ] وہ نکلا، [أَخْرَجَ] اس نے نکالا۔ [جَلَسَ] وہ بیٹھا، [أَجْلَسَ] اس نے بٹھایا۔ اب جملے میں مفعول بھی آتا ہے، اور اس پر زبر ہوتی ہے۔
+A: «أَفْعَلَ» يَجْعَلُ اللَّازِمَ مُتَعَدِّيًا غَالِبًا: خَرَجَ، أَخْرَجَ. جَلَسَ، أَجْلَسَ. نَزَلَ، أَنْزَلَ.
+# conjugating أ | conjugation of form 4 arsala yursilu
+E: The tails are the same again: [أَرْسَلْتُ] I sent, [أَرْسَلْنَا] we sent. In the present the front hamzah disappears: [يُرْسِلُ]. “I send” is [أُرْسِلُ]; that [أُ] is the “I” letter, not the old hamzah.
+U: آخر پھر وہی ہیں: [أَرْسَلْتُ] میں نے بھیجا، [أَرْسَلْنَا] ہم نے بھیجا۔ مضارع میں شروع کا ہمزہ گر جاتا ہے: [يُرْسِلُ]۔ “میں بھیجتا ہوں” [أُرْسِلُ] ہے؛ یہ [أُ] “میں” والا ہے، پرانا ہمزہ نہیں۔
+A: نَقُولُ: أَرْسَلْتُ، أَرْسَلْنَا. وَتُحْذَفُ الْهَمْزَةُ فِي الْمُضَارِعِ: يُرْسِلُ، تُرْسِلُ، نُرْسِلُ.
+# prefix takes | yu prefix damma form 2 3 4 present tense
+E: Count the letters in the past, with a shaddah as two. If there are exactly four, the present begins with “yu”: [عَلَّمَ، يُعَلِّمُ] and [أَرْسَلَ، يُرْسِلُ]. With three letters, or with five or six, it begins with “ya”: [كَتَبَ، يَكْتُبُ].
+U: ماضی کے حروف گنیں، شد کو دو گنیں۔ ٹھیک چار ہوں تو مضارع پیش سے شروع ہوتا ہے: [عَلَّمَ، يُعَلِّمُ] اور [أَرْسَلَ، يُرْسِلُ]۔ تین ہوں، یا پانچ چھ، تو زبر سے: [كَتَبَ، يَكْتُبُ]۔
+A: إِذَا كَانَ الْمَاضِي أَرْبَعَةَ أَحْرُفٍ ضُمَّ حَرْفُ الْمُضَارَعَةِ: يُعَلِّمُ، يُرْسِلُ. وَإِلَّا فُتِحَ: يَكْتُبُ، يَتَعَلَّمُ.
+# commands | command verb form 2 and form 4 Arabic allim arsil
+E: Form II: take [تُعَلِّمُ], remove [تُـ], make the end quiet: [عَلِّمْ] (teach!). No helping letter is needed, because the word already starts with a vowel. Form IV brings its hamzah back, with fatḥah: [أَرْسِلْ] (send!).
+U: وزن فَعَّلَ: [تُعَلِّمُ] سے [تُـ] ہٹائیں اور آخر پر سکون: [عَلِّمْ] سکھاؤ! مدد کے الف کی ضرورت نہیں کیونکہ پہلے حرف پر حرکت ہے۔ وزن أَفْعَلَ میں ہمزہ زبر کے ساتھ لوٹ آتا ہے: [أَرْسِلْ] بھیجو!
+A: أَمْرُ «عَلَّمَ»: عَلِّمْ. وَأَمْرُ «أَرْسَلَ»: أَرْسِلْ، بِهَمْزَةِ قَطْعٍ مَفْتُوحَةٍ.
+# not a “doubled” | difference form 2 and doubled root mudaaf Arabic
+E: Both have a shaddah, but for different reasons. In [عَلَّمَ] we doubled the middle letter to change the meaning. In [مَدَّ] the root itself has two of the same letter, [م د د]. The first is a choice, the second is birth.
+U: دونوں میں شد ہے مگر وجہ الگ ہے۔ [عَلَّمَ] میں ہم نے مطلب بدلنے کے لیے بیچ کا حرف دہرایا۔ [مَدَّ] میں اصل ہی میں دو دال ہیں: [م د د]۔ پہلی شد ہم نے لگائی، دوسری پہلے سے تھی۔
+A: الشَّدَّةُ فِي «عَلَّمَ» زِيَادَةٌ لِلْمَعْنَى، وَالْجَذْرُ (ع ل م). وَفِي «مَدَّ» حَرْفَانِ أَصْلِيَّانِ، وَالْجَذْرُ (م د د).
+# a quick test | how to identify form 2 verb vs doubled verb
+E: Look at what comes after the shaddah. In [عَلَّمَ] another letter follows, so it is Form II. In [مَدَّ] nothing follows, so it is a doubled root.
+U: دیکھیں شد کے بعد کیا ہے۔ [عَلَّمَ] میں ایک اور حرف آتا ہے، تو وزن فَعَّلَ ہے۔ [مَدَّ] میں کچھ نہیں آتا، تو مضاعف ہے۔
+A: إِذَا جَاءَ بَعْدَ الْحَرْفِ الْمُشَدَّدِ حَرْفٌ آخَرُ فَهُوَ عَلَى وَزْنِ «فَعَّلَ»: عَلَّمَ. وَإِلَّا فَهُوَ مُضَعَّفٌ: مَدَّ.
+# the other forms | derived verb forms 3 5 6 7 8 10 Arabic
+E: Do not try to swallow them all at once. For each form learn one model verb with three shapes: past, present and action name. When you meet a new verb, ask “Which model does it sound like?”
+U: سب ایک ساتھ یاد نہ کریں۔ ہر وزن کا ایک نمونہ فعل سیکھیں، تین شکلوں میں: ماضی، مضارع، مصدر۔ نیا فعل ملے تو پوچھیں: یہ کس نمونے جیسا لگتا ہے؟
+A: اِحْفَظْ لِكُلِّ وَزْنٍ فِعْلًا وَاحِدًا بِثَلَاثِ صُوَرٍ: الْمَاضِي وَالْمُضَارِعِ وَالْمَصْدَرِ. ثُمَّ قِسْ عَلَيْهِ.
+# form iii: | verb form 3 fa'ala mufa'ala Arabic
+E: Stretch the first letter with a long “aa”: [سَاعَدَ] he helped. Present [يُسَاعِدُ], action name [مُسَاعَدَةٌ]. The past has four letters, so the present begins with “yu”.
+U: پہلے حرف کے بعد الف لگا کر لمبا کریں: [سَاعَدَ] اس نے مدد کی۔ مضارع [يُسَاعِدُ]، مصدر [مُسَاعَدَةٌ]۔ ماضی میں چار حروف ہیں، اس لیے مضارع پیش سے شروع ہوتا ہے۔
+A: وَزْنُ «فَاعَلَ» بِأَلِفٍ بَعْدَ الْحَرْفِ الْأَوَّلِ: سَاعَدَ، يُسَاعِدُ، مُسَاعَدَةٌ.
+# what form iii means | meaning of form 3 verbs Arabic
+E: There is another person in the action. [كَتَبَ] he wrote; [كَاتَبَ] he wrote to someone. That other person is the object, so no “to” or “with” is needed: [سَاعَدْتُ أَخِي] (I helped my brother).
+U: کام میں دوسرا شخص بھی شامل ہے۔ [كَتَبَ] لکھا؛ [كَاتَبَ] کسی کو خط لکھا۔ دوسرا شخص مفعول ہوتا ہے، حرفِ جر نہیں چاہیے: [سَاعَدْتُ أَخِي] (میں نے اپنے بھائی کی مدد کی)۔
+A: «فَاعَلَ» فِعْلٌ مَعَ شَخْصٍ آخَرَ، وَهُوَ الْمَفْعُولُ بِهِ: سَاعَدْتُ أَخِي، قَابَلْتُ الْمُعَلِّمَ.
+# form v: | verb form 5 tafa''ala Arabic
+E: Take Form II and put [تَـ] before it: [عَلَّمَ], [تَعَلَّمَ]. Present: [يَتَعَلَّمُ], with “a” near the end, not “i”. Action name: [تَعَلُّمٌ].
+U: وزن فَعَّلَ لیں اور شروع میں [تَـ] لگائیں: [عَلَّمَ]، [تَعَلَّمَ]۔ مضارع: [يَتَعَلَّمُ]، آخر سے پہلے زبر ہے، زیر نہیں۔ مصدر: [تَعَلُّمٌ]۔
+A: وَزْنُ «تَفَعَّلَ» هُوَ «فَعَّلَ» وَقَبْلَهُ تَاءٌ: تَعَلَّمَ، يَتَعَلَّمُ، تَعَلُّمٌ.
+# what form v means | meaning of form 5 verbs Arabic reflexive
+E: Form II does it to someone else; Form V comes back to the person. [عَلَّمَ] he taught, [تَعَلَّمَ] he learned. Think of a teacher and a student in the same room: one gives, the other receives.
+U: وزن فَعَّلَ دوسرے پر کام کرتا ہے، تَفَعَّلَ خود پر اثر لیتا ہے۔ [عَلَّمَ] سکھایا، [تَعَلَّمَ] سیکھا۔ ایک ہی کمرے میں استاد اور شاگرد سوچیں: ایک دیتا ہے، دوسرا لیتا ہے۔
+A: «تَفَعَّلَ» أَثَرُ «فَعَّلَ»: عَلَّمْتُهُ فَتَعَلَّمَ.
+# form vi: | verb form 6 tafa'ala Arabic
+E: Take Form III and put [تَـ] before it: [تَعَاوَنَ] he cooperated. Present [يَتَعَاوَنُ], action name [تَعَاوُنٌ]. Like Form V, it keeps “a” near the end in the present.
+U: وزن فَاعَلَ لیں اور شروع میں [تَـ] لگائیں: [تَعَاوَنَ] اس نے تعاون کیا۔ مضارع [يَتَعَاوَنُ]، مصدر [تَعَاوُنٌ]۔ تَفَعَّلَ کی طرح مضارع میں آخر سے پہلے زبر رہتی ہے۔
+A: وَزْنُ «تَفَاعَلَ» هُوَ «فَاعَلَ» وَقَبْلَهُ تَاءٌ: تَعَاوَنَ، يَتَعَاوَنُ، تَعَاوُنٌ.
+# what form vi means | meaning of form 6 verbs Arabic each other
+E: The meaning is “each other”. [قَابَلَ أَحْمَدُ خَالِدًا]: Ahmad met Khalid. [تَقَابَلَ أَحْمَدُ وَخَالِدٌ]: Ahmad and Khalid met each other. Now both are doers, so both take ḍammah.
+U: مطلب ہے “ایک دوسرے کے ساتھ”۔ [قَابَلَ أَحْمَدُ خَالِدًا]: احمد خالد سے ملا۔ [تَقَابَلَ أَحْمَدُ وَخَالِدٌ]: احمد اور خالد ایک دوسرے سے ملے۔ اب دونوں فاعل ہیں، اس لیے دونوں پر پیش ہے۔
+A: «تَفَاعَلَ» يَدُلُّ عَلَى الْمُشَارَكَةِ غَالِبًا: تَقَابَلَ أَحْمَدُ وَخَالِدٌ.
+# form vii: | verb form 7 infa'ala Arabic
+E: Put [اِنْـ] in front: [كَسَرَ], [اِنْكَسَرَ] (it broke). Present [يَنْكَسِرُ], action name [اِنْكِسَارٌ]. The first alif is only a helper; it goes silent when you are already speaking.
+U: شروع میں [اِنْـ] لگائیں: [كَسَرَ]، [اِنْكَسَرَ] (ٹوٹ گیا)۔ مضارع [يَنْكَسِرُ]، مصدر [اِنْكِسَارٌ]۔ پہلا الف صرف سہارا ہے؛ ملا کر پڑھیں تو نہیں بولتے۔
+A: وَزْنُ «اِنْفَعَلَ» بِزِيَادَةِ أَلِفٍ وَنُونٍ: اِنْكَسَرَ، يَنْكَسِرُ، اِنْكِسَارٌ.
+# what form vii means | meaning of form 7 verbs Arabic passive
+E: It tells what happened to the thing and says nothing about who did it. [كَسَرَ الْوَلَدُ الْكُوبَ]: the boy broke the cup. [اِنْكَسَرَ الْكُوبُ]: the cup broke. The cup is now the doer, so it has ḍammah, and no object comes after it.
+U: یہ بتاتا ہے کہ چیز کے ساتھ کیا ہوا، یہ نہیں کہ کس نے کیا۔ [كَسَرَ الْوَلَدُ الْكُوبَ]: لڑکے نے پیالہ توڑا۔ [اِنْكَسَرَ الْكُوبُ]: پیالہ ٹوٹ گیا۔ اب پیالہ فاعل ہے، اس پر پیش ہے، اور مفعول نہیں آتا۔
+A: «اِنْفَعَلَ» لَازِمٌ لَا مَفْعُولَ لَهُ: كَسَرَ الْوَلَدُ الْكُوبَ، فَانْكَسَرَ الْكُوبُ.
+# form viii: | verb form 8 ifta'ala Arabic
+E: The extra [ت] sits inside the root, after its first letter: [ج م ع] gives [اِجْتَمَعَ] (he met with others). Present [يَجْتَمِعُ], action name [اِجْتِمَاعٌ]. To find the root, take out the [ا] and the [ت].
+U: زائد [ت] اصل حروف کے اندر، پہلے حرف کے بعد بیٹھتی ہے: [ج م ع] سے [اِجْتَمَعَ] (جمع ہوا)۔ مضارع [يَجْتَمِعُ]، مصدر [اِجْتِمَاعٌ]۔ اصل ڈھونڈنے کے لیے [ا] اور [ت] نکال دیں۔
+A: وَزْنُ «اِفْتَعَلَ» بِأَلِفٍ فِي أَوَّلِهِ وَتَاءٍ بَعْدَ الْحَرْفِ الْأَوَّلِ مِنَ الْجَذْرِ: اِجْتَمَعَ، يَجْتَمِعُ، اِجْتِمَاعٌ.
+# what form viii means | meaning of form 8 verbs Arabic
+E: Often the person does it with care or for himself. [سَمِعَ] he heard, without trying. [اِسْتَمَعَ] he listened, paying attention. Many of these verbs are best learned simply as words.
+U: اکثر مطلب ہوتا ہے دھیان سے یا اپنے لیے کرنا۔ [سَمِعَ] سنا، کان میں آواز پڑی۔ [اِسْتَمَعَ] دھیان سے سنا۔ ان میں سے بہت سے فعل لفظ کی طرح یاد کرنا آسان ہے۔
+A: مِنْ مَعَانِي «اِفْتَعَلَ» الِاجْتِهَادُ فِي الْفِعْلِ: سَمِعَ، اِسْتَمَعَ. وَكَثِيرٌ مِنْهَا يُحْفَظُ حِفْظًا.
+# form x: | verb form 10 istaf'ala Arabic
+E: Put [اِسْتَـ] in front: [عَمِلَ], [اِسْتَعْمَلَ] (he used). Present [يَسْتَعْمِلُ], action name [اِسْتِعْمَالٌ]. It is the longest form, but also the easiest to recognise, because you always hear “ist”.
+U: شروع میں [اِسْتَـ] لگائیں: [عَمِلَ]، [اِسْتَعْمَلَ] (استعمال کیا)۔ مضارع [يَسْتَعْمِلُ]، مصدر [اِسْتِعْمَالٌ]۔ اردو کے “استعمال، استقبال، استغفار” اسی وزن سے ہیں، اس لیے پہچاننا آسان ہے۔
+A: وَزْنُ «اِسْتَفْعَلَ» بِزِيَادَةِ أَلِفٍ وَسِينٍ وَتَاءٍ: اِسْتَعْمَلَ، يَسْتَعْمِلُ، اِسْتِعْمَالٌ.
+# what form x means | meaning of form 10 verbs Arabic seeking
+E: Often it means “to ask for it”. [أَذِنَ] he gave permission, [اِسْتَأْذَنَ] he asked permission. Sometimes it means “to find it so”: [حَسُنَ] it was good, [اِسْتَحْسَنَ] he found it good.
+U: اکثر مطلب ہوتا ہے “مانگنا”۔ [أَذِنَ] اجازت دی، [اِسْتَأْذَنَ] اجازت مانگی۔ کبھی مطلب ہوتا ہے “ویسا سمجھنا”: [حَسُنَ] اچھا ہوا، [اِسْتَحْسَنَ] اچھا سمجھا۔
+A: مِنْ مَعَانِي «اِسْتَفْعَلَ» الطَّلَبُ: اِسْتَأْذَنَ أَيْ طَلَبَ الْإِذْنَ، وَاعْتِقَادُ الصِّفَةِ: اِسْتَحْسَنَ أَيْ رَآهُ حَسَنًا.
+# at a glance | Arabic verb forms chart table all forms
+E: Use this table like a map, not like a list to memorise in one day. Pick one row, read it aloud across, and find a verb you know that fits it. One row a day is enough.
+U: اس جدول کو نقشے کی طرح استعمال کریں، ایک دن میں رٹنے کے لیے نہیں۔ ایک سطر لیں، اونچی آواز میں پڑھیں، اور کوئی ایسا فعل ڈھونڈیں جو آپ جانتے ہوں۔ روز ایک سطر کافی ہے۔
+A: هٰذَا الْجَدْوَلُ لِلْمُرَاجَعَةِ. اِقْرَأْ كُلَّ يَوْمٍ سَطْرًا وَاحِدًا، وَابْحَثْ عَنْ فِعْلٍ تَعْرِفُهُ عَلَى وَزْنِهِ.
+# what each form adds | extra letters in Arabic verb forms mazid
+E: When you see a long verb, peel off the extra letters. In [اِسْتَعْمَلَ], take away [اِسْتَـ], and [ع م ل] is left. Now you know the root, and you can guess the meaning or find it in a dictionary.
+U: لمبا فعل ملے تو زائد حروف اتار دیں۔ [اِسْتَعْمَلَ] سے [اِسْتَـ] ہٹائیں تو [ع م ل] بچا۔ اب اصل معلوم ہے، مطلب کا اندازہ لگائیں یا لغت میں دیکھ لیں۔
+A: لِمَعْرِفَةِ الْجَذْرِ اِحْذِفْ حُرُوفَ الزِّيَادَةِ: اِسْتَعْمَلَ، جَذْرُهُ (ع م ل). اِجْتَمَعَ، جَذْرُهُ (ج م ع).
+# three quick rules | rules for Arabic verb forms present tense vowels
+E: Keep three sounds in your ear. Four letters in the past: “yu…i”, [يُعَلِّمُ]. Begins with [تَـ]: “ya…a”, [يَتَعَلَّمُ]. The other forms: “ya…i”, [يَجْتَمِعُ]. If you say one model of each, the rule comes by itself.
+U: تین آوازیں کان میں بٹھا لیں۔ ماضی میں چار حروف: شروع پیش، آخر سے پہلے زیر، [يُعَلِّمُ]۔ [تَـ] سے شروع ہو: دونوں زبر، [يَتَعَلَّمُ]۔ باقی: شروع زبر، آخر سے پہلے زیر، [يَجْتَمِعُ]۔
+A: الرُّبَاعِيُّ: يُعَلِّمُ. وَالْمَبْدُوءُ بِتَاءٍ زَائِدَةٍ: يَتَعَلَّمُ. وَالْبَاقِي: يَجْتَمِعُ، يَسْتَعْمِلُ.
+# one root | one Arabic root many verbs qataa forms
+E: Here you see one family. All of them come from [ق ط ع], and all have the idea of cutting. [قَطَعَ] he cut, [قَطَّعَ] he cut into pieces, [اِنْقَطَعَ] it was cut off. Look for “cutting” in each meaning, and the table becomes easy.
+U: یہ ایک ہی خاندان ہے۔ سب [ق ط ع] سے ہیں اور سب میں کاٹنے کا مطلب ہے۔ [قَطَعَ] کاٹا، [قَطَّعَ] ٹکڑے کیے، [اِنْقَطَعَ] کٹ گیا۔ ہر معنی میں “کاٹنا” ڈھونڈیں، جدول آسان ہو جائے گا۔
+A: كُلُّ هٰذِهِ الْأَفْعَالِ مِنَ الْجَذْرِ (ق ط ع)، وَفِيهَا مَعْنَى الْقَطْعِ: قَطَعَ، قَطَّعَ، اِنْقَطَعَ.
+@17
+# إن and her sisters | inna and her sisters explained Arabic
+E: [إِنَّ] walks into a normal sentence and touches only the first noun, turning its ḍammah to fatḥah. [الْبَيْتُ كَبِيرٌ] becomes [إِنَّ الْبَيْتَ كَبِيرٌ]. The second word does not move. Her “sisters”, such as [لٰكِنَّ] (but) and [لَعَلَّ] (perhaps), do the same.
+U: [إِنَّ] عام جملے پر آتا ہے اور صرف پہلے اسم کو بدلتا ہے: پیش سے زبر۔ [الْبَيْتُ كَبِيرٌ] سے [إِنَّ الْبَيْتَ كَبِيرٌ]۔ دوسرا لفظ نہیں بدلتا۔ اس کی “بہنیں” جیسے [لٰكِنَّ] (لیکن) اور [لَعَلَّ] (شاید) یہی کام کرتی ہیں۔
+A: «إِنَّ» وَأَخَوَاتُهَا تَنْصِبُ الْمُبْتَدَأَ وَيُسَمَّى اسْمَهَا، وَيَبْقَى الْخَبَرُ مَرْفُوعًا: إِنَّ الْبَيْتَ كَبِيرٌ.
+# كان and her sisters | kana and her sisters explained Arabic
+E: [كَانَ] (was) is the mirror of [إِنَّ]. It leaves the first noun alone and changes the second to fatḥah: [كَانَ الْبَيْتُ كَبِيرًا] (the house was big). Remember: inna changes the first, kāna changes the second.
+U: [كَانَ] (تھا) [إِنَّ] کا الٹ ہے۔ پہلا اسم ویسا رہتا ہے، دوسرے پر زبر آتی ہے: [كَانَ الْبَيْتُ كَبِيرًا] (گھر بڑا تھا)۔ یاد رکھیں: إِنَّ پہلے کو بدلتا ہے، كَانَ دوسرے کو۔
+A: «كَانَ» وَأَخَوَاتُهَا تَرْفَعُ الِاسْمَ وَتَنْصِبُ الْخَبَرَ: كَانَ الْبَيْتُ كَبِيرًا.
+# conjugating كان | conjugation of kana yakunu kuntu
+E: [كَانَ] is hollow, like [قَالَ]. When the end becomes quiet, the long “aa” shrinks to “u”: [كُنْتُ] I was, [كُنْتَ] you were, [كُنَّا] we were. When there is room, it stays long: [كَانُوا] they were.
+U: [كَانَ] اجوف ہے، [قَالَ] کی طرح۔ آخر ساکن ہو تو لمبا الف چھوٹے پیش میں بدل جاتا ہے: [كُنْتُ] میں تھا، [كُنْتَ] تم تھے، [كُنَّا] ہم تھے۔ جگہ ہو تو لمبا رہتا ہے: [كَانُوا] وہ تھے۔
+A: «كَانَ» فِعْلٌ أَجْوَفُ مِثْلُ «قَالَ»: كُنْتُ، كُنْتَ، كُنَّا، كَانُوا، يَكُونُ.
+# was doing | kana yaf'alu past continuous Arabic used to
+E: Put [كَانَ] before a present verb to speak of a habit or a long action in the past. [يَكْتُبُ] he writes; [كَانَ يَكْتُبُ] he was writing, or he used to write. Both words must match the person: [كُنْتُ أَذْهَبُ] (I used to go).
+U: ماضی کی عادت یا جاری کام کے لیے مضارع سے پہلے [كَانَ] لگائیں۔ [يَكْتُبُ] وہ لکھتا ہے؛ [كَانَ يَكْتُبُ] وہ لکھ رہا تھا، یا لکھا کرتا تھا۔ دونوں لفظ ایک ہی شخص کے ہوں: [كُنْتُ أَذْهَبُ] (میں جایا کرتا تھا)۔
+A: «كَانَ» مَعَ الْمُضَارِعِ تَدُلُّ عَلَى عَادَةٍ أَوِ اسْتِمْرَارٍ فِي الْمَاضِي: كَانَ يَكْتُبُ، كُنْتُ أَذْهَبُ.
+# relative pronouns | alladhi allati relative pronouns Arabic
+E: [الَّذِي] is “who” or “which”. It joins a small sentence to a noun: [الطَّالِبُ الَّذِي نَجَحَ] (the student who passed). Match the noun before it: [الَّذِي] for he, [الَّتِي] for she, [الَّذِينَ] for many men. Use it only after a noun we know, such as one with [الـ].
+U: [الَّذِي] کا مطلب ہے “جو، جس نے”۔ یہ اسم کے ساتھ چھوٹا جملہ جوڑتا ہے: [الطَّالِبُ الَّذِي نَجَحَ] (وہ طالب علم جو کامیاب ہوا)۔ پہلے والے اسم سے ملائیں: مذکر [الَّذِي]، مؤنث [الَّتِي]، مردوں کی جمع [الَّذِينَ]۔ یہ صرف معرفہ اسم کے بعد آتا ہے۔
+A: الِاسْمُ الْمَوْصُولُ يَأْتِي بَعْدَ مَعْرِفَةٍ وَيُطَابِقُهَا: الطَّالِبُ الَّذِي نَجَحَ، الطَّالِبَةُ الَّتِي نَجَحَتْ، الطُّلَّابُ الَّذِينَ نَجَحُوا.
+# returning pronoun | aid pronoun relative clause Arabic
+E: The small sentence must point back to the noun. English says “the book which I read”. Arabic says “the book which I read it”: [الْكِتَابُ الَّذِي قَرَأْتُهُ]. That little [ـهُ] is the thread tying the two parts together.
+U: چھوٹے جملے میں اسم کی طرف لوٹنے والی ضمیر چاہیے۔ اردو میں “وہ کتاب جو میں نے پڑھی”، عربی میں گویا “جو میں نے پڑھی اسے”: [الْكِتَابُ الَّذِي قَرَأْتُهُ]۔ یہ چھوٹا [ـهُ] دونوں حصوں کو باندھنے والا دھاگا ہے۔
+A: لَا بُدَّ فِي جُمْلَةِ الصِّلَةِ مِنْ ضَمِيرٍ يَعُودُ عَلَى الِاسْمِ: الْكِتَابُ الَّذِي قَرَأْتُهُ.
+# as relatives | man and ma as relative pronouns Arabic
+E: Here [مَنْ] and [مَا] are not asking anything. [مَنْ] means “the one who” and is for people. [مَا] means “what, that which” and is for things. [فَهِمْتُ مَا قُلْتَ] (I understood what you said).
+U: یہاں [مَنْ] اور [مَا] سوال نہیں کر رہے۔ [مَنْ] “جو شخص” ہے، انسانوں کے لیے۔ [مَا] “جو چیز” ہے، چیزوں کے لیے۔ [فَهِمْتُ مَا قُلْتَ] (جو آپ نے کہا میں سمجھ گیا)۔
+A: «مَنْ» لِلْعَاقِلِ بِمَعْنَى «الَّذِي»، وَ«مَا» لِغَيْرِ الْعَاقِلِ: أُحِبُّ مَنْ يُحِبُّ الْعِلْمَ، فَهِمْتُ مَا قُلْتَ.
+# conditional sentences | Arabic conditional sentences in idha law
+E: Every “if” sentence has two halves: the condition, and what follows from it. Choose the “if” by how likely it is. Maybe: [إِنْ]. Expected: [إِذَا]. It did not happen: [لَوْ].
+U: “اگر” والے جملے کے دو حصے ہیں: شرط اور جواب۔ “اگر” کا لفظ امکان دیکھ کر چنیں۔ ہو سکتا ہے: [إِنْ]۔ ہونے کی امید ہے: [إِذَا]۔ ہوا نہیں: [لَوْ]۔
+A: جُمْلَةُ الشَّرْطِ فِيهَا شَرْطٌ وَجَوَابٌ. «إِنْ» لِمَا قَدْ يَحْدُثُ، وَ«إِذَا» لِمَا نَتَوَقَّعُهُ، وَ«لَوْ» لِمَا لَمْ يَحْدُثْ.
+# may or may not happen | in shartiyyah conditional majzum Arabic
+E: [إِنْ] makes both verbs quiet at the end: [إِنْ تَدْرُسْ تَنْجَحْ] (if you study, you will succeed). Two verbs, two sukūns. With “you all”, drop the [ن] in both: [إِنْ تَدْرُسُوا تَنْجَحُوا].
+U: [إِنْ] دونوں فعلوں کے آخر پر سکون لاتا ہے: [إِنْ تَدْرُسْ تَنْجَحْ] (اگر پڑھو گے تو کامیاب ہو گے)۔ دو فعل، دو سکون۔ “تم سب” ہو تو دونوں سے [ن] گرا دیں: [إِنْ تَدْرُسُوا تَنْجَحُوا]۔
+A: «إِنْ» تَجْزِمُ فِعْلَيْنِ: فِعْلَ الشَّرْطِ وَجَوَابَهُ: إِنْ تَدْرُسْ تَنْجَحْ.
+# expected to happen | idha conditional Arabic when if
+E: [إِذَا] is like “when”: you expect it to happen. Use past verbs, but understand them as now or later: [إِذَا دَرَسْتَ نَجَحْتَ] (when you study, you succeed). No sukūn rule here, so it is easier than [إِنْ].
+U: [إِذَا] “جب” کی طرح ہے: کام کے ہونے کی امید ہے۔ فعل ماضی کے لائیں مگر مطلب حال یا مستقبل کا لیں: [إِذَا دَرَسْتَ نَجَحْتَ] (جب پڑھو گے تو کامیاب ہو گے)۔ یہاں جزم نہیں، اس لیے [إِنْ] سے آسان ہے۔
+A: «إِذَا» لِلْمُسْتَقْبَلِ، وَيَأْتِي بَعْدَهَا الْمَاضِي غَالِبًا، وَلَا تَجْزِمُ: إِذَا دَرَسْتَ نَجَحْتَ.
+# it did not happen | law conditional Arabic contrary to fact
+E: [لَوْ] speaks of something that did not happen. [لَوْ دَرَسْتَ لَنَجَحْتَ]: “If you had studied, you would have passed”, but you did not. Both verbs are past, and the second often begins with [لَـ].
+U: [لَوْ] اس بات کے لیے ہے جو ہوئی نہیں۔ [لَوْ دَرَسْتَ لَنَجَحْتَ]: اگر تم پڑھتے تو کامیاب ہو جاتے، مگر پڑھا نہیں۔ دونوں فعل ماضی کے ہیں، اور دوسرے سے پہلے اکثر [لَـ] آتا ہے۔
+A: «لَوْ» لِمَا لَمْ يَحْدُثْ فِي الْمَاضِي، وَفِي جَوَابِهَا اللَّامُ غَالِبًا: لَوْ دَرَسْتَ لَنَجَحْتَ.
+# whoever | man shartiyyah whoever Arabic conditional
+E: Here [مَنْ] means “whoever”, and it works like [إِنْ]: both verbs become quiet. [مَنْ يَدْرُسْ يَنْجَحْ] (whoever studies succeeds). It is not one known person; it is anyone who does it.
+U: یہاں [مَنْ] کا مطلب ہے “جو بھی”، اور یہ [إِنْ] کی طرح کام کرتا ہے: دونوں فعلوں پر سکون۔ [مَنْ يَدْرُسْ يَنْجَحْ] (جو پڑھے گا کامیاب ہوگا)۔ کوئی خاص شخص نہیں، جو بھی ایسا کرے۔
+A: «مَنْ» الشَّرْطِيَّةُ تَجْزِمُ فِعْلَيْنِ مِثْلَ «إِنْ»: مَنْ يَدْرُسْ يَنْجَحْ.
+# answer begins with | fa in jawab al shart Arabic
+E: Sometimes the second half is a command, or a sentence without a verb. Then it needs a small hook to join it: [فَـ], “then”. [إِذَا دَخَلْتَ الْمَسْجِدَ فَاجْلِسْ] (when you enter the mosque, sit down).
+U: کبھی جواب حکم ہوتا ہے یا بغیر فعل کا جملہ۔ تب جوڑنے کے لیے [فَـ] آتا ہے، یعنی “تو”۔ [إِذَا دَخَلْتَ الْمَسْجِدَ فَاجْلِسْ] (جب مسجد میں داخل ہو تو بیٹھ جاؤ)۔
+A: إِذَا كَانَ جَوَابُ الشَّرْطِ أَمْرًا أَوْ جُمْلَةً اسْمِيَّةً اقْتَرَنَ بِالْفَاءِ: إِذَا دَخَلْتَ الْمَسْجِدَ فَاجْلِسْ.
+@18
+# how to read a text | how to read Arabic text beginners
+E: Do not open the dictionary first. Read the whole text aloud once. Then find the verbs, then look at the last vowels: ḍammah for who did it, fatḥah for what it was done to. After that, only a few words are left to look up.
+U: پہلے لغت نہ کھولیں۔ پورا متن ایک بار اونچی آواز میں پڑھیں۔ پھر فعل ڈھونڈیں، پھر آخری حرکتیں دیکھیں: پیش کرنے والا، زبر جس پر کام ہوا۔ اس کے بعد دیکھنے کو تھوڑے ہی لفظ بچتے ہیں۔
+A: اِقْرَأِ النَّصَّ أَوَّلًا بِصَوْتٍ عَالٍ. ثُمَّ اِبْحَثْ عَنِ الْأَفْعَالِ، وَانْظُرْ إِلَى أَوَاخِرِ الْكَلِمَاتِ، ثُمَّ اِفْتَحِ الْمُعْجَمَ.
+# guess first | guess meaning from context Arabic reading
+E: You can understand a sentence without knowing every word. In [أَشْرَبُ الْحَلِيبَ] the [أَ] tells you “I”, and the fatḥah tells you that the second word is what I do it to. Guess first, then check. You will remember the word better.
+U: ہر لفظ جانے بغیر بھی جملہ سمجھ آ سکتا ہے۔ [أَشْرَبُ الْحَلِيبَ] میں [أَ] بتاتا ہے “میں”، اور زبر بتاتی ہے کہ دوسرا لفظ مفعول ہے۔ پہلے اندازہ لگائیں، پھر دیکھیں۔ لفظ زیادہ یاد رہے گا۔
+A: خَمِّنِ الْمَعْنَى مِنَ الْقَوَاعِدِ أَوَّلًا: فِي «أَشْرَبُ الْحَلِيبَ» الْفَاعِلُ «أَنَا»، وَالْحَلِيبَ مَفْعُولٌ بِهِ. ثُمَّ تَأَكَّدْ مِنَ الْمُعْجَمِ.
+# text 1 | Arabic reading my family usrati beginners
+E: Ahmad tells us his name, that he is a student, and who is in his family. His father is a teacher and his mother is a doctor. Every sentence is short: a person, then one fact about the person. After reading, say it again about your own family.
+U: احمد اپنا نام بتاتا ہے، کہ وہ طالب علم ہے، اور گھر میں کون کون ہے۔ والد استاد ہیں، والدہ ڈاکٹر ہیں۔ ہر جملہ چھوٹا ہے: ایک شخص اور اس کی ایک بات۔ پڑھنے کے بعد اپنے گھر کے بارے میں بولیں۔
+A: يَتَكَلَّمُ أَحْمَدُ عَنْ أُسْرَتِهِ: أَبُوهُ مُعَلِّمٌ وَأُمُّهُ طَبِيبَةٌ. اِقْرَأِ النَّصَّ، ثُمَّ تَكَلَّمْ عَنْ أُسْرَتِكَ.
+# text 2 | Arabic reading my house bayti beginners
+E: Someone walks us through a house: where it is, how it looks, what is in the room, and what is in front of it. Read it with a pencil and draw what you read. If your picture is right, you have understood.
+U: کوئی ہمیں اپنا گھر دکھا رہا ہے: کہاں ہے، کیسا ہے، کمرے میں کیا ہے، سامنے کیا ہے۔ پنسل لے کر پڑھیں اور جو پڑھیں اس کی تصویر بنائیں۔ تصویر ٹھیک بنی تو بات سمجھ آ گئی۔
+A: يَصِفُ النَّصُّ بَيْتًا: مَكَانَهُ وَغُرَفَهُ وَحَدِيقَتَهُ. اِقْرَأْ وَارْسُمْ مَا تَقْرَأُ.
+# text 3 | Arabic reading my day daily routine beginners
+E: Fātimah tells us her day from morning to night. Nearly every verb begins with [أَ], “I”. Follow the time words: [فِي الصَّبَاحِ] in the morning, [بَعْدَ الظُّهْرِ] after noon. They divide the day for you.
+U: فاطمہ صبح سے رات تک اپنا دن بتاتی ہے۔ تقریباً ہر فعل [أَ] یعنی “میں” سے شروع ہے۔ وقت کے لفظ دیکھیں: [فِي الصَّبَاحِ] صبح، [بَعْدَ الظُّهْرِ] ظہر کے بعد۔ یہ دن کو حصوں میں بانٹ دیتے ہیں۔
+A: تَحْكِي فَاطِمَةُ يَوْمَهَا مِنَ الصَّبَاحِ إِلَى اللَّيْلِ، وَأَكْثَرُ أَفْعَالِهَا تَبْدَأُ بِهَمْزَةِ الْمُتَكَلِّمِ: أَذْهَبُ، أَشْرَبُ، أَقْرَأُ.
+# text 4 | short Arabic story for beginners market suq
+E: Umar goes to the market, pays, and comes home, but he has left his shopping behind. The verbs are in the past, one after another, like steps: [ذَهَبَ] he went, [دَخَلَ] he entered, [خَرَجَ] he went out. Follow the verbs and you follow the story.
+U: عمر بازار جاتا ہے، پیسے دیتا ہے اور گھر آ جاتا ہے، مگر سامان وہیں بھول آتا ہے۔ فعل ماضی کے ہیں، ایک کے بعد ایک، قدموں کی طرح: [ذَهَبَ] گیا، [دَخَلَ] داخل ہوا، [خَرَجَ] نکلا۔ فعلوں کے پیچھے چلیں، کہانی سمجھ آ جائے گی۔
+A: ذَهَبَ عُمَرُ إِلَى السُّوقِ ثُمَّ رَجَعَ وَنَسِيَ مَا اشْتَرَاهُ. اِتْبَعِ الْأَفْعَالَ: ذَهَبَ، دَخَلَ، خَرَجَ، رَجَعَ.
+# text 5 | Arabic reading practice text intermediate match
+E: A day at the match, told with the bigger grammar. Look for three helpers: [كَانَ] was, [لَمْ] did not, and [الَّذِي] who. When you find one, stop and look at the ending of the word after it. That is what this text is training.
+U: میچ کا ایک دن، تھوڑی بڑی گرامر کے ساتھ۔ تین لفظ ڈھونڈیں: [كَانَ] تھا، [لَمْ] نہیں کیا، [الَّذِي] جو۔ مل جائے تو رک کر اگلے لفظ کا آخر دیکھیں۔ یہ متن یہی مشق کرواتا ہے۔
+A: فِي هٰذَا النَّصِّ قَوَاعِدُ أَكْثَرُ. اِبْحَثْ عَنْ «كَانَ» وَ«لَمْ» وَ«الَّذِي»، وَانْظُرْ إِلَى الْكَلِمَةِ بَعْدَهَا.
+# grammar to spot | how to do i'rab of Arabic sentences practice
+E: These notes point at things you have already learned. Do not study them as new rules. Go back to the text, put your finger on each example, and say why its ending is like that. If one is not clear, open the lesson it names.
+U: یہ باتیں آپ پہلے پڑھ چکے ہیں۔ انہیں نئے قاعدے نہ سمجھیں۔ متن پر واپس جائیں، ہر مثال پر انگلی رکھیں، اور بتائیں کہ آخر ایسا کیوں ہے۔ کوئی بات صاف نہ ہو تو جس سبق کا نام لکھا ہے وہ کھولیں۔
+A: هٰذِهِ قَوَاعِدُ دَرَسْتَهَا مِنْ قَبْلُ. اِرْجِعْ إِلَى النَّصِّ، وَضَعْ إِصْبَعَكَ عَلَى كُلِّ مِثَالٍ، وَاذْكُرْ سَبَبَ إِعْرَابِهِ.
+@19
+# before you write | Arabic writing joining letters non connecting letters
+E: Write the body of the word first, without lifting your pen where the letters join. Then add the dots, and last the vowels. Six letters refuse to hold the next letter’s hand: [ا د ذ ر ز و]. After them, start again.
+U: پہلے لفظ کا ڈھانچا لکھیں، پھر نقطے لگائیں، آخر میں حرکتیں۔ چھ حروف اگلے حرف سے نہیں جڑتے: [ا د ذ ر ز و]۔ ان کے بعد نیا سرا شروع کریں۔
+A: اُكْتُبْ جِسْمَ الْكَلِمَةِ أَوَّلًا، ثُمَّ النُّقَطَ، ثُمَّ الْحَرَكَاتِ. وَسِتَّةُ أَحْرُفٍ لَا تَتَّصِلُ بِمَا بَعْدَهَا: ا، د، ذ، ر، ز، و.
+# 1. hamzah | hamza rules writing seat of hamza Arabic
+E: The hamzah needs a chair. In the middle of a word, two vowels compete: its own, and the one before it. The strongest wins: kasrah first, then ḍammah, then fatḥah. Kasrah gives [ئ], ḍammah gives [ؤ], fatḥah gives [أ]. So [سُؤَالٌ]: ḍammah beats fatḥah, and the chair is [و].
+U: ہمزہ کو کرسی چاہیے۔ لفظ کے بیچ میں دو حرکتیں دیکھیں: اس کی اپنی، اور اس سے پہلے والی۔ جو زیادہ طاقتور ہو وہ جیتتی ہے: پہلے زیر، پھر پیش، پھر زبر۔ زیر کی کرسی [ئ]، پیش کی [ؤ]، زبر کی [أ]۔ اس لیے [سُؤَالٌ] میں پیش جیتی اور کرسی [و] بنی۔
+A: فِي وَسَطِ الْكَلِمَةِ نَنْظُرُ إِلَى حَرَكَةِ الْهَمْزَةِ وَحَرَكَةِ مَا قَبْلَهَا، وَنَكْتُبُهَا عَلَى مَا يُنَاسِبُ الْأَقْوَى: الْكَسْرَةُ ثُمَّ الضَّمَّةُ ثُمَّ الْفَتْحَةُ. مِثْلُ: سُؤَالٌ.
+# marbūṭah | ta marbuta vs ha difference Arabic writing
+E: Not sure whether it is [ة] or [ه]? Say the word with its ending. If you hear “t”, write the two dots: [مَدْرَسَةٌ] madrasatun. If you hear “h”, no dots: [وَجْهٌ] wajhun.
+U: سمجھ نہ آئے کہ [ة] ہے یا [ه]؟ لفظ کو آخری حرکت کے ساتھ بولیں۔ “ت” سنائی دے تو دو نقطے لگائیں: [مَدْرَسَةٌ]۔ “ہ” سنائی دے تو نقطے نہیں: [وَجْهٌ]۔
+A: صِلِ الْكَلِمَةَ وَاسْمَعْ آخِرَهَا: إِذَا سَمِعْتَ تَاءً فَاكْتُبْ «ة»: مَدْرَسَةٌ. وَإِذَا سَمِعْتَ هَاءً فَاكْتُبْ «ه»: وَجْهٌ.
+# maqṣūrah | alif maqsura vs ya difference Arabic
+E: No dots means a long “aa”: [عَلَى] (on). Two dots mean “ee” or “y”: [فِي] (in). Look at the vowel before it too: fatḥah goes with [ى], and kasrah goes with [ي].
+U: نقطے نہ ہوں تو لمبا “آ”: [عَلَى] (پر)۔ دو نقطے ہوں تو “ای” یا “ی”: [فِي] (میں)۔ پہلے والی حرکت بھی دیکھیں: زبر کے بعد [ى]، زیر کے بعد [ي]۔
+A: «ى» بِلَا نُقَطٍ، وَقَبْلَهَا فَتْحَةٌ، وَتُنْطَقُ أَلِفًا: عَلَى. وَ«ي» بِنُقْطَتَيْنِ: فِي، كِتَابِي.
+# alif of tanwīn | alif of tanween fath Arabic spelling rule
+E: When a word ends in “-an”, add an alif for the tanwīn to rest on: [كِتَابًا]. Do not add it after [ة], [مَدْرَسَةً], or after a hamzah that already has an alif before it, [مَاءً].
+U: آخر میں دو زبر ہوں تو ایک الف بڑھائیں: [كِتَابًا]۔ مگر [ة] کے بعد نہیں، [مَدْرَسَةً]، اور اس ہمزہ کے بعد بھی نہیں جس سے پہلے الف ہو، [مَاءً]۔
+A: نَزِيدُ أَلِفًا مَعَ تَنْوِينِ الْفَتْحِ: كِتَابًا. وَلَا نَزِيدُهَا بَعْدَ التَّاءِ الْمَرْبُوطَةِ: مَدْرَسَةً، وَلَا بَعْدَ هَمْزَةٍ قَبْلَهَا أَلِفٌ: مَاءً.
+# stage 1 | Arabic i'rab endings exercises
+E: Ask two questions for each gap. Is it “a” or “the”? That tells you tanwīn or [الـ]. What is its job? That tells you the vowel. In “I read the book”, it is “the” and it is the object: [الْكِتَابَ].
+U: ہر خالی جگہ کے لیے دو سوال پوچھیں۔ نکرہ ہے یا معرفہ؟ اس سے تنوین یا [الـ] کا پتا چلے گا۔ کام کیا ہے؟ اس سے حرکت معلوم ہوگی۔ “میں نے وہ کتاب پڑھی” میں معرفہ ہے اور مفعول ہے: [الْكِتَابَ]۔
+A: اِسْأَلْ: أَمَعْرِفَةٌ أَمْ نَكِرَةٌ؟ وَمَا مَوْقِعُ الْكَلِمَةِ فِي الْجُمْلَةِ؟ مِثْلُ: قَرَأْتُ الْكِتَابَ.
+# stage 2 | Arabic noun adjective agreement exercises
+E: Write the noun first and do not touch it again. Then change only the adjective until all four match: he or she, how many, the ending, and [الـ]. Example: [سَيَّارَةٌ] is feminine, so [جَدِيدٌ] becomes [جَدِيدَةٌ].
+U: پہلے اسم لکھیں اور اسے نہ چھیڑیں۔ پھر صرف صفت بدلیں، یہاں تک کہ چاروں باتیں مل جائیں: جنس، عدد، اعراب، [الـ]۔ مثال: [سَيَّارَةٌ] مؤنث ہے، اس لیے [جَدِيدٌ] سے [جَدِيدَةٌ]۔
+A: اُكْتُبِ الْمَوْصُوفَ أَوَّلًا، ثُمَّ اِجْعَلِ الصِّفَةَ مِثْلَهُ فِي الْأَرْبَعَةِ: سَيَّارَةٌ جَدِيدَةٌ.
+# stage 3 | idafah exercises Arabic practice
+E: Turn the English around first. “The teacher’s book” is “book of the teacher”. Now take everything off “book”, and give “teacher” a kasrah: [كِتَابُ الْمُعَلِّمِ].
+U: پہلے چیز لکھیں، پھر مالک۔ “استاد کی کتاب” میں چیز کتاب ہے۔ “کتاب” سے [الـ] اور تنوین ہٹائیں، اور “استاد” کو زیر دیں: [كِتَابُ الْمُعَلِّمِ]۔
+A: اُكْتُبِ الشَّيْءَ بِلَا «الـ» وَلَا تَنْوِينٍ، ثُمَّ الْمَالِكَ مَجْرُورًا: كِتَابُ الْمُعَلِّمِ.
+# stage 4 | Arabic sentence building word order exercises
+E: Look for a verb. If there is one, put it first, then the word with ḍammah, then the word with fatḥah: [كَتَبَ الْوَلَدُ الدَّرْسَ]. If there is no verb, begin with the word that has [الـ]. A preposition always sits just before its noun.
+U: فعل ڈھونڈیں۔ ہے تو اسے پہلے رکھیں، پھر پیش والا لفظ، پھر زبر والا: [كَتَبَ الْوَلَدُ الدَّرْسَ]۔ فعل نہیں تو [الـ] والے لفظ سے شروع کریں۔ حرفِ جر ہمیشہ اپنے اسم سے بالکل پہلے آتا ہے۔
+A: اِبْدَأْ بِالْفِعْلِ، ثُمَّ الْفَاعِلِ الْمَرْفُوعِ، ثُمَّ الْمَفْعُولِ بِهِ الْمَنْصُوبِ: كَتَبَ الْوَلَدُ الدَّرْسَ.
+# stage 5 | translate English to Arabic sentences beginners
+E: Do not translate word by word. First throw away “is”, “am”, “are” and “a”; Arabic has no words for them here. Then decide whether the sentence has a verb. Write the main words, and put the endings on last.
+U: لفظ بہ لفظ ترجمہ نہ کریں۔ “ہے، ہوں، ہیں” کے لیے یہاں عربی میں لفظ نہیں، انہیں چھوڑ دیں۔ پھر دیکھیں جملے میں فعل ہے یا نہیں۔ پہلے اصل لفظ لکھیں، حرکتیں آخر میں لگائیں۔
+A: لَا تُتَرْجِمْ كَلِمَةً كَلِمَةً. اُنْظُرْ: أَفِي الْجُمْلَةِ فِعْلٌ أَمْ لَا؟ ثُمَّ اُكْتُبِ الْكَلِمَاتِ، ثُمَّ ضَعِ الْحَرَكَاتِ.
+# stage 6 | change Arabic sentence masculine to feminine singular to plural exercises
+E: When you change one word, its friends change too. Make the noun feminine, and then check “this”, the verb and the adjective: [هٰذَا طَالِبٌ مُجْتَهِدٌ] becomes [هٰذِهِ طَالِبَةٌ مُجْتَهِدَةٌ]. Go through the sentence word by word and ask, “Does this one belong to it?”
+U: ایک لفظ بدلیں تو اس کے ساتھی بھی بدلتے ہیں۔ اسم مؤنث کریں تو اشارہ، فعل اور صفت بھی دیکھیں: [هٰذَا طَالِبٌ مُجْتَهِدٌ] سے [هٰذِهِ طَالِبَةٌ مُجْتَهِدَةٌ]۔ ہر لفظ پر رکیں اور پوچھیں: کیا یہ بھی اس سے جڑا ہے؟
+A: إِذَا غَيَّرْتَ الِاسْمَ فَغَيِّرْ مَا يَتْبَعُهُ: هٰذَا طَالِبٌ مُجْتَهِدٌ، هٰذِهِ طَالِبَةٌ مُجْتَهِدَةٌ.
+# stage 7 | introduce yourself in Arabic writing paragraph
+E: Take the five sentence starts and fill in your own life. Keep it small and true: [اِسْمِي يُوسُفُ. أَنَا مِنَ الْهِنْدِ. أَنَا طَالِبٌ.] A short paragraph without mistakes is better than a long one with many.
+U: پانچ جملوں کے شروع لیں اور اپنی بات بھریں۔ چھوٹا اور سچا رکھیں: [اِسْمِي يُوسُفُ. أَنَا مِنَ الْهِنْدِ. أَنَا طَالِبٌ.] چھوٹا صحیح پیراگراف لمبے غلط پیراگراف سے بہتر ہے۔
+A: اُكْتُبْ خَمْسَ جُمَلٍ قَصِيرَةٍ عَنْ نَفْسِكَ: اِسْمِي يُوسُفُ. أَنَا مِنَ الْهِنْدِ. أَنَا طَالِبٌ.
+# ready for more | write about your day in Arabic paragraph
+E: Borrow a good text and make it yours. Copy the shape of “My day”, and change the verbs, the times and the people. This is not cheating. It is how writers learn.
+U: ایک اچھا متن لیں اور اسے اپنا بنا لیں۔ “میرا دن” کی ترتیب رکھیں، اور فعل، وقت اور لوگ بدل دیں۔ لکھنا اسی طرح سیکھا جاتا ہے۔
+A: خُذْ نَصَّ «يَوْمِي» مِثَالًا، وَغَيِّرِ الْأَفْعَالَ وَالْأَوْقَاتَ وَالْأَشْخَاصَ، وَاكْتُبْ عَنْ يَوْمِكَ.
+# check your own writing | common mistakes in Arabic writing beginners
+E: Do not hunt for every mistake at once. Read your work once for the vowels, once for [الـ] and tanwīn, once for matching words. Each time look for only one thing. You will find much more.
+U: ساری غلطیاں ایک ساتھ نہ ڈھونڈیں۔ ایک بار حرکتوں کے لیے پڑھیں، ایک بار [الـ] اور تنوین کے لیے، ایک بار مطابقت کے لیے۔ ہر بار صرف ایک چیز دیکھیں، زیادہ غلطیاں ملیں گی۔
+A: رَاجِعْ كِتَابَتَكَ مَرَّاتٍ، وَانْظُرْ فِي كُلِّ مَرَّةٍ إِلَى شَيْءٍ وَاحِدٍ: الْحَرَكَاتِ، ثُمَّ «الـ» وَالتَّنْوِينِ، ثُمَّ الْمُطَابَقَةِ.

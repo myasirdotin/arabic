@@ -277,6 +277,91 @@
     if (cur && cur.scrollIntoView) cur.scrollIntoView({ block: 'center' });
   }
 
+  /* ---------- "Explain", "Shorts" and "Videos" on every lesson part ----------
+     The explanations are in js/explain/<lesson>.json, made by tools/make-explain.mjs. */
+  var XL = [['en', 'English', 'ltr'], ['ur', 'اردو', 'rtl'], ['ar', 'الْعَرَبِيَّةُ', 'rtl']];
+  function headText(h) { return h.textContent.replace(/\s+/g, ' ').trim(); }
+  function ytUrl(r, kind) {                                  // sp is YouTube's own filter: only Shorts, or only full videos
+    var u = 'https://www.youtube.com/results?search_query=', ur = state.xl === 'ur' ? ' in Urdu' : '';
+    if (kind !== 'shorts') return u + encodeURIComponent(r.q + ur) + '&sp=EgIQAQ%253D%253D';
+    // The Shorts-only filter can come back empty, so it is used only for searches known to find some.
+    return u + (r.s && !ur ? encodeURIComponent(r.q + ' shorts') + '&sp=EgIQCQ%253D%253D' : encodeURIComponent(r.q + ur + ' #shorts'));
+  }
+  function ytLinks() {
+    return '<a class="help-btn" data-yt="shorts" target="_blank" rel="noopener"><span class="yt-ic tall" aria-hidden="true">▶</span>Shorts<span class="sr-only"> on this topic, opens YouTube</span></a>' +
+      '<a class="help-btn" data-yt="videos" target="_blank" rel="noopener"><span class="yt-ic" aria-hidden="true">▶</span>Videos<span class="sr-only"> on this topic, opens YouTube</span></a>';
+  }
+  function initHelp(steps, lesson) {
+    var data = null, rows = [], last = null, dlg = null, shown = null;
+    var ready = fetch('js/explain/' + lesson + '.json').then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
+      .then(function (d) { data = d; links(); });
+    ready.catch(function () { /* told to the reader when Explain is pressed */ });
+    function links() {
+      rows.forEach(function (r) {
+        var hit = data && r.heads.filter(function (t) { return data[t]; })[0];
+        r.q = hit ? data[hit].q : 'Arabic grammar ' + r.heads[0]; r.s = !!hit && !!data[hit].s;
+        [].forEach.call(r.box.querySelectorAll('[data-yt]'), function (a) { a.href = ytUrl(r, a.dataset.yt); });
+      });
+      if (shown) [].forEach.call(dlg.querySelectorAll('[data-yt]'), function (a) { a.href = ytUrl(shown, a.dataset.yt); });
+    }
+    function esc(t) { return t.replace(/&/g, '&amp;').replace(/</g, '&lt;'); }
+    function rich(t, lang) {
+      return t.split('||').map(function (p) {
+        return '<p>' + esc(p.trim()).replace(/\[([^\]]+)\]/g, function (m, a) {
+          var sound = /[\u064B-\u0652]/.test(a) && !/^ـ|ـ$/.test(a);
+          return sound ? '<button type="button" class="ar x-say" lang="ar" dir="rtl" title="Listen">' + a + '</button>' : '<span class="ar" lang="ar" dir="rtl">' + a + '</span>';
+        }) + '</p>';
+      }).join('');
+    }
+    function paint() {
+      var lang = state.xl || 'en', dir = lang === 'en' ? 'ltr' : 'rtl', body = dlg.querySelector('.x-body');
+      [].forEach.call(dlg.querySelectorAll('.x-lang button'), function (b) { b.setAttribute('aria-pressed', b.dataset.l === lang); });
+      var heads = shown.heads.filter(function (t) { return data && data[t]; });
+      body.className = 'x-body x-' + lang + (lang === 'ur' ? ' ur' : lang === 'ar' ? ' ar' : ''); body.lang = lang; body.dir = dir;
+      body.innerHTML = heads.length ? heads.map(function (t) {
+        return (heads.length > 1 ? '<h3 lang="en" dir="ltr">' + esc(t) + '</h3>' : '') + rich(data[t][lang], lang);
+      }).join('') : '<p lang="en" dir="ltr">The explanation could not be opened. Please check your internet connection and try again.</p>';
+      body.scrollTop = 0; links();
+    }
+    function build() {
+      dlg = el('dialog', { class: 'x-dlg', 'aria-labelledby': 'x-title' },
+        '<div class="x-head"><h2 id="x-title"></h2><button type="button" class="x-close" aria-label="Close">✕</button></div>' +
+        '<div class="x-lang" role="group" aria-label="Language of the explanation">' + XL.map(function (x) { return '<button type="button" data-l="' + x[0] + '" lang="' + x[0] + '">' + x[1] + '</button>'; }).join('') + '</div>' +
+        '<div class="x-body" tabindex="0"></div><div class="x-foot"><span>Watch it:</span>' + ytLinks() + '</div>');
+      document.body.appendChild(dlg);
+      dlg.addEventListener('click', function (e) {
+        var b = e.target.closest('button');
+        if (e.target === dlg || (b && b.classList.contains('x-close'))) dlg.close();
+        else if (b && b.dataset.l) { state.xl = b.dataset.l; save(state); paint(); }
+        else if (b && b.classList.contains('x-say')) { e.stopPropagation(); window.ArabicLessons.say(b.textContent); }
+      });
+      dlg.addEventListener('keydown', function (e) { e.stopPropagation(); });   // arrow keys must not turn the lesson behind it
+      dlg.addEventListener('close', function () { if (window.speechSynthesis) speechSynthesis.cancel(); document.documentElement.classList.remove('x-open'); });
+    }
+    function open(r) {
+      if (!dlg) build();
+      shown = r; dlg.querySelector('#x-title').textContent = r.heads[0];
+      paint(); dlg.showModal(); document.documentElement.classList.add('x-open');
+      if (!data) fetch('js/explain/' + lesson + '.json').then(function (x) { return x.json(); }).then(function (d) { data = d; paint(); }).catch(function () {});
+    }
+    steps.forEach(function (st) {
+      var heads = [].filter.call(st.children, function (x) { return /^H[23]$/.test(x.tagName) && !/^(In this lesson|Practice|Test your learning|Key points|Watch and learn|More practice)/i.test(headText(x)); });
+      var cont = st.querySelector('.step-cont'), after = heads[0] || cont;
+      if (!after || st.querySelector('.quiz, .summary, .lesson-end, .resources')) return;
+      var titles = heads.map(headText); if (!titles.length) titles = last; if (!titles) return;   // "part 2" of a long section
+      last = titles;
+      var r = { heads: titles, box: el('div', { class: 'help-row' }, '<button type="button" class="help-btn x-open-btn">' + ic('bulb') + 'Explain</button>' + ytLinks()) };
+      rows.push(r); after.after(r.box);
+      r.box.querySelector('.x-open-btn').addEventListener('click', function () { open(r); });
+      var check = st.querySelector('.step-check');
+      if (check) {                                           // and again at the end, for someone who is stuck
+        var more = el('button', { type: 'button', class: 'x-more' }, 'Not clear yet? <b>Explain it simply</b>');
+        check.appendChild(more); more.addEventListener('click', function (e) { e.stopPropagation(); open(r); });
+      }
+    });
+    links();
+  }
+
   /* ---------- step-by-step view: one section per screen, like an app ---------- */
   function initStepper(main, key) {
     var kids = [].slice.call(main.children), groups = [], g = null;
@@ -457,6 +542,7 @@
         if (board) board.innerHTML = ok || later.length ? html : '';
       };
       paintUnd();
+      if (+key.slice(1) < 20 && window.fetch) initHelp(steps, +key.slice(1));
     }
 
     var m = /^#step-(\d+)$/.exec(location.hash);
@@ -551,6 +637,34 @@
       });
       t.parentNode.classList.add('has-cards');
       t.parentNode.after(list);
+    });
+  }
+
+  /* ---------- "try first" tables: answers start hidden, one tap shows one, the eye shows or hides all ----------
+     <table data-hide="2"> hides every cell from the third column on (and the same facts on the phone cards). */
+  function initHide(root) {
+    root.querySelectorAll('table[data-hide]').forEach(function (t) {
+      var from = +t.dataset.hide, wrap = t.closest('.table-wrap') || t, cards = wrap.nextElementSibling, peeks = [];
+      var bar = el('div', { class: 'peek-bar' }, '<p>Say the answer first, then tap to check it.</p><button type="button" class="help-btn peek-all"></button>');
+      var all = bar.querySelector('button');
+      function set(b, on) {
+        b.classList.toggle('on', on); b.setAttribute('aria-expanded', on);
+        b.setAttribute('aria-label', on ? b.dataset.h + ': ' + b.textContent.trim() + '. Hide' : 'Show ' + b.dataset.h.toLowerCase());
+      }
+      function count() {
+        var open = peeks.every(function (b) { return b.classList.contains('on'); });
+        all.innerHTML = ic(open ? 'eye-off' : 'eye') + (open ? 'Hide all' : 'Show all'); all.dataset.open = open ? 1 : '';
+      }
+      function cover(cell, head) {
+        var b = el('button', { type: 'button', class: 'peek', 'data-h': head }, ic('eye') + '<span>' + cell.innerHTML + '</span>');
+        cell.innerHTML = ''; cell.appendChild(b); peeks.push(b); set(b, false);
+        b.addEventListener('click', function () { set(b, !b.classList.contains('on')); count(); });
+      }
+      var heads = [].map.call(t.rows[0].cells, function (c) { return c.textContent.trim(); });
+      [].slice.call(t.rows, 1).forEach(function (r) { [].slice.call(r.cells, from).forEach(function (c, i) { cover(c, heads[from + i]); }); });
+      if (cards && cards.classList.contains('tcards')) cards.querySelectorAll('.tc-more dd').forEach(function (d) { cover(d, d.previousElementSibling ? d.previousElementSibling.textContent : 'answer'); });
+      all.addEventListener('click', function () { var on = !all.dataset.open; peeks.forEach(function (b) { set(b, on); }); count(); });
+      wrap.before(bar); count();
     });
   }
 
@@ -1607,6 +1721,7 @@
 
     wrapTables(document);
     tableCards(document);
+    initHide(document);
     initQuizzes(document, n);
     initSpeech(document);
     initDialogues(document);

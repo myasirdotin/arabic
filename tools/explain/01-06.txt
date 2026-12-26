@@ -1,0 +1,238 @@
+@1
+# three kinds of word | Arabic ism fi'l harf three kinds of words
+E: Every Arabic word belongs to one of three boxes. A noun is a name: a person, a thing or a quality, such as [كِتَابٌ] (a book). A verb is an action with a time: [كَتَبَ] (he wrote). A particle is a small helper word, such as [فِي] (in). It needs other words to make sense.
+U: عربی کا ہر لفظ تین خانوں میں سے ایک میں آتا ہے۔ اسم کسی کا نام ہے: انسان، چیز یا صفت، جیسے [كِتَابٌ] (کتاب)۔ فعل وہ کام ہے جس میں وقت ہو: [كَتَبَ] (اس نے لکھا)۔ حرف چھوٹا مددگار لفظ ہے، جیسے [فِي] (میں)۔ اس کا مطلب دوسرے لفظوں کے ساتھ مل کر پورا ہوتا ہے۔
+A: كُلُّ كَلِمَةٍ عَرَبِيَّةٍ وَاحِدَةٌ مِنْ ثَلَاثَةٍ. الِاسْمُ يَدُلُّ عَلَى إِنْسَانٍ أَوْ شَيْءٍ أَوْ صِفَةٍ، مِثْلُ: كِتَابٌ. وَالْفِعْلُ عَمَلٌ لَهُ زَمَنٌ، مِثْلُ: كَتَبَ. وَالْحَرْفُ كَلِمَةٌ صَغِيرَةٌ يَظْهَرُ مَعْنَاهَا مَعَ غَيْرِهَا، مِثْلُ: فِي.
+# what counts as a noun | Arabic ism noun definition with examples
+E: In Arabic the noun box is big. It holds names, things and ideas, and also words that English calls adjectives and pronouns. So [كَبِيرٌ] (big) and [هُوَ] (he) are nouns too. Ask: “Is it an action with a time?” and “Is it only a small helper word?” If both answers are no, it is a noun.
+U: عربی میں اسم کا خانہ بڑا ہے۔ اس میں نام، چیزیں اور خیالات آتے ہیں، اور صفت اور ضمیر بھی۔ اس لیے [كَبِيرٌ] (بڑا) اور [هُوَ] (وہ) بھی اسم ہیں۔ پوچھیں: کیا یہ وقت والا کام ہے؟ کیا یہ صرف چھوٹا مددگار لفظ ہے؟ دونوں کا جواب نہیں ہو تو یہ اسم ہے۔
+A: الِاسْمُ فِي الْعَرَبِيَّةِ وَاسِعٌ. فَأَسْمَاءُ النَّاسِ وَالْأَشْيَاءِ أَسْمَاءٌ، وَالصِّفَاتُ وَالضَّمَائِرُ أَسْمَاءٌ أَيْضًا، مِثْلُ: كَبِيرٌ وَهُوَ. إِذَا لَمْ تَكُنِ الْكَلِمَةُ فِعْلًا وَلَا حَرْفًا فَهِيَ اسْمٌ.
+# five signs | signs of ism in Arabic alamat al ism
+E: These signs are like a badge. If a word wears even one badge, it is a noun: [الـ] at the front, a doubled vowel at the end, a preposition such as [فِي] before it, the calling word [يَا] before it, or a kasrah given by its job in the sentence. One badge is enough. You do not need all five, and you do not need the meaning.
+U: یہ نشانیاں بیج کی طرح ہیں۔ جس لفظ پر ایک بھی نشانی ہو وہ اسم ہے: شروع میں [الـ]، آخر میں تنوین، پہلے حرفِ جر جیسے [فِي]، پہلے پکارنے کا لفظ [يَا]، یا جملے میں کام کی وجہ سے آخر میں زیر۔ ایک نشانی کافی ہے۔ پانچوں ضروری نہیں، اور معنی جاننا بھی ضروری نہیں۔
+A: لِلِاسْمِ عَلَامَاتٌ، وَعَلَامَةٌ وَاحِدَةٌ تَكْفِي: «الـ» فِي أَوَّلِهِ، أَوِ التَّنْوِينُ فِي آخِرِهِ، أَوْ حَرْفُ جَرٍّ قَبْلَهُ، أَوْ «يَا» قَبْلَهُ، أَوِ الْجَرُّ فِي آخِرِهِ.
+# four properties | four properties of ism status number gender type
+E: Think of filling in a small form about each noun. What is its job in the sentence? (status) How many? (number) Is it “he” or “she”? (gender) Is it one known thing, or any one? (definiteness) For [كِتَابٌ]: its ending shows raf‘, it is one, masculine, and “a book”, not “the book”. You only need the four names now.
+U: ہر اسم کے لیے ایک چھوٹا سا فارم سوچیں۔ جملے میں اس کا کام کیا ہے؟ (اعراب) کتنے ہیں؟ (عدد) مذکر ہے یا مؤنث؟ (جنس) خاص ہے یا عام؟ (معرفہ یا نکرہ) [كِتَابٌ] رفع میں ہے، ایک ہے، مذکر ہے اور عام ہے۔ ابھی صرف یہ چار نام یاد رکھیں۔
+A: نَسْأَلُ عَنْ كُلِّ اسْمٍ أَرْبَعَةَ أَسْئِلَةٍ: مَا عَمَلُهُ فِي الْجُمْلَةِ؟ كَمْ عَدَدُهُ؟ أَمُذَكَّرٌ هُوَ أَمْ مُؤَنَّثٌ؟ أَمَعْرِفَةٌ هُوَ أَمْ نَكِرَةٌ؟ فَكَلِمَةُ «كِتَابٌ» مَرْفُوعَةٌ، مُفْرَدَةٌ، مُذَكَّرَةٌ، نَكِرَةٌ.
+# preview 1 | raf nasb jarr explained dammah fathah kasrah
+E: The last vowel tells you what the student is doing in the sentence. [جَاءَ طَالِبٌ]: “A student came.” Who came? The student. He is the doer, so he gets ḍammah. This is called raf‘. || [رَأَيْتُ طَالِبًا]: “I saw a student.” Now I am the doer, and the student is the one I saw. He gets fatḥah. This is naṣb. || [مَرَرْتُ بِطَالِبٍ]: “I passed by a student.” A small word, [بِـ], comes before him, so he gets kasrah. This is jarr. || It is the same student each time. Only his job changed, so only his ending changed.
+U: آخری حرکت بتاتی ہے کہ جملے میں طالب علم کا کام کیا ہے۔ [جَاءَ طَالِبٌ]: ایک طالب علم آیا۔ کون آیا؟ طالب علم۔ وہ کام کرنے والا ہے، اس لیے اس پر پیش ہے۔ اسے رفع کہتے ہیں۔ || [رَأَيْتُ طَالِبًا]: میں نے ایک طالب علم کو دیکھا۔ اب دیکھنے والا میں ہوں، اور جسے دیکھا گیا وہ طالب علم ہے۔ اس پر زبر ہے۔ یہ نصب ہے۔ || [مَرَرْتُ بِطَالِبٍ]: میں ایک طالب علم کے پاس سے گزرا۔ اس سے پہلے چھوٹا لفظ [بِـ] ہے، اس لیے اس کے نیچے زیر ہے۔ یہ جر ہے۔ || طالب علم وہی ہے۔ صرف اس کا کام بدلا، اس لیے صرف آخر بدلا۔
+A: آخِرُ الْكَلِمَةِ يُبَيِّنُ عَمَلَهَا فِي الْجُمْلَةِ. «جَاءَ طَالِبٌ»: الطَّالِبُ هُوَ الَّذِي جَاءَ، فَهُوَ فَاعِلٌ مَرْفُوعٌ بِالضَّمَّةِ. || «رَأَيْتُ طَالِبًا»: الطَّالِبُ هُوَ الَّذِي رَأَيْتُهُ، فَهُوَ مَفْعُولٌ بِهِ مَنْصُوبٌ بِالْفَتْحَةِ. || «مَرَرْتُ بِطَالِبٍ»: قَبْلَهُ حَرْفُ جَرٍّ، فَهُوَ مَجْرُورٌ بِالْكَسْرَةِ. || الطَّالِبُ وَاحِدٌ، وَالَّذِي تَغَيَّرَ هُوَ عَمَلُهُ.
+# preview 2 | Arabic singular dual plural mufrad muthanna jam
+E: English has two numbers: one, and more than one. Arabic has three. One student is [طَالِبٌ]. Exactly two is [طَالِبَانِ]; the ending already says “two”. Three or more is [طُلَّابٌ]. So for a pair, never use the plural.
+U: اردو میں دو عدد ہیں: ایک، اور ایک سے زیادہ۔ عربی میں تین ہیں۔ ایک طالب علم [طَالِبٌ] ہے۔ ٹھیک دو [طَالِبَانِ] ہیں؛ آخر کا حصہ ہی “دو” بتا دیتا ہے۔ تین یا زیادہ [طُلَّابٌ] ہیں۔ دو کے لیے جمع نہ بولیں۔
+A: الْعَدَدُ فِي الْعَرَبِيَّةِ ثَلَاثَةُ أَنْوَاعٍ. الْمُفْرَدُ وَاحِدٌ: طَالِبٌ. وَالْمُثَنَّى اثْنَانِ: طَالِبَانِ. وَالْجَمْعُ ثَلَاثَةٌ أَوْ أَكْثَرُ: طُلَّابٌ.
+# preview 3 | Arabic mudhakkar muannath masculine feminine
+E: Every noun is a “he” or a “she”, even a pen or a car. Urdu does the same with its things. The easiest sign of “she” is the letter [ة] at the end. [مُعَلِّمٌ] is a man who teaches, and [مُعَلِّمَةٌ] is a woman who teaches. [سَيَّارَةٌ] (car) ends in [ة], so it is feminine.
+U: ہر اسم مذکر ہے یا مؤنث، قلم اور گاڑی بھی، جیسے اردو میں ہوتا ہے۔ مؤنث کی سب سے آسان نشانی آخر میں [ة] ہے۔ [مُعَلِّمٌ] مرد استاد ہے اور [مُعَلِّمَةٌ] استانی۔ [سَيَّارَةٌ] (گاڑی) کے آخر میں [ة] ہے، اس لیے مؤنث ہے۔
+A: كُلُّ اسْمٍ مُذَكَّرٌ أَوْ مُؤَنَّثٌ، وَلَوْ كَانَ شَيْئًا. وَأَشْهَرُ عَلَامَةٍ لِلْمُؤَنَّثِ هِيَ التَّاءُ الْمَرْبُوطَةُ: مُعَلِّمٌ وَمُعَلِّمَةٌ، وَسَيَّارَةٌ.
+# preview 4 | Arabic al and tanween definite indefinite marifah nakirah
+E: [كِتَابٌ] is “a book”: any book, not one we both know. [الْكِتَابُ] is “the book”: the one we both know. Look at the two ends. With [الـ] in front, the doubled vowel at the end becomes a single vowel. A word does not have both.
+U: [كِتَابٌ] کوئی ایک کتاب ہے، جو طے نہیں۔ [الْكِتَابُ] وہ خاص کتاب ہے جسے ہم دونوں جانتے ہیں۔ دونوں سروں کو دیکھیں۔ شروع میں [الـ] آئے تو آخر کی تنوین ایک حرکت رہ جاتی ہے۔ دونوں ایک ساتھ نہیں آتے۔
+A: «كِتَابٌ» نَكِرَةٌ، أَيْ: أَيُّ كِتَابٍ. وَ«الْكِتَابُ» مَعْرِفَةٌ، أَيْ: كِتَابٌ نَعْرِفُهُ. إِذَا دَخَلَتْ «الـ» ذَهَبَ التَّنْوِينُ.
+# putting it together | how to analyse Arabic noun four properties
+E: Take one word and ask the four questions slowly. [طَالِبٌ]: it ends in ḍammah, so raf‘. It is one person, so singular. It has no [ة] and means a male student, so masculine. It has tanwīn and no [الـ], so indefinite. Do this with one new word every day and it soon becomes a habit.
+U: ایک لفظ لیں اور چار سوال آرام سے پوچھیں۔ [طَالِبٌ]: آخر میں پیش ہے، تو رفع۔ ایک شخص ہے، تو واحد۔ [ة] نہیں اور مرد طالب علم ہے، تو مذکر۔ تنوین ہے اور [الـ] نہیں، تو نکرہ۔ روز ایک نئے لفظ کے ساتھ ایسا کریں، جلد عادت بن جائے گی۔
+A: خُذْ كَلِمَةً وَاسْأَلِ الْأَسْئِلَةَ الْأَرْبَعَةَ. «طَالِبٌ»: مَرْفُوعٌ لِأَنَّ آخِرَهُ ضَمَّةٌ، وَمُفْرَدٌ لِأَنَّهُ وَاحِدٌ، وَمُذَكَّرٌ، وَنَكِرَةٌ لِأَنَّ فِيهِ تَنْوِينًا وَلَيْسَ فِيهِ «الـ».
+@2
+# two genders | Arabic masculine feminine nouns no it
+E: Arabic has no word for “it”. Every thing is spoken of as “he” or “she”. A pen is [هُوَ] and a car is [هِيَ]. Begin by thinking “masculine”. Change your mind only if you see a feminine sign or know a reason.
+U: عربی میں بے جان چیز کے لیے الگ ضمیر نہیں۔ ہر چیز [هُوَ] یا [هِيَ] ہے۔ قلم [هُوَ] ہے اور گاڑی [هِيَ]۔ پہلے لفظ کو مذکر سمجھیں۔ مؤنث تب کہیں جب کوئی نشانی یا وجہ ہو۔
+A: كُلُّ شَيْءٍ فِي الْعَرَبِيَّةِ مُذَكَّرٌ أَوْ مُؤَنَّثٌ. نَقُولُ لِلْقَلَمِ: هُوَ، وَلِلسَّيَّارَةِ: هِيَ. الْأَصْلُ أَنَّ الِاسْمَ مُذَكَّرٌ، وَلِلْمُؤَنَّثِ عَلَامَةٌ أَوْ سَبَبٌ.
+# real and grammatical | muannath haqiqi and majazi
+E: Real gender comes from life: a mother is a woman, so [أُمٌّ] is feminine. Grammatical gender comes only from the language: the sun is not a woman, but Arabic calls [شَمْسٌ] “she”. For people, look at the person. For things, look at the word.
+U: حقیقی جنس زندگی سے آتی ہے: ماں عورت ہے، اس لیے [أُمٌّ] مؤنث ہے۔ مجازی جنس صرف زبان کی ہے: سورج عورت نہیں، مگر عربی میں [شَمْسٌ] مؤنث ہے۔ انسان ہو تو انسان کو دیکھیں، چیز ہو تو لفظ کو دیکھیں۔
+A: الْمُؤَنَّثُ الْحَقِيقِيُّ أُنْثَى فِي الْحَقِيقَةِ، مِثْلُ: أُمٌّ. وَالْمُؤَنَّثُ الْمَجَازِيُّ مُؤَنَّثٌ فِي اللُّغَةِ فَقَطْ، مِثْلُ: شَمْسٌ.
+# three signs of the feminine | signs of feminine Arabic ta marbuta alif maqsura
+E: Look at the end of the word. There are three feminine endings: [ة] as in [مَدْرَسَةٌ], [ـى] as in [كُبْرَى], and [ـاء] as in [حَمْرَاءُ]. You will meet [ة] far more than the other two, so learn it first. Take care: the last two count only when they are extra letters, not part of the root.
+U: لفظ کا آخر دیکھیں۔ مؤنث کے تین آخر ہیں: [ة] جیسے [مَدْرَسَةٌ]، [ـى] جیسے [كُبْرَى]، اور [ـاء] جیسے [حَمْرَاءُ]۔ [ة] سب سے زیادہ ملے گی، پہلے اسے سیکھیں۔ خیال رہے: باقی دو تب نشانی ہیں جب وہ زائد ہوں، اصل حرف نہ ہوں۔
+A: لِلتَّأْنِيثِ ثَلَاثُ عَلَامَاتٍ فِي آخِرِ الِاسْمِ: التَّاءُ الْمَرْبُوطَةُ: مَدْرَسَةٌ، وَالْأَلِفُ الْمَقْصُورَةُ: كُبْرَى، وَالْأَلِفُ الْمَمْدُودَةُ: حَمْرَاءُ. وَالتَّاءُ أَكْثَرُهَا.
+# feminine without a sign | feminine nouns without ta marbuta Arabic
+E: Some nouns are feminine but wear no sign. There are four groups: women and girls, body parts that come in pairs, most countries and cities, and a short list to memorise. Learn the groups, and you need to memorise only the last one.
+U: کچھ اسم مؤنث ہیں مگر ان پر کوئی نشانی نہیں۔ چار گروہ ہیں: عورتیں اور لڑکیاں، جسم کے جوڑے والے حصے، اکثر ملک اور شہر، اور ایک چھوٹی فہرست۔ گروہ یاد کر لیں تو صرف آخری فہرست زبانی یاد کرنی ہوگی۔
+A: بَعْضُ الْأَسْمَاءِ مُؤَنَّثَةٌ بِلَا عَلَامَةٍ، وَهِيَ أَرْبَعُ مَجْمُوعَاتٍ: أَسْمَاءُ الْإِنَاثِ، وَأَعْضَاءُ الْجِسْمِ الْمُزْدَوِجَةُ، وَأَكْثَرُ الْبِلَادِ وَالْمُدُنِ، وَكَلِمَاتٌ نَحْفَظُهَا.
+# female beings | feminine nouns umm bint ukht Arabic
+E: If the word names a woman or a girl, it is feminine. Stop there; do not look at the spelling. [أُمٌّ], [أُخْتٌ] and [مَرْيَمُ] have no [ة], but a mother, a sister and Maryam are female.
+U: اگر لفظ کسی عورت یا لڑکی کا نام ہے تو وہ مؤنث ہے۔ بس، املا نہ دیکھیں۔ [أُمٌّ]، [أُخْتٌ] اور [مَرْيَمُ] میں [ة] نہیں، مگر یہ سب مؤنث ہیں۔
+A: إِذَا دَلَّ الِاسْمُ عَلَى أُنْثَى فَهُوَ مُؤَنَّثٌ، وَلَوْ لَمْ تَكُنْ فِيهِ عَلَامَةٌ، مِثْلُ: أُمٌّ، وَأُخْتٌ، وَمَرْيَمُ.
+# parts of the body | body parts gender Arabic feminine
+E: Do you have two of it? Then it is usually feminine: [عَيْنٌ] (eye), [يَدٌ] (hand), [قَدَمٌ] (foot). Do you have only one? Then it is usually masculine: [رَأْسٌ] (head), [أَنْفٌ] (nose). This helps with most words, though a few do not follow it.
+U: کیا جسم میں یہ دو ہیں؟ تو عام طور پر مؤنث: [عَيْنٌ] (آنکھ)، [يَدٌ] (ہاتھ)، [قَدَمٌ] (پاؤں)۔ کیا صرف ایک ہے؟ تو عام طور پر مذکر: [رَأْسٌ] (سر)، [أَنْفٌ] (ناک)۔ یہ اکثر لفظوں میں کام آتا ہے، چند لفظ الگ ہیں۔
+A: مَا كَانَ اثْنَيْنِ فِي الْجِسْمِ فَهُوَ مُؤَنَّثٌ غَالِبًا: عَيْنٌ، يَدٌ، قَدَمٌ. وَمَا كَانَ وَاحِدًا فَهُوَ مُذَكَّرٌ غَالِبًا: رَأْسٌ، أَنْفٌ.
+# countries and cities | gender of countries cities Arabic grammar
+E: Most names of countries and cities are “she” in Arabic. So [مِصْرُ] and [مَكَّةُ] take feminine words: “Makkah is beautiful” is [مَكَّةُ جَمِيلَةٌ]. A few countries are masculine, so check a new one in a dictionary.
+U: اکثر ملکوں اور شہروں کے نام عربی میں مؤنث ہیں۔ اس لیے [مِصْرُ] اور [مَكَّةُ] کے ساتھ مؤنث لفظ آتے ہیں: مکہ خوبصورت ہے، [مَكَّةُ جَمِيلَةٌ]۔ چند ملک مذکر ہیں، اس لیے نیا نام لغت میں دیکھ لیں۔
+A: أَكْثَرُ أَسْمَاءِ الْبِلَادِ وَالْمُدُنِ مُؤَنَّثَةٌ، فَنَقُولُ: مَكَّةُ جَمِيلَةٌ. وَبَعْضُ أَسْمَاءِ الْبِلَادِ مُذَكَّرٌ.
+# short list to learn | shams ard nar feminine nouns list Arabic
+E: These words have no sign and no reason. The Arabs simply say them as feminine: [شَمْسٌ] (sun), [أَرْضٌ] (earth), [نَارٌ] (fire), [نَفْسٌ] (soul). An easy way to remember them is to say each one with [هٰذِهِ] (this, feminine): [هٰذِهِ شَمْسٌ], [هٰذِهِ أَرْضٌ].
+U: ان لفظوں میں نہ نشانی ہے نہ کوئی قاعدہ۔ عرب انہیں مؤنث بولتے ہیں: [شَمْسٌ] (سورج)، [أَرْضٌ] (زمین)، [نَارٌ] (آگ)، [نَفْسٌ] (جان)۔ یاد کرنے کا آسان طریقہ: ہر لفظ [هٰذِهِ] کے ساتھ بولیں: [هٰذِهِ شَمْسٌ]، [هٰذِهِ أَرْضٌ]۔
+A: هٰذِهِ كَلِمَاتٌ مُؤَنَّثَةٌ سَمِعْنَاهَا مِنَ الْعَرَبِ هٰكَذَا، فَنَحْفَظُهَا: شَمْسٌ، أَرْضٌ، نَارٌ، نَفْسٌ. قُلْ مَعَهَا «هٰذِهِ»: هٰذِهِ شَمْسٌ.
+# masculine nouns that end | masculine names ending with ta marbuta Hamza Talha
+E: [حَمْزَةُ] ends in [ة], but he is a man, so the word is masculine. Meaning is stronger than spelling. You say [جَاءَ حَمْزَةُ] (Hamzah came), not [جَاءَتْ].
+U: [حَمْزَةُ] کے آخر میں [ة] ہے، مگر یہ مرد کا نام ہے، اس لیے مذکر ہے۔ معنی املا سے زیادہ طاقتور ہے۔ کہیں گے [جَاءَ حَمْزَةُ] (حمزہ آیا)، [جَاءَتْ] نہیں۔
+A: «حَمْزَةُ» اسْمُ رَجُلٍ، فَهُوَ مُذَكَّرٌ وَإِنْ كَانَ آخِرُهُ تَاءً مَرْبُوطَةً. الْمَعْنَى قَبْلَ اللَّفْظِ، فَنَقُولُ: جَاءَ حَمْزَةُ.
+# making a feminine | make feminine from masculine Arabic ta marbuta
+E: Take the masculine word and add [ة] at the end. The letter before it always gets a fatḥah. [طَالِبٌ] becomes [طَالِبَةٌ]. The ending that was on the last letter now sits on the [ة]. This works for jobs and describing words, not for every noun.
+U: مذکر لفظ لیں اور آخر میں [ة] لگا دیں۔ اس سے پہلے والے حرف پر ہمیشہ زبر آتی ہے۔ [طَالِبٌ] سے [طَالِبَةٌ]۔ جو حرکت آخری حرف پر تھی، اب [ة] پر آ گئی۔ یہ پیشوں اور صفتوں میں چلتا ہے، ہر اسم میں نہیں۔
+A: نَزِيدُ التَّاءَ الْمَرْبُوطَةَ فِي آخِرِ الْمُذَكَّرِ، وَنَفْتَحُ مَا قَبْلَهَا: طَالِبٌ وَطَالِبَةٌ. وَحَرَكَةُ الْإِعْرَابِ تَكُونُ عَلَى التَّاءِ.
+# how to decide | how to know gender of Arabic noun
+E: Go down three steps and stop at the first yes. One: is it a male or a female person? Follow the meaning. Two: does it have a feminine ending? Then feminine. Three: is it in a no-sign group, such as [يَدٌ] or [شَمْسٌ]? Then feminine. If all three are no, it is masculine.
+U: تین قدم چلیں اور پہلے “ہاں” پر رک جائیں۔ ایک: کیا یہ مرد یا عورت ہے؟ معنی کو مانیں۔ دو: کیا آخر میں مؤنث کی نشانی ہے؟ تو مؤنث۔ تین: کیا بغیر نشانی والے گروہ میں ہے، جیسے [يَدٌ] یا [شَمْسٌ]؟ تو مؤنث۔ تینوں کا جواب نہیں ہو تو مذکر۔
+A: اِسْأَلْ ثَلَاثَةَ أَسْئِلَةٍ. هَلْ هُوَ ذَكَرٌ أَمْ أُنْثَى؟ فَاتْبَعِ الْمَعْنَى. هَلْ فِيهِ عَلَامَةُ تَأْنِيثٍ؟ فَهُوَ مُؤَنَّثٌ. هَلْ هُوَ مِنَ الْمُؤَنَّثِ بِلَا عَلَامَةٍ؟ فَهُوَ مُؤَنَّثٌ. وَإِلَّا فَهُوَ مُذَكَّرٌ.
+@3
+# the three numbers | Arabic singular dual plural explained
+E: Count on your fingers. One finger: singular, [كِتَابٌ]. Two fingers: dual, [كِتَابَانِ]. Three fingers or more: plural, [كُتُبٌ]. You learn the singular first, because the dual is made from it by a simple rule.
+U: انگلیوں پر گنیں۔ ایک انگلی: واحد، [كِتَابٌ]۔ دو انگلیاں: تثنیہ، [كِتَابَانِ]۔ تین یا زیادہ: جمع، [كُتُبٌ]۔ پہلے واحد سیکھیں، کیونکہ تثنیہ اسی سے ایک آسان قاعدے سے بنتا ہے۔
+A: الْمُفْرَدُ وَاحِدٌ: كِتَابٌ. وَالْمُثَنَّى اثْنَانِ: كِتَابَانِ. وَالْجَمْعُ ثَلَاثَةٌ فَأَكْثَرُ: كُتُبٌ. نَبْدَأُ بِالْمُفْرَدِ ثُمَّ نَبْنِي عَلَيْهِ.
+# the dual | Arabic dual muthanna aani ayni
+E: To say “two”, add an ending to the singular. If the two are the doers, add [ـَانِ]: [جَاءَ طَالِبَانِ] (two students came). In every other job, add [ـَيْنِ]: [رَأَيْتُ طَالِبَيْنِ] (I saw two students). If the word ends in [ة], it opens into [ت]: [سَيَّارَةٌ] becomes [سَيَّارَتَانِ].
+U: “دو” کہنے کے لیے واحد کے آخر میں حصہ لگائیں۔ رفع میں [ـَانِ]: [جَاءَ طَالِبَانِ] (دو طالب علم آئے)۔ نصب اور جر میں [ـَيْنِ]: [رَأَيْتُ طَالِبَيْنِ] (میں نے دو طالب علم دیکھے)۔ آخر میں [ة] ہو تو کھل کر [ت] بن جاتی ہے: [سَيَّارَةٌ] سے [سَيَّارَتَانِ]۔
+A: نَزِيدُ عَلَى الْمُفْرَدِ أَلِفًا وَنُونًا فِي الرَّفْعِ: جَاءَ طَالِبَانِ، وَيَاءً وَنُونًا فِي النَّصْبِ وَالْجَرِّ: رَأَيْتُ طَالِبَيْنِ. وَالتَّاءُ الْمَرْبُوطَةُ تُفْتَحُ: سَيَّارَةٌ وَسَيَّارَتَانِ.
+# sound masculine plural | jam mudhakkar salim Arabic oona eena
+E: “Sound” means the word stays whole; you only add an ending. For men: [ـُونَ] in raf‘, and [ـِينَ] in naṣb and jarr. [مُسْلِمٌ] becomes [مُسْلِمُونَ] or [مُسْلِمِينَ]. Use it for people, mostly words for what men do or are. Do not use it for books or doors.
+U: “سالم” کا مطلب ہے لفظ پورا رہتا ہے، صرف آخر میں حصہ لگتا ہے۔ مردوں کے لیے: رفع میں [ـُونَ]، نصب اور جر میں [ـِينَ]۔ [مُسْلِمٌ] سے [مُسْلِمُونَ] یا [مُسْلِمِينَ]۔ یہ انسانوں کے لیے ہے، کتابوں یا دروازوں کے لیے نہیں۔
+A: يَبْقَى الْمُفْرَدُ سَالِمًا وَنَزِيدُ فِي آخِرِهِ وَاوًا وَنُونًا فِي الرَّفْعِ: مُسْلِمُونَ، وَيَاءً وَنُونًا فِي النَّصْبِ وَالْجَرِّ: مُسْلِمِينَ. وَهُوَ لِلذُّكُورِ مِنَ النَّاسِ.
+# sound feminine plural | jam muannath salim Arabic aat
+E: Take off the [ة] and add [ـَات]. [مُعَلِّمَةٌ] becomes [مُعَلِّمَاتٌ]. The one surprise: this plural never takes fatḥah. Where you expect fatḥah, it has kasrah: [رَأَيْتُ مُعَلِّمَاتٍ] (I saw teachers). So it has only two endings to learn.
+U: [ة] ہٹائیں اور [ـَات] لگائیں۔ [مُعَلِّمَةٌ] سے [مُعَلِّمَاتٌ]۔ ایک نئی بات: اس جمع پر زبر نہیں آتی۔ جہاں زبر ہونی چاہیے وہاں زیر آتی ہے: [رَأَيْتُ مُعَلِّمَاتٍ] (میں نے استانیاں دیکھیں)۔ یعنی صرف دو آخر یاد کرنے ہیں۔
+A: نَحْذِفُ التَّاءَ الْمَرْبُوطَةَ وَنَزِيدُ أَلِفًا وَتَاءً: مُعَلِّمَةٌ وَمُعَلِّمَاتٌ. وَعَلَامَةُ نَصْبِهِ الْكَسْرَةُ لَا الْفَتْحَةُ: رَأَيْتُ مُعَلِّمَاتٍ.
+# broken plurals | broken plural Arabic jam taksir patterns
+E: Here nothing is added at the end. The word itself is rearranged, like “man” and “men”. [كِتَابٌ] becomes [كُتُبٌ], and [قَلَمٌ] becomes [أَقْلَامٌ]. You cannot guess it safely. So when you learn a noun, learn its plural in the same breath: [كِتَابٌ، كُتُبٌ].
+U: یہاں آخر میں کچھ نہیں لگتا۔ لفظ اندر سے بدلتا ہے، جیسے اردو میں “خبر” سے “اخبار”۔ [كِتَابٌ] سے [كُتُبٌ]، اور [قَلَمٌ] سے [أَقْلَامٌ]۔ اندازہ لگانا ٹھیک نہیں۔ اس لیے اسم سیکھیں تو جمع ساتھ ہی سیکھیں: [كِتَابٌ، كُتُبٌ]۔
+A: جَمْعُ التَّكْسِيرِ تَتَغَيَّرُ فِيهِ صُورَةُ الْمُفْرَدِ: كِتَابٌ وَكُتُبٌ، وَقَلَمٌ وَأَقْلَامٌ. فَاحْفَظْ كُلَّ اسْمٍ مَعَ جَمْعِهِ.
+# which plural | which plural to use Arabic sound or broken
+E: Ask who or what it is. A word for what men do or are often takes [ـُونَ]. A word for women usually takes [ـَات]. A thing that ends in [ة] often takes [ـَات]. Most other nouns take a broken plural. These are good guesses, not fixed laws; a dictionary gives the sure answer.
+U: پوچھیں یہ کون ہے یا کیا ہے۔ مردوں کے کام یا صفت والا لفظ اکثر [ـُونَ] لیتا ہے۔ عورتوں والا لفظ عموماً [ـَات]۔ [ة] پر ختم ہونے والی چیز اکثر [ـَات]۔ باقی اکثر اسموں کی جمع مکسر ہے۔ یہ اچھا اندازہ ہے، پکا جواب لغت دیتی ہے۔
+A: صِفَاتُ الرِّجَالِ تُجْمَعُ غَالِبًا بِالْوَاوِ وَالنُّونِ، وَصِفَاتُ النِّسَاءِ بِالْأَلِفِ وَالتَّاءِ، وَأَكْثَرُ الْأَسْمَاءِ الْأُخْرَى جَمْعُهَا جَمْعُ تَكْسِيرٍ. وَالْمُعْجَمُ يُؤَكِّدُ لَكَ الْجَوَابَ.
+# plurals of things | non human plural feminine singular Arabic rule
+E: Many books together are treated like one “she”. So “the books are new” is [الْكُتُبُ جَدِيدَةٌ], with [ة], although one book is masculine. This rule is for things and animals only. For people you use a real plural: [الطُّلَّابُ جُدُدٌ] (the students are new).
+U: بہت سی کتابیں مل کر ایک مؤنث کی طرح مانی جاتی ہیں۔ “کتابیں نئی ہیں” [الْكُتُبُ جَدِيدَةٌ] ہے، [ة] کے ساتھ، حالانکہ ایک کتاب مذکر ہے۔ یہ قاعدہ صرف چیزوں اور جانوروں کے لیے ہے۔ انسانوں کے لیے جمع ہی آتی ہے: [الطُّلَّابُ جُدُدٌ]۔
+A: جَمْعُ غَيْرِ الْعَاقِلِ نُعَامِلُهُ مُعَامَلَةَ الْمُفْرَدِ الْمُؤَنَّثِ: الْكُتُبُ جَدِيدَةٌ. أَمَّا جَمْعُ النَّاسِ فَنَصِفُهُ بِالْجَمْعِ: الطُّلَّابُ جُدُدٌ.
+@4
+# what is i | what is i'rab Arabic grammar explained easy
+E: English tells you who did the action by word order. Arabic tells you by the last vowel. Think of the vowel as a name tag that says “doer” or “object”. [رَأَى الْوَلَدُ الرَّجُلَ]: the boy has the ḍammah tag, so the boy saw. The man has the fatḥah tag, so he was seen. In Urdu the word “نے” or “کو” does a similar job.
+U: اردو میں “نے” اور “کو” بتاتے ہیں کہ کام کس نے کیا اور کس پر ہوا۔ عربی میں یہی کام آخری حرکت کرتی ہے۔ [رَأَى الْوَلَدُ الرَّجُلَ]: لڑکے پر پیش ہے، تو دیکھنے والا لڑکا ہے۔ آدمی پر زبر ہے، تو اسی کو دیکھا گیا۔ یعنی حرکت ایک چھوٹی سی پہچان ہے۔
+A: الْإِعْرَابُ هُوَ تَغَيُّرُ آخِرِ الْكَلِمَةِ بِحَسَبِ عَمَلِهَا فِي الْجُمْلَةِ. فِي «رَأَى الْوَلَدُ الرَّجُلَ» الْوَلَدُ مَرْفُوعٌ لِأَنَّهُ الْفَاعِلُ، وَالرَّجُلَ مَنْصُوبٌ لِأَنَّهُ الْمَفْعُولُ بِهِ.
+# the three cases | three cases Arabic raf nasb jarr
+E: Three endings, three names. Ḍammah [ـُ] is raf‘. Fatḥah [ـَ] is naṣb. Kasrah [ـِ] is jarr. With [الـ] you see one vowel: [الْكِتَابُ]. Without [الـ] you see it doubled: [كِتَابٌ]. The case is the same in both; only the doubling is different.
+U: تین آخر، تین نام۔ پیش [ـُ] رفع ہے۔ زبر [ـَ] نصب ہے۔ زیر [ـِ] جر ہے۔ [الـ] کے ساتھ ایک حرکت ہوتی ہے: [الْكِتَابُ]۔ [الـ] کے بغیر دو: [كِتَابٌ]۔ حالت دونوں میں ایک ہی ہے، صرف تنوین کا فرق ہے۔
+A: الرَّفْعُ عَلَامَتُهُ الضَّمَّةُ، وَالنَّصْبُ عَلَامَتُهُ الْفَتْحَةُ، وَالْجَرُّ عَلَامَتُهُ الْكَسْرَةُ. مَعَ «الـ» حَرَكَةٌ وَاحِدَةٌ: الْكِتَابُ، وَبِدُونِهَا تَنْوِينٌ: كِتَابٌ.
+# noun is in raf | raf marfu subject fa'il mubtada khabar
+E: Raf‘ is the noun’s home. It stays there until something moves it. You will see it in three places: the thing you talk about, what you say about it, and the doer of a verb. In [الْبَيْتُ كَبِيرٌ] (the house is big) both words are in raf‘. In [جَاءَ الْوَلَدُ] (the boy came) the boy is the doer.
+U: رفع اسم کا گھر ہے۔ جب تک کوئی چیز اسے نہ ہلائے وہ وہیں رہتا ہے۔ یہ تین جگہ ملے گا: جس کی بات ہو رہی ہو (مبتدا)، جو بات کہی جائے (خبر)، اور کام کرنے والا (فاعل)۔ [الْبَيْتُ كَبِيرٌ] میں دونوں رفع میں ہیں۔ [جَاءَ الْوَلَدُ] میں لڑکا فاعل ہے۔
+A: الرَّفْعُ هُوَ الْأَصْلُ. نَرْفَعُ الْمُبْتَدَأَ وَالْخَبَرَ: الْبَيْتُ كَبِيرٌ، وَنَرْفَعُ الْفَاعِلَ: جَاءَ الْوَلَدُ.
+# noun is in na | nasb mansub maf'ul bihi inna Arabic
+E: Ask “What?” or “Whom?” after the verb. The answer is the object, and it takes fatḥah. [قَرَأَ الطَّالِبُ الْكِتَابَ]: he read what? The book. The second place is after [إِنَّ]: [إِنَّ الْبَيْتَ كَبِيرٌ]. Only the noun after [إِنَّ] changes; the last word stays in raf‘.
+U: فعل کے بعد پوچھیں “کیا؟” یا “کس کو؟”۔ جواب مفعول ہے، اور اس پر زبر آتی ہے۔ [قَرَأَ الطَّالِبُ الْكِتَابَ]: کیا پڑھا؟ کتاب۔ دوسری جگہ [إِنَّ] کے بعد: [إِنَّ الْبَيْتَ كَبِيرٌ]۔ صرف [إِنَّ] کے بعد والا اسم بدلتا ہے، خبر رفع میں رہتی ہے۔
+A: نَنْصِبُ الْمَفْعُولَ بِهِ، وَهُوَ جَوَابُ «مَاذَا؟»: قَرَأَ الطَّالِبُ الْكِتَابَ. وَنَنْصِبُ الِاسْمَ بَعْدَ «إِنَّ»: إِنَّ الْبَيْتَ كَبِيرٌ.
+# noun is in jarr | jarr majrur huruf al jarr mudaf ilayh
+E: Look at the word just before the noun. If it is a small word such as [إِلَى] or [فِي], the noun takes kasrah: [إِلَى الْمَسْجِدِ] (to the mosque). If it is another noun that belongs to it, the second noun also takes kasrah: [كِتَابُ الطَّالِبِ] (the student’s book). Those are the only two causes here.
+U: اسم سے بالکل پہلے والا لفظ دیکھیں۔ اگر وہ [إِلَى] یا [فِي] جیسا حرفِ جر ہے تو اسم پر زیر آتی ہے: [إِلَى الْمَسْجِدِ] (مسجد کی طرف)۔ اگر دو اسم مل کر “کا، کی” کا مطلب دیں تو دوسرے پر زیر آتی ہے: [كِتَابُ الطَّالِبِ] (طالب علم کی کتاب)۔
+A: لِلْجَرِّ سَبَبَانِ: حَرْفُ جَرٍّ قَبْلَ الِاسْمِ: إِلَى الْمَسْجِدِ، أَوِ الْإِضَافَةُ: كِتَابُ الطَّالِبِ، فَالثَّانِي مَجْرُورٌ.
+# common prepositions | Arabic prepositions huruf al jarr with examples
+E: These are small words such as “in”, “from” and “to”. They come before a noun and always give it kasrah. [مِنْ] is “from”, [إِلَى] is “to”, [فِي] is “in”, [عَلَى] is “on”. Three are only one letter and join the noun: [بِـ], [لِـ] and [كَـ]. When [لِـ] meets [الـ], the alif goes: [لِلْبَيْتِ].
+U: یہ “میں، سے، پر، تک” جیسے چھوٹے لفظ ہیں۔ عربی میں یہ اسم سے پہلے آتے ہیں اور اسے ہمیشہ زیر دیتے ہیں۔ [مِنْ] سے، [إِلَى] تک، [فِي] میں، [عَلَى] پر۔ تین صرف ایک حرف ہیں اور جڑ کر لکھے جاتے ہیں: [بِـ]، [لِـ]، [كَـ]۔ [لِـ] اور [الـ] ملیں تو الف گر جاتا ہے: [لِلْبَيْتِ]۔
+A: حُرُوفُ الْجَرِّ كَلِمَاتٌ صَغِيرَةٌ قَبْلَ الِاسْمِ، وَالِاسْمُ بَعْدَهَا مَجْرُورٌ دَائِمًا: مِنَ الْبَيْتِ، إِلَى الْمَدْرَسَةِ، فِي الْمَسْجِدِ. وَالْبَاءُ وَاللَّامُ وَالْكَافُ تَتَّصِلُ بِالِاسْمِ.
+# signs of each case | signs of i'rab dual plural Arabic table
+E: Not every noun shows its case with a vowel. A pair and a men’s plural show it with a letter. For two: [ا] in raf‘, [ي] otherwise: [مُسْلِمَانِ، مُسْلِمَيْنِ]. For many men: [و] in raf‘, [ي] otherwise: [مُسْلِمُونَ، مُسْلِمِينَ]. So when you see [ي] there, think “naṣb or jarr”.
+U: ہر اسم حرکت سے حالت نہیں دکھاتا۔ تثنیہ اور مردوں کی سالم جمع حرف سے دکھاتے ہیں۔ دو کے لیے: رفع میں [ا]، ورنہ [ي]: [مُسْلِمَانِ، مُسْلِمَيْنِ]۔ بہت سے مردوں کے لیے: رفع میں [و]، ورنہ [ي]: [مُسْلِمُونَ، مُسْلِمِينَ]۔ یہاں [ي] نظر آئے تو سمجھیں نصب یا جر۔
+A: بَعْضُ الْأَسْمَاءِ يُعْرَبُ بِالْحُرُوفِ. الْمُثَنَّى يُرْفَعُ بِالْأَلِفِ: مُسْلِمَانِ، وَيُنْصَبُ وَيُجَرُّ بِالْيَاءِ: مُسْلِمَيْنِ. وَجَمْعُ الْمُذَكَّرِ السَّالِمُ يُرْفَعُ بِالْوَاوِ: مُسْلِمُونَ، وَيُنْصَبُ وَيُجَرُّ بِالْيَاءِ: مُسْلِمِينَ.
+# stopping on a word | waqf stopping at end of Arabic word
+E: When you stop speaking, you drop the last short vowel. You write [الْبَيْتُ كَبِيرٌ] but say “al-baytu kabīr”. The case has not gone; you only did not say it. This is why spoken Arabic often sounds as if words end in sukūn.
+U: جب آپ رک جاتے ہیں تو آخری چھوٹی حرکت نہیں بولتے۔ لکھتے [الْبَيْتُ كَبِيرٌ] ہیں مگر رک کر “کبیر” پڑھتے ہیں۔ اعراب ختم نہیں ہوا، بس بولا نہیں گیا۔
+A: عِنْدَ الْوَقْفِ نُسَكِّنُ آخِرَ الْكَلِمَةِ. نَكْتُبُ: الْبَيْتُ كَبِيرٌ، وَنَقِفُ عَلَى الرَّاءِ بِالسُّكُونِ. وَالْإِعْرَابُ بَاقٍ فِي الْمَعْنَى.
+# diptotes | diptotes mamnu min as-sarf Arabic
+E: Some nouns, such as the name [أَحْمَدُ], are light. They never take tanwīn, and they do not take kasrah either. In jarr they use fatḥah: [ذَهَبْتُ إِلَى أَحْمَدَ]. So there are only two endings: ḍammah, and fatḥah for the rest. If you add [الـ] or make them the first word of an iḍāfah, they behave normally again.
+U: کچھ اسم جیسے [أَحْمَدُ] ہلکے ہیں۔ ان پر تنوین نہیں آتی اور زیر بھی نہیں آتی۔ جر میں زبر آتی ہے: [ذَهَبْتُ إِلَى أَحْمَدَ]۔ یعنی صرف دو آخر: پیش، اور باقی میں زبر۔ [الـ] آ جائے یا لفظ مضاف بن جائے تو پھر زیر آ جاتی ہے۔
+A: الْمَمْنُوعُ مِنَ الصَّرْفِ لَا يُنَوَّنُ، وَيُجَرُّ بِالْفَتْحَةِ: جَاءَ أَحْمَدُ، وَذَهَبْتُ إِلَى أَحْمَدَ. فَإِذَا دَخَلَتْ «الـ» أَوْ كَانَ مُضَافًا جُرَّ بِالْكَسْرَةِ.
+# flexible and fixed | mu'rab and mabni Arabic grammar
+E: Some words bend and some do not. [الْوَلَدُ] bends: its ending changes with its job. [هُوَ] and [هٰذَا] do not bend: they look the same in every job. Bending words are called mu‘rab, and fixed ones mabnī. With a fixed word, you know its job from its place in the sentence.
+U: کچھ لفظ بدلتے ہیں اور کچھ نہیں۔ [الْوَلَدُ] کا آخر کام کے ساتھ بدلتا ہے۔ [هُوَ] اور [هٰذَا] ہر جگہ ایک جیسے رہتے ہیں۔ بدلنے والا معرب ہے اور نہ بدلنے والا مبنی۔ مبنی کا کام اس کی جگہ سے پہچانتے ہیں۔
+A: الْمُعْرَبُ يَتَغَيَّرُ آخِرُهُ: جَاءَ الْوَلَدُ، وَرَأَيْتُ الْوَلَدَ. وَالْمَبْنِيُّ لَا يَتَغَيَّرُ آخِرُهُ، مِثْلُ: هُوَ وَهٰذَا.
+@5
+# definite and indefinite | marifah nakirah Arabic definite indefinite
+E: If I say “a book”, you ask “Which one?” That is indefinite: [كِتَابٌ]. If I say “the book”, you already know which one. That is definite: [الْكِتَابُ]. Arabic has no word for “a”. The tanwīn at the end usually does that work.
+U: میں کہوں “ایک کتاب” تو آپ پوچھیں گے “کون سی؟” یہ نکرہ ہے: [كِتَابٌ]۔ میں کہوں “وہ کتاب” اور آپ جانتے ہوں کون سی، تو یہ معرفہ ہے: [الْكِتَابُ]۔ نکرہ کی پہچان عام طور پر آخر کی تنوین ہے۔
+A: النَّكِرَةُ اسْمٌ لِشَيْءٍ غَيْرِ مُعَيَّنٍ: كِتَابٌ. وَالْمَعْرِفَةُ اسْمٌ لِشَيْءٍ مُعَيَّنٍ نَعْرِفُهُ: الْكِتَابُ.
+# never come together | al and tanween never together Arabic
+E: Think of [الـ] and tanwīn as two people who share one chair. When one sits, the other stands up. [كِتَابٌ] has tanwīn. Put [الـ] on, and the tanwīn leaves: [الْكِتَابُ]. If you ever write both, one of them is wrong.
+U: [الـ] اور تنوین کو یوں سمجھیں جیسے ایک کرسی پر دو لوگ نہیں بیٹھ سکتے۔ ایک آئے تو دوسرا چلا جائے۔ [كِتَابٌ] میں تنوین ہے۔ [الـ] آئی تو تنوین گئی: [الْكِتَابُ]۔ دونوں ایک ساتھ لکھنا غلط ہے۔
+A: لَا تَجْتَمِعُ «الـ» وَالتَّنْوِينُ فِي كَلِمَةٍ وَاحِدَةٍ. نَقُولُ: كِتَابٌ، أَوِ الْكِتَابُ.
+# kinds of definite | types of marifah Arabic definite nouns
+E: A word is definite when you already know which one it means. [الْبَيْتُ] has “the”. A name such as [مَكَّةُ] is one place. [هُوَ] is one person we mean. [هٰذَا] points at it. [كِتَابُ الْمُعَلِّمِ] belongs to a known owner. None of these except the first needs its own [الـ].
+U: لفظ معرفہ تب ہے جب معلوم ہو کون مراد ہے۔ [الْبَيْتُ] میں [الـ] ہے۔ [مَكَّةُ] ایک خاص جگہ کا نام ہے۔ [هُوَ] ایک خاص شخص ہے۔ [هٰذَا] اشارہ کرتا ہے۔ [كِتَابُ الْمُعَلِّمِ] کا مالک معلوم ہے۔ پہلے کے سوا کسی کو اپنی [الـ] کی ضرورت نہیں۔
+A: الْمَعَارِفُ أَنْوَاعٌ: مَا فِيهِ «الـ»: الْبَيْتُ، وَالْعَلَمُ: مَكَّةُ، وَالضَّمِيرُ: هُوَ، وَاسْمُ الْإِشَارَةِ: هٰذَا، وَالْمُضَافُ إِلَى مَعْرِفَةٍ: كِتَابُ الْمُعَلِّمِ.
+# names: definite | tanween on names Muhammadun Arabic
+E: A name already points to one person, so it is definite without “the”. Yet many names still have tanwīn: [مُحَمَّدٌ]. On a name, tanwīn is only an ending. It does not mean “a”. So [مُحَمَّدٌ] means “Muhammad”, not “a Muhammad”.
+U: نام خود ایک خاص شخص بتاتا ہے، اس لیے [الـ] کے بغیر بھی معرفہ ہے۔ پھر بھی کئی ناموں پر تنوین آتی ہے: [مُحَمَّدٌ]۔ نام پر تنوین صرف آخر کی آواز ہے، اس کا مطلب “کوئی ایک” نہیں۔
+A: الْعَلَمُ مَعْرِفَةٌ وَلَوْ كَانَ مُنَوَّنًا: مُحَمَّدٌ، زَيْدٌ. فَالتَّنْوِينُ فِي الْأَعْلَامِ لَا يَدُلُّ عَلَى التَّنْكِيرِ.
+# sun letters and moon | sun letters moon letters Arabic huruf shamsi qamari
+E: [الـ] is always written the same way, but it is not always read the same way. Before half of the letters you hear the “l”. Before the other half the “l” hides. The first letter of the noun decides. The words “moon” and “sun” in Arabic are themselves the two examples: [الْقَمَرُ] and [الشَّمْسُ].
+U: [الـ] ہمیشہ ایک جیسا لکھا جاتا ہے مگر ہمیشہ ایک جیسا پڑھا نہیں جاتا۔ آدھے حروف سے پہلے لام سنائی دیتا ہے، آدھے سے پہلے چھپ جاتا ہے۔ فیصلہ اسم کا پہلا حرف کرتا ہے۔ مثالیں خود چاند اور سورج ہیں: [الْقَمَرُ] اور [الشَّمْسُ]۔
+A: نَكْتُبُ «الـ» دَائِمًا، وَلٰكِنَّ اللَّامَ تُقْرَأُ مَعَ الْحُرُوفِ الْقَمَرِيَّةِ: الْقَمَرُ، وَلَا تُقْرَأُ مَعَ الْحُرُوفِ الشَّمْسِيَّةِ: الشَّمْسُ.
+# moon letters: | moon letters huruf qamariyyah pronunciation
+E: With these letters nothing special happens. Read the “l” clearly: [الْقَمَرُ] is al-qamaru and [الْبَيْتُ] is al-baytu. In vowelled writing you will see a small sukūn on the [ل]. That sukūn means “say me”.
+U: ان حروف میں کچھ خاص نہیں ہوتا۔ لام صاف پڑھیں: [الْقَمَرُ] القمر، [الْبَيْتُ] البیت۔ لکھائی میں [ل] پر چھوٹا سا سکون ہوتا ہے۔ یہ سکون بتاتا ہے کہ لام پڑھنا ہے۔
+A: مَعَ الْحُرُوفِ الْقَمَرِيَّةِ نَنْطِقُ اللَّامَ سَاكِنَةً: الْقَمَرُ، الْبَيْتُ، الْكِتَابُ.
+# sun letters: | sun letters huruf shamsiyyah pronunciation shaddah
+E: Here the “l” is written but not said. Its sound moves into the next letter, so that letter is said twice. [الشَّمْسُ] is ash-shamsu, and [النُّورُ] is an-nūru. Look for the shaddah on the first letter of the noun. It means “skip the l and press me”.
+U: یہاں لام لکھا جاتا ہے مگر پڑھا نہیں جاتا۔ اس کی آواز اگلے حرف میں مل جاتی ہے، اس لیے وہ حرف زور سے، دو بار پڑھا جاتا ہے۔ [الشَّمْسُ] کو اَشّمس پڑھیں۔ اسم کے پہلے حرف پر شد دیکھیں، وہی اشارہ ہے۔
+A: مَعَ الْحُرُوفِ الشَّمْسِيَّةِ لَا نَنْطِقُ اللَّامَ، وَنُشَدِّدُ الْحَرْفَ الَّذِي بَعْدَهَا: الشَّمْسُ، النُّورُ، الرَّجُلُ.
+# remember the two groups | how to remember sun and moon letters
+E: Say “l” and feel where your tongue is: at the front. Now say t, d, r, s, n. The tongue is close to the same place, so the “l” slides into them. These are the sun letters. Say b, m, k, h: your lips or throat do the work, so the “l” stays clear. These are the moon letters.
+U: “ل” بولیں اور دیکھیں زبان کہاں ہے: آگے۔ اب ت، د، ر، س، ن بولیں۔ زبان تقریباً وہیں ہے، اس لیے لام ان میں مل جاتا ہے۔ یہ شمسی حروف ہیں۔ ب، م، ک، ہ بولیں: کام ہونٹ یا حلق کا ہے، اس لیے لام صاف رہتا ہے۔ یہ قمری ہیں۔
+A: الْحُرُوفُ الشَّمْسِيَّةُ مَخْرَجُهَا قَرِيبٌ مِنْ مَخْرَجِ اللَّامِ، فَتَدْخُلُ اللَّامُ فِيهَا. وَالْحُرُوفُ الْقَمَرِيَّةُ مَخْرَجُهَا بَعِيدٌ، فَتَبْقَى اللَّامُ ظَاهِرَةً.
+# connected speech | hamzat al wasl al in connected speech Arabic
+E: The “a” of [الـ] is only a push to help you start. If you are already speaking, you do not need the push. So [الْبَيْتُ] alone is al-baytu, but [فِي الْبَيْتِ] is read fi-l-bayti. The alif is still written. You just glide over it.
+U: [الـ] کا الف صرف شروع کرنے کا سہارا ہے۔ آپ پہلے سے بول رہے ہوں تو سہارے کی ضرورت نہیں۔ اکیلا [الْبَيْتُ] البیت ہے، مگر [فِي الْبَيْتِ] میں الف نہیں بولتے: فِلبیت۔ الف لکھا جاتا ہے، بس پڑھا نہیں جاتا۔
+A: هَمْزَةُ «الـ» هَمْزَةُ وَصْلٍ، نَنْطِقُهَا فِي أَوَّلِ الْكَلَامِ فَقَطْ. فَإِذَا سَبَقَتْهَا كَلِمَةٌ سَقَطَتْ فِي النُّطْقِ: فِي الْبَيْتِ.
+@6
+# adjective follows | Arabic adjective after noun sifah mawsuf
+E: Arabic names the thing first, then describes it: “a house, big”, [بَيْتٌ كَبِيرٌ]. Urdu and English say it the other way round, so turn it over in your mind: thing first, description second.
+U: عربی پہلے چیز کا نام لیتی ہے، پھر صفت بتاتی ہے: [بَيْتٌ كَبِيرٌ]، یعنی “گھر بڑا”۔ اردو میں ہم “بڑا گھر” کہتے ہیں۔ عربی میں ترتیب الٹ دیں: پہلے موصوف، پھر صفت۔
+A: فِي الْعَرَبِيَّةِ يَأْتِي الْمَوْصُوفُ أَوَّلًا ثُمَّ الصِّفَةُ: بَيْتٌ كَبِيرٌ.
+# four agreements | adjective agreement Arabic four things
+E: The adjective is like a shadow. Whatever the noun does, the shadow does too. It copies four things: gender, number, case and “the”. So look only at the noun, and then make the adjective match it in all four.
+U: صفت سائے کی طرح ہے۔ اسم جیسا ہو، صفت ویسی ہی ہوتی ہے۔ چار باتوں میں نقل کرتی ہے: جنس، عدد، اعراب، اور معرفہ یا نکرہ۔ پہلے اسم کو دیکھیں، پھر صفت کو چاروں میں ملا دیں۔
+A: الصِّفَةُ تَتْبَعُ الْمَوْصُوفَ فِي أَرْبَعَةِ أَشْيَاءَ: التَّذْكِيرِ وَالتَّأْنِيثِ، وَالْعَدَدِ، وَالْإِعْرَابِ، وَالتَّعْرِيفِ وَالتَّنْكِيرِ.
+# 1. gender | adjective gender agreement Arabic
+E: A boy is [صَغِيرٌ], and a girl is [صَغِيرَةٌ]. If the noun is “she”, add [ة] to the adjective. Be careful with nouns that hide their gender: [شَمْسٌ جَمِيلَةٌ], because the sun is feminine even without a sign.
+U: لڑکا [صَغِيرٌ] ہے اور لڑکی [صَغِيرَةٌ]۔ اسم مؤنث ہو تو صفت پر [ة] لگائیں۔ جن اسموں میں نشانی نہیں ان کا خیال رکھیں: [شَمْسٌ جَمِيلَةٌ]، کیونکہ سورج عربی میں مؤنث ہے۔
+A: إِذَا كَانَ الْمَوْصُوفُ مُؤَنَّثًا أَنَّثْنَا الصِّفَةَ: وَلَدٌ صَغِيرٌ، وَبِنْتٌ صَغِيرَةٌ، وَشَمْسٌ جَمِيلَةٌ.
+# 2. number | adjective number agreement Arabic dual plural
+E: One student, one form: [طَالِبٌ مُجْتَهِدٌ]. Two students, and both words say two: [طَالِبَانِ مُجْتَهِدَانِ]. Many people, and both are plural: [طُلَّابٌ مُجْتَهِدُونَ]. For many things, use the feminine singular instead; that rule comes a little later.
+U: ایک طالب علم: [طَالِبٌ مُجْتَهِدٌ]۔ دو ہوں تو دونوں لفظ دو بتائیں: [طَالِبَانِ مُجْتَهِدَانِ]۔ بہت سے لوگ ہوں تو دونوں جمع: [طُلَّابٌ مُجْتَهِدُونَ]۔ بہت سی چیزیں ہوں تو صفت واحد مؤنث آتی ہے، یہ آگے آئے گا۔
+A: الصِّفَةُ تَتْبَعُ الْمَوْصُوفَ فِي الْعَدَدِ: طَالِبٌ مُجْتَهِدٌ، وَطَالِبَانِ مُجْتَهِدَانِ، وَطُلَّابٌ مُجْتَهِدُونَ.
+# 3. case | adjective case agreement Arabic i'rab sifah
+E: If the noun ends in ḍammah, the adjective ends in ḍammah. If one changes, both change. [جَاءَ الطَّالِبُ الْجَدِيدُ], [رَأَيْتُ الطَّالِبَ الْجَدِيدَ], [مَعَ الطَّالِبِ الْجَدِيدِ]. The adjective has no job of its own; it copies.
+U: اسم پر پیش ہو تو صفت پر بھی پیش۔ ایک بدلے تو دونوں بدلیں۔ [جَاءَ الطَّالِبُ الْجَدِيدُ]، [رَأَيْتُ الطَّالِبَ الْجَدِيدَ]، [مَعَ الطَّالِبِ الْجَدِيدِ]۔ صفت کا اپنا الگ کام نہیں، وہ نقل کرتی ہے۔
+A: إِعْرَابُ الصِّفَةِ مِثْلُ إِعْرَابِ الْمَوْصُوفِ: جَاءَ الطَّالِبُ الْجَدِيدُ، وَرَأَيْتُ الطَّالِبَ الْجَدِيدَ، وَمَعَ الطَّالِبِ الْجَدِيدِ.
+# 4. definiteness | al on noun and adjective Arabic
+E: “The” goes on both words or on neither. [كِتَابٌ جَدِيدٌ] is “a new book”. [الْكِتَابُ الْجَدِيدُ] is “the new book”; word for word, “the book the new”. If only the first word has [الـ], the meaning changes into a full sentence.
+U: [الـ] دونوں پر آئے گی یا کسی پر نہیں۔ [كِتَابٌ جَدِيدٌ] ایک نئی کتاب۔ [الْكِتَابُ الْجَدِيدُ] وہ نئی کتاب۔ اگر صرف پہلے لفظ پر [الـ] ہو تو مطلب بدل کر پورا جملہ بن جاتا ہے: کتاب نئی ہے۔
+A: إِذَا كَانَ الْمَوْصُوفُ مَعْرِفَةً فَالصِّفَةُ مَعْرِفَةٌ: الْكِتَابُ الْجَدِيدُ. وَإِذَا كَانَ نَكِرَةً فَالصِّفَةُ نَكِرَةٌ: كِتَابٌ جَدِيدٌ.
+# the big house” or | al bayt al kabir vs al bayt kabir difference
+E: Listen for the second [الـ]. [الْبَيْتُ الْكَبِيرُ]: two of them, so it is only “the big house…” and we wait for more. [الْبَيْتُ كَبِيرٌ]: only one, so it is finished: “The house is big.” Arabic has no word for “is”. The missing [الـ] on the second word does that job.
+U: دوسری [الـ] پر نظر رکھیں۔ [الْبَيْتُ الْكَبِيرُ]: دو بار ہے، تو صرف “بڑا گھر…” ہے، بات ادھوری ہے۔ [الْبَيْتُ كَبِيرٌ]: ایک بار ہے، تو بات پوری ہے: “گھر بڑا ہے”۔ عربی میں “ہے” کا لفظ نہیں؛ دوسرے لفظ پر [الـ] نہ ہونا یہی بتاتا ہے۔
+A: «الْبَيْتُ الْكَبِيرُ» مَوْصُوفٌ وَصِفَةٌ، وَالْكَلَامُ لَمْ يَتِمَّ. وَ«الْبَيْتُ كَبِيرٌ» مُبْتَدَأٌ وَخَبَرٌ، وَهِيَ جُمْلَةٌ تَامَّةٌ.
+# plurals of things take | non human plurals adjective feminine singular Arabic
+E: One book is masculine: [كِتَابٌ جَدِيدٌ]. Many books become “she”: [كُتُبٌ جَدِيدَةٌ]. Imagine the pile of books as one feminine thing. It does not matter how many there are. For people this does not happen: [رِجَالٌ كِبَارٌ].
+U: ایک کتاب مذکر: [كِتَابٌ جَدِيدٌ]۔ بہت سی کتابیں واحد مؤنث: [كُتُبٌ جَدِيدَةٌ]۔ کتابوں کے ڈھیر کو ایک مؤنث چیز سمجھیں، چاہے کتنی ہی ہوں۔ انسانوں میں ایسا نہیں: [رِجَالٌ كِبَارٌ]۔
+A: جَمْعُ غَيْرِ الْعَاقِلِ يُوصَفُ بِالْمُفْرَدِ الْمُؤَنَّثِ: كُتُبٌ جَدِيدَةٌ. وَجَمْعُ الْعَاقِلِ يُوصَفُ بِالْجَمْعِ: رِجَالٌ كِبَارٌ.
+# more than one adjective | two adjectives in Arabic noun
+E: Line them up after the noun, one behind the other, with no “and”: [بَيْتٌ كَبِيرٌ جَمِيلٌ] (a big, beautiful house). Every adjective copies the same noun, so they all end alike.
+U: صفتیں اسم کے بعد ایک کے پیچھے ایک رکھ دیں، “اور” کے بغیر: [بَيْتٌ كَبِيرٌ جَمِيلٌ] (ایک بڑا خوبصورت گھر)۔ ہر صفت اسی اسم کی نقل کرتی ہے، اس لیے سب کا آخر ایک جیسا ہے۔
+A: قَدْ يَكُونُ لِلْمَوْصُوفِ أَكْثَرُ مِنْ صِفَةٍ: بَيْتٌ كَبِيرٌ جَمِيلٌ. وَكُلُّ صِفَةٍ تَتْبَعُهُ فِي الْإِعْرَابِ.
+# colours | Arabic colours masculine feminine ahmar hamra
+E: Colours have their own pair of shapes. Red is [أَحْمَرُ] for “he” and [حَمْرَاءُ] for “she”. There is no [ة] here. Learn them as pairs: [أَخْضَرُ، خَضْرَاءُ] for green. They also never take tanwīn: [قَلَمٌ أَحْمَرُ].
+U: رنگوں کی اپنی جوڑی ہے۔ لال مذکر کے لیے [أَحْمَرُ] اور مؤنث کے لیے [حَمْرَاءُ]۔ یہاں [ة] نہیں لگتی۔ جوڑی یاد کریں: سبز [أَخْضَرُ، خَضْرَاءُ]۔ ان پر تنوین بھی نہیں آتی: [قَلَمٌ أَحْمَرُ]۔
+A: الْأَلْوَانُ مُذَكَّرُهَا عَلَى وَزْنِ «أَفْعَلُ» وَمُؤَنَّثُهَا عَلَى وَزْنِ «فَعْلَاءُ»: أَحْمَرُ وَحَمْرَاءُ. وَهِيَ مَمْنُوعَةٌ مِنَ الصَّرْفِ.
+# bigger than | Arabic comparative akbar min bigger than
+E: Put the three root letters into the shape [أَفْعَلُ], and add [مِنْ] for “than”. [كَبِيرٌ] becomes [أَكْبَرُ]: [الْبَيْتُ أَكْبَرُ مِنَ الْغُرْفَةِ] (the house is bigger than the room). With [مِنْ], this word stays the same for he, she and they.
+U: تین اصل حروف کو [أَفْعَلُ] کے سانچے میں رکھیں اور “سے” کے لیے [مِنْ] لائیں۔ [كَبِيرٌ] سے [أَكْبَرُ]: [الْبَيْتُ أَكْبَرُ مِنَ الْغُرْفَةِ] (گھر کمرے سے بڑا ہے)۔ [مِنْ] کے ساتھ یہ لفظ مذکر، مؤنث اور جمع سب کے لیے ایک جیسا رہتا ہے۔
+A: لِلْمُقَارَنَةِ نَسْتَعْمِلُ وَزْنَ «أَفْعَلُ» وَبَعْدَهُ «مِنْ»: الْبَيْتُ أَكْبَرُ مِنَ الْغُرْفَةِ. وَلَا يَتَغَيَّرُ مَعَ الْمُؤَنَّثِ وَالْجَمْعِ.
+# useful adjectives | common Arabic adjectives opposites
+E: Learn these in opposite pairs; it is quicker. [كَبِيرٌ] and [صَغِيرٌ], big and small. [طَوِيلٌ] and [قَصِيرٌ], long and short. [جَدِيدٌ] and [قَدِيمٌ], new and old. Notice the same tune in all of them: fa-‘ī-lun. Add [ة] for the feminine.
+U: انہیں الٹ کے جوڑوں میں یاد کریں، جلدی یاد ہوتے ہیں۔ [كَبِيرٌ] اور [صَغِيرٌ] بڑا، چھوٹا۔ [طَوِيلٌ] اور [قَصِيرٌ] لمبا، چھوٹا۔ [جَدِيدٌ] اور [قَدِيمٌ] نیا، پرانا۔ سب کی ایک ہی لے ہے۔ مؤنث کے لیے [ة] لگائیں۔
+A: اِحْفَظِ الصِّفَةَ مَعَ ضِدِّهَا: كَبِيرٌ وَصَغِيرٌ، طَوِيلٌ وَقَصِيرٌ، جَدِيدٌ وَقَدِيمٌ. وَأَكْثَرُهَا عَلَى وَزْنِ «فَعِيلٌ».
