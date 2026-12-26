@@ -1533,7 +1533,7 @@
         '<div><b>Learn</b><a href="index.html">Home</a><a href="contents.html">All lessons</a><a href="stories.html">Stories</a><a href="assess.html">Level test</a></div>' +
         '<div><b>Practise</b><a href="vocab.html">Words</a><a href="listen.html">Listen</a><a href="speak.html">Speak</a><a href="phrasebook.html">Phrasebook</a><a href="quiz/index.html">Verb quiz</a></div>' +
         '<div><b>Test yourself</b><a href="20_review_test.html">Final test</a><a href="16_verb_doubling.html">Verb forms</a><a href="01_noun.html">Start at lesson 1</a></div>' +
-        '</div><div class="foot-line">A learner’s Arabic notebook, shared freely. If it helps you, pass it on. · <a href="contents.html">All lessons</a></div>'));
+        '</div><div class="foot-line">A learner’s Arabic notebook, shared freely. If it helps you, pass it on. · <a href="contents.html">All lessons</a> · <a href="privacy.html">Privacy</a></div>'));
     }
   });
 })();
