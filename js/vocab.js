@@ -87,22 +87,27 @@
     function stats() {
       var all = Object.keys(words), k = all.filter(function (w) { return words[w].k; }).length, my = all.filter(mine).length;
       var pct = all.length ? Math.round(k / all.length * 100) : 0;
-      $('word-stats').innerHTML = '<div><b>? ' + my + '</b><small>my flip cards</small></div>' +
+      $('word-stats').innerHTML = '<div><b>' + my + '</b><small>my flip cards</small></div>' +
         '<div><b>' + (all.length - k) + '</b><small>to learn</small></div>' +
-        '<div><b>★ ' + k + '</b><small>known</small></div>' +
+        '<div><b>' + k + '</b><small>known</small></div>' +
         '<div><b>' + pct + '%</b><small>of ' + all.length + ' words</small></div>';
     }
+    var shown = 30;   // the list opens short and grows with “Show more”
+    list.addEventListener('click', function (e) { if (e.target.closest('.show-more')) { shown += 60; lists(); } });
     function lists() {
       stats();
       var q = (search.value || '').trim().toLowerCase(), strip = function (t) { return t.replace(/[ً-ْٰـ]/g, ''); };
       var ws = keys(tab === 'known').filter(function (w) { return !q || words[w].en.toLowerCase().indexOf(q) > -1 || w.indexOf(q) > -1 || strip(w).indexOf(strip(q)) > -1; });
       ws.sort(function (x, y) { return (mine(y) ? 1 : 0) - (mine(x) ? 1 : 0); });
+      var more = ws.length - shown;
+      if (more > 0) ws = ws.slice(0, shown);
       list.innerHTML = ws.length ? ws.map(function (w) {
         var k = words[w].k;
         return '<li class="' + (k ? 'known' : mine(w) ? 'learning' : '') + '">' + arSpan(w) + '<span class="en">' + esc(words[w].en) + '</span>' +
           (A.canSay ? '<button type="button" class="ico-btn mark-btn say-btn" data-say="' + esc(w) + '" aria-label="Hear this word" title="Hear it">🔊</button>' : '') +
           '<button type="button" class="ico-btn mark-btn" data-w="' + esc(w) + '" aria-label="' + (k ? 'Learn again' : 'I know it') + '" title="' + (k ? 'Learn again' : 'I know it') + '">' + (k ? '↻' : '★') + '</button></li>';
       }).join('') : '<li class="empty">' + (q ? 'No word matches.' : tab === 'known' ? 'No known words here yet. Tap ★ on a word you know.' : 'Nothing left to learn here.') + '</li>';
+      if (more > 0) list.insertAdjacentHTML('beforeend', '<li class="more"><button type="button" class="btn show-more">Show more (' + more + ')</button></li>');
     }
     search.addEventListener('input', lists);
     [].forEach.call(document.querySelectorAll('.word-filters button'), function (b) {

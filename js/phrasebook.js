@@ -84,6 +84,19 @@
       stop();
       var words = norm(q.value).split(' ').filter(Boolean), n = 0;
       list.textContent = '';
+      // Nothing chosen and nothing typed: a short menu of topics, not all the phrases in one long page.
+      var menu = topic === 'all' && !words.length;
+      if (menu) {
+        var grid = el('div', 'pb-menu');
+        topics.forEach(function (t) {
+          var b = el('button', 'pb-tile'); b.type = 'button';
+          b.appendChild(el('span', 'pb-ico', t.icon)); b.appendChild(el('b', null, t.title)); b.appendChild(el('small', null, t.phrases.length + ' phrases'));
+          b.addEventListener('click', function () { topic = t.id; paintTopics(); render(); window.scrollTo(0, 0); });
+          grid.appendChild(b);
+        });
+        list.appendChild(grid); empty.hidden = true; count.textContent = all.length + ' phrases in ' + topics.length + ' topics';
+        return;
+      }
       topics.forEach(function (t) {
         if (topic !== 'all' && topic !== 'saved' && topic !== t.id) return;
         var hits = t.phrases.filter(function (p) {
@@ -120,7 +133,7 @@
     fetch('content/phrasebook.json').then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); }).then(function (data) {
       topics = data.topics;
       topics.forEach(function (t) { t.phrases.forEach(function (p) { p.hay = norm([p.ar, p.en, p.ur, p.tr, t.title].join(' ')); all.push(p); }); });
-      chip('all', 'All'); chip('saved', '★ Saved');
+      chip('all', 'Topics'); chip('saved', '★ Saved');
       topics.forEach(function (t) { chip(t.id, t.icon + ' ' + t.title.split(':')[0]); });
       paintTopics(); render();
     }).catch(function () {

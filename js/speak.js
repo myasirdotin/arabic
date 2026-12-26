@@ -130,9 +130,9 @@
     main.classList.add('stepped');
     var bar = document.createElement('nav');
     bar.className = 'stepbar'; bar.setAttribute('aria-label', 'Tasks');
-    bar.innerHTML = '<button type="button" class="btn prev" aria-label="Previous task">← Back</button>' +
+    bar.innerHTML = '<button type="button" class="btn prev" aria-label="Previous task"><span class="ic i-back" aria-hidden="true"></span><span>Back</span></button>' +
       '<label class="step-pick"><span class="step-count"></span><span class="step-short" aria-hidden="true"></span><select aria-label="Jump to a task"></select></label>' +
-      '<button type="button" class="btn primary next">Next <span class="unit">task </span>→</button>';
+      '<button type="button" class="btn primary next">Next <span class="unit">task </span><span class="ic i-next" aria-hidden="true"></span></button>';
     document.body.appendChild(bar);
     var sel = bar.querySelector('select');
     bar.querySelector('.prev').addEventListener('click', function () { if (idx >= items.length) { idx = items.length - 1; show(); } else if (idx > 0) { idx--; show(); } });
@@ -167,10 +167,10 @@
         '<div class="drill-top"><span class="chip intermediate">' + KIND[it.kind] + '</span></div>' +
         prompt +
         '<div class="drill-icons">' +
-          (Rec ? '<button type="button" class="ico-btn mic" aria-label="Tap and speak" title="Tap and speak">🎙</button>' : '') +
-          (it.ar && api.canSay ? '<button type="button" class="ico-btn hear" aria-label="Hear it" title="Hear it">🔊</button>' : '') +
-          '<button type="button" class="ico-btn type-btn" aria-label="Type your answer" title="Type your answer">⌨</button>' +
-          '<button type="button" class="ico-btn reveal-btn" aria-label="Show model answer" title="Show model answer">💡</button>' +
+          (Rec ? '<button type="button" class="ico-btn mic" aria-label="Tap and speak" title="Tap and speak"><span class="ic i-mic" aria-hidden="true"></span></button>' : '') +
+          (it.ar && api.canSay ? '<button type="button" class="ico-btn hear" aria-label="Hear it" title="Hear it"><span class="ic i-sound" aria-hidden="true"></span></button>' : '') +
+          '<button type="button" class="ico-btn type-btn" aria-label="Type your answer" title="Type your answer"><span class="ic i-keys" aria-hidden="true"></span></button>' +
+          '<button type="button" class="ico-btn reveal-btn" aria-label="Show model answer" title="Show model answer"><span class="ic i-bulb" aria-hidden="true"></span></button>' +
         '</div>' +
         '<form class="type-form"' + (Rec ? ' hidden' : '') + '><input type="text" dir="rtl" lang="ar" placeholder="اكتب جوابك هنا" aria-label="Type your answer in Arabic"><button class="ico-btn" type="submit" aria-label="Check" title="Check">✓</button></form>' +
         '<div class="drill-out" role="status" aria-live="polite"></div>';
@@ -227,7 +227,7 @@
         out.innerHTML = '<p class="fb bad">' + msg + '</p>';
       };
       rec.onend = function () {
-        listening = false; mic.textContent = '🎙'; mic.setAttribute('aria-label', 'Tap and speak'); mic.classList.remove('live');
+        listening = false; mic.innerHTML = '<span class="ic i-mic" aria-hidden="true"></span>'; mic.setAttribute('aria-label', 'Tap and speak'); mic.classList.remove('live');
         if (!got) out.innerHTML = '<p class="fb bad">No speech was heard. Tap the button and speak straight away.</p>';
       };
       try { rec.start(); } catch (err) { listening = false; }

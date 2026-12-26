@@ -76,6 +76,8 @@
     if (html != null) e.innerHTML = html;
     return e;
   }
+  // Line icons (drawn in css/styles.css, coloured like the text around them).
+  function ic(name) { return '<span class="ic i-' + name + '" aria-hidden="true"></span>'; }
   function doneCount() {
     return LESSONS.filter(function (l) { return state.done[l.n]; }).length;
   }
@@ -106,9 +108,15 @@
     return '<b>Arabic text size</b><div class="size-row"><button type="button" class="btn size-dn" aria-label="Smaller Arabic text">A−</button><span class="size-now"></span><button type="button" class="btn size-up" aria-label="Larger Arabic text">A+</button></div>' +
       '<b>Arabic lettering</b>' + FONTS.map(function (f) {
         return '<label><input type="radio" name="font-' + group + '" data-font="' + f[0] + '"> ' + f[1] + '</label>';
-      }).join('');
+      }).join('') + '<b>Colours</b><label><input type="checkbox" data-dark> Dark mode</label>';
+  }
+  function setTheme(t) {
+    state.theme = t; document.documentElement.dataset.theme = t; save(state);
+    var b = document.querySelector('.theme-btn'); if (b) b.innerHTML = ic(t === 'dark' ? 'sun' : 'moon');
+    paintLook();
   }
   function paintLook() {
+    [].forEach.call(document.querySelectorAll('input[data-dark]'), function (i) { i.checked = document.documentElement.dataset.theme === 'dark'; });
     [].forEach.call(document.querySelectorAll('.size-now'), function (x) { x.textContent = Math.round((state.arSize || 1) * 100) + '%'; });
     [].forEach.call(document.querySelectorAll('input[data-font]'), function (i) { i.checked = (state.font || 'amiri') === i.dataset.font; });
   }
@@ -120,27 +128,38 @@
       state.arSize = Math.max(0.8, Math.min(1.8, s)); save(state); applyFont(); paintLook();
     });
     panel.addEventListener('change', function (e) {
+      if ('dark' in e.target.dataset) { setTheme(e.target.checked ? 'dark' : 'light'); return; }
       if (e.target.dataset.font) { state.font = e.target.dataset.font; save(state); applyFont(); paintLook(); }
     });
   }
 
+  // Pages with their own bar at the bottom show only a back arrow and a title at the top of a phone.
+  function focusOn() {
+    var d = document.body.dataset, l = LESSONS[parseInt(d.lesson, 10) - 1];
+    if (l) return ['contents.html', 'Lesson ' + l.n + ' · ' + l.title, 'All lessons'];
+    if (d.story) return ['stories.html', 'Story ' + d.story + ' of 13', 'All stories'];
+    var t = { listen: 'Listen', speak: 'Speak', assess: 'Level test' }[d.page];
+    return t ? ['practise.html', t, 'Practise'] : null;
+  }
   function buildTopbar(current, hasSidebar) {
+    var focus = focusOn();
+    if (focus) document.body.classList.add('focus');
     var page = location.pathname.split('/').pop() || 'index.html';
     function link(href, label, icon) {
-      var cur = (page === href || (href === 'contents.html' && /^\d\d_/.test(page)) || (href === 'stories.html' && /^story-\d/.test(page))) ? ' aria-current="page"' : '';
-      return '<a href="' + href + '"' + cur + '><span aria-hidden="true">' + icon + '</span><span class="label">' + label + '</span></a>';
+      var cur = (page === href || (href === 'contents.html' && /^\d\d_/.test(page)) || (href === 'stories.html' && /^story-\d/.test(page)) || (href === 'practise.html' && /^(listen|speak|phrasebook|assess|verbs)\.html$/.test(page))) ? ' aria-current="page"' : '';
+      return '<a href="' + href + '"' + cur + '>' + ic(icon) + '<span class="label">' + label + '</span></a>';
     }
     var bar = el('header', { class: 'topbar' },
-      (hasSidebar ? '<button class="icon-btn menu-btn" type="button" aria-label="Open lesson list">☰</button>' : '') +
+      (hasSidebar ? '<button class="icon-btn menu-btn" type="button" aria-label="Open lesson list">' + ic('menu') + '</button>' : '') +
+      (focus ? '<a class="back-btn" href="' + focus[0] + '" aria-label="Back to ' + focus[2] + '">' + ic('back') + '</a><span class="bar-title">' + focus[1] + '</span>' : '') +
       '<a class="brand" href="index.html"><img class="brand-mark" src="icons/logo-96.png" width="40" height="40" alt=""><span class="brand-name">Arabic Lessons</span></a>' +
       '<nav aria-label="Main">' +
-        link('index.html', 'Home', '🏠') +
-        link('contents.html', 'Lessons', '📚') +
-        link('stories.html', 'Stories', '📖') +
-        link('vocab.html', 'Words', '🃏') +
-        link('listen.html', 'Listen', '🎧') +
-        link('speak.html', 'Speak', '🎙') +
-        '<button class="icon-btn look-btn" type="button" aria-label="Arabic text size and lettering" aria-expanded="false">⚙</button>' +
+        link('index.html', 'Home', 'home') +
+        link('contents.html', 'Lessons', 'lessons') +
+        link('stories.html', 'Stories', 'stories') +
+        link('vocab.html', 'Words', 'words') +
+        link('practise.html', 'Practise', 'practise') +
+        '<button class="icon-btn look-btn" type="button" aria-label="Arabic text size and lettering" aria-expanded="false">' + ic('settings') + '</button>' +
         '<button class="icon-btn theme-btn" type="button" aria-label="Switch between light and dark theme"></button>' +
       '</nav>');
     document.body.prepend(bar);
@@ -152,17 +171,12 @@
     document.addEventListener('click', function (e) { var p = lookPanelRef || look; if (!p.hidden && !p.contains(e.target)) { p.hidden = true; lb.setAttribute('aria-expanded', 'false'); } });
     // On phones the same links sit in a tab bar at the bottom, within thumb reach, each with its name.
     document.body.appendChild(el('nav', { class: 'tabbar', 'aria-label': 'Main' },
-      link('index.html', 'Home', '🏠') + link('contents.html', 'Lessons', '📚') + link('stories.html', 'Stories', '📖') +
-      link('vocab.html', 'Words', '🃏') + link('listen.html', 'Listen', '🎧') + link('speak.html', 'Speak', '🎙')));
+      link('index.html', 'Home', 'home') + link('contents.html', 'Lessons', 'lessons') + link('stories.html', 'Stories', 'stories') +
+      link('vocab.html', 'Words', 'words') + link('practise.html', 'Practise', 'practise')));
 
     var tb = bar.querySelector('.theme-btn');
-    function paint() { tb.textContent = document.documentElement.dataset.theme === 'dark' ? '☀️' : '🌙'; }
-    paint();
-    tb.addEventListener('click', function () {
-      state.theme = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
-      document.documentElement.dataset.theme = state.theme;
-      save(state); paint();
-    });
+    tb.innerHTML = ic(document.documentElement.dataset.theme === 'dark' ? 'sun' : 'moon');
+    tb.addEventListener('click', function () { setTheme(document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark'); });
     var mb = bar.querySelector('.menu-btn');
     if (mb) mb.addEventListener('click', function () { document.body.classList.toggle('menu-open'); });
   }
@@ -216,14 +230,15 @@
       '<span class="chip">⏱ about ' + mins + ' min</span>'));
 
     var end = el('section', { class: 'lesson-end' },
-      '<h2>Now say it aloud</h2>' +
+      '<h2>You reached the end</h2>' +
+      '<p>Mark the lesson, so your progress is saved on this device.</p>' +
+      '<div class="lesson-actions"><button type="button" class="btn mark-btn"></button></div>' +
+      '<h3>Now say it aloud</h3>' +
       '<p>Reading is half the lesson. Go back over the examples and read each one aloud twice, then cover the Arabic and try to say it from the English alone.</p>' +
-      '<div class="lesson-actions"><a class="btn primary" href="speak.html">🎙 Speaking practice</a><a class="btn" href="listen.html">🎧 Listening practice</a></div>' +
-      '<p style="margin-top:22px">Finished? Mark the lesson so your progress is saved on this device.</p>' +
-      '<div class="lesson-actions">' +
-        '<button type="button" class="btn mark-btn"></button>' +
-        '<button type="button" class="btn print-btn">🖨 Print or save as PDF</button>' +
-        '<button type="button" class="btn share-btn">🔗 Share</button>' +
+      '<div class="lesson-actions"><a class="btn" href="speak.html">' + ic('mic') + 'Speaking</a><a class="btn" href="listen.html">' + ic('listen') + 'Listening</a></div>' +
+      '<div class="lesson-actions minor">' +
+        '<button type="button" class="btn print-btn">Print or save as PDF</button>' +
+        '<button type="button" class="btn share-btn">Share</button>' +
       '</div>');
     main.appendChild(end);
     main.appendChild(el('nav', { class: 'pager', 'aria-label': 'Previous and next lesson' },
@@ -235,7 +250,7 @@
     function paintMark() {
       var d = !!state.done[n];
       mark.textContent = d ? '✓ Completed' : 'Mark lesson as complete';
-      mark.classList.toggle('is-done', d);
+      mark.classList.toggle('is-done', d); mark.classList.toggle('primary', !d);
       mark.setAttribute('aria-pressed', d);
     }
     mark.addEventListener('click', function () {
@@ -252,7 +267,7 @@
       if (navigator.clipboard) {
         navigator.clipboard.writeText(location.href).then(function () {
           share.textContent = '✓ Link copied';
-          setTimeout(function () { share.textContent = '🔗 Share'; }, 2000);
+          setTimeout(function () { share.textContent = 'Share'; }, 2000);
         });
       }
     });
@@ -273,12 +288,16 @@
       else if (k.classList.contains('lesson-end') || k.classList.contains('result')) open('Finish');
       g.nodes.push(k);
     });
+    // How much room something takes on a phone: its text, and extra for every table row and example.
+    function weight(x) {
+      return x.classList.contains('tcards') ? 0 : x.textContent.replace(/\s+/g, ' ').length + 45 * x.querySelectorAll('tbody tr, .ex').length;
+    }
     // Long sections are split again at their sub-headings.
     var out = [];
     groups.forEach(function (gr) {
-      var len = gr.nodes.reduce(function (n, x) { return n + x.textContent.length; }, 0);
+      var len = gr.nodes.reduce(function (n, x) { return n + weight(x); }, 0);
       var h3s = gr.nodes.filter(function (x) { return x.tagName === 'H3'; });
-      if (len < 2200 || h3s.length < 2) { out.push(gr); return; }
+      if (len < (/^l\d+$/.test(key) ? 1100 : 2200) || h3s.length < (/^l\d+$/.test(key) ? 1 : 2)) { out.push(gr); return; }
       var part = { title: gr.title, nodes: [] }, parts = [part];
       gr.nodes.forEach(function (x) {
         if (x.tagName === 'H3') { part = { title: gr.title + ' · ' + x.textContent.trim(), nodes: [] }; parts.push(part); }
@@ -291,8 +310,25 @@
       }
       out = out.concat(parts);
     });
+    // A lesson part that is still long is cut before a sentence that introduces a new table or set of examples.
+    if (/^l\d+$/.test(key)) out = out.reduce(function (all, gr) {
+      var total = gr.nodes.reduce(function (n, x) { return n + weight(x); }, 0), sum = 0, k = 1, p = { title: gr.title, nodes: [] };
+      all.push(p);
+      gr.nodes.forEach(function (x, i) {
+        var nx = gr.nodes[i + 1];
+        if (total > 1900 && sum > 750 && total - sum > 500 && x.tagName === 'P' && nx && /ex-grid|table-wrap|vocab-grid/.test(nx.className)) {
+          total -= sum; sum = 0; k++;
+          p = { title: gr.title + ' (' + k + ')', nodes: [el('p', { class: 'step-cont' }, gr.title.replace(/</g, '&lt;') + ', part ' + k)] }; x.before(p.nodes[0]); all.push(p);
+        }
+        p.nodes.push(x); sum += weight(x);
+      });
+      return all;
+    }, []);
     groups = out.filter(function (gr) { return gr.nodes.length; });
     if (groups.length < 3) return;
+    // A lesson opens with its first section already on the first screen, under the title.
+    var merged = /^l\d+$/.test(key) && groups.length > 3 && !!main.querySelector('.goals') && !groups[1].nodes.some(function (x) { return x.classList.contains('quiz'); });
+    if (merged) groups.splice(0, 2, { title: groups[1].title, nodes: groups[0].nodes.concat(groups[1].nodes) });
 
     var steps = groups.map(function (gr, i) {
       var sec = el('section', { class: 'step', 'data-title': gr.title });
@@ -301,16 +337,17 @@
       return sec;
     });
     main.classList.add('stepped');
+    var isLesson = /^l\d+$/.test(key);
 
     var bar = el('nav', { class: 'stepbar', 'aria-label': 'Steps' },
-      '<button type="button" class="btn prev" aria-label="Previous step">← Back</button>' +
+      '<button type="button" class="btn prev" aria-label="Previous step">' + ic('back') + '<span>Back</span></button>' +
       '<label class="step-pick"><span class="step-count"></span><span class="step-short" aria-hidden="true"></span><select aria-label="Jump to a step"></select></label>' +
       '<button type="button" class="btn primary next"></button>');
     // Say what the bar's button moves to, so it is not confused with "Next question" inside a quiz.
     var unit = main.dataset.stepName || 'part';
-    bar.querySelector('.next').innerHTML = 'Next <span class="unit">' + unit + ' </span>→';
     function tone() {
       var open = steps[cur] && steps[cur].querySelector('.quiz.paged:not(.finished)');
+      bar.querySelector('.next').innerHTML = open && isLesson ? 'Skip the test' : 'Next <span class="unit">' + unit + ' </span>' + ic('next');
       bar.querySelector('.next').classList.toggle('primary', !open);
     }
     main.addEventListener('click', function () { setTimeout(tone, 0); });
@@ -361,30 +398,36 @@
     });
 
     /* Lessons: a quick-revision box at the top, and "Understood / Remind me later" under each part. */
-    var isLesson = /^l\d+$/.test(key), und = {}, paintUnd = function () {};
+    var und = {}, paintUnd = function () {};
     if (isLesson) {
       state.und = state.und || {};
       und = state.und[key] = state.und[key] || {};          // { part title: 'ok' | 'later' }
       var checkable = steps.map(function (st, i) {
-        return i > 0 && !st.querySelector('.goals, .quiz, .summary, .lesson-end, .resources, .result');
+        return (i > 0 || merged) && !st.querySelector((merged ? '' : '.goals, ') + '.quiz, .summary, .lesson-end, .resources, .result');
       });
       var total = checkable.filter(Boolean).length;
       var sum = main.querySelector('.summary ul'), goals = steps[0].querySelector('.goals');
-      if (sum && goals) {
-        var rev = el('details', { class: 'quick-rev', open: '' }, '<summary>⚡ Quick revision <small>the whole lesson in a few lines</small></summary>');
+      if (goals) {                                           // the goals fold away on a phone, so the teaching starts sooner
+        var gd = el('details', { class: 'goals-fold' }, '<summary>What you will learn</summary>');
+        gd.open = !window.matchMedia('(max-width: 720px)').matches;
+        goals.parentNode.insertBefore(gd, goals); gd.appendChild(goals);
+      }
+      // Revision is for coming back: it shows once a part has been marked or the lesson is done.
+      if (sum && goals && (Object.keys(und).length || state.done[key.slice(1)])) {
+        var rev = el('details', { class: 'quick-rev' }, '<summary>Quick revision <small>the whole lesson in a few lines</small></summary>');
         rev.appendChild(sum.cloneNode(true));
-        goals.parentNode.insertBefore(rev, goals.nextSibling);
+        gd.parentNode.insertBefore(rev, gd.nextSibling);
       }
       var board = total ? el('section', { class: 'und-board' }) : null;
-      if (board) steps[0].appendChild(board);
+      if (board) { if (gd) gd.after(board); else steps[0].appendChild(board); }
       var endBoard = total ? el('section', { class: 'und-board' }) : null, endStep = steps[steps.length - 1];
       if (endBoard) endStep.insertBefore(endBoard, endStep.firstChild);
       steps.forEach(function (st, i) {
         if (!checkable[i]) return;
         var box = el('div', { class: 'step-check' },
-          '<p class="step-check-q">Did you understand this part?</p>' +
-          '<div class="step-check-btns"><button type="button" class="btn primary ok">✓ Yes, understood</button>' +
-          '<button type="button" class="btn later">↻ Remind me later</button></div><p class="step-check-note" aria-live="polite"></p>');
+          '<p class="step-check-q">Did you understand?</p>' +
+          '<div class="step-check-btns"><button type="button" class="btn primary ok">✓ Yes</button>' +
+          '<button type="button" class="btn later">Read again later</button></div><p class="step-check-note" aria-live="polite"></p>');
         st.appendChild(box);
         box.addEventListener('click', function (e) {
           var b = e.target.closest('button'); if (!b) return;
@@ -410,7 +453,8 @@
           (later.length ? '<p class="und-later-h">↻ Read these again:</p><ul class="und-later">' + later.map(function (i) {
             return '<li><a href="#step-' + (i + 1) + '">' + groups[i].title.replace(/</g, '&lt;') + '</a></li>';
           }).join('') + '</ul>' : ok === total ? '<p class="und-later-h">✓ You understood every part. Well done!</p>' : '');
-        [board, endBoard].forEach(function (b) { if (b) b.innerHTML = html; });
+        if (endBoard) endBoard.innerHTML = html;
+        if (board) board.innerHTML = ok || later.length ? html : '';
       };
       paintUnd();
     }
@@ -444,6 +488,69 @@
       var w = el('div', { class: 'table-wrap' });
       t.parentNode.insertBefore(w, t);
       w.appendChild(t);
+    });
+  }
+
+  /* On a phone a table is shown as a list of cards: the meaning on one side, large Arabic to tap and hear on the other,
+     and longer explanations underneath. The table itself is kept for wide screens and for printing. */
+  function tableCards(root) {
+    root.querySelectorAll('main .table-wrap > table').forEach(function (t) {
+      if (t.querySelector('[colspan]')) return;
+      // A cell that covers several rows is repeated in each of them.
+      var held = {}, heads = [], rows = [].map.call(t.rows, function (r) {
+        var line = [], own = [].slice.call(r.cells), i = 0;
+        while (own.length || held[i]) {
+          var c = held[i] ? held[i].c : own.shift();
+          if (held[i]) { if (!--held[i].n) delete held[i]; } else if (c.rowSpan > 1) held[i] = { c: c, n: c.rowSpan - 1 };
+          line.push(c); i++;
+          if (c.rowSpan > 1) (line.group = line.group || []).push(c);
+        }
+        return line;
+      });
+      if (rows.length && rows[0].every(function (c) { return c.tagName === 'TH'; })) heads = rows.shift().map(function (c) { return c.textContent.trim(); });
+      if (!rows.length || rows[0].length < 2) return;
+      var list = el('div', { class: 'tcards' });
+      var lastGroup = null;
+      rows.forEach(function (r) {
+        var gc = r.group && r.group[0] === r[0] ? r[0] : null;
+        if (gc && gc !== lastGroup) list.appendChild(el('div', { class: 'tc-group' }, (heads[0] ? '<small>' + heads[0] + '</small>' : '') + '<div>' + gc.innerHTML + '</div>'));
+        lastGroup = gc;
+        var cells = r.map(function (c, i) {
+          var txt = c.textContent.trim(), h = heads[i] || '';
+          return { c: c, h: h, html: c.innerHTML, txt: txt, ar: c.classList.contains('ar') || c.lang === 'ar', mix: !!c.querySelector('[lang="ar"]'),
+            mean: /meaning|english|translat|means/i.test(h), tr: c.classList.contains('tr') || /translit|pronunc|say it|sound/i.test(h) };
+        }).filter(function (c) { return c.c !== gc && c.txt && c.txt !== '—' && c.txt !== '–'; });
+        var ars = cells.filter(function (c) { return c.ar; }), lat = cells.filter(function (c) { return !c.ar; });
+        var title = lat.filter(function (c) { return c.mean && !c.mix; })[0] || lat.filter(function (c) { return !c.tr; })[0] || lat[0];
+        var card = el('div', { class: 'tc' + (ars.length > 2 || ars.reduce(function (n, a) { return n + Math.max(8, a.txt.replace(/[\u064B-\u0652]/g, '').length, ars.length > 1 ? a.h.length * 0.75 : 0); }, 0) > 19 ? ' many' : '') });
+        var left = el('div', { class: 'tc-main' }), subs = [], fields = [];
+        if (title) left.appendChild(el('div', { class: 'tc-title' }, title.html));
+        lat.forEach(function (c) {
+          if (c === title) return;
+          if (c.tr) subs.push(c); else fields.push(c);
+        });
+        subs.forEach(function (c) { left.appendChild(el('div', { class: 'tc-tr' }, c.html)); });
+        card.appendChild(left);
+        if (ars.length) {
+          var box = el('div', { class: 'tc-ars' });
+          ars.forEach(function (a) {
+            var say = a.txt.replace(/\s+/g, ' '), ok = /[\u064B-\u0652]/.test(say) && say.indexOf('ـ') < 0 && say.length < 90 && !/[A-Za-z]/.test(say);
+            var b = el(ok ? 'button' : 'span', ok ? { type: 'button', class: 'tc-ar', title: 'Hear it' } : { class: 'tc-ar' },
+              (ars.length > 1 && a.h ? '<small>' + a.h + '</small>' : '') + '<span class="ar" lang="ar" dir="rtl">' + a.html + '</span>');
+            if (ok) b.addEventListener('click', function () { window.ArabicLessons.say(say); });
+            box.appendChild(b);
+          });
+          card.appendChild(box);
+        }
+        if (fields.length) {
+          var f = el('dl', { class: 'tc-more' });
+          fields.forEach(function (c) { f.appendChild(el('div', { class: c.txt.length > 26 ? 'wide' : '' }, (c.h ? '<dt>' + c.h + '</dt>' : '') + '<dd>' + c.html + '</dd>')); });
+          card.appendChild(f);
+        }
+        list.appendChild(card);
+      });
+      t.parentNode.classList.add('has-cards');
+      t.parentNode.after(list);
     });
   }
 
@@ -680,8 +787,8 @@
       var bar = el('div', { class: 'dialogue-bar' },
         '<button type="button" class="btn primary play ico-btn" aria-label="Play the story">▶</button>' +
         '<button type="button" class="btn tr ico-btn">🌐</button>' +
-        (book ? '<span class="view-switch" role="group" aria-label="How to show the story"><button type="button" class="btn small" data-view="book">📖 Book</button><button type="button" class="btn small" data-view="list">☰ List</button><button type="button" class="btn small" data-view="cards">🃏 Cards</button></span>' +
-          '<button type="button" class="btn small reel-open" title="Play full screen, one sentence at a time">▶ Stories</button>' : '') +
+        (book ? '<span class="view-switch" role="group" aria-label="How to show the story"><button type="button" class="btn small" data-view="book">Book</button><button type="button" class="btn small" data-view="list">List</button><button type="button" class="btn small" data-view="cards">Cards</button></span>' +
+          '<button type="button" class="btn small reel-open" title="Play full screen, one sentence at a time">Full screen</button>' : '') +
         '<button type="button" class="btn tools-btn" aria-expanded="false" aria-label="Settings" title="Settings">⚙</button>');
       box.prepend(bar);
       if (book) {
@@ -856,7 +963,7 @@
             '<div class="reel-top"><span class="reel-count"></span><button type="button" class="reel-x" aria-label="Close">✕</button></div>' +
             '<div class="reel-pic s-pic"></div>' +
             '<div class="reel-txt"><span class="ar" lang="ar" dir="rtl"></span><div class="reel-words" dir="rtl" hidden></div><span class="en"></span><span class="ur" lang="ur" dir="rtl" hidden></span></div>' +
-            '<div class="reel-ctl">' + (document.body.dataset.story ? '<button type="button" class="reel-step reel-rep" aria-label="Repeat each sentence" title="Repeat each sentence">🔁</button>' : '') + '<button type="button" class="reel-step reel-next" aria-label="Next sentence">←</button><button type="button" class="reel-pp" aria-label="Pause">⏸</button><button type="button" class="reel-step reel-prev" aria-label="Previous sentence">→</button>' + (document.body.dataset.story ? '<button type="button" class="reel-step reel-set" aria-label="Story settings" title="Settings">⚙</button>' : '') + '</div>' +
+            '<div class="reel-ctl">' + (document.body.dataset.story ? '<button type="button" class="reel-step reel-rep" aria-label="Repeat each sentence" title="Repeat each sentence">' + ic('repeat') + '</button>' : '') + '<button type="button" class="reel-step reel-next" aria-label="Next sentence">←</button><button type="button" class="reel-pp" aria-label="Pause">⏸</button><button type="button" class="reel-step reel-prev" aria-label="Previous sentence">→</button>' + (document.body.dataset.story ? '<button type="button" class="reel-step reel-set" aria-label="Story settings" title="Settings">' + ic('settings') + '</button>' : '') + '</div>' +
             '<div class="reel-end" hidden><span class="ar" lang="ar" dir="rtl">النِّهَايَةُ</span><b>The end</b><span class="reel-cnt" aria-live="polite"></span>' +
             (nextUrl ? '<a class="btn primary reel-go" href="' + nextUrl + '#stories">← Next story</a>' : '') +
             '<button type="button" class="btn reel-again">↻ Play again</button>' +
@@ -1311,6 +1418,7 @@
     }
     var lv = document.getElementById('level-line');
     if (lv) {
+      lv.classList.toggle('has-level', !!state.placement);
       lv.innerHTML = state.placement
         ? 'Your level: <strong>' + state.placement.label + '</strong> · <a href="assess.html">retake the test</a>'
         : 'Not sure where to begin? <a href="assess.html">Take the 10-minute level test</a>.';
@@ -1323,10 +1431,10 @@
       Object.keys(ws).forEach(function (k) { if (ws[k].k) known++; else if (ws[k].m) learning++; });
       var sn = (state.streak && state.streak.n) || 1;
       stats.innerHTML =
-        '<div><b>🔥 ' + sn + '</b><small>day' + (sn === 1 ? '' : 's') + ' in a row</small></div>' +
-        '<a href="contents.html"><b>✓ ' + d + '<i>/' + LESSONS.length + '</i></b><small>lessons done</small></a>' +
-        '<a href="vocab.html"><b>★ ' + known + '</b><small>words known</small></a>' +
-        '<a href="vocab.html"><b>? ' + learning + '</b><small>my flip cards</small></a>';
+        '<div><b>' + ic('flame') + sn + '</b><small>day' + (sn === 1 ? '' : 's') + ' in a row</small></div>' +
+        '<a href="contents.html"><b>' + d + '<i>/' + LESSONS.length + '</i></b><small>lessons done</small></a>' +
+        '<a href="vocab.html"><b>' + known + '</b><small>words known</small></a>' +
+        '<a href="vocab.html"><b>' + learning + '</b><small>my flip cards</small></a>';
       var wt = document.getElementById('tile-words');
       if (wt) wt.textContent = learning ? learning + ' to review' : 'Flip cards';
     }
@@ -1498,6 +1606,7 @@
     else if (body.dataset.page) buildTopbar(0, false);
 
     wrapTables(document);
+    tableCards(document);
     initQuizzes(document, n);
     initSpeech(document);
     initDialogues(document);
@@ -1521,8 +1630,9 @@
         href: 'https://www.youtube.com/results?search_query=' + encodeURIComponent(YT[n]) }, '<span aria-hidden="true">▶</span><b>Videos</b>');
       lookB.parentNode.insertBefore(yt, lookB);
     }
-    if (YT[n] && head && !head.querySelector('.yt-link')) {
-      head.appendChild(el('p', { class: 'yt-line' }, '<a class="yt-link" target="_blank" rel="noopener" href="https://www.youtube.com/results?search_query=' +
+    var last = document.querySelector('.lesson-end .minor');
+    if (YT[n] && head && last) {
+      last.before(el('p', { class: 'yt-line' }, '<a class="yt-link" target="_blank" rel="noopener" href="https://www.youtube.com/results?search_query=' +
         encodeURIComponent(YT[n]) + '"><span aria-hidden="true">▶</span> Watch videos on this topic <small>opens YouTube</small></a>'));
     }
 
@@ -1531,7 +1641,7 @@
         '<div class="foot-cols">' +
         '<div class="foot-brand"><b>Arabic Lessons</b><p>Stories, twenty grammar lessons and practice for learners of Arabic. Free to use, with nothing to sign up for.</p></div>' +
         '<div><b>Learn</b><a href="index.html">Home</a><a href="contents.html">All lessons</a><a href="stories.html">Stories</a><a href="assess.html">Level test</a></div>' +
-        '<div><b>Practise</b><a href="vocab.html">Words</a><a href="listen.html">Listen</a><a href="speak.html">Speak</a><a href="phrasebook.html">Phrasebook</a><a href="quiz/index.html">Verb quiz</a></div>' +
+        '<div><b><a href="practise.html">Practise</a></b><a href="vocab.html">Words</a><a href="listen.html">Listen</a><a href="speak.html">Speak</a><a href="phrasebook.html">Phrasebook</a><a href="verbs.html">Verbs</a></div>' +
         '<div><b>Test yourself</b><a href="20_review_test.html">Final test</a><a href="16_verb_doubling.html">Verb forms</a><a href="01_noun.html">Start at lesson 1</a></div>' +
         '</div><div class="foot-line">A learner’s Arabic notebook, shared freely. If it helps you, pass it on. · <a href="contents.html">All lessons</a> · <a href="privacy.html">Privacy</a></div>'));
     }

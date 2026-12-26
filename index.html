@@ -12,8 +12,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/styles.css?v=35">
-  <script src="js/site.js?v=35"></script>
+  <link rel="stylesheet" href="css/styles.css?v=36">
+  <script src="js/site.js?v=36"></script>
 </head>
 <body data-page="home">
 <main class="page home">
@@ -43,29 +43,18 @@
     <div class="shelf" id="home-stories"></div>
   </section>
 
-  <section class="band" aria-label="Android app">
-    <div class="app-dl">
-      <img class="app-dl-icon" src="icons/logo-192.png" width="56" height="56" alt="Khadeejah Learns Arabic app icon">
-      <div class="app-dl-body">
-        <h2>Android app <span class="app-dl-tag">v1.2.0</span></h2>
-        <p>20 grammar lessons, 13 stories with Urdu voice &amp; root families, 52-verb quiz, Umrah &amp; Hajj phrasebook (131 phrases), Words, Listen, Speak, Level test and Final test.</p>
-        <small>Version 1.2.0 · Android 7+ · 53 MB · Preview APK</small>
-      </div>
-      <a class="btn primary app-dl-btn" href="downloads/khadeejah-learns-arabic.apk" download="khadeejah-learns-arabic.apk">Download APK</a>
-    </div>
-  </section>
-
   <section class="band alt" aria-label="Practice">
-    <div class="home-head"><h2>Practise</h2></div>
-    <p class="band-sub wide-only">Seven short ways to use what you have read. Each takes about five to ten minutes.</p>
+    <div class="home-head"><h2>Practise</h2><a href="practise.html">See all →</a></div>
+    <p class="band-sub wide-only">Eight short ways to use what you have read. Each takes about five to ten minutes.</p>
     <nav class="tiles" aria-label="Practice">
-      <a href="vocab.html"><span aria-hidden="true">🃏</span><b>Words</b><small id="tile-words">Flip cards</small><em class="wide-only">Flip cards for the words you met in stories and lessons.</em></a>
-      <a href="listen.html"><span aria-hidden="true">🎧</span><b>Listen</b><small>Conversations</small><em class="wide-only">Recorded conversations with questions on what you heard.</em></a>
-      <a href="speak.html"><span aria-hidden="true">🎙</span><b>Speak</b><small>Say it aloud</small><em class="wide-only">Say a phrase and see which words came out right.</em></a>
-      <a href="phrasebook.html"><span aria-hidden="true">🧳</span><b>Phrasebook</b><small>Umrah &amp; Hajj</small><em class="wide-only">Travel phrases with sound, and a large card to show a driver or shopkeeper.</em></a>
-      <a href="assess.html"><span aria-hidden="true">🧭</span><b>Level test</b><small>10 minutes</small><em class="wide-only">Six short sections that pick the lesson to start from.</em></a>
-      <a href="quiz/index.html"><span aria-hidden="true">🎯</span><b>Verb quiz</b><small>Conjugation</small><em class="wide-only">Drill past and present verb forms until they come quickly.</em></a>
-      <a href="20_review_test.html"><span aria-hidden="true">🏁</span><b>Final test</b><small>36 questions</small><em class="wide-only">One test on all twenty lessons, with a score at the end.</em></a>
+      <a href="vocab.html"><span class="ic-box"><span class="ic i-words" aria-hidden="true"></span></span><b>Words</b><small id="tile-words">Flip cards</small><em class="wide-only">Flip cards for the words you met in stories and lessons.</em></a>
+      <a href="listen.html"><span class="ic-box"><span class="ic i-listen" aria-hidden="true"></span></span><b>Listen</b><small>Conversations</small><em class="wide-only">Recorded conversations with questions on what you heard.</em></a>
+      <a href="speak.html"><span class="ic-box"><span class="ic i-mic" aria-hidden="true"></span></span><b>Speak</b><small>Say it aloud</small><em class="wide-only">Say a phrase and see which words came out right.</em></a>
+      <a href="phrasebook.html"><span class="ic-box"><span class="ic i-case" aria-hidden="true"></span></span><b>Phrasebook</b><small>Umrah &amp; Hajj</small><em class="wide-only">Travel phrases with sound, and a large card to show a driver or shopkeeper.</em></a>
+      <a href="assess.html"><span class="ic-box"><span class="ic i-compass" aria-hidden="true"></span></span><b>Level test</b><small>10 minutes</small><em class="wide-only">Six short sections that pick the lesson to start from.</em></a>
+      <a href="verbs.html"><span class="ic-box"><span class="ic i-rules" aria-hidden="true"></span></span><b>Practise verbs</b><small>Forms with sound</small><em class="wide-only">Learn the forms of 52 verbs, then hide them and try to remember.</em></a>
+      <a href="verbs.html#test"><span class="ic-box"><span class="ic i-practise" aria-hidden="true"></span></span><b>Verb test</b><small>14 questions</small><em class="wide-only">Test what you know: choose the right form for each person.</em></a>
+      <a href="20_review_test.html"><span class="ic-box"><span class="ic i-flag" aria-hidden="true"></span></span><b>Final test</b><small>36 questions</small><em class="wide-only">One test on all twenty lessons, with a score at the end.</em></a>
     </nav>
   </section>
 
@@ -76,6 +65,18 @@
     <p class="tab-blurb" id="part-blurb"></p>
     <div class="rows" id="lesson-rows"></div>
     <noscript><p>The lesson list needs JavaScript. You can start directly at <a href="01_noun.html">Lesson 1: Nouns</a>.</p></noscript>
+  </section>
+
+  <section class="band" aria-label="Android app">
+    <div class="app-dl">
+      <img class="app-dl-icon" src="icons/logo-192.png" width="56" height="56" alt="Khadeejah Learns Arabic app icon">
+      <div class="app-dl-body">
+        <h2>Android app <span class="app-dl-tag">v1.2.0</span></h2>
+        <p>The lessons, stories and phrasebook in one app. Works offline.</p>
+        <small>Version 1.2.0 · Android 7+ · 53 MB · Preview APK</small>
+      </div>
+      <a class="btn primary app-dl-btn" href="downloads/khadeejah-learns-arabic.apk" download="khadeejah-learns-arabic.apk">Download APK</a>
+    </div>
   </section>
 
   <div class="home-extra">

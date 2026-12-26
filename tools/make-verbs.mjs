@@ -1,6 +1,6 @@
 // Builds the verb bank of the conjugation quiz: quiz/data/verb.json.
 // Run: node tools/make-verbs.mjs   (from the repository root). Add a verb to LIST below and run it again.
-// Every form is written with full harakat. Order of the 13 forms (the same as `pronouns` in quiz/js/app.js):
+// Every form is written with full harakat. Order of the 13 forms (the same as `P` in js/verbs.js):
 // huwa, huma (m), hum, hiya, huma (f), hunna, anta, antuma, antum, anti, antunna, ana, nahnu.
 import fs from 'node:fs';
 import path from 'node:path';
