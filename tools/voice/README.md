@@ -44,3 +44,7 @@ The voice often drops or changes a final vowel (مُسْلِمَةٍ came out as
 2. Write the ending out: `كِتَابُونْ`, `مُسْلِمَتِينْ`, `لَاعِبَانْ`, `لَاعِبَيْ نِي`, or Latin letters (`muhandisaa-tin`).
 3. Written that way the vowel comes out twice as long (0.30 s, not 0.16 s), so "a player" sounds like "players". Shorten it afterwards (`check/short.py`, needs the Python package pedalboard).
 4. Check the finished files by sound, not by the spelling sent: `check/al.py` cuts a recording at its pauses and matches the pieces by their sounds; `check/ph.py` prints the sounds of a clip. The recogniser hears "-ayni" as "-ani"; the pitch of the vowel tells them apart (above 2,250 Hz for -ayni).
+
+## Offline
+
+`offline-files.json` has three lists. `core` and `media` are saved on every visitor's device by themselves (`sw.js`). `more` (the lesson explanations and most single words, about 48 MB) is saved only when the visitor presses "Save all recordings" on the home page, so nobody's data is used without asking. Add a new recording to `media` or `more`.

@@ -13,7 +13,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/styles.css?v=42">
-  <script src="js/site.js?v=42"></script>
+  <script src="js/site.js?v=43"></script>
 </head>
 <body data-page="home">
 <main class="page home">
@@ -69,6 +69,17 @@
     <p class="tab-blurb" id="part-blurb"></p>
     <div class="rows" id="lesson-rows"></div>
     <noscript><p>The lesson list needs JavaScript. You can start directly at <a href="01_noun.html">Lesson 1: Nouns</a>.</p></noscript>
+  </section>
+
+  <section class="band" id="save-all" aria-label="Save for offline use" hidden>
+    <div class="app-dl">
+      <div class="app-dl-body">
+        <h2>Keep all the recordings on this phone</h2>
+        <p>Every lesson explanation and every word, to hear with no internet.</p>
+        <small role="status" id="save-all-state">About 105 MB in all, less what is already saved. Wi-Fi is best. Keep this page open until it finishes.</small>
+      </div>
+      <button type="button" class="btn primary app-dl-btn" id="save-all-btn">Save all recordings</button>
+    </div>
   </section>
 
   <section class="band" aria-label="Android app">

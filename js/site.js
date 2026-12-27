@@ -1499,6 +1499,40 @@
       }).catch(function () {});
     });
   }
+  // "Save all recordings" on the home page: everything in offline-files.json, `more` (not saved by itself) first.
+  // Stopping half way loses nothing: files already saved are skipped the next time.
+  window.addEventListener('load', function () {
+    var box = document.getElementById('save-all');
+    if (!box || !window.caches || !('serviceWorker' in navigator)) return;
+    var b = document.getElementById('save-all-btn'), line = document.getElementById('save-all-state'), busy = false;
+    box.hidden = false;
+    b.addEventListener('click', function () {
+      if (busy) return;
+      busy = true; b.disabled = true; line.textContent = 'Starting…';
+      if (navigator.storage && navigator.storage.persist) navigator.storage.persist().catch(function () {});
+      var done = 0, i = 0, failed = 0, full = false, jobs = [];
+      function one() {
+        if (i >= jobs.length || full || failed > 7) return Promise.resolve();
+        var j = jobs[i++];
+        return caches.open(j[0]).then(function (c) {
+          return c.match(j[1], { ignoreSearch: true }).then(function (hit) {
+            return hit || fetch(j[1]).then(function (r) { if (!r.ok) throw new Error(r.status); return c.put(j[1], r); });
+          });
+        }).then(function () { done++; failed = 0; if (done % 10 === 0) line.textContent = 'Saving: ' + done + ' of ' + jobs.length + ' files. Keep this page open.'; },
+          function (e) { failed++; if (e && e.name === 'QuotaExceededError') full = true; }).then(one);
+      }
+      fetch('offline-files.json', { cache: 'no-store' }).then(function (r) { return r.json(); }).then(function (l) {
+        jobs = (l.more || []).concat(l.media).map(function (u) { return ['arabic-media-v1', u]; }).concat(l.core.map(function (u) { return ['arabic-core-v1', u]; }));
+        return Promise.all([one(), one(), one(), one(), one(), one()]);
+      }).catch(function () {}).then(function () {
+        var all = jobs.length && done === jobs.length;
+        busy = false; b.disabled = false; b.textContent = all ? '✓ All saved' : 'Carry on saving';
+        line.textContent = all ? 'All ' + done + ' files are on this device. The recordings play with no internet.' :
+          full ? 'This phone has no room left. ' + done + ' of ' + jobs.length + ' files are saved.' :
+          (jobs.length ? done + ' of ' + jobs.length + ' files are saved. ' : '') + 'The internet stopped. Press the button to carry on from here.';
+      });
+    });
+  });
   var wordAudio = null;
   (function () { var sc = document.createElement('script'); sc.src = 'js/word-audio.js?v=5'; sc.async = true; document.head.appendChild(sc); })();
   function noVoiceNote() {
