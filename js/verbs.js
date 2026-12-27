@@ -1,4 +1,4 @@
-/* Verbs: practise the forms of each verb first, then test yourself. The verbs are in quiz/data/verb.json
+/* Verbs: a game that matches a verb with its pronoun (for beginners), then practise the forms of each verb first, then test yourself. The verbs are in quiz/data/verb.json
    (made by tools/make-verbs.mjs): 13 persons in the past and the present, five in the command. */
 (function () {
   'use strict';
@@ -14,6 +14,18 @@
     hamzated_last: 'Ends in hamzah. The pattern is regular; only the seat of the hamzah changes with the vowel around it.',
     assimilated: 'Starts with و. It is regular in the past, and the و drops out in the present and the command, as in يَصِلُ from وَصَلَ.'
   };
+  // Who each person is, and what in the verb shows it (same order as P).
+  var WHO = ['one male. It is also used for a masculine thing, such as a book', 'two males', 'three or more males, or a mixed group', 'one female. It is also used for a feminine thing, such as a car', 'two females', 'three or more females',
+    'one male you speak to', 'two people you speak to, men or women', 'three or more people you speak to', 'one female you speak to', 'three or more females you speak to', 'yourself, man or woman', 'yourself and others'];
+  var SIGN = {
+    past: ['Nothing is added at the end. This is the basic form of the verb.', 'The ا at the end means two.', 'The و at the end means many. The ا after it is written but not said.', 'The تْ at the end means “she”.', 'The تَا at the end means two females: the ت of “she” with the ا of two.', 'The نَ at the end means many females.',
+      'The تَ at the end means “you”, one male.', 'The تُمَا at the end means “you two”.', 'The تُمْ at the end means “you all”.', 'The تِ at the end means “you”, one female.', 'The تُنَّ at the end means “you all”, females.', 'The تُ at the end means “I”.', 'The نَا at the end means “we”.'],
+    present: ['The ي at the front means “he”, and nothing is added after the root.', 'The ي at the front is for “they”, and انِ at the end means two.', 'The ي at the front is for “they”, and the و and ن at the end mean many.', 'The ت at the front means “she”, and nothing is added after the root.', 'The ت at the front is for females here, and انِ at the end means two.', 'The ي at the front is for “they”, and نَ at the end means many females.',
+      'The ت at the front means “you”, and nothing is added after the root.', 'The ت at the front means “you”, and انِ at the end means two.', 'The ت at the front means “you”, and the و and ن at the end mean many.', 'The ت at the front means “you”, and the ي and ن at the end mean one female.', 'The ت at the front means “you”, and نَ at the end means many females.', 'The hamzah at the front means “I”.', 'The ن at the front means “we”.']
+  };
+  // Forms that serve two persons, so the learner is not left wondering.
+  var SHARED = { present: { 3: 'The same form is used with أَنْتَ. The pronoun or the sentence shows which is meant.', 6: 'The same form is used with هِيَ. The pronoun or the sentence shows which is meant.', 4: 'The same form is used with أَنْتُمَا.', 7: 'The same form is used with هُمَا for two females.' } };
+  function why(t, k) { return SIGN[t][k] + (SHARED[t] && SHARED[t][k] ? ' ' + SHARED[t][k] : ''); }
   var COUNT = 14, SECONDS = 60, BEST = 'arabicQuiz_bestScore', TOTAL = 'arabicQuiz_totalQuizzes';
   function el(tag, cls, text) { var x = document.createElement(tag); if (cls) x.className = cls; if (text != null) x.textContent = text; return x; }
   function btn(cls, text, fn) { var b = el('button', cls, text); b.type = 'button'; b.addEventListener('click', fn); return b; }
@@ -22,7 +34,7 @@
   // Arabic inside an English sentence keeps its own lettering.
   function mixed(tag, cls, text) {
     var x = el(tag, cls);
-    text.split(/([\u0600-\u06FF]+)/).forEach(function (t) { if (/[\u0600-\u06FF]/.test(t)) x.appendChild(ar(t)); else if (t) x.appendChild(document.createTextNode(t)); });
+    text.split(/([\u0600-\u06FF]+(?: [\u0600-\u06FF]+)*)/).forEach(function (t) { if (/[\u0600-\u06FF]/.test(t)) x.appendChild(ar(t)); else if (t) x.appendChild(document.createTextNode(t)); });
     return x;
   }
   function shuffle(a) { for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)), t = a[i]; a[i] = a[j]; a[j] = t; } return a; }
@@ -38,6 +50,89 @@
     function clear() { clearInterval(timer); timer = null; host.textContent = ''; }
     function tab(name) { tabs.forEach(function (b) { b.setAttribute('aria-selected', String(b.dataset.tab === name)); }); }
     function go(hash) { if (location.hash === hash) route(); else location.hash = hash; window.scrollTo(0, 0); }
+
+    /* ---------- game: match the verb and the pronoun ---------- */
+    var gameVerb = 'كَتَبَ', gameTense = 'past';
+    function gameStart() {
+      tab('game'); clear();
+      if (!data[gameVerb]) gameVerb = names[0];
+      var c = el('section', 'verb-card');
+      c.appendChild(el('h2', null, 'Match the verb and the pronoun'));
+      c.appendChild(el('p', null, 'Start here if verbs are new to you. Choose a verb and a time. If you get stuck, tap the hint.'));
+      var lab = el('label', 'game-pick'); lab.appendChild(el('b', null, 'Verb'));
+      var sel = el('select'); names.forEach(function (v) { var o = el('option', null, v + '  ' + data[v].meaning_en); o.value = v; o.selected = v === gameVerb; sel.appendChild(o); });
+      sel.addEventListener('change', function () { gameVerb = sel.value; paint(); say(gameVerb); }); lab.appendChild(sel); c.appendChild(lab);
+      var seg = el('div', 'seg verb-seg'); seg.setAttribute('role', 'group'); seg.setAttribute('aria-label', 'Tense');
+      T.slice(0, 2).forEach(function (x) {
+        var b = btn(null, null, function () { gameTense = x[0]; paint(); }); b.dataset.t = x[0];
+        b.appendChild(el('b', null, x[1])); b.appendChild(ar(x[2])); seg.appendChild(b);
+      });
+      c.appendChild(seg);
+      var ex = el('div', 'note game-ex'); c.appendChild(ex);
+      function paint() {
+        [].forEach.call(seg.children, function (b) { b.setAttribute('aria-pressed', String(b.dataset.t === gameTense)); });
+        var f = data[gameVerb][gameTense][0]; ex.textContent = '';
+        var b = btn('verb-form', null, function () { say('هُوَ / ' + f); }); b.setAttribute('aria-label', 'Hear هُوَ ' + f); b.appendChild(ar('هُوَ ' + f)); ex.appendChild(b);
+        ex.appendChild(mixed('p', null, SIGN[gameTense][0]));
+        ex.appendChild(mixed('p', null, 'You can also say ' + f + ' without هُوَ, because the verb already shows who is meant.'));
+      }
+      paint();
+      c.appendChild(btn('btn primary wide', 'Start the game', function () { game(gameVerb, gameTense); window.scrollTo(0, 0); }));
+      host.appendChild(c);
+    }
+    function game(v, t) {
+      var F = data[v][t], queue = shuffle(F.map(function (f, k) { return k; })), total = queue.length, learnt = 0, score = 0, missed = [], turn = 0;
+      function ask() {
+        clear();
+        if (!queue.length) return end();
+        // odd turns: pronoun given, choose the verb; even turns: verb given, choose the pronoun
+        var k = queue.shift(), f = F[k], toVerb = turn++ % 2 === 0, again = missed.indexOf(k) > -1, over = false, c = el('section', 'verb-card');
+        var top = el('div', 'verb-top'); top.appendChild(el('span', null, again ? 'Once more' : data[v].meaning_en)); top.appendChild(el('span', null, learnt + ' of ' + total + ' learnt')); c.appendChild(top);
+        var bar = el('div', 'bar'), fill = el('i'); fill.style.width = learnt / total * 100 + '%'; bar.appendChild(fill); c.appendChild(bar);
+        var h = el('div', 'verb-q'), word = toVerb ? P[k][1] : f, w = btn('noun-word', null, function () { say(word); }); w.setAttribute('aria-label', 'Hear ' + word);
+        w.appendChild(ar(word)); w.appendChild(el('span', 'ic i-sound')); h.appendChild(w); if (toVerb) h.appendChild(el('p', null, P[k][0])); c.appendChild(h);
+        var want = el('div', 'verb-want'); want.appendChild(el('b', null, toVerb ? 'Which verb goes with it?' : 'Which pronoun goes with it?')); c.appendChild(want);
+        // only one choice may be right, so persons that share this form or this pronoun are left out
+        var opts = [k], used = [toVerb ? f : P[k][1]];
+        shuffle(F.map(function (x, i) { return i; })).forEach(function (i) {
+          var s = toVerb ? F[i] : P[i][1];
+          if (opts.length < 4 && F[i] !== f && P[i][1] !== P[k][1] && used.indexOf(s) < 0) { opts.push(i); used.push(s); }
+        });
+        var grid = el('div', 'verb-opts'), fb = el('div', 'verb-fb'); fb.setAttribute('aria-live', 'polite');
+        var hint = mixed('p', 'note game-hint', toVerb ? P[k][1] + ' is for ' + WHO[k] + '. ' + SIGN[t][k] : SIGN[t][k]), hb = btn('btn wide', 'Hint', function () { hint.hidden = !hint.hidden; hb.setAttribute('aria-expanded', String(!hint.hidden)); });
+        hint.hidden = true; hb.setAttribute('aria-expanded', 'false');
+        
+        shuffle(opts).forEach(function (i) {
+          var s = toVerb ? F[i] : P[i][1];
+          var b = btn('verb-opt', null, function () {
+            if (over) return say(s);
+            over = true; var ok = i === k;
+            [].forEach.call(grid.children, function (x) { x.classList.toggle('correct', +x.dataset.i === k); x.classList.toggle('wrong', +x.dataset.i === i && !ok); });
+            if (ok) { learnt++; if (!again) score++; } else { if (!again) missed.push(k); queue.push(k); }
+            hb.hidden = hint.hidden = true;
+            fb.appendChild(mixed('b', null, (ok ? 'Correct. ' : 'Not quite. ') + P[k][1] + ' ' + f));
+            fb.appendChild(mixed('p', null, P[k][1] + ' is for ' + WHO[k] + '.')); fb.appendChild(mixed('p', null, why(t, k)));
+            say(f);
+            var nx = btn('btn primary wide', queue.length ? 'Next' : 'See my score', function () { ask(); window.scrollTo(0, 0); }); fb.appendChild(nx); nx.focus({ preventScroll: true });
+            if (nx.getBoundingClientRect().bottom > innerHeight - 70) nx.scrollIntoView({ block: 'center', behavior: 'smooth' });
+          });
+          b.dataset.i = i; b.appendChild(ar(s)); if (!toVerb) b.appendChild(el('small', null, P[i][0])); grid.appendChild(b);
+        });
+        c.appendChild(grid); c.appendChild(fb); c.appendChild(hb); c.appendChild(hint); host.appendChild(c);
+      }
+      function end() {
+        var c = el('section', 'verb-card'); c.appendChild(el('h2', null, 'You got ' + score + ' of ' + total + ' first time'));
+        c.appendChild(el('p', null, missed.length ? 'The ones you missed came back until they were right. Tap one to hear it.' : 'Every answer was right the first time. Well done!'));
+        if (missed.length) {
+          var l = el('div', 'verb-forms');
+          missed.forEach(function (k) { var r = el('div', 'verb-row'), left = el('div', 'verb-who'); left.appendChild(el('b', null, P[k][0])); left.appendChild(ar(P[k][1])); r.appendChild(left); var b = btn('verb-form', null, function () { say(F[k]); }); b.setAttribute('aria-label', 'Hear ' + F[k]); b.appendChild(ar(F[k])); r.appendChild(b); l.appendChild(r); });
+          c.appendChild(l);
+        }
+        c.appendChild(btn('btn primary wide', 'Play again', function () { game(v, t); }));
+        c.appendChild(btn('btn wide', 'Choose another verb', gameStart)); host.appendChild(c);
+      }
+      ask();
+    }
 
     /* ---------- practise: the list of verbs ---------- */
     function list() {
@@ -86,6 +181,7 @@
         var r = el('div', 'verb-row'), left = el('div', 'verb-who'); left.appendChild(el('b', null, P[k][0])); left.appendChild(ar(P[k][1])); r.appendChild(left);
         var b = btn('verb-form' + (cover ? ' covered' : ''), null, function () { b.classList.remove('covered'); b.setAttribute('aria-label', 'Hear ' + f); say(f); });
         b.setAttribute('aria-label', cover ? 'Show the answer' : 'Hear ' + f); b.appendChild(ar(f)); r.appendChild(b); forms.appendChild(r);
+        if (SIGN[tense]) { var y = el('details', 'verb-why'); y.appendChild(el('summary', null, 'Why?')); y.appendChild(mixed('p', null, why(tense, k))); left.appendChild(y); }
       });
       host.appendChild(forms);
       if (RULES[d.rule_key]) host.appendChild(mixed('p', 'note', RULES[d.rule_key]));
@@ -162,7 +258,7 @@
 
     function route() {
       var m = /^#verb-(\d+)$/.exec(location.hash);
-      if (m && names[m[1] - 1]) verb(m[1] - 1); else if (location.hash === '#test') testStart(); else list();
+      if (m && names[m[1] - 1]) verb(m[1] - 1); else if (location.hash === '#test') testStart(); else if (location.hash === '#practise') list(); else gameStart();
     }
     tabs.forEach(function (b) { b.addEventListener('click', function () { go('#' + b.dataset.tab); }); });
     window.addEventListener('hashchange', route);

@@ -1869,3 +1869,19 @@ html:not([data-theme="dark"]) .chip.advanced, html:not([data-theme="dark"]) .w.o
   .cheat .table-wrap { margin: .6em 0; }
   .cheat h2 + p { break-after: avoid; }
 }
+
+/* ---------- Noun game (noun-game.html) and the Explain button (noun-story.html) ---------- */
+.noun-word { display: inline-flex; align-items: center; gap: 12px; padding: 0 16px; border: 0; border-radius: 14px; background: none; color: var(--brand-strong); font: inherit; cursor: pointer; }
+.noun-word:hover { background: var(--brand-soft); }
+.noun-opts { direction: ltr; }
+.noun-opts .verb-opt { display: flex; flex-direction: column; align-items: center; justify-content: center; }
+.noun-opts .verb-opt b + .ar { font-size: calc(1.25rem * var(--ar-scale, 1)); color: var(--ink-soft); }
+.ex[data-explain] .btn { margin-top: 8px; }
+/* ---------- Verb game (verbs.html) ---------- */
+.game-pick { display: flex; align-items: center; gap: 12px; margin: 14px 0; }
+.game-pick select { flex: 1; min-width: 0; min-height: 50px; padding: 0 12px; border: 1px solid var(--line); border-radius: 12px; background: var(--surface); color: var(--ink); font: inherit; font-size: 1.1rem; }
+.game-ex .verb-form { margin-bottom: 8px; }
+.verb-opt small { display: block; direction: ltr; color: var(--ink-soft); }
+.verb-why { flex-basis: 100%; font-size: .9rem; }
+.verb-why summary { padding: 6px 0; color: var(--brand); cursor: pointer; }
+.verb-why p { margin: 0 0 6px; color: var(--ink-soft); }

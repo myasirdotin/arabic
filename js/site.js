@@ -26,7 +26,8 @@
   ];
   var PARTS = [
     { name: 'Part 1 · The Noun',           blurb: 'Start here. The five ideas behind every Arabic noun.',     from: 1,  to: 5,
-      extra: { file: 'noun-cheat-sheet.html', title: 'Noun cheat sheet', ar: 'خُلَاصَة الاِسْم', desc: 'Lessons 1 to 5 in one place: the names, the signs and an example of each.' } },
+      extra: { file: 'noun-cheat-sheet.html', title: 'Noun cheat sheet', ar: 'خُلَاصَة الاِسْم', desc: 'Lessons 1 to 5 in one place: the names, the signs and an example of each.' },
+      story: { file: 'noun-story.html', title: 'Four questions, one story', ar: 'الْحَقِيبَةُ الضَّائِعَةُ', desc: 'Status, number, gender and definiteness together in a short story, with the 14 pronouns.', icon: 'stories' } },
     { name: 'Part 2 · Phrases and Verbs',  blurb: 'Put nouns together, then meet the verb.',                  from: 6,  to: 10 },
     { name: 'Part 3 · Going Deeper',       blurb: 'Verb patterns and full sentences.',                        from: 11, to: 17 },
     { name: 'Part 4 · Practice',           blurb: 'Read, write and test yourself.',                           from: 18, to: 20 }
@@ -80,8 +81,10 @@
   // Line icons (drawn in css/styles.css, coloured like the text around them).
   function ic(name) { return '<span class="ic i-' + name + '" aria-hidden="true"></span>'; }
   // The sheet that closes a part of the course (PARTS[].extra), as a row under that part's lessons.
+  // PARTS[].story is a practice story listed after it.
+  function extras(p) { return [p.extra, p.story].filter(Boolean); }
   function extraRow(x) {
-    return '<a class="row" href="' + x.file + '"><span class="num">' + ic('rules') + '</span>' +
+    return '<a class="row" href="' + x.file + '"><span class="num">' + ic(x.icon || 'rules') + '</span>' +
       '<span class="row-main"><b>' + x.title + '</b><small>' + x.desc + '</small></span>' +
       '<span class="row-ar ar" lang="ar" dir="rtl">' + x.ar + '</span></a>';
   }
@@ -153,7 +156,7 @@
     if (focus) document.body.classList.add('focus');
     var page = location.pathname.split('/').pop() || 'index.html';
     function link(href, label, icon) {
-      var cur = (page === href || (href === 'contents.html' && /^(\d\d_|noun-cheat)/.test(page)) || (href === 'stories.html' && /^story-\d/.test(page)) || (href === 'practise.html' && /^(listen|speak|phrasebook|assess|verbs)\.html$/.test(page))) ? ' aria-current="page"' : '';
+      var cur = (page === href || (href === 'contents.html' && /^(\d\d_|noun-cheat|noun-story)/.test(page)) || (href === 'stories.html' && /^story-\d/.test(page)) || (href === 'practise.html' && /^(listen|speak|phrasebook|assess|verbs|noun-game)\.html$/.test(page))) ? ' aria-current="page"' : '';
       return '<a href="' + href + '"' + cur + '>' + ic(icon) + '<span class="label">' + label + '</span></a>';
     }
     var bar = el('header', { class: 'topbar' },
@@ -198,7 +201,7 @@
         html += '<a href="' + l.file + '" data-n="' + l.n + '"' + (l.n === current ? ' aria-current="page"' : '') + '>' +
           '<span class="num">' + l.n + '</span><span>' + l.title + '</span></a>';
       });
-      if (p.extra) html += '<a href="' + p.extra.file + '"><span class="num">' + ic('rules') + '</span><span>' + p.extra.title + '</span></a>';
+      extras(p).forEach(function (x) { html += '<a href="' + x.file + '"><span class="num">' + ic(x.icon || 'rules') + '</span><span>' + x.title + '</span></a>'; });
     });
     return el('aside', { class: 'sidebar', 'aria-label': 'Lessons' }, html);
   }
@@ -221,7 +224,7 @@
     var prev = LESSONS[n - 2], next = LESSONS[n], sheet = null;
     PARTS.forEach(function (p) {                             // a part's closing sheet sits between its last lesson and the next part
       if (!p.extra) return;
-      if (p.to === n) next = sheet = p.extra; else if (p.to === n - 1) prev = p.extra;
+      if (p.to === n) next = sheet = p.extra; else if (p.to === n - 1) prev = p.story || p.extra;
     });
 
     buildTopbar(n, true);
@@ -1614,7 +1617,7 @@
           '<span class="row-main"><b>' + l.title + '</b><small>' + l.desc + '</small></span>' +
           (tag ? '<span class="chip' + (tag === 'Next' ? ' beginner' : '') + '">' + tag + '</span>' : '') +
           '<span class="row-ar ar" lang="ar" dir="rtl">' + l.ar + '</span></a>';
-      }).join('') + (p.extra ? extraRow(p.extra) : '');
+      }).join('') + extras(p).map(extraRow).join('');
       paintProgress();
     }
     tabs.addEventListener('click', function (e) {
@@ -1655,7 +1658,9 @@
       var out = PARTS.map(function (p) {
         var all = LESSONS.filter(function (l) { return l.n >= p.from && l.n <= p.to; });
         var mine = list.filter(function (l) { return l.n >= p.from && l.n <= p.to; });
-        var x = p.extra && (level === 'all' || level === all[0].level) && (!q || (p.extra.title + ' ' + p.extra.desc + ' ' + p.extra.ar).toLowerCase().indexOf(q) > -1) ? extraRow(p.extra) : '';
+        var x = extras(p).filter(function (e) {
+          return (level === 'all' || level === all[0].level) && (!q || (e.title + ' ' + e.desc + ' ' + e.ar).toLowerCase().indexOf(q) > -1);
+        }).map(extraRow).join('');
         if (!mine.length && !x) return '';
         var dn = all.filter(function (l) { return state.done[l.n]; }).length, name = p.name.split(' · ');
         return '<section class="part"><div class="part-head"><h2><small>' + name[0] + '</small>' + name[1] + '</h2>' +
@@ -1772,7 +1777,7 @@
         '<div class="foot-cols">' +
         '<div class="foot-brand"><b>Arabic Lessons</b><p>Stories, twenty grammar lessons and practice for learners of Arabic. Free to use, with nothing to sign up for.</p></div>' +
         '<div><b>Learn</b><a href="index.html">Home</a><a href="contents.html">All lessons</a><a href="stories.html">Stories</a><a href="assess.html">Level test</a></div>' +
-        '<div><b><a href="practise.html">Practise</a></b><a href="vocab.html">Words</a><a href="listen.html">Listen</a><a href="speak.html">Speak</a><a href="phrasebook.html">Phrasebook</a><a href="verbs.html">Verbs</a></div>' +
+        '<div><b><a href="practise.html">Practise</a></b><a href="vocab.html">Words</a><a href="listen.html">Listen</a><a href="speak.html">Speak</a><a href="phrasebook.html">Phrasebook</a><a href="verbs.html">Verbs</a><a href="noun-game.html">Noun game</a></div>' +
         '<div><b>Test yourself</b><a href="20_review_test.html">Final test</a><a href="16_verb_doubling.html">Verb forms</a><a href="01_noun.html">Start at lesson 1</a></div>' +
         '</div><div class="foot-line">A learner’s Arabic notebook, shared freely. If it helps you, pass it on. · <a href="contents.html">All lessons</a> · <a href="privacy.html">Privacy</a></div>'));
     }
