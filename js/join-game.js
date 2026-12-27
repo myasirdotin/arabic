@@ -58,7 +58,10 @@ document.addEventListener('DOMContentLoaded', function () {
     quiet(); var a = clip = new Audio(l[2]);
     a.muted = l[3] > 0;                                     // silent until it has jumped to this sentence
     a.addEventListener('loadedmetadata', function () { if (l[3] > 0) a.currentTime = l[3]; });
-    a.addEventListener('seeked', function () { a.muted = false; });
+    a.addEventListener('seeked', function () {
+      if (Math.abs(a.currentTime - l[3]) < 1) { a.muted = false; return; }
+      a.pause(); if (clip === a && window.ArabicLessons) ArabicLessons.say(l[0].split(' ').join(' / '));   // it could not jump: say the recorded words one by one
+    });
     a.addEventListener('timeupdate', function () { if (a.currentTime >= l[4] - 0.05) a.pause(); });
     var p = a.play(); if (p) p.catch(function () {});
   }
