@@ -57,6 +57,21 @@
     });
   }
 
+  // Why the tapped answer does not fit, then the correct way. Shown and read aloud after a wrong answer.
+  function wrongWhy(w, qi, pick, q) {
+    var n = w[2], nun = n === 2 || n === 'm', half = qi === 1 && q.a === 3 && (pick === 1 || pick === 2), t;
+    function name(i) { return q.o[i][1].replace(' / ', ' or '); }
+    if (qi === 0) t = 'That means ' + ['one', 'exactly two', 'three or more'][pick] + '.';
+    else if (qi === 1) {
+      if (half) t = 'That is only half of the answer. This ending is the same for ' + name(1) + ' and ' + name(2) + '.';
+      else if (nun) t = pick === 0 ? 'That needs ' + (n === 2 ? 'ا' : 'و') + ' before the ن.' : 'That needs ي before the ن.';
+      else if (n === 'f') t = pick === 0 ? 'That needs ḍammah at the end.' : 'That needs kasrah at the end.';
+      else t = pick === 3 ? 'A word for one has a different ending for each of these, so it cannot be both.' : 'That needs ' + ['ḍammah', 'fatḥah', 'kasrah'][pick] + ' at the end.';
+    } else if (qi === 2) t = pick ? 'That means feminine, and there is no feminine sign here.' : 'That means masculine.';
+    else t = pick ? 'That means indefinite, like “a” in English.' : 'That means definite, like “the” in English, and it would need الـ at the front.';
+    return 'You chose ' + name(pick) + '. ' + t + ' Here is the correct way. ' + q.why + ' So it is ' + name(q.a) + '.';
+  }
+
   var STATUS = [['Marfū‘', 'مَرْفُوع'], ['Manṣūb', 'مَنْصُوب'], ['Majrūr', 'مَجْرُور'], ['Manṣūb or majrūr', 'مَنْصُوب / مَجْرُور']];
   function questions(w) {
     var n = w[2], v = w[3], al = /^ال/.test(w[0]), nun = n === 2 || n === 'm';
@@ -82,16 +97,19 @@
       var bar = el('div', 'bar'), fill = el('i'); fill.style.width = part * 100 + '%'; bar.appendChild(fill); c.appendChild(bar);
     }
     // Shows the answers; calls done(right) when the learner moves on.
-    function choices(c, opts, right, make, why, next, done, sound) {
+    function choices(c, opts, right, make, why, next, done, sound, wrong) {
       var grid = el('div', 'verb-opts noun-opts'), fb = el('div', 'verb-fb'), over = false; fb.setAttribute('aria-live', 'polite');
       opts.forEach(function (o, i) {
         var b = btn('verb-opt', null, function () {
-          if (over) { if (sound) say(o); else sayTerms([o]); return; }
+          if (over) { ArabicExplain.stop(); if (sound) say(o); else sayTerms([o]); return; }
           over = true; var ok = i === right;
           [].forEach.call(grid.children, function (x, k) { x.classList.toggle('correct', k === right); x.classList.toggle('wrong', k === i && !ok); });
-          fb.appendChild(el('b', null, ok ? 'Correct.' : sound ? 'Not quite.' : 'Not quite. It is ' + opts[right][0] + '.')); if (why) fb.appendChild(mixed('p', null, why));
-          if (sound) auto(opts[right]); else sayTerms(ok ? [o] : [o, opts[right]]);
-          var nx = btn('btn primary wide', next, function () { done(ok); }); fb.appendChild(nx); nx.focus({ preventScroll: true });
+          fb.appendChild(el('b', null, ok ? 'Correct.' : sound ? 'Not quite.' : 'Not quite. It is ' + opts[right][0] + '.')); 
+          var text = ok ? why : wrong(i);
+          fb.appendChild(mixed('p', null, text));
+          if (!ok) fb.appendChild(btn('btn small', '🔊 Hear why', function () { ArabicExplain.say(text); }));
+          if (!ok) ArabicExplain.say(text); else if (sound) auto(opts[right]); else sayTerms([o]);
+          var nx = btn('btn primary wide', next, function () { ArabicExplain.stop(); done(ok); }); fb.appendChild(nx); nx.focus({ preventScroll: true });
           if (nx.getBoundingClientRect().bottom > innerHeight - 70) nx.scrollIntoView({ block: 'center', behavior: 'smooth' });
         });
         make(b, o); grid.appendChild(b);
@@ -133,7 +151,7 @@
             if (++k < todo.length) return ask();
             if (!wrong.length) { learnt++; if (!seen) score++; } else { if (!seen) missed.push(w); queue.push({ w: w, todo: wrong }); }
             word();
-          });
+          }, false, function (i) { return wrongWhy(w, todo[k], i, q); });
         })();
         auto(w[0]);
       }
@@ -153,12 +171,15 @@
         choices(c, opts, opts.indexOf(w[0]), function (x, o) { x.appendChild(ar(o)); }, w[0] + ' is “' + w[1] + '”.', 'Next', function (ok) {
           if (ok) { learnt++; if (!seen) score++; } else { if (!seen) missed.push(w); queue.push(w); }
           window.scrollTo(0, 0); ask();
-        }, true);
+        }, true, function (i) {
+          var got = PRO.filter(function (x) { return x[0] === opts[i]; })[0];
+          return 'You chose ' + got[0] + '. That means “' + got[1] + '”. But we need “' + w[1] + '”. The correct word is ' + w[0] + '.';
+        });
       })();
     }
 
     function show(t) { tabs.forEach(function (b) { b.setAttribute('aria-selected', String(b.dataset.tab === t)); }); (t === 'pronouns' ? pronouns : nouns)(); }
-    tabs.forEach(function (b) { b.addEventListener('click', function () { history.replaceState(null, '', '#' + b.dataset.tab); show(b.dataset.tab); }); });
+    tabs.forEach(function (b) { b.addEventListener('click', function () { ArabicExplain.stop(); history.replaceState(null, '', '#' + b.dataset.tab); show(b.dataset.tab); }); });
     show(location.hash === '#pronouns' ? 'pronouns' : 'nouns');
   });
 })();

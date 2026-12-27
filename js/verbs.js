@@ -26,6 +26,18 @@
   // Forms that serve two persons, so the learner is not left wondering.
   var SHARED = { present: { 3: 'The same form is used with أَنْتَ. The pronoun or the sentence shows which is meant.', 6: 'The same form is used with هِيَ. The pronoun or the sentence shows which is meant.', 4: 'The same form is used with أَنْتُمَا.', 7: 'The same form is used with هُمَا for two females.' } };
   function why(t, k) { return SIGN[t][k] + (SHARED[t] && SHARED[t][k] ? ' ' + SHARED[t][k] : ''); }
+  // Why the chosen form or pronoun (person i) does not fit person k, then the correct way.
+  function wrongWhy(F, t, k, i, toVerb) {
+    function who(x) { return WHO[x].split('.')[0]; }
+    return (toVerb ? 'You chose ' + F[i] + '. That goes with ' + P[i][1] + ', for ' + who(i) + '. ' + SIGN[t][i] + ' But here we need ' + P[k][1] + ', for ' + who(k) + '.'
+      : 'You chose ' + P[i][1] + '. That is for ' + who(i) + ', and its verb is ' + F[i] + '. But the verb here is ' + F[k] + '.') +
+      ' Here is the correct way. ' + SIGN[t][k] + ' So we say ' + P[k][1] + ' ' + F[k] + '.';
+  }
+  function explained(fb, text) {
+    fb.appendChild(mixed('p', null, text));
+    fb.appendChild(btn('btn small', '🔊 Hear why', function () { ArabicExplain.say(text); }));
+    ArabicExplain.say(text);
+  }
   var COUNT = 14, SECONDS = 60, BEST = 'arabicQuiz_bestScore', TOTAL = 'arabicQuiz_totalQuizzes';
   function el(tag, cls, text) { var x = document.createElement(tag); if (cls) x.className = cls; if (text != null) x.textContent = text; return x; }
   function btn(cls, text, fn) { var b = el('button', cls, text); b.type = 'button'; b.addEventListener('click', fn); return b; }
@@ -46,8 +58,8 @@
     var host = document.getElementById('verbs'); if (!host) return;
     var A = window.ArabicLessons, tabs = [].slice.call(document.querySelectorAll('.verb-tabs button')), data = {}, names = [];
     var tense = 'past', cover = false, query = '', timed = false, timer = null;
-    function say(w) { if (A) A.say(w); }
-    function clear() { clearInterval(timer); timer = null; host.textContent = ''; }
+    function say(w) { ArabicExplain.stop(); if (A) A.say(w); }
+    function clear() { ArabicExplain.stop(); clearInterval(timer); timer = null; host.textContent = ''; }
     function tab(name) { tabs.forEach(function (b) { b.setAttribute('aria-selected', String(b.dataset.tab === name)); }); }
     function go(hash) { if (location.hash === hash) route(); else location.hash = hash; window.scrollTo(0, 0); }
 
@@ -109,10 +121,10 @@
             over = true; var ok = i === k;
             [].forEach.call(grid.children, function (x) { x.classList.toggle('correct', +x.dataset.i === k); x.classList.toggle('wrong', +x.dataset.i === i && !ok); });
             if (ok) { learnt++; if (!again) score++; } else { if (!again) missed.push(k); queue.push(k); }
-            hb.hidden = hint.hidden = true;
+            hb.remove(); hint.remove();
             fb.appendChild(mixed('b', null, (ok ? 'Correct. ' : 'Not quite. ') + P[k][1] + ' ' + f));
-            fb.appendChild(mixed('p', null, P[k][1] + ' is for ' + WHO[k] + '.')); fb.appendChild(mixed('p', null, why(t, k)));
-            say(f);
+            if (ok) { fb.appendChild(mixed('p', null, P[k][1] + ' is for ' + WHO[k] + '.')); fb.appendChild(mixed('p', null, why(t, k))); say(f); }
+            else explained(fb, wrongWhy(F, t, k, i, toVerb));
             var nx = btn('btn primary wide', queue.length ? 'Next' : 'See my score', function () { ask(); window.scrollTo(0, 0); }); fb.appendChild(nx); nx.focus({ preventScroll: true });
             if (nx.getBoundingClientRect().bottom > innerHeight - 70) nx.scrollIntoView({ block: 'center', behavior: 'smooth' });
           });
@@ -226,7 +238,8 @@
           [].forEach.call(grid.children, function (b) { b.classList.toggle('correct', b.dataset.f === q.f); b.classList.toggle('wrong', b.dataset.f === f && f !== q.f); });
           if (f === q.f) { score++; fb.appendChild(el('b', null, 'Correct.')); }
           else { missed.push(q); fb.appendChild(mixed('b', null, (f ? 'Not quite. ' : 'Time is up. ') + 'It is ' + q.f + '.')); if (RULES[d.rule_key]) fb.appendChild(mixed('p', null, RULES[d.rule_key])); }
-          say(q.f);
+          var F = d[q.t[0]], at = f ? F.indexOf(f) : -1;
+          if (f && f !== q.f && SIGN[q.t[0]]) explained(fb, wrongWhy(F, q.t[0], q.k, at, true)); else say(q.f);
           var nx = btn('btn primary wide', n === qs.length - 1 ? 'See my score' : 'Next question', function () { n++; if (n < qs.length) ask(); else end(); window.scrollTo(0, 0); });
           fb.appendChild(nx); nx.focus({ preventScroll: true });
           if (nx.getBoundingClientRect().bottom > innerHeight - 70) nx.scrollIntoView({ block: 'center', behavior: 'smooth' });
