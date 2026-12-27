@@ -1819,6 +1819,8 @@ html:not([data-theme="dark"]) .chip.advanced, html:not([data-theme="dark"]) .w.o
 .x-lang button { flex: 1; min-height: 44px; border: 0; border-radius: 9px; background: none; color: var(--ink-soft); font: 600 1rem/1.4 var(--font); cursor: pointer; }
 .x-lang button[lang="ur"], .x-lang button[lang="ar"] { font-family: var(--font-ar); font-size: 1.15rem; }
 .x-lang button[aria-pressed="true"] { background: var(--surface); color: var(--brand-strong); box-shadow: 0 1px 3px rgba(0, 0, 0, .15); }
+.x-listen { margin: 12px 20px 0; min-height: 44px; }
+.x-listen[hidden] { display: none; }
 .x-body { flex: 1; min-height: 0; overflow-y: auto; overscroll-behavior: contain; padding: 14px 20px 18px; font-size: 1.05rem; line-height: 1.8; text-align: start; }
 .x-body p { margin: 0 0 14px; }
 .x-body h3 { margin: 18px 0 6px; font: 700 1rem/1.4 var(--font); color: var(--brand-strong); }

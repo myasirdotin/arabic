@@ -17,8 +17,8 @@ const speak = (t) => {
   if (/[āīūḍḥṣṭ]/.test(t)) throw new Error('not turned into Arabic: ' + t);
   return t.replace(/\s+/g, ' ').trim();
 };
-const lines = new Map();
-const add = (id, text) => { const t = speak(text); for (const [k, v] of lines) if (v === t) return k; if (lines.has(id)) id += '-' + lines.size; lines.set(id, t); return id; };
+const lines = new Map(), shown = new Map();                 // shown: the words on the page -> the line that says them
+const add = (id, text) => { const t = speak(text); shown.set(text.trim(), t); for (const [k, v] of lines) if (v === t) return k; if (lines.has(id)) id += '-' + lines.size; lines.set(id, t); return id; };
 const CUT = ' Here is the correct way.';
 for (const w of [...ONE, ...TWO, ...MANY]) questions(w).forEach((q, qi) => q.o.forEach((o, i) => {
   if (i === q.a) return;
@@ -33,7 +33,7 @@ P.forEach((p, k) => { add('verb-goes-' + k, `That goes with ${p[1]}, for ${who(k
 add('verb-way', 'Here is the correct way.'); add('verb-say', 'So we say');
 P.forEach((p, k) => add('verb-for-' + k, `You chose ${p[1]}. That is for ${who(k)}, and its verb is`));
 const html = src('noun-story.html'); let n = 0;
-for (const m of html.matchAll(/<div class="ex" data-explain>\s*<p class="ar"[^>]*>([^<]+)<\/p>[\s\S]*?<p class="why"[^>]*>([^<]+)<\/p>/g)) { n++; add('story-' + n, m[1]); add('story-why-' + n, m[2]); }
+for (const m of html.matchAll(/<div class="ex" data-explain>\s*<p class="ar"[^>]*>([^<]+)<\/p>[\s\S]*?<p class="why"[^>]*>([^<]+)<\/p>/g)) { n++; add('story-' + n, m[1]); add('story-why-' + n, m[2]); const say = m[0].match(/data-say="([^"]+)"/); if (say) shown.set(say[1], speak(m[2])); }
 const out = []; let g = 1, size = 0, idx = 0, last = '';
 const groups = [];
 for (const [id, text] of lines) {
@@ -41,6 +41,12 @@ for (const [id, text] of lines) {
   if (size && (size + text.length > 2700 || kind !== last)) { g++; size = 0; idx = 0; }
   last = kind; size += text.length + 15; out.push({ id, text, group: g, place: ++idx }); (groups[g] ||= []).push(text);
 }
+// The words on the page -> its recording in audio/x. The join-game lines were recorded later (join-lines.json).
+const file = new Map(out.map((x) => [x.text, `g${x.group}-${String(x.place).padStart(2, '0')}`])), map = {};
+for (const [t, s] of shown) map[t] = file.get(s);
+Object.assign(map, JSON.parse(src('tools/voice/join-lines.json')));
+for (const f of Object.values(map)) if (!fs.existsSync(`audio/x/${f}.mp3`)) console.warn('no recording yet: ' + f);
+fs.writeFileSync('js/explain-audio.js', '/* Recorded explanations for the games: the words on the page and their mp3 in audio/x. Made by tools/voice/make-list.mjs. */\nwindow.ArabicExplainAudio = ' + JSON.stringify(map) + ';\n');
 fs.writeFileSync('tools/voice/lines.json', JSON.stringify(out, null, 1) + '\n');
 groups.forEach((t, i) => fs.writeFileSync(`tools/voice/group-${String(i).padStart(2, '0')}.txt`, '[warm, clear, patient teacher] ' + t.join(' [long pause] ')));
 console.log(out.length, 'lines,', groups.length - 1, 'groups,', out.reduce((a, x) => a + x.text.length, 0), 'characters');
