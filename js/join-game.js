@@ -56,7 +56,9 @@ document.addEventListener('DOMContentLoaded', function () {
   // Plays one sentence of the story recording.
   function play(l) {
     quiet(); var a = clip = new Audio(l[2]);
-    a.addEventListener('loadedmetadata', function () { a.currentTime = l[3]; });
+    a.muted = l[3] > 0;                                     // silent until it has jumped to this sentence
+    a.addEventListener('loadedmetadata', function () { if (l[3] > 0) a.currentTime = l[3]; });
+    a.addEventListener('seeked', function () { a.muted = false; });
     a.addEventListener('timeupdate', function () { if (a.currentTime >= l[4] - 0.05) a.pause(); });
     var p = a.play(); if (p) p.catch(function () {});
   }
