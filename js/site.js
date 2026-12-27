@@ -332,7 +332,7 @@
   }
   function initHelp(steps, lesson) {
     var data = null, rows = [], last = null, dlg = null, shown = null;
-    var ready = fetch('js/explain/' + lesson + '.json').then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
+    var ready = fetch('js/explain/' + lesson + '.json?v=2').then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
       .then(function (d) { data = d; links(); });
     ready.catch(function () { /* told to the reader when Explain is pressed */ });
     function links() {
@@ -352,10 +352,28 @@
         }) + '</p>';
       }).join('');
     }
+    // The recorded explanation (English, in audio/x): plays the clips of this window one after the other.
+    var voice = null, clips = [], at = 0;
+    function label() {
+      var b = dlg.querySelector('.x-listen'), on = !!voice && !voice.paused;
+      b.hidden = !clips.length; b.innerHTML = on ? '<span aria-hidden="true">❚❚</span> Pause' : '<span aria-hidden="true">▶</span> ' + (voice ? 'Carry on' : 'Listen to the explanation');
+    }
+    function hush() { if (voice) { voice.onended = voice.onpause = voice.onplay = null; voice.pause(); voice = null; } at = 0; label(); }
+    function listen() {
+      if (voice) { if (voice.paused) { window.ArabicLessons.quiet(); voice.play().catch(hush); } else voice.pause(); return; }
+      window.ArabicLessons.quiet();
+      voice = new Audio('audio/x/' + clips[at] + '.mp3');
+      voice.onplay = voice.onpause = label;
+      voice.onended = function () { voice = null; if (++at < clips.length) listen(); else hush(); };
+      voice.play().catch(hush);
+    }
     function paint() {
       var lang = state.xl || 'en', dir = lang === 'en' ? 'ltr' : 'rtl', body = dlg.querySelector('.x-body');
       [].forEach.call(dlg.querySelectorAll('.x-lang button'), function (b) { b.setAttribute('aria-pressed', b.dataset.l === lang); });
       var heads = shown.heads.filter(function (t) { return data && data[t]; });
+      hush(); clips = [];
+      if (lang === 'en') heads.forEach(function (t) { var v = data[t].v; if (v && clips.indexOf(v) < 0) clips.push(v); });
+      label();
       body.className = 'x-body x-' + lang + (lang === 'ur' ? ' ur' : lang === 'ar' ? ' ar' : ''); body.lang = lang; body.dir = dir;
       body.innerHTML = heads.length ? heads.map(function (t) {
         return (heads.length > 1 ? '<h3 lang="en" dir="ltr">' + esc(t) + '</h3>' : '') + rich(data[t][lang], lang);
@@ -366,22 +384,24 @@
       dlg = el('dialog', { class: 'x-dlg', 'aria-labelledby': 'x-title' },
         '<div class="x-head"><h2 id="x-title"></h2><button type="button" class="x-close" aria-label="Close">✕</button></div>' +
         '<div class="x-lang" role="group" aria-label="Language of the explanation">' + XL.map(function (x) { return '<button type="button" data-l="' + x[0] + '" lang="' + x[0] + '">' + x[1] + '</button>'; }).join('') + '</div>' +
+        '<button type="button" class="btn primary x-listen" hidden></button>' +
         '<div class="x-body" tabindex="0"></div><div class="x-foot"><span>Watch it:</span>' + ytLinks() + '</div>');
       document.body.appendChild(dlg);
       dlg.addEventListener('click', function (e) {
         var b = e.target.closest('button');
         if (e.target === dlg || (b && b.classList.contains('x-close'))) dlg.close();
+        else if (b && b.classList.contains('x-listen')) listen();
         else if (b && b.dataset.l) { state.xl = b.dataset.l; save(state); paint(); }
-        else if (b && b.classList.contains('x-say')) { e.stopPropagation(); window.ArabicLessons.say(b.textContent); }
+        else if (b && b.classList.contains('x-say')) { e.stopPropagation(); if (voice) voice.pause(); window.ArabicLessons.say(b.textContent); }
       });
       dlg.addEventListener('keydown', function (e) { e.stopPropagation(); });   // arrow keys must not turn the lesson behind it
-      dlg.addEventListener('close', function () { if (window.speechSynthesis) speechSynthesis.cancel(); document.documentElement.classList.remove('x-open'); });
+      dlg.addEventListener('close', function () { hush(); window.ArabicLessons.quiet(); document.documentElement.classList.remove('x-open'); });
     }
     function open(r) {
       if (!dlg) build();
       shown = r; dlg.querySelector('#x-title').textContent = r.heads[0];
       paint(); dlg.showModal(); document.documentElement.classList.add('x-open');
-      if (!data) fetch('js/explain/' + lesson + '.json').then(function (x) { return x.json(); }).then(function (d) { data = d; paint(); }).catch(function () {});
+      if (!data) fetch('js/explain/' + lesson + '.json?v=2').then(function (x) { return x.json(); }).then(function (d) { data = d; paint(); }).catch(function () {});
     }
     steps.forEach(function (st) {
       var heads = [].filter.call(st.children, function (x) { return /^H[23]$/.test(x.tagName) && !/^(In this lesson|Practice|Test your learning|Key points|Watch and learn|More practice)/i.test(headText(x)); });
@@ -788,31 +808,15 @@
     });
   }
 
-  /* Click-to-hear, using the browser's own Arabic voice where one is installed. */
+  /* Click-to-hear on the word boxes: the recording, or the device's voice for anything not recorded. */
   function initSpeech(root) {
-    if (!('speechSynthesis' in window)) return;
-    var voice = null, added = false;
-    function pick() {
-      var vs = speechSynthesis.getVoices();
-      voice = vs.filter(function (v) { return /^ar/i.test(v.lang); })[0] || null;
-      if (voice && !added) { added = true; addButtons(); }
-    }
-    function addButtons() {
-      root.querySelectorAll('.vocab, .ex').forEach(function (box) {
-        var ar = box.querySelector('.ar');
-        if (!ar) return;
-        var b = el('button', { type: 'button', class: 'speak', 'aria-label': 'Listen', title: 'Listen' }, '🔊');
-        b.addEventListener('click', function () {
-          speechSynthesis.cancel();
-          var u = new SpeechSynthesisUtterance(ar.textContent);
-          u.voice = voice; u.lang = voice.lang; u.rate = 0.8;
-          speechSynthesis.speak(u);
-        });
-        box.appendChild(b);
-      });
-    }
-    pick();
-    if (speechSynthesis.addEventListener) speechSynthesis.addEventListener('voiceschanged', pick);
+    root.querySelectorAll('.vocab, .ex').forEach(function (box) {
+      var ar = box.querySelector('.ar');
+      if (!ar || box.querySelector('.ar-say, .vocab-say, .speak')) return;
+      var b = el('button', { type: 'button', class: 'speak', 'aria-label': 'Listen', title: 'Listen' }, '🔊');
+      b.addEventListener('click', function () { window.ArabicLessons.say(ar.textContent); });
+      box.appendChild(b);
+    });
   }
 
   /* Recorded conversations: plays the lines in order and highlights the speaker. */
@@ -1496,7 +1500,7 @@
     });
   }
   var wordAudio = null;
-  (function () { var sc = document.createElement('script'); sc.src = 'js/word-audio.js?v=4'; sc.async = true; document.head.appendChild(sc); })();
+  (function () { var sc = document.createElement('script'); sc.src = 'js/word-audio.js?v=5'; sc.async = true; document.head.appendChild(sc); })();
   function noVoiceNote() {
     if (document.querySelector('.voice-note')) return;
     var n = document.createElement('div');
@@ -1515,14 +1519,15 @@
     // Android often lists no voices yet still speaks when the language is set, so always try.
     canSay: true,
     playing: function () { return storyPlaying(); },
+    quiet: function () { if (wordAudio) { wordAudio.onended = null; wordAudio.pause(); } if (window.speechSynthesis) speechSynthesis.cancel(); },
     say: function (text, rate) {
       if (!text) return false;
       // Recorded words first (they play on every computer); anything else uses the device voice.
-      var map = window.ArabicWordAudio || {}, clean = function (x) { return x.replace(/[…?؟.]/g, '').trim(); };
+      var map = window.ArabicWordAudio || {}, clean = function (x) { return x.replace(/[…?؟.]/g, '').replace(/\s+/g, ' ').trim(); };
       var parts = map[clean(String(text))] ? [clean(String(text))] : String(text).split(/\s*\/\s*/).map(clean).filter(Boolean);
       if (parts.length && parts.every(function (x) { return map[x]; })) {
         if (window.speechSynthesis) speechSynthesis.cancel();
-        if (wordAudio) wordAudio.pause();
+        if (wordAudio) { wordAudio.onended = null; wordAudio.pause(); }
         var k = 0;
         (function next() {
           if (k >= parts.length) return;
@@ -1767,11 +1772,11 @@
     tableCards(document);
     initHide(document);
     initQuizzes(document, n);
-    initSpeech(document);
     initDialogues(document);
     initStories(document);
     initStoryList();
     if (body.dataset.page !== 'listen' && body.dataset.page !== 'stories') initSayButtons();
+    initSpeech(document);
     var stepMain = document.querySelector('main.lesson, main[data-stepper]');
     if (stepMain) initStepper(stepMain, n ? 'l' + n : body.dataset.page);
     paintProgress();

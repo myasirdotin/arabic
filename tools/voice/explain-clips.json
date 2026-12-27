@@ -1,0 +1,904 @@
+{
+ "1": {
+  "The three kinds of word": [
+   "1-1",
+   "Every Arabic word belongs to one of three boxes. A noun is a name: a person, a thing or a quality, such as [كِتَابٌ] (a book). A verb is an action with a time: [كَتَبَ] (he wrote). A particle is a small helper word, such as [فِي] (in). It needs other words to make sense."
+  ],
+  "What counts as a noun?": [
+   "1-2",
+   "In Arabic the noun box is big. It holds names, things and ideas, and also words that English calls adjectives and pronouns. So [كَبِيرٌ] (big) and [هُوَ] (he) are nouns too. Ask: “Is it an action with a time?” and “Is it only a small helper word?” If both answers are no, it is a noun."
+  ],
+  "Five signs of a noun": [
+   "1-3",
+   "These signs are like a badge. If a word wears even one badge, it is a noun: [الـ] at the front, a doubled vowel at the end, a preposition such as [فِي] before it, the calling word [يَا] before it, or a kasrah given by its job in the sentence. One badge is enough. You do not need all five, and you do not need the meaning."
+  ],
+  "The four properties of a noun": [
+   "1-4",
+   "Think of filling in a small form about each noun. What is its job in the sentence? (status) How many? (number) Is it “he” or “she”? (gender) Is it one known thing, or any one? (definiteness) For [كِتَابٌ]: its ending shows raf‘, it is one, masculine, and “a book”, not “the book”. You only need the four names now."
+  ],
+  "Preview 1: Status (i‘rāb)": [
+   "1-5",
+   "The last vowel tells you what the student is doing in the sentence. [جَاءَ طَالِبٌ]: “A student came.” Who came? The student. He is the doer, so he gets ḍammah. This is called raf‘. || [رَأَيْتُ طَالِبًا]: “I saw a student.” Now I am the doer, and the student is the one I saw. He gets fatḥah. This is naṣb. || [مَرَرْتُ بِطَالِبٍ]: “I passed by a student.” A small word, [بِـ], comes before him, so he gets kasrah. This is jarr. || It is the same student each time. Only his job changed, so only his ending changed."
+  ],
+  "Preview 2: Number": [
+   "1-6",
+   "English has two numbers: one, and more than one. Arabic has three. One student is [طَالِبٌ]. Exactly two is [طَالِبَانِ]; the ending already says “two”. Three or more is [طُلَّابٌ]. So for a pair, never use the plural."
+  ],
+  "Preview 3: Gender": [
+   "1-7",
+   "Every noun is a “he” or a “she”, even a pen or a car. Urdu does the same with its things. The easiest sign of “she” is the letter [ة] at the end. [مُعَلِّمٌ] is a man who teaches, and [مُعَلِّمَةٌ] is a woman who teaches. [سَيَّارَةٌ] (car) ends in [ة], so it is feminine."
+  ],
+  "Preview 4: Definiteness": [
+   "1-8",
+   "[كِتَابٌ] is “a book”: any book, not one we both know. [الْكِتَابُ] is “the book”: the one we both know. Look at the two ends. With [الـ] in front, the doubled vowel at the end becomes a single vowel. A word does not have both."
+  ],
+  "Putting it together": [
+   "1-9",
+   "Take one word and ask the four questions slowly. [طَالِبٌ]: it ends in ḍammah, so raf‘. It is one person, so singular. It has no [ة] and means a male student, so masculine. It has tanwīn and no [الـ], so indefinite. Do this with one new word every day and it soon becomes a habit."
+  ]
+ },
+ "2": {
+  "Two genders, and no “it”": [
+   "2-1",
+   "Arabic has no word for “it”. Every thing is spoken of as “he” or “she”. A pen is [هُوَ] and a car is [هِيَ]. Begin by thinking “masculine”. Change your mind only if you see a feminine sign or know a reason."
+  ],
+  "Real and grammatical gender": [
+   "2-2",
+   "Real gender comes from life: a mother is a woman, so [أُمٌّ] is feminine. Grammatical gender comes only from the language: the sun is not a woman, but Arabic calls [شَمْسٌ] “she”. For people, look at the person. For things, look at the word."
+  ],
+  "The three signs of the feminine": [
+   "2-3",
+   "Look at the end of the word. There are three feminine endings: [ة] as in [مَدْرَسَةٌ], [ـى] as in [كُبْرَى], and [ـاء] as in [حَمْرَاءُ]. You will meet [ة] far more than the other two, so learn it first. Take care: the last two count only when they are extra letters, not part of the root."
+  ],
+  "Feminine without a sign": [
+   "2-4",
+   "Some nouns are feminine but wear no sign. There are four groups: women and girls, body parts that come in pairs, most countries and cities, and a short list to memorise. Learn the groups, and you need to memorise only the last one."
+  ],
+  "1. Female beings": [
+   "2-5",
+   "If the word names a woman or a girl, it is feminine. Stop there; do not look at the spelling. [أُمٌّ], [أُخْتٌ] and [مَرْيَمُ] have no [ة], but a mother, a sister and Maryam are female."
+  ],
+  "2. Parts of the body that come in pairs": [
+   "2-6",
+   "Do you have two of it? Then it is usually feminine: [عَيْنٌ] (eye), [يَدٌ] (hand), [قَدَمٌ] (foot). Do you have only one? Then it is usually masculine: [رَأْسٌ] (head), [أَنْفٌ] (nose). This helps with most words, though a few do not follow it."
+  ],
+  "3. Most countries and cities": [
+   "2-7",
+   "Most names of countries and cities are “she” in Arabic. So [مِصْرُ] and [مَكَّةُ] take feminine words: “Makkah is beautiful” is [مَكَّةُ جَمِيلَةٌ]. A few countries are masculine, so check a new one in a dictionary."
+  ],
+  "4. A short list to learn by heart": [
+   "2-8",
+   "These words have no sign and no reason. The Arabs simply say them as feminine: [شَمْسٌ] (sun), [أَرْضٌ] (earth), [نَارٌ] (fire), [نَفْسٌ] (soul). An easy way to remember them is to say each one with [هٰذِهِ] (this, feminine): [هٰذِهِ شَمْسٌ], [هٰذِهِ أَرْضٌ]."
+  ],
+  "Masculine nouns that end in ة": [
+   "2-9",
+   "[حَمْزَةُ] ends in [ة], but he is a man, so the word is masculine. Meaning is stronger than spelling. You say [جَاءَ حَمْزَةُ] (Hamzah came), not [جَاءَتْ]."
+  ],
+  "Making a feminine from a masculine": [
+   "2-10",
+   "Take the masculine word and add [ة] at the end. The letter before it always gets a fatḥah. [طَالِبٌ] becomes [طَالِبَةٌ]. The ending that was on the last letter now sits on the [ة]. This works for jobs and describing words, not for every noun."
+  ],
+  "How to decide: three questions": [
+   "2-11",
+   "Go down three steps and stop at the first yes. One: is it a male or a female person? Follow the meaning. Two: does it have a feminine ending? Then feminine. Three: is it in a no-sign group, such as [يَدٌ] or [شَمْسٌ]? Then feminine. If all three are no, it is masculine."
+  ]
+ },
+ "3": {
+  "The three numbers": [
+   "3-1",
+   "Count on your fingers. One finger: singular, [كِتَابٌ]. Two fingers: dual, [كِتَابَانِ]. Three fingers or more: plural, [كُتُبٌ]. You learn the singular first, because the dual is made from it by a simple rule."
+  ],
+  "The dual": [
+   "3-2",
+   "To say “two”, add an ending to the singular. If the two are the doers, add [ـَانِ]: [جَاءَ طَالِبَانِ] (two students came). In every other job, add [ـَيْنِ]: [رَأَيْتُ طَالِبَيْنِ] (I saw two students). If the word ends in [ة], it opens into [ت]: [سَيَّارَةٌ] becomes [سَيَّارَتَانِ]."
+  ],
+  "The dual is not optional": [
+   "3-2",
+   "To say “two”, add an ending to the singular. If the two are the doers, add [ـَانِ]: [جَاءَ طَالِبَانِ] (two students came). In every other job, add [ـَيْنِ]: [رَأَيْتُ طَالِبَيْنِ] (I saw two students). If the word ends in [ة], it opens into [ت]: [سَيَّارَةٌ] becomes [سَيَّارَتَانِ]."
+  ],
+  "The sound masculine plural": [
+   "3-4",
+   "“Sound” means the word stays whole; you only add an ending. For men: [ـُونَ] in raf‘, and [ـِينَ] in naṣb and jarr. [مُسْلِمٌ] becomes [مُسْلِمُونَ] or [مُسْلِمِينَ]. Use it for people, mostly words for what men do or are. Do not use it for books or doors."
+  ],
+  "The sound feminine plural": [
+   "3-5",
+   "Take off the [ة] and add [ـَات]. [مُعَلِّمَةٌ] becomes [مُعَلِّمَاتٌ]. The one surprise: this plural never takes fatḥah. Where you expect fatḥah, it has kasrah: [رَأَيْتُ مُعَلِّمَاتٍ] (I saw teachers). So it has only two endings to learn."
+  ],
+  "Broken plurals": [
+   "3-6",
+   "Here nothing is added at the end. The word itself is rearranged, like “man” and “men”. [كِتَابٌ] becomes [كُتُبٌ], and [قَلَمٌ] becomes [أَقْلَامٌ]. You cannot guess it safely. So when you learn a noun, learn its plural in the same breath: [كِتَابٌ، كُتُبٌ]."
+  ],
+  "Which plural does a noun take?": [
+   "3-7",
+   "Ask who or what it is. A word for what men do or are often takes [ـُونَ]. A word for women usually takes [ـَات]. A thing that ends in [ة] often takes [ـَات]. Most other nouns take a broken plural. These are good guesses, not fixed laws; a dictionary gives the sure answer."
+  ],
+  "Plurals of things are treated as feminine singular": [
+   "3-8",
+   "Many books together are treated like one “she”. So “the books are new” is [الْكُتُبُ جَدِيدَةٌ], with [ة], although one book is masculine. This rule is for things and animals only. For people you use a real plural: [الطُّلَّابُ جُدُدٌ] (the students are new)."
+  ]
+ },
+ "4": {
+  "What is i‘rāb?": [
+   "4-1",
+   "English tells you who did the action by word order. Arabic tells you by the last vowel. Think of the vowel as a name tag that says “doer” or “object”. [رَأَى الْوَلَدُ الرَّجُلَ]: the boy has the ḍammah tag, so the boy saw. The man has the fatḥah tag, so he was seen. In Urdu the word “نے” or “کو” does a similar job."
+  ],
+  "The three cases": [
+   "4-2",
+   "Three endings, three names. Ḍammah [ـُ] is raf‘. Fatḥah [ـَ] is naṣb. Kasrah [ـِ] is jarr. With [الـ] you see one vowel: [الْكِتَابُ]. Without [الـ] you see it doubled: [كِتَابٌ]. The case is the same in both; only the doubling is different."
+  ],
+  "When a noun is in raf‘": [
+   "4-3",
+   "Raf‘ is the noun’s home. It stays there until something moves it. You will see it in three places: the thing you talk about, what you say about it, and the doer of a verb. In [الْبَيْتُ كَبِيرٌ] (the house is big) both words are in raf‘. In [جَاءَ الْوَلَدُ] (the boy came) the boy is the doer."
+  ],
+  "When a noun is in naṣb": [
+   "4-4",
+   "Ask “What?” or “Whom?” after the verb. The answer is the object, and it takes fatḥah. [قَرَأَ الطَّالِبُ الْكِتَابَ]: he read what? The book. The second place is after [إِنَّ]: [إِنَّ الْبَيْتَ كَبِيرٌ]. Only the noun after [إِنَّ] changes; the last word stays in raf‘."
+  ],
+  "When a noun is in jarr": [
+   "4-5",
+   "Look at the word just before the noun. If it is a small word such as [إِلَى] or [فِي], the noun takes kasrah: [إِلَى الْمَسْجِدِ] (to the mosque). If it is another noun that belongs to it, the second noun also takes kasrah: [كِتَابُ الطَّالِبِ] (the student’s book). Those are the only two causes here."
+  ],
+  "The common prepositions": [
+   "4-6",
+   "These are small words such as “in”, “from” and “to”. They come before a noun and always give it kasrah. [مِنْ] is “from”, [إِلَى] is “to”, [فِي] is “in”, [عَلَى] is “on”. Three are only one letter and join the noun: [بِـ], [لِـ] and [كَـ]. When [لِـ] meets [الـ], the alif goes: [لِلْبَيْتِ]."
+  ],
+  "The signs of each case, by kind of noun": [
+   "4-7",
+   "Not every noun shows its case with a vowel. A pair and a men’s plural show it with a letter. For two: [ا] in raf‘, [ي] otherwise: [مُسْلِمَانِ، مُسْلِمَيْنِ]. For many men: [و] in raf‘, [ي] otherwise: [مُسْلِمُونَ، مُسْلِمِينَ]. So when you see [ي] there, think “naṣb or jarr”."
+  ],
+  "Stopping on a word": [
+   "4-8",
+   "When you stop speaking, you drop the last short vowel. You write [الْبَيْتُ كَبِيرٌ] but say “al-baytu kabīr”. The case has not gone; you only did not say it. This is why spoken Arabic often sounds as if words end in sukūn."
+  ],
+  "A first look at diptotes": [
+   "4-9",
+   "Some nouns, such as the name [أَحْمَدُ], are light. They never take tanwīn, and they do not take kasrah either. In jarr they use fatḥah: [ذَهَبْتُ إِلَى أَحْمَدَ]. So there are only two endings: ḍammah, and fatḥah for the rest. If you add [الـ] or make them the first word of an iḍāfah, they behave normally again."
+  ],
+  "Flexible and fixed words": [
+   "4-10",
+   "Some words bend and some do not. [الْوَلَدُ] bends: its ending changes with its job. [هُوَ] and [هٰذَا] do not bend: they look the same in every job. Bending words are called mu‘rab, and fixed ones mabnī. With a fixed word, you know its job from its place in the sentence."
+  ]
+ },
+ "5": {
+  "Definite and indefinite": [
+   "5-1",
+   "If I say “a book”, you ask “Which one?” That is indefinite: [كِتَابٌ]. If I say “the book”, you already know which one. That is definite: [الْكِتَابُ]. Arabic has no word for “a”. The tanwīn at the end usually does that work."
+  ],
+  "الـ and tanwīn never come together": [
+   "5-2",
+   "Think of [الـ] and tanwīn as two people who share one chair. When one sits, the other stands up. [كِتَابٌ] has tanwīn. Put [الـ] on, and the tanwīn leaves: [الْكِتَابُ]. If you ever write both, one of them is wrong."
+  ],
+  "The kinds of definite noun": [
+   "5-3",
+   "A word is definite when you already know which one it means. [الْبَيْتُ] has “the”. A name such as [مَكَّةُ] is one place. [هُوَ] is one person we mean. [هٰذَا] points at it. [كِتَابُ الْمُعَلِّمِ] belongs to a known owner. None of these except the first needs its own [الـ]."
+  ],
+  "Names: definite, sometimes with tanwīn": [
+   "5-4",
+   "A name already points to one person, so it is definite without “the”. Yet many names still have tanwīn: [مُحَمَّدٌ]. On a name, tanwīn is only an ending. It does not mean “a”. So [مُحَمَّدٌ] means “Muhammad”, not “a Muhammad”."
+  ],
+  "Sun letters and moon letters": [
+   "5-5",
+   "[الـ] is always written the same way, but it is not always read the same way. Before half of the letters you hear the “l”. Before the other half the “l” hides. The first letter of the noun decides. The words “moon” and “sun” in Arabic are themselves the two examples: [الْقَمَرُ] and [الشَّمْسُ]."
+  ],
+  "Moon letters: the ل is pronounced": [
+   "5-6",
+   "With these letters nothing special happens. Read the “l” clearly: [الْقَمَرُ] is al-qamaru and [الْبَيْتُ] is al-baytu. In vowelled writing you will see a small sukūn on the [ل]. That sukūn means “say me”."
+  ],
+  "Sun letters: the ل is silent and the next letter doubles": [
+   "5-7",
+   "Here the “l” is written but not said. Its sound moves into the next letter, so that letter is said twice. [الشَّمْسُ] is ash-shamsu, and [النُّورُ] is an-nūru. Look for the shaddah on the first letter of the noun. It means “skip the l and press me”."
+  ],
+  "How to remember the two groups": [
+   "5-8",
+   "Say “l” and feel where your tongue is: at the front. Now say t, d, r, s, n. The tongue is close to the same place, so the “l” slides into them. These are the sun letters. Say b, m, k, h: your lips or throat do the work, so the “l” stays clear. These are the moon letters."
+  ],
+  "الـ in connected speech": [
+   "5-9",
+   "The “a” of [الـ] is only a push to help you start. If you are already speaking, you do not need the push. So [الْبَيْتُ] alone is al-baytu, but [فِي الْبَيْتِ] is read fi-l-bayti. The alif is still written. You just glide over it."
+  ]
+ },
+ "6": {
+  "The adjective follows its noun": [
+   "6-1",
+   "Arabic names the thing first, then describes it: “a house, big”, [بَيْتٌ كَبِيرٌ]. Urdu and English say it the other way round, so turn it over in your mind: thing first, description second."
+  ],
+  "The four agreements": [
+   "6-2",
+   "The adjective is like a shadow. Whatever the noun does, the shadow does too. It copies four things: gender, number, case and “the”. So look only at the noun, and then make the adjective match it in all four."
+  ],
+  "1. Gender": [
+   "6-3",
+   "A boy is [صَغِيرٌ], and a girl is [صَغِيرَةٌ]. If the noun is “she”, add [ة] to the adjective. Be careful with nouns that hide their gender: [شَمْسٌ جَمِيلَةٌ], because the sun is feminine even without a sign."
+  ],
+  "2. Number": [
+   "6-4",
+   "One student, one form: [طَالِبٌ مُجْتَهِدٌ]. Two students, and both words say two: [طَالِبَانِ مُجْتَهِدَانِ]. Many people, and both are plural: [طُلَّابٌ مُجْتَهِدُونَ]. For many things, use the feminine singular instead; that rule comes a little later."
+  ],
+  "3. Case": [
+   "6-5",
+   "If the noun ends in ḍammah, the adjective ends in ḍammah. If one changes, both change. [جَاءَ الطَّالِبُ الْجَدِيدُ], [رَأَيْتُ الطَّالِبَ الْجَدِيدَ], [مَعَ الطَّالِبِ الْجَدِيدِ]. The adjective has no job of its own; it copies."
+  ],
+  "4. Definiteness": [
+   "6-6",
+   "“The” goes on both words or on neither. [كِتَابٌ جَدِيدٌ] is “a new book”. [الْكِتَابُ الْجَدِيدُ] is “the new book”; word for word, “the book the new”. If only the first word has [الـ], the meaning changes into a full sentence."
+  ],
+  "“The big house” or “The house is big”?": [
+   "6-7",
+   "Listen for the second [الـ]. [الْبَيْتُ الْكَبِيرُ]: two of them, so it is only “the big house…” and we wait for more. [الْبَيْتُ كَبِيرٌ]: only one, so it is finished: “The house is big.” Arabic has no word for “is”. The missing [الـ] on the second word does that job."
+  ],
+  "Plurals of things take a feminine singular adjective": [
+   "6-8",
+   "One book is masculine: [كِتَابٌ جَدِيدٌ]. Many books become “she”: [كُتُبٌ جَدِيدَةٌ]. Imagine the pile of books as one feminine thing. It does not matter how many there are. For people this does not happen: [رِجَالٌ كِبَارٌ]."
+  ],
+  "More than one adjective": [
+   "6-9",
+   "Line them up after the noun, one behind the other, with no “and”: [بَيْتٌ كَبِيرٌ جَمِيلٌ] (a big, beautiful house). Every adjective copies the same noun, so they all end alike."
+  ],
+  "Colours": [
+   "6-10",
+   "Colours have their own pair of shapes. Red is [أَحْمَرُ] for “he” and [حَمْرَاءُ] for “she”. There is no [ة] here. Learn them as pairs: [أَخْضَرُ، خَضْرَاءُ] for green. They also never take tanwīn: [قَلَمٌ أَحْمَرُ]."
+  ],
+  "A first look at “bigger than”": [
+   "6-11",
+   "Put the three root letters into the shape [أَفْعَلُ], and add [مِنْ] for “than”. [كَبِيرٌ] becomes [أَكْبَرُ]: [الْبَيْتُ أَكْبَرُ مِنَ الْغُرْفَةِ] (the house is bigger than the room). With [مِنْ], this word stays the same for he, she and they."
+  ],
+  "Useful adjectives": [
+   "6-12",
+   "Learn these in opposite pairs; it is quicker. [كَبِيرٌ] and [صَغِيرٌ], big and small. [طَوِيلٌ] and [قَصِيرٌ], long and short. [جَدِيدٌ] and [قَدِيمٌ], new and old. Notice the same tune in all of them: fa-‘ī-lun. Add [ة] for the feminine."
+  ]
+ },
+ "7": {
+  "Two nouns, one idea": [
+   "7-1",
+   "Put the thing first and the owner second. [كِتَابُ الْمُعَلِّمِ] is “book, the teacher’s”. No word for “of” is needed; standing side by side is enough. The first word is called muḍāf (the thing) and the second muḍāf ilayhi (the owner)."
+  ],
+  "Rule 1: the muḍāf has no الـ and no tanwīn": [
+   "7-2",
+   "The first word must travel light. Take off [الـ], and take off tanwīn. [كِتَابٌ] becomes [كِتَابُ]: [كِتَابُ الطَّالِبِ]. Even when you mean “the student’s book”, do not put [الـ] on “book”. The second word carries it."
+  ],
+  "The letter ة is pronounced “t”": [
+   "7-3",
+   "At the end of speech, [ة] sounds like a soft “h” or “a”. But a muḍāf is never the end; another word follows at once. So you hear “t”: [مَدْرَسَةُ الْبَنَاتِ] is madrasatu l-banāt."
+  ],
+  "Rule 2: the muḍāf ilayhi is always in jarr": [
+   "7-4",
+   "The owner always takes kasrah. Nothing in the sentence can change that. [بَيْتُ الرَّجُلِ] (the man’s house), [بَيْتُ رَجُلٍ] (a man’s house). With a diptote name, the jarr shows as fatḥah: [كِتَابُ أَحْمَدَ]."
+  ],
+  "Rule 3: the muḍāf takes whatever case the sentence needs": [
+   "7-5",
+   "Only the first word is working in the sentence, so only its ending moves. The door is big: [بَابُ الْبَيْتِ كَبِيرٌ]. I opened the door: [فَتَحْتُ بَابَ الْبَيْتِ]. In front of the door: [أَمَامَ بَابِ الْبَيْتِ]. Look at “house”: it stays [الْبَيْتِ] all three times."
+  ],
+  "Definite or indefinite? Look at the second word": [
+   "7-6",
+   "To know if the whole phrase is “the” or “a”, look at the last word. [كِتَابُ الطَّالِبِ]: the last word has [الـ], so “the student’s book”. [كِتَابُ طَالِبٍ]: the last word has tanwīn, so “a student’s book”. A name at the end counts as definite."
+  ],
+  "Duals and sound masculine plurals drop their ن": [
+   "7-7",
+   "The final [ن] of “two” and of the men’s plural behaves like tanwīn. A muḍāf loses tanwīn, so it loses this [ن] too. [كِتَابَانِ] with Zayd becomes [كِتَابَا زَيْدٍ] (Zayd’s two books). [مُعَلِّمُونَ] with “the school” becomes [مُعَلِّمُو الْمَدْرَسَةِ]."
+  ],
+  "Chains of three": [
+   "7-8",
+   "Read it from the end: the teacher, his house, its door: [بَابُ بَيْتِ الْمُعَلِّمِ]. The middle word has two roles. It is an owner, so it takes kasrah. It is also owned, so it cannot have [الـ] or tanwīn. Only the last word may have them."
+  ],
+  "Where does the adjective go?": [
+   "7-9",
+   "The two words of an iḍāfah hold hands, and nothing may step between them. So the adjective waits at the end. Which word does it describe? Match the ending. [كِتَابُ الطَّالِبِ الْجَدِيدُ]: ḍammah matches “book”, so the book is new. [كِتَابُ الطَّالِبِ الْجَدِيدِ]: kasrah matches “student”, so the student is new."
+  ],
+  "My, your, his: a pronoun as the owner": [
+   "7-10",
+   "Instead of a name, you can stick a small ending on the thing. [كِتَابُهُ] his book, [كِتَابُهَا] her book, [كِتَابُكَ] your book. The ending is the owner, so “book” is a muḍāf: no [الـ] and no tanwīn. For “my”, the vowel before it is always kasrah: [كِتَابِي]."
+  ]
+ },
+ "8": {
+  "The near set: this and these": [
+   "8-1",
+   "These words point at something close. For “he” use [هٰذَا], for “she” use [هٰذِهِ], and for a group of people use [هٰؤُلَاءِ]. Before you choose, ask: is the thing masculine or feminine? A book: [هٰذَا كِتَابٌ]. A car: [هٰذِهِ سَيَّارَةٌ]."
+  ],
+  "Reading the small alif": [
+   "8-2",
+   "The tiny standing line above the letter is a long “aa”. So [هٰذَا] is read haadhaa. Books without vowel marks leave it out, and you still read it long."
+  ],
+  "The far set: that and those": [
+   "8-3",
+   "These point at something far. [ذٰلِكَ] for “he”, [تِلْكَ] for “she”, [أُولٰئِكَ] for people. Notice the [كَ] at the end. It is the sign of “far”. [ذٰلِكَ مَسْجِدٌ] is “That is a mosque.”"
+  ],
+  "Choosing the right one": [
+   "8-4",
+   "Three quick questions: near or far, “he” or “she”, how many? A sun is near in your talk, feminine, and one: [هٰذِهِ شَمْسٌ]. Remember to use the gender of the Arabic word, not of the word in your own language."
+  ],
+  "“This book” or “This is a book”?": [
+   "8-5",
+   "One small [الـ] changes everything. [هٰذَا كِتَابٌ] is finished: “This is a book.” [هٰذَا الْكِتَابُ] is not finished: “this book…” What about it? [هٰذَا الْكِتَابُ جَدِيدٌ]: “This book is new.” Now it is complete."
+  ],
+  "Plurals of things take هٰذِهِ and تِلْكَ": [
+   "8-6",
+   "For many things, use the word for one “she”. [هٰذِهِ كُتُبٌ] (these are books), [تِلْكَ بُيُوتٌ] (those are houses). Keep [هٰؤُلَاءِ] and [أُولٰئِكَ] for people only."
+  ],
+  "Demonstratives with an iḍāfah": [
+   "8-7",
+   "“This” wants a noun with [الـ] right after it. But [كِتَابُكَ] cannot take [الـ]. So “this” steps to the back: [كِتَابُكَ هٰذَا] (this book of yours). If you put it first, [هٰذَا كِتَابُكَ], it becomes a sentence: “This is your book.”"
+  ],
+  "Here and there": [
+   "8-8",
+   "[هُنَا] is “here” and [هُنَاكَ] is “there”. Again the far one has [كَ]. They never change for he, she or many. [هُنَاكَ] can also open a sentence to mean “there is”: [هُنَاكَ رَجُلٌ]."
+  ]
+ },
+ "9": {
+  "Three persons, fourteen forms": [
+   "9-1",
+   "There are three people in any talk: the one spoken about (he, she), the one spoken to (you), and the speaker (I, we). Arabic splits them further into male or female, and one, two or many. That makes fourteen places in the table, but several of them share the same word."
+  ],
+  "Detached pronouns": [
+   "9-2",
+   "These stand alone like full words: [هُوَ] he, [هِيَ] she, [أَنْتَ] you, [أَنَا] I, [نَحْنُ] we. Most often they begin a sentence: [أَنَا طَالِبٌ] (I am a student). For “you”, listen to the last vowel: [أَنْتَ] to a man, [أَنْتِ] to a woman."
+  ],
+  "“They” for things is هِيَ": [
+   "9-3",
+   "For people, “they” is [هُمْ]. For things, “they” is [هِيَ], the same word as “she”. The books are new, and they are beautiful: [الْكُتُبُ جَدِيدَةٌ وَهِيَ جَمِيلَةٌ]."
+  ],
+  "Attached pronouns": [
+   "9-4",
+   "These are tails, not full words. They join the end of a word. Learn one set and use it three ways: after a noun, [كِتَابُهُ] (his book); after a verb, [نَصَرَهُ] (he helped him); after a preposition, [لَهُ] (for him). The tail [ـهُ] is the same in all three."
+  ],
+  "1. On a noun: possession": [
+   "9-5",
+   "Here the tail answers “whose?”. [كِتَابُهُ]: whose book? His. Take off [الـ] and tanwīn, keep one vowel, and add the tail. The vowel before the tail still changes with the sentence: [قَرَأْتُ كِتَابَهُ] (I read his book)."
+  ],
+  "2. On a verb: the object": [
+   "9-6",
+   "Here the tail answers “whom?”. [نَصَرَهُ]: he helped whom? Him. [نَصَرَهَا]: he helped her. The verb does not change at all; you just join the tail to it."
+  ],
+  "3. After a preposition": [
+   "9-7",
+   "Join the small word and the tail: [لَهُ] for him, [مِنْهُ] from him, [عَلَيْهِ] on him. Two things to notice: [لِـ] becomes [لَـ] before most tails, and [مِنْ] with “me” doubles its n: [مِنِّي]."
+  ],
+  "When ـهُ becomes ـهِ": [
+   "9-8",
+   "Try to say “fī kitābihu” quickly. The jump from “i” to “u” is heavy. So after an “i” sound or a [ي], Arabic says [ـهِ]: [فِي كِتَابِهِ], [عَلَيْهِ]. The meaning is still “his” or “him”. Only the sound became easy."
+  ],
+  "“My” and “me”: ـِي or ـنِي?": [
+   "9-9",
+   "On a noun, “my” is [ـِي]: [كِتَابِي]. On a verb, “me” is [ـنِي]: [نَصَرَنِي]. Why the extra [ن]? [ـِي] pulls the letter before it into kasrah, and a verb does not want kasrah. The [ن] stands in between and takes it, like a small shield."
+  ],
+  "Pronouns are fixed words": [
+   "9-10",
+   "A noun changes its ending; a pronoun changes its whole shape. The doer “he” is [هُوَ]. The object “him” is [ـهُ]. English does the same with “he” and “him”. So do not look for a case vowel on a pronoun. See which shape it is, and where it stands."
+  ]
+ },
+ "10": {
+  "Three forms of the verb": [
+   "10-1",
+   "An Arabic verb has three shapes. Past, for something finished: [كَتَبَ] (he wrote). Present, for something happening or done often: [يَكْتُبُ] (he writes). Command, to tell someone to do it: [اُكْتُبْ] (write!). For the future, add [سَـ] to the present."
+  ],
+  "The root and the pattern": [
+   "10-2",
+   "The three root letters are like bricks: [ك ت ب] means writing. The vowels and extra letters are the shape you build. [كَتَبَ] he wrote, [كِتَابٌ] a book, [كَاتِبٌ] a writer, [مَكْتَبَةٌ] a library. If you see the same three letters, expect a related meaning."
+  ],
+  "The past tense": [
+   "10-3",
+   "In the past, the front stays the same and the end tells you who. [كَتَبَ] he, [كَتَبَتْ] she, [كَتَبْتَ] you, [كَتَبْتُ] I, [كَتَبْنَا] we. Compare the last two sounds: “-ta” is you, “-tu” is I. That one small vowel changes the person."
+  ],
+  "The present tense": [
+   "10-4",
+   "In the present, look at the front. [أَ] is I, [نَـ] is we, [يَـ] is he or they, [تَـ] is you or she. [أَكْتُبُ] I write, [نَكْتُبُ] we write, [يَكْتُبُ] he writes. When there is more than one person, an ending is often added too: [يَكْتُبُونَ] they write."
+  ],
+  "The middle vowel of the present": [
+   "10-5",
+   "The letter in the middle can say “u”, “i” or “a”: [يَكْتُبُ], [يَجْلِسُ], [يَذْهَبُ]. The past does not tell you which. So always say the two together, like one word: “kataba, yaktubu”."
+  ],
+  "The future": [
+   "10-6",
+   "Take the present and put [سَـ] in front. That is all. [يَكْتُبُ] he writes, [سَيَكْتُبُ] he will write. [سَوْفَ يَكْتُبُ] means the same, with a separate word. The ending of the verb does not change."
+  ],
+  "The command": [
+   "10-7",
+   "Start from “you write”: [تَكْتُبُ]. Take off the [تَـ]. Make the end quiet with sukūn. Now the word begins with a quiet letter, which is hard to say, so put a helping alif in front: [اُكْتُبْ]. To a woman, add [ي]: [اُكْتُبِي]. To many, add [وا]: [اُكْتُبُوا]."
+  ],
+  "Which vowel goes on the helping alif?": [
+   "10-8",
+   "Look at the middle vowel of the present. If it is “u”, the alif is “u”: [يَكْتُبُ], [اُكْتُبْ]. If it is “a” or “i”, the alif is “i”: [يَذْهَبُ], [اِذْهَبْ]; [يَجْلِسُ], [اِجْلِسْ]. The helping alif is never “a” in these simple verbs."
+  ],
+  "The doer is built in": [
+   "10-9",
+   "You do not need to say “I” with the verb. [كَتَبْتُ] already means “I wrote”, because [ـتُ] is “I”. If you add [أَنَا], you are stressing it, as in “I wrote it, not he.”"
+  ],
+  "Fifteen common verbs": [
+   "10-10",
+   "Do not learn all fifteen today. Take three. Say each one aloud as past, present, command: [كَتَبَ، يَكْتُبُ، اُكْتُبْ]. Then make one small sentence with it. Tomorrow repeat them and take three more."
+  ],
+  "Looking ahead": [
+   "10-11",
+   "This part only shows you the road ahead. From one root, Arabic builds new verbs by adding letters: [عَلِمَ] he knew, [عَلَّمَ] he taught. You do not have to learn them now. Just notice that the three root letters are still inside."
+  ],
+  "Saying “not”": [
+   "10-12",
+   "Three small words. [لَا] with the present: [لَا يَكْتُبُ] he does not write. [مَا] with the past: [مَا كَتَبَ] he did not write. [لَمْ] with the present shape but a past meaning: [لَمْ يَكْتُبْ] he did not write. Notice the sukūn after [لَمْ]."
+  ],
+  "More examples": [
+   "10-13",
+   "In each sentence find three things: the verb, who did it, and on what. In [تَقْرَأُ الْبِنْتُ كِتَابًا] the verb is [تَقْرَأُ], the girl does it (ḍammah), and the book is what she reads (fatḥah)."
+  ]
+ },
+ "11": {
+  "Sound and weak verbs": [
+   "11-1",
+   "Look at the three root letters. Is one of them [و] or [ي]? Then the verb is weak, because these letters like to change or disappear. If not, it is sound and steady. [كَتَبَ] is sound. [قَالَ] is weak: its root is [ق و ل], and the alif you see is a hidden [و]."
+  ],
+  "Sound verbs": [
+   "11-2",
+   "Sound verbs are the steady ones. There are three kinds: fully regular, such as [كَتَبَ]; one with a hamzah, such as [أَكَلَ]; and one whose last two letters are the same, such as [رَدَّ]. The first kind you already know."
+  ],
+  "1. Sālim: the fully regular verb": [
+   "11-3",
+   "This is the easy group. If you can do [كَتَبَ], you can do them all. Only change the letters: [ذَهَبْتُ] I went, [جَلَسْتُ] I sat, [فَتَحْتُ] I opened. The tail is the same every time."
+  ],
+  "2. Mahmūz: a root with a hamzah": [
+   "11-4",
+   "These verbs work like [كَتَبَ]. Only the chair of the hamzah changes in writing. The one form to remember: “I eat” is [آكُلُ], because two hamzahs meet and become [آ]. And the commands are short: [كُلْ] eat!, [خُذْ] take!"
+  ],
+  "3. Muḍa‘‘af: the doubled verb": [
+   "11-5",
+   "The last two root letters are twins. When the ending starts with a vowel, the twins stay hugged under a shaddah: [رَدَّ], [رَدَّتْ]. When the ending starts with a consonant, such as [ـتُ], they must stand apart: [رَدَدْتُ] (I returned)."
+  ],
+  "Weak verbs": [
+   "11-6",
+   "Ask where the weak letter sits. First: [وَعَدَ] (mithāl). Middle: [قَالَ] (ajwaf, “hollow”). Last: [دَعَا] (nāqiṣ). The place tells you where the change will happen: at the front, in the middle or at the end."
+  ],
+  "1. Mithāl: weak first letter": [
+   "11-7",
+   "The past is normal: [وَعَدَ], [وَعَدْتُ]. In the present the [و] simply falls off: [يَعِدُ], not [يَوْعِدُ]. In the command only two letters are left: [عِدْ]."
+  ],
+  "2. Ajwaf: weak middle letter (the hollow verb)": [
+   "11-8",
+   "The middle is hollow. In “he said” you hear a long “aa”: [قَالَ]. In the present the real letter comes back: [يَقُولُ]. When the last letter becomes quiet, the long sound is squeezed out: [قُلْتُ] (I said). So think “long when there is room, short when there is not”."
+  ],
+  "A third hollow pattern": [
+   "11-9",
+   "A few hollow verbs keep “aa” in the present as well: [نَامَ، يَنَامُ] to sleep, [خَافَ، يَخَافُ] to fear. When they shorten, they take kasrah: [نِمْتُ] I slept. Learn these few as whole words."
+  ],
+  "3. Nāqiṣ: weak last letter (the defective verb)": [
+   "11-10",
+   "The weak letter is at the end, so the end is where it moves. The alif hides a [و] or a [ي]. Add “I” and it shows itself: [دَعَا] gives [دَعَوْتُ] (I called), and [رَمَى] gives [رَمَيْتُ] (I threw). The spelling helps: tall [ا] hides [و], and [ى] hides [ي]."
+  ],
+  "A third defective pattern": [
+   "11-11",
+   "Here the past ends in a clear “-iya”, and the present ends in a long “aa”: [نَسِيَ، يَنْسَى] to forget. The past is easy because the [ي] never hides: [نَسِيتُ] I forgot."
+  ],
+  "Transitive and intransitive verbs": [
+   "11-12",
+   "Ask “What?” or “Whom?” after the verb. [فَتَحَ] he opened… what? The door. It needs an object, so it is transitive. [جَلَسَ] he sat. You do not ask “sat what?”, so it is intransitive. This has nothing to do with weak letters."
+  ],
+  "A look ahead: derived forms": [
+   "11-13",
+   "Add a letter, and the meaning shifts a little. [عَلِمَ] he knew. Double the middle: [عَلَّمَ] he taught, that is, he made someone know. The root is the same, but the job is new. Lesson 16 teaches this slowly."
+  ]
+ },
+ "12": {
+  "The three moods": [
+   "12-1",
+   "The present verb changes its last vowel, just as a noun does. Normally it ends in ḍammah: [يَكْتُبُ]. After some small words it ends in fatḥah: [لَنْ يَكْتُبَ]. After others it ends in sukūn: [لَمْ يَكْتُبْ]. So look at the word before the verb."
+  ],
+  "Marfū‘: the default": [
+   "12-2",
+   "If nothing special stands before the verb, leave the ḍammah alone: [يَكْتُبُ]. [سَـ] and [لَا] (“does not”) are friendly; they do not change it: [سَأَذْهَبُ], [لَا أَفْهَمُ]."
+  ],
+  "Manṣūb: after particles of naṣb": [
+   "12-3",
+   "Five words turn ḍammah into fatḥah: [أَنْ] (to), [لَنْ] (will not), [كَيْ] and [لِـ] (so that), [حَتَّى] (until, so that). [أُرِيدُ أَنْ أَكْتُبَ] is “I want to write.” Most of them talk about something wished for or not yet done."
+  ],
+  "Majzūm: after particles of jazm": [
+   "12-4",
+   "Four words cut the vowel off and leave sukūn: [لَمْ] (did not), [لَمَّا] (not yet), [لَا] when it means “do not!”, and [لِـ] when it means “let him”. [لَمْ يَكْتُبْ] he did not write. [لَا تَكْتُبْ] do not write!"
+  ],
+  "When a sukūn meets another sukūn": [
+   "12-5",
+   "Two quiet letters side by side cannot be said. So Arabic drops a small “i” between them. [لَمْ يَكْتُبْ] followed by [الـ] becomes [لَمْ يَكْتُبِ الطَّالِبُ]. This kasrah is only a bridge. It is not jarr."
+  ],
+  "The five verbs": [
+   "12-6",
+   "Five shapes end in [ن], such as [يَكْتُبُونَ] and [تَكْتُبِينَ]. They cannot show a vowel change, so they use the [ن] as their sign. The [ن] is there: raf‘. The [ن] is gone: naṣb or jazm: [لَنْ يَكْتُبُوا], [لَمْ يَكْتُبُوا]. The women’s form [يَكْتُبْنَ] is not one of them; its [ن] always stays."
+  ],
+  "All three moods side by side": [
+   "12-7",
+   "Read the table across, not down. Follow one person: [يَكْتُبُ], [يَكْتُبَ], [يَكْتُبْ]: u, a, quiet. Then look at “they”: [يَكْتُبُونَ], [يَكْتُبُوا], [يَكْتُبُوا]: with nūn, without, without. Those two lines give you almost the whole table."
+  ],
+  "The passive voice": [
+   "12-8",
+   "Sometimes you do not say who did it: “It was written.” Arabic changes only the vowels. Past: “u” then “i”, [كُتِبَ] (it was written). Present: “u” at the front and “a” before the end, [يُكْتَبُ] (it is written). The letters are the same as before, so watch the vowels."
+  ],
+  "The passive of longer verbs": [
+   "12-9",
+   "The rule does not change for long verbs. Past: say “u” until you reach the letter before the end, and give that letter “i”: [عَلَّمَ] becomes [عُلِّمَ] (he was taught). Present: “u” at the front, “a” near the end: [يُعَلَّمُ]. If this feels heavy, come back after lesson 16."
+  ],
+  "The deputy doer": [
+   "12-10",
+   "The doer has left, so his chair is empty. The object moves up and sits in it, and it takes the doer’s ḍammah. [كَتَبَ الطَّالِبُ الدَّرْسَ] (the student wrote the lesson) becomes [كُتِبَ الدَّرْسُ] (the lesson was written)."
+  ]
+ },
+ "13": {
+  "Two kinds of sentence": [
+   "13-1",
+   "Look at the first word. If it is a noun, the sentence is nominal: [الْبَيْتُ كَبِيرٌ]. If it is a verb, it is verbal: [ذَهَبَ الْوَلَدُ]. That one look tells you which parts to search for next."
+  ],
+  "The nominal sentence": [
+   "13-2",
+   "First say what you are talking about, then give the news about it. [الْبَيْتُ] (the house): that is the topic. [كَبِيرٌ] (is big): that is the news. Both have ḍammah. You do not say “is”. The pause between them does that work."
+  ],
+  "The khabar agrees with the mubtada’": [
+   "13-3",
+   "The news must fit the topic. A male student is [مُجْتَهِدٌ], and a female student is [مُجْتَهِدَةٌ]. Two are [مُجْتَهِدَانِ]. It copies gender and number, but not [الـ]. If you add [الـ], you no longer have a simple sentence."
+  ],
+  "Three shapes of khabar": [
+   "13-4",
+   "The news can be one word: [الْمَسْجِدُ قَرِيبٌ]. It can be a place: [الْمُعَلِّمُ فِي الْفَصْلِ]. It can even be a whole small sentence: [الطَّالِبُ يَكْتُبُ]. Ask “What are you telling me about him?” and take the whole answer."
+  ],
+  "When the khabar comes first": [
+   "13-5",
+   "Arabic does not like to begin with “a man…”. So it begins with the place: [فِي الْبَيْتِ رَجُلٌ], “In the house, a man”, which means “There is a man in the house.” In the same way, “I have a book” is “for me, a book”: [لِي كِتَابٌ]."
+  ],
+  "The verbal sentence": [
+   "13-6",
+   "Three questions in order. What happened? [كَتَبَ] wrote. Who did it? [الْوَلَدُ] the boy, with ḍammah. What did he write? [الدَّرْسَ] the lesson, with fatḥah. Together: [كَتَبَ الْوَلَدُ الدَّرْسَ]."
+  ],
+  "How the verb agrees with its doer": [
+   "13-7",
+   "When the verb comes first, it does not count. One went or many went, it is still [ذَهَبَ]: [ذَهَبَ الطُّلَّابُ]. But it does notice gender: for a woman it takes [ـتْ]: [ذَهَبَتِ الطَّالِبَةُ]."
+  ],
+  "Word order": [
+   "13-8",
+   "Verb first: it stays singular, [ذَهَبَ الطُّلَّابُ]. Noun first: the verb already knows how many there are, so it must show it, [الطُّلَّابُ ذَهَبُوا]. Both mean “The students went.”"
+  ],
+  "The endings do the work": [
+   "13-9",
+   "Because each word wears its own tag, you can move the words and still understand. [سَاعَدَ زَيْدٌ خَالِدًا] and [سَاعَدَ خَالِدًا زَيْدٌ] both say that Zayd helped Khalid. Look at the ḍammah, not at the place."
+  ]
+ },
+ "14": {
+  "Yes/no questions": [
+   "14-1",
+   "Take a normal sentence and put [هَلْ] in front. Nothing else moves. [الطَّالِبُ مُجْتَهِدٌ] becomes [هَلِ الطَّالِبُ مُجْتَهِدٌ؟]. The small [أَ] does the same work and joins the next word. In Urdu we do this with “کیا”."
+  ],
+  "Answering yes or no": [
+   "14-2",
+   "[نَعَمْ] is yes, [لَا] is no. [بَلَى] is a special yes. Use it when the question has “not” in it: “Are you not a student?” [أَلَسْتَ طَالِبًا؟] If you are one, say [بَلَى]. It means “Yes, I am!”"
+  ],
+  "The question words": [
+   "14-3",
+   "Each word opens one kind of answer. [مَنْ] wants a person. [مَا] and [مَاذَا] want a thing. [أَيْنَ] wants a place. [مَتَى] wants a time. [كَيْفَ] wants a manner. [لِمَاذَا] wants a reason. Put it first, and leave the rest of the sentence as it is."
+  ],
+  "How many? كَمْ": [
+   "14-4",
+   "After [كَمْ], say one thing, not many, and end it with fatḥah: [كَمْ كِتَابًا؟], word for word “how many book?” The question is about many books, but the word stays singular. Remember the three: singular, no [الـ], fatḥah."
+  ],
+  "Which? أَيُّ": [
+   "14-5",
+   "[أَيُّ] holds hands with the noun after it, so that noun takes kasrah: [أَيُّ كِتَابٍ؟] (which book?). But [أَيّ] itself changes with its job: as a doer [أَيُّ], as an object [أَيَّ], after a preposition [أَيِّ]."
+  ],
+  "Prepositions with question words": [
+   "14-6",
+   "In English the small word may be left at the end: “Where are you from?” In Arabic it comes first, joined to the question: [مِنْ أَيْنَ أَنْتَ؟], “From where are you?” Some pairs melt into one word: [عَنْ] and [مَا] become [عَمَّ]."
+  ],
+  "Answer with the same preposition": [
+   "14-7",
+   "Listen for the small word in the question, and give it back. Asked [مِنْ أَيْنَ؟], answer with [مِنْ]: [مِنَ الْهِنْدِ]. Asked [لِمَنْ؟], answer with [لِـ]: [لِلْمُعَلِّمِ]."
+  ],
+  "A short dialogue": [
+   "14-8",
+   "Read it three times. First only listen to yourself. Then point at the question word in each line. The third time, be Yūsuf: put your own name and your own country in the answers."
+  ]
+ },
+ "15": {
+  "Present: لَا + marfū‘ verb": [
+   "15-1",
+   "Say the verb as usual and put [لَا] before it. [أَفْهَمُ] I understand, [لَا أَفْهَمُ] I do not understand. The ḍammah stays. This is for now, for habits and for things that are never so."
+  ],
+  "Past: مَا + past verb": [
+   "15-2",
+   "This is the simple way to say “did not”. Keep the past verb and put [مَا] before it. [كَتَبْتُ] I wrote, [مَا كَتَبْتُ] I did not write. Nothing changes in the verb."
+  ],
+  "Past again: لَمْ + majzūm verb": [
+   "15-3",
+   "[لَمْ] is a little strange: the verb looks present, but the meaning is past. [يَكْتُبُ] he writes, [لَمْ يَكْتُبْ] he did not write. Two steps: put [لَمْ] first, then make the end quiet. With “they”, drop the [ن]: [لَمْ يَكْتُبُوا]."
+  ],
+  "Future: لَنْ + manṣūb verb": [
+   "15-4",
+   "[لَنْ] means “will not”. It already has the future inside it, so take [سَـ] away. The verb ends in fatḥah: [سَأَذْهَبُ] I will go, [لَنْ أَذْهَبَ] I will not go."
+  ],
+  "“Do not!”: لَا of prohibition + majzūm verb": [
+   "15-5",
+   "To stop someone, take “you write”, [تَكْتُبُ], put [لَا] before it and make the end quiet: [لَا تَكْتُبْ] (do not write!). Only the last vowel separates two meanings: [لَا تَكْتُبُ] is “you do not write”, and [لَا تَكْتُبْ] is “do not write!”"
+  ],
+  "“Is not”: لَيْسَ": [
+   "15-6",
+   "[لَيْسَ] is for sentences with no verb. Put it in front, and the news word changes to fatḥah: [الْبَيْتُ كَبِيرٌ], [لَيْسَ الْبَيْتُ كَبِيرًا] (the house is not big). It changes for the person too: [لَسْتُ] I am not, [لَيْسَتْ] she is not."
+  ],
+  "The khabar with بِـ": [
+   "15-7",
+   "You may add [بِـ] to the news word after [لَيْسَ]. Then it takes kasrah, because [بِـ] is a preposition. [لَسْتُ مُعَلِّمًا] and [لَسْتُ بِمُعَلِّمٍ] both mean “I am not a teacher.” The second is a little stronger."
+  ],
+  "“There is no … at all”: لَا that negates the whole kind": [
+   "15-8",
+   "This [لَا] stands before a noun and closes the door completely: “none at all”. The noun has no [الـ] and only one fatḥah: [لَا شَكَّ] (no doubt at all), [لَا رَجُلَ فِي الْبَيْتِ] (there is no man in the house)."
+  ],
+  "“Not” and “un-” with a noun: غَيْر": [
+   "15-9",
+   "[غَيْر] turns a describing word around, like “un-” in “unclear”. [صَحِيحٌ] correct, [غَيْرُ صَحِيحٍ] incorrect. It is a noun and the first word of an iḍāfah, so the word after it takes kasrah."
+  ],
+  "Which one do I use?": [
+   "15-10",
+   "First ask: is there a verb? If not, use [لَيْسَ]. If yes, ask when. Now: [لَا]. Past: [مَا] or [لَمْ]. Future: [لَنْ]. If you are telling someone to stop: [لَا] with a quiet ending."
+  ],
+  "Three jobs for لَا": [
+   "15-11",
+   "One small word, three jobs. Look at what follows. Verb with ḍammah: “does not”, [لَا يَكْتُبُ]. Verb with sukūn: “do not!”, [لَا تَكْتُبْ]. Noun with one fatḥah: “there is no”, [لَا شَكَّ]."
+  ]
+ },
+ "16": {
+  "The idea of verb forms": [
+   "16-1",
+   "Think of the root as dough and the form as a mould. The same dough [ع ل م] gives [عَلِمَ] he knew, [عَلَّمَ] he taught, [تَعَلَّمَ] he learned. Each mould adds its own small meaning. Learn the mould once, and you can use it with many roots."
+  ],
+  "The Arabic names": [
+   "16-2",
+   "Only two names matter most. [مُجَرَّدٌ] means “bare”: just the root letters. [مَزِيدٌ فِيهِ] means “something was added”. If a teacher says one of these, ask yourself: did we add a letter or not?"
+  ],
+  "Form II: فَعَّلَ": [
+   "16-3",
+   "Press the middle letter: put a shaddah on it. [عَلِمَ] becomes [عَلَّمَ]. Present: [يُعَلِّمُ]. The name of the action: [تَعْلِيمٌ]. Say the three together as one line until they come by themselves."
+  ],
+  "What Form II means": [
+   "16-4",
+   "Usually it means “make someone do it”. [عَلِمَ] he knew, [عَلَّمَ] he made someone know: he taught. Sometimes it means doing it strongly or many times: [كَسَرَ] he broke, [كَسَّرَ] he smashed to pieces."
+  ],
+  "Words you already know": [
+   "16-5",
+   "You already use Form II. [مُعَلِّمٌ] is someone who teaches, from [عَلَّمَ]. Do you hear the doubled letter? The [مُـ] in front often means “the one who does it”."
+  ],
+  "Conjugating عَلَّمَ": [
+   "16-6",
+   "Good news: the tails are the old ones. [كَتَبْتُ] I wrote, [عَلَّمْتُ] I taught. [يَكْتُبُونَ] they write, [يُعَلِّمُونَ] they teach. Keep the shaddah in the middle and change only the ends."
+  ],
+  "Form IV: أَفْعَلَ": [
+   "16-7",
+   "Put a hamzah in front and make the first root letter quiet. [نَزَلَ] becomes [أَنْزَلَ]. Present: [يُنْزِلُ]. Action name: [إِنْزَالٌ]. Notice that the action name begins with “i”, not “a”."
+  ],
+  "What Form IV means": [
+   "16-8",
+   "It also means “make it happen”. [خَرَجَ] he went out, [أَخْرَجَ] he took something out. [جَلَسَ] he sat, [أَجْلَسَ] he seated someone. Now there is a second person or thing in the sentence, and it takes fatḥah."
+  ],
+  "Conjugating أَرْسَلَ": [
+   "16-9",
+   "The tails are the same again: [أَرْسَلْتُ] I sent, [أَرْسَلْنَا] we sent. In the present the front hamzah disappears: [يُرْسِلُ]. “I send” is [أُرْسِلُ]; that [أُ] is the “I” letter, not the old hamzah."
+  ],
+  "The present prefix takes ḍammah": [
+   "16-10",
+   "Count the letters in the past, with a shaddah as two. If there are exactly four, the present begins with “yu”: [عَلَّمَ، يُعَلِّمُ] and [أَرْسَلَ، يُرْسِلُ]. With three letters, or with five or six, it begins with “ya”: [كَتَبَ، يَكْتُبُ]."
+  ],
+  "Commands": [
+   "16-11",
+   "Form II: take [تُعَلِّمُ], remove [تُـ], make the end quiet: [عَلِّمْ] (teach!). No helping letter is needed, because the word already starts with a vowel. Form IV brings its hamzah back, with fatḥah: [أَرْسِلْ] (send!)."
+  ],
+  "Form II is not a “doubled” verb": [
+   "16-12",
+   "Both have a shaddah, but for different reasons. In [عَلَّمَ] we doubled the middle letter to change the meaning. In [مَدَّ] the root itself has two of the same letter, [م د د]. The first is a choice, the second is birth."
+  ],
+  "A quick test": [
+   "16-13",
+   "Look at what comes after the shaddah. In [عَلَّمَ] another letter follows, so it is Form II. In [مَدَّ] nothing follows, so it is a doubled root."
+  ],
+  "The other forms: III, V, VI, VII, VIII and X": [
+   "16-14",
+   "Do not try to swallow them all at once. For each form learn one model verb with three shapes: past, present and action name. When you meet a new verb, ask “Which model does it sound like?”"
+  ],
+  "Form III: فَاعَلَ": [
+   "16-15",
+   "Stretch the first letter with a long “aa”: [سَاعَدَ] he helped. Present [يُسَاعِدُ], action name [مُسَاعَدَةٌ]. The past has four letters, so the present begins with “yu”."
+  ],
+  "What Form III means": [
+   "16-16",
+   "There is another person in the action. [كَتَبَ] he wrote; [كَاتَبَ] he wrote to someone. That other person is the object, so no “to” or “with” is needed: [سَاعَدْتُ أَخِي] (I helped my brother)."
+  ],
+  "Form V: تَفَعَّلَ": [
+   "16-17",
+   "Take Form II and put [تَـ] before it: [عَلَّمَ], [تَعَلَّمَ]. Present: [يَتَعَلَّمُ], with “a” near the end, not “i”. Action name: [تَعَلُّمٌ]."
+  ],
+  "What Form V means": [
+   "16-18",
+   "Form II does it to someone else; Form V comes back to the person. [عَلَّمَ] he taught, [تَعَلَّمَ] he learned. Think of a teacher and a student in the same room: one gives, the other receives."
+  ],
+  "Form VI: تَفَاعَلَ": [
+   "16-19",
+   "Take Form III and put [تَـ] before it: [تَعَاوَنَ] he cooperated. Present [يَتَعَاوَنُ], action name [تَعَاوُنٌ]. Like Form V, it keeps “a” near the end in the present."
+  ],
+  "What Form VI means": [
+   "16-20",
+   "The meaning is “each other”. [قَابَلَ أَحْمَدُ خَالِدًا]: Ahmad met Khalid. [تَقَابَلَ أَحْمَدُ وَخَالِدٌ]: Ahmad and Khalid met each other. Now both are doers, so both take ḍammah."
+  ],
+  "Form VII: اِنْفَعَلَ": [
+   "16-21",
+   "Put [اِنْـ] in front: [كَسَرَ], [اِنْكَسَرَ] (it broke). Present [يَنْكَسِرُ], action name [اِنْكِسَارٌ]. The first alif is only a helper; it goes silent when you are already speaking."
+  ],
+  "What Form VII means": [
+   "16-22",
+   "It tells what happened to the thing and says nothing about who did it. [كَسَرَ الْوَلَدُ الْكُوبَ]: the boy broke the cup. [اِنْكَسَرَ الْكُوبُ]: the cup broke. The cup is now the doer, so it has ḍammah, and no object comes after it."
+  ],
+  "Form VIII: اِفْتَعَلَ": [
+   "16-23",
+   "The extra [ت] sits inside the root, after its first letter: [ج م ع] gives [اِجْتَمَعَ] (he met with others). Present [يَجْتَمِعُ], action name [اِجْتِمَاعٌ]. To find the root, take out the [ا] and the [ت]."
+  ],
+  "What Form VIII means": [
+   "16-24",
+   "Often the person does it with care or for himself. [سَمِعَ] he heard, without trying. [اِسْتَمَعَ] he listened, paying attention. Many of these verbs are best learned simply as words."
+  ],
+  "Form X: اِسْتَفْعَلَ": [
+   "16-25",
+   "Put [اِسْتَـ] in front: [عَمِلَ], [اِسْتَعْمَلَ] (he used). Present [يَسْتَعْمِلُ], action name [اِسْتِعْمَالٌ]. It is the longest form, but also the easiest to recognise, because you always hear “ist”."
+  ],
+  "What Form X means": [
+   "16-26",
+   "Often it means “to ask for it”. [أَذِنَ] he gave permission, [اِسْتَأْذَنَ] he asked permission. Sometimes it means “to find it so”: [حَسُنَ] it was good, [اِسْتَحْسَنَ] he found it good."
+  ],
+  "All the forms at a glance": [
+   "16-27",
+   "Use this table like a map, not like a list to memorise in one day. Pick one row, read it aloud across, and find a verb you know that fits it. One row a day is enough."
+  ],
+  "What each form adds to the root": [
+   "16-28",
+   "When you see a long verb, peel off the extra letters. In [اِسْتَعْمَلَ], take away [اِسْتَـ], and [ع م ل] is left. Now you know the root, and you can guess the meaning or find it in a dictionary."
+  ],
+  "Three quick rules": [
+   "16-29",
+   "Keep three sounds in your ear. Four letters in the past: “yu…i”, [يُعَلِّمُ]. Begins with [تَـ]: “ya…a”, [يَتَعَلَّمُ]. The other forms: “ya…i”, [يَجْتَمِعُ]. If you say one model of each, the rule comes by itself."
+  ],
+  "One root, many verbs": [
+   "16-30",
+   "Here you see one family. All of them come from [ق ط ع], and all have the idea of cutting. [قَطَعَ] he cut, [قَطَّعَ] he cut into pieces, [اِنْقَطَعَ] it was cut off. Look for “cutting” in each meaning, and the table becomes easy."
+  ]
+ },
+ "17": {
+  "إِنَّ and her sisters": [
+   "17-1",
+   "[إِنَّ] walks into a normal sentence and touches only the first noun, turning its ḍammah to fatḥah. [الْبَيْتُ كَبِيرٌ] becomes [إِنَّ الْبَيْتَ كَبِيرٌ]. The second word does not move. Her “sisters”, such as [لٰكِنَّ] (but) and [لَعَلَّ] (perhaps), do the same."
+  ],
+  "كَانَ and her sisters": [
+   "17-2",
+   "[كَانَ] (was) is the mirror of [إِنَّ]. It leaves the first noun alone and changes the second to fatḥah: [كَانَ الْبَيْتُ كَبِيرًا] (the house was big). Remember: inna changes the first, kāna changes the second."
+  ],
+  "Conjugating كَانَ": [
+   "17-3",
+   "[كَانَ] is hollow, like [قَالَ]. When the end becomes quiet, the long “aa” shrinks to “u”: [كُنْتُ] I was, [كُنْتَ] you were, [كُنَّا] we were. When there is room, it stays long: [كَانُوا] they were."
+  ],
+  "“Was doing” and “used to do”": [
+   "17-4",
+   "Put [كَانَ] before a present verb to speak of a habit or a long action in the past. [يَكْتُبُ] he writes; [كَانَ يَكْتُبُ] he was writing, or he used to write. Both words must match the person: [كُنْتُ أَذْهَبُ] (I used to go)."
+  ],
+  "Relative pronouns: who, which, that": [
+   "17-5",
+   "[الَّذِي] is “who” or “which”. It joins a small sentence to a noun: [الطَّالِبُ الَّذِي نَجَحَ] (the student who passed). Match the noun before it: [الَّذِي] for he, [الَّتِي] for she, [الَّذِينَ] for many men. Use it only after a noun we know, such as one with [الـ]."
+  ],
+  "The returning pronoun": [
+   "17-6",
+   "The small sentence must point back to the noun. English says “the book which I read”. Arabic says “the book which I read it”: [الْكِتَابُ الَّذِي قَرَأْتُهُ]. That little [ـهُ] is the thread tying the two parts together."
+  ],
+  "مَنْ and مَا as relatives": [
+   "17-7",
+   "Here [مَنْ] and [مَا] are not asking anything. [مَنْ] means “the one who” and is for people. [مَا] means “what, that which” and is for things. [فَهِمْتُ مَا قُلْتَ] (I understood what you said)."
+  ],
+  "Conditional sentences: if": [
+   "17-8",
+   "Every “if” sentence has two halves: the condition, and what follows from it. Choose the “if” by how likely it is. Maybe: [إِنْ]. Expected: [إِذَا]. It did not happen: [لَوْ]."
+  ],
+  "إِنْ: if (it may or may not happen)": [
+   "17-9",
+   "[إِنْ] makes both verbs quiet at the end: [إِنْ تَدْرُسْ تَنْجَحْ] (if you study, you will succeed). Two verbs, two sukūns. With “you all”, drop the [ن] in both: [إِنْ تَدْرُسُوا تَنْجَحُوا]."
+  ],
+  "إِذَا: when, if (expected to happen)": [
+   "17-10",
+   "[إِذَا] is like “when”: you expect it to happen. Use past verbs, but understand them as now or later: [إِذَا دَرَسْتَ نَجَحْتَ] (when you study, you succeed). No sukūn rule here, so it is easier than [إِنْ]."
+  ],
+  "لَوْ: if (but it did not happen)": [
+   "17-11",
+   "[لَوْ] speaks of something that did not happen. [لَوْ دَرَسْتَ لَنَجَحْتَ]: “If you had studied, you would have passed”, but you did not. Both verbs are past, and the second often begins with [لَـ]."
+  ],
+  "مَنْ: whoever": [
+   "17-12",
+   "Here [مَنْ] means “whoever”, and it works like [إِنْ]: both verbs become quiet. [مَنْ يَدْرُسْ يَنْجَحْ] (whoever studies succeeds). It is not one known person; it is anyone who does it."
+  ],
+  "When the answer begins with فَـ": [
+   "17-13",
+   "Sometimes the second half is a command, or a sentence without a verb. Then it needs a small hook to join it: [فَـ], “then”. [إِذَا دَخَلْتَ الْمَسْجِدَ فَاجْلِسْ] (when you enter the mosque, sit down)."
+  ]
+ },
+ "18": {
+  "How to read a text": [
+   "18-1",
+   "Do not open the dictionary first. Read the whole text aloud once. Then find the verbs, then look at the last vowels: ḍammah for who did it, fatḥah for what it was done to. After that, only a few words are left to look up."
+  ],
+  "Guess first": [
+   "18-2",
+   "You can understand a sentence without knowing every word. In [أَشْرَبُ الْحَلِيبَ] the [أَ] tells you “I”, and the fatḥah tells you that the second word is what I do it to. Guess first, then check. You will remember the word better."
+  ],
+  "Text 1: My family": [
+   "18-3",
+   "Ahmad tells us his name, that he is a student, and who is in his family. His father is a teacher and his mother is a doctor. Every sentence is short: a person, then one fact about the person. After reading, say it again about your own family."
+  ],
+  "Grammar to spot": [
+   "18-4",
+   "These notes point at things you have already learned. Do not study them as new rules. Go back to the text, put your finger on each example, and say why its ending is like that. If one is not clear, open the lesson it names."
+  ],
+  "Text 2: My house": [
+   "18-5",
+   "Someone walks us through a house: where it is, how it looks, what is in the room, and what is in front of it. Read it with a pencil and draw what you read. If your picture is right, you have understood."
+  ],
+  "Text 3: My day": [
+   "18-6",
+   "Fātimah tells us her day from morning to night. Nearly every verb begins with [أَ], “I”. Follow the time words: [فِي الصَّبَاحِ] in the morning, [بَعْدَ الظُّهْرِ] after noon. They divide the day for you."
+  ],
+  "Text 4: Umar at the market": [
+   "18-7",
+   "Umar goes to the market, pays, and comes home, but he has left his shopping behind. The verbs are in the past, one after another, like steps: [ذَهَبَ] he went, [دَخَلَ] he entered, [خَرَجَ] he went out. Follow the verbs and you follow the story."
+  ],
+  "Text 5: At the match": [
+   "18-8",
+   "A day at the match, told with the bigger grammar. Look for three helpers: [كَانَ] was, [لَمْ] did not, and [الَّذِي] who. When you find one, stop and look at the ending of the word after it. That is what this text is training."
+  ]
+ },
+ "19": {
+  "Before you write: spelling tips": [
+   "19-1",
+   "Write the body of the word first, without lifting your pen where the letters join. Then add the dots, and last the vowels. Six letters refuse to hold the next letter’s hand: [ا د ذ ر ز و]. After them, start again."
+  ],
+  "1. Hamzah": [
+   "19-2",
+   "The hamzah needs a chair. In the middle of a word, two vowels compete: its own, and the one before it. The strongest wins: kasrah first, then ḍammah, then fatḥah. Kasrah gives [ئ], ḍammah gives [ؤ], fatḥah gives [أ]. So [سُؤَالٌ]: ḍammah beats fatḥah, and the chair is [و]."
+  ],
+  "2. Tā’ marbūṭah (ة) or hā’ (ه)?": [
+   "19-3",
+   "Not sure whether it is [ة] or [ه]? Say the word with its ending. If you hear “t”, write the two dots: [مَدْرَسَةٌ] madrasatun. If you hear “h”, no dots: [وَجْهٌ] wajhun."
+  ],
+  "3. Alif maqṣūrah (ى) or yā’ (ي)?": [
+   "19-4",
+   "No dots means a long “aa”: [عَلَى] (on). Two dots mean “ee” or “y”: [فِي] (in). Look at the vowel before it too: fatḥah goes with [ى], and kasrah goes with [ي]."
+  ],
+  "The alif of tanwīn": [
+   "19-5",
+   "When a word ends in “-an”, add an alif for the tanwīn to rest on: [كِتَابًا]. Do not add it after [ة], [مَدْرَسَةً], or after a hamzah that already has an alif before it, [مَاءً]."
+  ],
+  "Stage 1: Endings": [
+   "19-6",
+   "Ask two questions for each gap. Is it “a” or “the”? That tells you tanwīn or [الـ]. What is its job? That tells you the vowel. In “I read the book”, it is “the” and it is the object: [الْكِتَابَ]."
+  ],
+  "Stage 2: Noun and adjective": [
+   "19-7",
+   "Write the noun first and do not touch it again. Then change only the adjective until all four match: he or she, how many, the ending, and [الـ]. Example: [سَيَّارَةٌ] is feminine, so [جَدِيدٌ] becomes [جَدِيدَةٌ]."
+  ],
+  "Stage 3: Iḍāfah": [
+   "19-8",
+   "Turn the English around first. “The teacher’s book” is “book of the teacher”. Now take everything off “book”, and give “teacher” a kasrah: [كِتَابُ الْمُعَلِّمِ]."
+  ],
+  "Stage 4: Word order": [
+   "19-9",
+   "Look for a verb. If there is one, put it first, then the word with ḍammah, then the word with fatḥah: [كَتَبَ الْوَلَدُ الدَّرْسَ]. If there is no verb, begin with the word that has [الـ]. A preposition always sits just before its noun."
+  ],
+  "Stage 5: Translate into Arabic": [
+   "19-10",
+   "Do not translate word by word. First throw away “is”, “am”, “are” and “a”; Arabic has no words for them here. Then decide whether the sentence has a verb. Write the main words, and put the endings on last."
+  ],
+  "Stage 6: Change the sentence": [
+   "19-11",
+   "When you change one word, its friends change too. Make the noun feminine, and then check “this”, the verb and the adjective: [هٰذَا طَالِبٌ مُجْتَهِدٌ] becomes [هٰذِهِ طَالِبَةٌ مُجْتَهِدَةٌ]. Go through the sentence word by word and ask, “Does this one belong to it?”"
+  ],
+  "Stage 7: A paragraph about yourself": [
+   "19-12",
+   "Take the five sentence starts and fill in your own life. Keep it small and true: [اِسْمِي يُوسُفُ. أَنَا مِنَ الْهِنْدِ. أَنَا طَالِبٌ.] A short paragraph without mistakes is better than a long one with many."
+  ],
+  "Ready for more?": [
+   "19-13",
+   "Borrow a good text and make it yours. Copy the shape of “My day”, and change the verbs, the times and the people. This is not cheating. It is how writers learn."
+  ],
+  "Check your own writing": [
+   "19-14",
+   "Do not hunt for every mistake at once. Read your work once for the vowels, once for [الـ] and tanwīn, once for matching words. Each time look for only one thing. You will find much more."
+  ]
+ }
+}

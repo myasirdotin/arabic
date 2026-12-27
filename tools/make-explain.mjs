@@ -10,6 +10,8 @@ const norm = s => s.replace(/<[^>]+>/g, '').replace(/&amp;/g, '&').replace(/&nbs
 const bare = s => s.toLowerCase().replace(/[\u064B-\u0652\u0670]/g, '');
 // Searches seen to find several Shorts: only these use YouTube's Shorts-only filter, so no button opens an empty page.
 const SHORTS = new Set(readFileSync(new URL('shorts-ok.list', dir), 'utf8').split(/\r?\n/).filter(Boolean));
+// Recorded English explanations (audio/x). One is used only while its text is still the text that was recorded.
+const CLIPS = JSON.parse(readFileSync(new URL('tools/voice/explain-clips.json', root), 'utf8'));
 const all = {}, bad = [];
 for (const f of readdirSync(dir).filter(f => f.endsWith('.txt')).sort()) {
   let n = 0, cur;
@@ -31,6 +33,8 @@ for (const f of readdirSync(root).filter(f => /^(0[1-9]|1\d)_.*\.html$/.test(f))
     hit.used++;
     for (const l of ['en', 'ur', 'ar', 'q']) if (!hit[l]) bad.push(`${n}: "${hit.k}" has no ${l}`);
     res[t] = { q: hit.q, s: SHORTS.has(hit.q) ? 1 : 0, en: hit.en, ur: hit.ur, ar: hit.ar };
+    const c = (CLIPS[n] || {})[t];
+    if (c && c[1] === hit.en) res[t].v = c[0]; else console.log(`${n}: "${t}" has no recording of its English text`);
   }
   all[n].forEach(x => { if (!x.used) bad.push(`${n}: "${x.k}" matches no heading`); if (x.used > 1) console.log(`${n}: "${x.k}" used ${x.used} times`); });
   writeFileSync(new URL(n + '.json', out), JSON.stringify(res));
