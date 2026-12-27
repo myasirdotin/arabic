@@ -39,6 +39,24 @@
     return e;
   }
 
+  // Says the grammar words on the buttons, one after another. A recording is used if there is one, then the device's
+  // Arabic voice, then an English voice with a close spelling, so a tap is never silent.
+  var CLOSE = { 'Mufrad': 'moof-rad', 'Muthannā': 'moo-than-naa', 'Jam‘': 'jamm', 'Marfū‘': 'mar-foo', 'Manṣūb': 'man-soob', 'Majrūr': 'maj-roor', 'Manṣūb or majrūr': 'man-soob, or, maj-roor',
+    'Mudhakkar': 'moo-thak-kar', 'Mu’annath': 'moo-an-nath', 'Ma‘rifah': 'mah-ree-fah', 'Nakirah': 'nah-kee-rah' };
+  function sayTerms(list) {
+    var map = window.ArabicWordAudio || {}, parts = list.map(function (o) { return o[1]; }).join(' / '), synth = window.speechSynthesis;
+    if (parts.split(' / ').every(function (x) { return map[x]; })) return say(parts);
+    if (!synth) return;
+    var voices = synth.getVoices();
+    function pick(l) { return voices.filter(function (v) { return v.lang.toLowerCase().indexOf(l) === 0; })[0]; }
+    var arabic = pick('ar'), useAr = arabic || !voices.length, v = useAr ? arabic : pick('en');   // some phones list no voices but still speak
+    synth.cancel();
+    list.forEach(function (o) {
+      var u = new SpeechSynthesisUtterance(useAr ? o[1].replace(' / ', ' أَوْ ') : CLOSE[o[0]]);
+      if (v) u.voice = v; u.lang = v ? v.lang : useAr ? 'ar-SA' : 'en-GB'; u.rate = 0.8; synth.speak(u);
+    });
+  }
+
   var STATUS = [['Marfū‘', 'مَرْفُوع'], ['Manṣūb', 'مَنْصُوب'], ['Majrūr', 'مَجْرُور'], ['Manṣūb or majrūr', 'مَنْصُوب / مَجْرُور']];
   function questions(w) {
     var n = w[2], v = w[3], al = /^ال/.test(w[0]), nun = n === 2 || n === 'm';
@@ -68,11 +86,11 @@
       var grid = el('div', 'verb-opts noun-opts'), fb = el('div', 'verb-fb'), over = false; fb.setAttribute('aria-live', 'polite');
       opts.forEach(function (o, i) {
         var b = btn('verb-opt', null, function () {
-          if (over) { if (sound) say(o); return; }
+          if (over) { if (sound) say(o); else sayTerms([o]); return; }
           over = true; var ok = i === right;
           [].forEach.call(grid.children, function (x, k) { x.classList.toggle('correct', k === right); x.classList.toggle('wrong', k === i && !ok); });
-          fb.appendChild(el('b', null, ok ? 'Correct.' : 'Not quite.')); if (why) fb.appendChild(mixed('p', null, why));
-          if (sound) auto(opts[right]);
+          fb.appendChild(el('b', null, ok ? 'Correct.' : sound ? 'Not quite.' : 'Not quite. It is ' + opts[right][0] + '.')); if (why) fb.appendChild(mixed('p', null, why));
+          if (sound) auto(opts[right]); else sayTerms(ok ? [o] : [o, opts[right]]);
           var nx = btn('btn primary wide', next, function () { done(ok); }); fb.appendChild(nx); nx.focus({ preventScroll: true });
           if (nx.getBoundingClientRect().bottom > innerHeight - 70) nx.scrollIntoView({ block: 'center', behavior: 'smooth' });
         });
@@ -108,6 +126,7 @@
           var h = el('div', 'verb-q'), b = btn('noun-word', null, function () { say(w[0]); }); b.setAttribute('aria-label', 'Hear ' + w[0]);
           b.appendChild(ar(w[0])); b.appendChild(el('span', 'ic i-sound')); h.appendChild(b); h.appendChild(el('p', null, w[1])); c.appendChild(h);
           var want = el('div', 'verb-want'); want.appendChild(el('b', null, q.q)); c.appendChild(want);
+          c.appendChild(el('p', 'small-note noun-tip', 'Tap an answer to hear its name. After you answer, tap any of them to hear it again.'));
           choices(c, q.o, q.a, function (x, o) { x.appendChild(el('b', null, o[0])); x.appendChild(ar(o[1])); }, q.why, k < todo.length - 1 ? 'Next question' : 'Next', function (ok) {
             if (!ok) wrong.push(todo[k]);
             window.scrollTo(0, 0);
