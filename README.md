@@ -13,6 +13,7 @@ Live site: https://khadeejahlearnsarabic.vercel.app
 | `index.html` | Home page and lesson catalogue |
 | `contents.html` | All lessons, with search and level filter |
 | `01_noun.html` … `20_review_test.html` | The lessons |
+| `noun-cheat-sheet.html` | The noun (lessons 1 to 5) in one place, opened from the end of lesson 5 and from the lesson lists; prints to paper or PDF. Listed as `extra` on its part in `PARTS` (`js/site.js`) |
 | `assess.html` | Placement test that sets the starting lesson |
 | `listen.html` | Recorded conversations with questions (audio in `audio/`) |
 | `js/gloss.js` | Tap an Arabic question to split it into words; tap a word for its meaning and to add it to the vocabulary game |

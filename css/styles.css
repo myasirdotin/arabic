@@ -1851,3 +1851,19 @@ html:not([data-theme="dark"]) .chip.advanced, html:not([data-theme="dark"]) .w.o
 .peek.on > span:last-child { display: inline; }
 @media (max-width: 720px) { .tcards:has(.peek) .tc-more { display: grid; grid-template-columns: 1fr 1fr; gap: 8px 10px; } .tcards .peek { width: 100%; margin-top: 3px; } }
 @media print { .peek-bar, .peek .ic { display: none; } .peek { border: 0; padding: 0; } .peek > span:last-child { display: inline; } }
+
+/* ---------- Cheat sheet (noun-cheat-sheet.html) ---------- */
+.cheat { max-width: 860px; padding-top: 36px; }
+.cheat h2 { margin-top: 1.7em; }
+.cheat .cheat-tools { margin: 14px 0 0; }
+.cheat .pager { margin-top: 34px; }
+.num .ic { font-size: 1rem; }
+@media (max-width: 720px) { .cheat { padding-top: 14px; } }
+@media print {
+  .cheat { max-width: none; padding: 0; font-size: 10.5pt; line-height: 1.45; }
+  .cheat .cheat-tools { display: none; }
+  .cheat h2 { margin: 1em 0 .4em; break-after: avoid; }
+  .cheat h3 { margin: .8em 0 .3em; break-after: avoid; }
+  .cheat th, .cheat td { padding: 4px 8px; }
+  .cheat .table-wrap { margin: .6em 0; }
+}
