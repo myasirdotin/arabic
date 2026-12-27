@@ -25,7 +25,8 @@
     { n: 20, file: '20_review_test.html',        title: 'Final Review Test',        ar: 'المُرَاجَعَة',             level: 'practice',     desc: 'Check everything you have learned.' }
   ];
   var PARTS = [
-    { name: 'Part 1 · The Noun',           blurb: 'Start here. The five ideas behind every Arabic noun.',     from: 1,  to: 5 },
+    { name: 'Part 1 · The Noun',           blurb: 'Start here. The five ideas behind every Arabic noun.',     from: 1,  to: 5,
+      extra: { file: 'noun-cheat-sheet.html', title: 'Noun cheat sheet', ar: 'خُلَاصَة الاِسْم', desc: 'Lessons 1 to 5 in one place: the names, the signs and an example of each.' } },
     { name: 'Part 2 · Phrases and Verbs',  blurb: 'Put nouns together, then meet the verb.',                  from: 6,  to: 10 },
     { name: 'Part 3 · Going Deeper',       blurb: 'Verb patterns and full sentences.',                        from: 11, to: 17 },
     { name: 'Part 4 · Practice',           blurb: 'Read, write and test yourself.',                           from: 18, to: 20 }
@@ -78,6 +79,12 @@
   }
   // Line icons (drawn in css/styles.css, coloured like the text around them).
   function ic(name) { return '<span class="ic i-' + name + '" aria-hidden="true"></span>'; }
+  // The sheet that closes a part of the course (PARTS[].extra), as a row under that part's lessons.
+  function extraRow(x) {
+    return '<a class="row" href="' + x.file + '"><span class="num">' + ic('rules') + '</span>' +
+      '<span class="row-main"><b>' + x.title + '</b><small>' + x.desc + '</small></span>' +
+      '<span class="row-ar ar" lang="ar" dir="rtl">' + x.ar + '</span></a>';
+  }
   function doneCount() {
     return LESSONS.filter(function (l) { return state.done[l.n]; }).length;
   }
@@ -146,7 +153,7 @@
     if (focus) document.body.classList.add('focus');
     var page = location.pathname.split('/').pop() || 'index.html';
     function link(href, label, icon) {
-      var cur = (page === href || (href === 'contents.html' && /^\d\d_/.test(page)) || (href === 'stories.html' && /^story-\d/.test(page)) || (href === 'practise.html' && /^(listen|speak|phrasebook|assess|verbs)\.html$/.test(page))) ? ' aria-current="page"' : '';
+      var cur = (page === href || (href === 'contents.html' && /^(\d\d_|noun-cheat)/.test(page)) || (href === 'stories.html' && /^story-\d/.test(page)) || (href === 'practise.html' && /^(listen|speak|phrasebook|assess|verbs)\.html$/.test(page))) ? ' aria-current="page"' : '';
       return '<a href="' + href + '"' + cur + '>' + ic(icon) + '<span class="label">' + label + '</span></a>';
     }
     var bar = el('header', { class: 'topbar' },
@@ -191,6 +198,7 @@
         html += '<a href="' + l.file + '" data-n="' + l.n + '"' + (l.n === current ? ' aria-current="page"' : '') + '>' +
           '<span class="num">' + l.n + '</span><span>' + l.title + '</span></a>';
       });
+      if (p.extra) html += '<a href="' + p.extra.file + '"><span class="num">' + ic('rules') + '</span><span>' + p.extra.title + '</span></a>';
     });
     return el('aside', { class: 'sidebar', 'aria-label': 'Lessons' }, html);
   }
@@ -210,7 +218,11 @@
     var lesson = LESSONS[n - 1];
     var main = document.querySelector('main.lesson');
     if (!lesson || !main) return;
-    var prev = LESSONS[n - 2], next = LESSONS[n];
+    var prev = LESSONS[n - 2], next = LESSONS[n], sheet = null;
+    PARTS.forEach(function (p) {                             // a part's closing sheet sits between its last lesson and the next part
+      if (!p.extra) return;
+      if (p.to === n) next = sheet = p.extra; else if (p.to === n - 1) prev = p.extra;
+    });
 
     buildTopbar(n, true);
     var shell = el('div', { class: 'shell' });
@@ -233,6 +245,7 @@
       '<h2>You reached the end</h2>' +
       '<p>Mark the lesson, so your progress is saved on this device.</p>' +
       '<div class="lesson-actions"><button type="button" class="btn mark-btn"></button></div>' +
+      (sheet ? '<h3>' + sheet.title + '</h3><p>' + sheet.desc + '</p><div class="lesson-actions"><a class="btn" href="' + sheet.file + '">' + ic('rules') + 'Open the cheat sheet</a></div>' : '') +
       '<h3>Now say it aloud</h3>' +
       '<p>Reading is half the lesson. Go back over the examples and read each one aloud twice, then cover the Arabic and try to say it from the English alone.</p>' +
       '<div class="lesson-actions"><a class="btn" href="speak.html">' + ic('mic') + 'Speaking</a><a class="btn" href="listen.html">' + ic('listen') + 'Listening</a></div>' +
@@ -1601,7 +1614,7 @@
           '<span class="row-main"><b>' + l.title + '</b><small>' + l.desc + '</small></span>' +
           (tag ? '<span class="chip' + (tag === 'Next' ? ' beginner' : '') + '">' + tag + '</span>' : '') +
           '<span class="row-ar ar" lang="ar" dir="rtl">' + l.ar + '</span></a>';
-      }).join('');
+      }).join('') + (p.extra ? extraRow(p.extra) : '');
       paintProgress();
     }
     tabs.addEventListener('click', function (e) {
@@ -1639,15 +1652,17 @@
         return (level === 'all' || l.level === level) &&
           (!q || (l.title + ' ' + l.desc + ' ' + l.ar + ' lesson ' + l.n).toLowerCase().indexOf(q) > -1);
       });
-      host.innerHTML = list.length ? PARTS.map(function (p) {
+      var out = PARTS.map(function (p) {
         var all = LESSONS.filter(function (l) { return l.n >= p.from && l.n <= p.to; });
         var mine = list.filter(function (l) { return l.n >= p.from && l.n <= p.to; });
-        if (!mine.length) return '';
+        var x = p.extra && (level === 'all' || level === all[0].level) && (!q || (p.extra.title + ' ' + p.extra.desc + ' ' + p.extra.ar).toLowerCase().indexOf(q) > -1) ? extraRow(p.extra) : '';
+        if (!mine.length && !x) return '';
         var dn = all.filter(function (l) { return state.done[l.n]; }).length, name = p.name.split(' · ');
         return '<section class="part"><div class="part-head"><h2><small>' + name[0] + '</small>' + name[1] + '</h2>' +
           '<span class="part-count' + (dn === all.length ? ' full' : '') + '">' + dn + ' / ' + all.length + '</span></div>' +
-          '<div class="rows">' + mine.map(rowHTML).join('') + '</div></section>';
-      }).join('') : '<p class="empty">No lessons match. Try a different word.</p>';
+          '<div class="rows">' + mine.map(rowHTML).join('') + x + '</div></section>';
+      }).join('');
+      host.innerHTML = out || '<p class="empty">No lessons match. Try a different word.</p>';
       paintProgress();
     }
     input.addEventListener('input', render);
@@ -1718,6 +1733,7 @@
     else if (body.dataset.page === 'home') initHome();
     else if (body.dataset.page === 'contents') initContents();
     else if (body.dataset.page) buildTopbar(0, false);
+    if (body.dataset.page === 'cheat') document.querySelector('.print-btn').addEventListener('click', function () { window.print(); });
 
     wrapTables(document);
     tableCards(document);
