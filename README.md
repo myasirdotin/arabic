@@ -14,7 +14,7 @@ Live site: https://khadeejahlearnsarabic.vercel.app
 | `contents.html` | All lessons, with search and level filter |
 | `01_noun.html` … `20_review_test.html` | The lessons |
 | `noun-cheat-sheet.html` | The noun (lessons 1 to 5) in one place, opened from the end of lesson 5 and from the lesson lists; prints to paper or PDF. Listed as `extra` on its part in `PARTS` (`js/site.js`) |
-| `noun-story.html` | A short story that practises the four noun properties together, after the cheat sheet. Listed as `story` on its part in `PARTS` (`js/site.js`) |
+| `noun-story.html` | A short story that practises the four noun properties together, after the cheat sheet. It opens with an animated cartoon drawn in `js/noun-cartoon.js`. Listed as `story` on its part in `PARTS` (`js/site.js`) |
 | `verbs.html` | Verb page: a beginner game that matches verb and pronoun with hints, then practice and a test (`js/verbs.js`) |
 | `js/explain-voice.js` | Reads the explanation of a wrong answer aloud in the games (English and Arabic, on the device) |
 | `noun-game.html` | Tap game for the four noun properties and the pronouns (`js/noun-game.js`); missed words come back until they are right |

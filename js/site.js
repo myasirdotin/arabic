@@ -151,6 +151,25 @@
     var t = { listen: 'Listen', speak: 'Speak', assess: 'Level test' }[d.page];
     return t ? ['practise.html', t, 'Practise'] : null;
   }
+  // Where the back arrow leads on every other page (none on the home page).
+  function backTo(page) {
+    var up = { 'noun-story.html': ['stories.html', 'Stories'], 'noun-cheat-sheet.html': ['contents.html', 'Lessons'], 'verbs.html': ['practise.html', 'Practise'], 'noun-game.html': ['practise.html', 'Practise'], 'phrasebook.html': ['practise.html', 'Practise'] };
+    return up[page] || (page === 'index.html' || !page ? null : ['index.html', 'Home']);
+  }
+  // Every page of the site, for the menu button at the top.
+  var MENU = [['Learn', [['index.html', 'Home', 'home'], ['contents.html', 'Lessons', 'lessons'], ['noun-cheat-sheet.html', 'Noun cheat sheet', 'rules'], ['stories.html', 'Stories', 'stories'], ['noun-story.html', 'Noun story and cartoon', 'stories']]],
+    ['Games and practice', [['practise.html', 'All practice', 'practise'], ['noun-game.html', 'Noun and pronoun game', 'grid'], ['verbs.html', 'Verb game', 'keys'], ['verbs.html#test', 'Verb test', 'practise'], ['vocab.html', 'Words', 'words'], ['listen.html', 'Listen', 'listen'], ['speak.html', 'Speak', 'mic'], ['phrasebook.html', 'Phrasebook', 'case'], ['assess.html', 'Level test', 'compass'], ['20_review_test.html', 'Final test', 'flag']]]];
+  function siteMenu(bar, page) {
+    var b = bar.querySelector('.site-menu-btn'), box = el('nav', { class: 'site-menu', 'aria-label': 'All pages', id: 'site-menu' }, MENU.map(function (m) {
+      return '<h4>' + m[0] + '</h4>' + m[1].map(function (x) { return '<a href="' + x[0] + '"' + (x[0] === page ? ' aria-current="page"' : '') + '>' + ic(x[2]) + '<span>' + x[1] + '</span></a>'; }).join('');
+    }).join(''));
+    box.hidden = true; bar.after(box);
+    function open(on) { box.hidden = !on; b.setAttribute('aria-expanded', String(on)); }
+    b.addEventListener('click', function (e) { e.stopPropagation(); open(box.hidden); });
+    box.addEventListener('click', function (e) { if (e.target.closest('a')) open(false); });
+    document.addEventListener('click', function (e) { if (!box.hidden && !box.contains(e.target)) open(false); });
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !box.hidden) { open(false); b.focus(); } });
+  }
   function buildTopbar(current, hasSidebar) {
     var focus = focusOn();
     if (focus) document.body.classList.add('focus');
@@ -159,9 +178,11 @@
       var cur = (page === href || (href === 'contents.html' && /^(\d\d_|noun-cheat|noun-story)/.test(page)) || (href === 'stories.html' && /^story-\d/.test(page)) || (href === 'practise.html' && /^(listen|speak|phrasebook|assess|verbs|noun-game)\.html$/.test(page))) ? ' aria-current="page"' : '';
       return '<a href="' + href + '"' + cur + '>' + ic(icon) + '<span class="label">' + label + '</span></a>';
     }
+    var up = focus ? null : backTo(page);
     var bar = el('header', { class: 'topbar' },
-      (hasSidebar ? '<button class="icon-btn menu-btn" type="button" aria-label="Open lesson list">' + ic('menu') + '</button>' : '') +
+      (hasSidebar ? '<button class="icon-btn menu-btn" type="button" aria-label="Open lesson list">' + ic('lessons') + '</button>' : '') +
       (focus ? '<a class="back-btn" href="' + focus[0] + '" aria-label="Back to ' + focus[2] + '">' + ic('back') + '</a><span class="bar-title">' + focus[1] + '</span>' : '') +
+      (up ? '<a class="back-btn on" href="' + up[0] + '" aria-label="Back to ' + up[1] + '" title="Back to ' + up[1] + '">' + ic('back') + '</a>' : '') +
       '<a class="brand" href="index.html"><img class="brand-mark" src="icons/logo-96.png" width="40" height="40" alt=""><span class="brand-name">Arabic Lessons</span></a>' +
       '<nav aria-label="Main">' +
         link('index.html', 'Home', 'home') +
@@ -171,10 +192,12 @@
         link('practise.html', 'Practise', 'practise') +
         '<button class="icon-btn look-btn" type="button" aria-label="Arabic text size and lettering" aria-expanded="false">' + ic('settings') + '</button>' +
         '<button class="icon-btn theme-btn" type="button" aria-label="Switch between light and dark theme"></button>' +
+        '<button class="icon-btn site-menu-btn" type="button" aria-label="Menu: all pages" aria-expanded="false" aria-controls="site-menu">' + ic('menu') + '</button>' +
       '</nav>');
     document.body.prepend(bar);
     var look = el('div', { class: 'tools-panel look-panel' }, lookHTML('top'));
     look.hidden = true; bar.after(look); wireLook(look);
+    siteMenu(bar, page);
     var lb = bar.querySelector('.look-btn');
     // On a story page the story's own options join this panel, so there is one gear, not two.
     lb.addEventListener('click', function (e) { var p = lookPanelRef || look; e.stopPropagation(); p.hidden = !p.hidden; lb.setAttribute('aria-expanded', String(!p.hidden)); paintLook(); });

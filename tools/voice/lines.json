@@ -1,0 +1,1022 @@
+[
+ {
+  "id": "noun-a",
+  "text": "You chose مُثَنَّى. That means exactly two.",
+  "group": 1,
+  "place": 1
+ },
+ {
+  "id": "noun-b",
+  "text": "Here is the correct way. There is one, and no ending for two or many. So it is مُفْرَد.",
+  "group": 1,
+  "place": 2
+ },
+ {
+  "id": "noun-a-2",
+  "text": "You chose جَمْع. That means three or more.",
+  "group": 1,
+  "place": 3
+ },
+ {
+  "id": "noun-a-3",
+  "text": "You chose مَنْصُوب. That needs فَتْحَة at the end.",
+  "group": 1,
+  "place": 4
+ },
+ {
+  "id": "noun-b-4",
+  "text": "Here is the correct way. Look at the last vowel. It is ضَمَّة. So it is مَرْفُوع.",
+  "group": 1,
+  "place": 5
+ },
+ {
+  "id": "noun-a-5",
+  "text": "You chose مَجْرُور. That needs كَسْرَة at the end.",
+  "group": 1,
+  "place": 6
+ },
+ {
+  "id": "noun-a-6",
+  "text": "You chose مَنْصُوب or مَجْرُور. A word for one has a different ending for each of these, so it cannot be both.",
+  "group": 1,
+  "place": 7
+ },
+ {
+  "id": "noun-a-7",
+  "text": "You chose مُؤَنَّث. That means feminine, and there is no feminine sign here.",
+  "group": 1,
+  "place": 8
+ },
+ {
+  "id": "noun-b-8",
+  "text": "Here is the correct way. It has no feminine sign. So it is مُذَكَّر.",
+  "group": 1,
+  "place": 9
+ },
+ {
+  "id": "noun-a-9",
+  "text": "You chose مَعْرِفَة. That means definite, like “the” in English, and it would need أَلْ at the front.",
+  "group": 1,
+  "place": 10
+ },
+ {
+  "id": "noun-b-10",
+  "text": "Here is the correct way. It has no أَلْ at the front. So it is نَكِرَة.",
+  "group": 1,
+  "place": 11
+ },
+ {
+  "id": "noun-a-11",
+  "text": "You chose نَكِرَة. That means indefinite, like “a” in English.",
+  "group": 1,
+  "place": 12
+ },
+ {
+  "id": "noun-b-12",
+  "text": "Here is the correct way. It has أَلْ at the front. So it is مَعْرِفَة.",
+  "group": 1,
+  "place": 13
+ },
+ {
+  "id": "noun-a-13",
+  "text": "You chose مَرْفُوع. That needs ضَمَّة at the end.",
+  "group": 1,
+  "place": 14
+ },
+ {
+  "id": "noun-b-14",
+  "text": "Here is the correct way. Look at the last vowel. It is فَتْحَة. So it is مَنْصُوب.",
+  "group": 1,
+  "place": 15
+ },
+ {
+  "id": "noun-b-15",
+  "text": "Here is the correct way. Look at the last vowel. It is كَسْرَة. So it is مَجْرُور.",
+  "group": 1,
+  "place": 16
+ },
+ {
+  "id": "noun-a-16",
+  "text": "You chose مُذَكَّر. That means masculine.",
+  "group": 1,
+  "place": 17
+ },
+ {
+  "id": "noun-b-17",
+  "text": "Here is the correct way. It ends in تَاءْ مَرْبُوطَة. So it is مُؤَنَّث.",
+  "group": 1,
+  "place": 18
+ },
+ {
+  "id": "noun-b-18",
+  "text": "Here is the correct way. It has no sign, but a girl is female. So it is مُؤَنَّث.",
+  "group": 1,
+  "place": 19
+ },
+ {
+  "id": "noun-a-19",
+  "text": "You chose مُفْرَد. That means one.",
+  "group": 1,
+  "place": 20
+ },
+ {
+  "id": "noun-b-20",
+  "text": "Here is the correct way. It ends in آنِ, so there are two. So it is مُثَنَّى.",
+  "group": 1,
+  "place": 21
+ },
+ {
+  "id": "noun-a-21",
+  "text": "You chose مَنْصُوب. That needs يَاءْ before the نُونْ.",
+  "group": 1,
+  "place": 22
+ },
+ {
+  "id": "noun-b-22",
+  "text": "Here is the correct way. Look at the letter before the نُونْ. It is أَلِفْ. So it is مَرْفُوع.",
+  "group": 1,
+  "place": 23
+ },
+ {
+  "id": "noun-a-23",
+  "text": "You chose مَجْرُور. That needs يَاءْ before the نُونْ.",
+  "group": 1,
+  "place": 24
+ },
+ {
+  "id": "noun-a-24",
+  "text": "You chose مَنْصُوب or مَجْرُور. That needs يَاءْ before the نُونْ.",
+  "group": 1,
+  "place": 25
+ },
+ {
+  "id": "noun-b-25",
+  "text": "Here is the correct way. It ends in أَيْنِ, so there are two. So it is مُثَنَّى.",
+  "group": 1,
+  "place": 26
+ },
+ {
+  "id": "noun-a-26",
+  "text": "You chose مَرْفُوع. That needs أَلِفْ before the نُونْ.",
+  "group": 1,
+  "place": 27
+ },
+ {
+  "id": "noun-b-27",
+  "text": "Here is the correct way. Look at the letter before the نُونْ. It is يَاءْ. The sentence decides which of the two it is. So it is مَنْصُوب or مَجْرُور.",
+  "group": 1,
+  "place": 28
+ },
+ {
+  "id": "noun-a-28",
+  "text": "You chose مَنْصُوب. That is only half of the answer. This ending is the same for مَنْصُوب and مَجْرُور.",
+  "group": 1,
+  "place": 29
+ },
+ {
+  "id": "noun-a-29",
+  "text": "You chose مَجْرُور. That is only half of the answer. This ending is the same for مَنْصُوب and مَجْرُور.",
+  "group": 1,
+  "place": 30
+ },
+ {
+  "id": "noun-b-30",
+  "text": "Here is the correct way. There is a تَاءْ before the ending. It was تَاءْ مَرْبُوطَة in the singular. So it is مُؤَنَّث.",
+  "group": 2,
+  "place": 1
+ },
+ {
+  "id": "noun-b-31",
+  "text": "Here is the correct way. It ends in أُونَ, so there are many. So it is جَمْع.",
+  "group": 2,
+  "place": 2
+ },
+ {
+  "id": "noun-b-32",
+  "text": "Here is the correct way. Look at the letter before the نُونْ. It is وَاوْ. So it is مَرْفُوع.",
+  "group": 2,
+  "place": 3
+ },
+ {
+  "id": "noun-b-33",
+  "text": "Here is the correct way. It ends in إِينَ, so there are many. So it is جَمْع.",
+  "group": 2,
+  "place": 4
+ },
+ {
+  "id": "noun-a-34",
+  "text": "You chose مَرْفُوع. That needs وَاوْ before the نُونْ.",
+  "group": 2,
+  "place": 5
+ },
+ {
+  "id": "noun-b-35",
+  "text": "Here is the correct way. It ends in آتْ, so there are many. So it is جَمْع.",
+  "group": 2,
+  "place": 6
+ },
+ {
+  "id": "noun-a-36",
+  "text": "You chose مَنْصُوب. That needs كَسْرَة at the end.",
+  "group": 2,
+  "place": 7
+ },
+ {
+  "id": "noun-b-37",
+  "text": "Here is the correct way. It ends in آتْ, so look at the last vowel. It is ضَمَّة. So it is مَرْفُوع.",
+  "group": 2,
+  "place": 8
+ },
+ {
+  "id": "noun-a-38",
+  "text": "You chose مَنْصُوب or مَجْرُور. That needs كَسْرَة at the end.",
+  "group": 2,
+  "place": 9
+ },
+ {
+  "id": "noun-b-39",
+  "text": "Here is the correct way. The ending آتْ is the feminine plural. So it is مُؤَنَّث.",
+  "group": 2,
+  "place": 10
+ },
+ {
+  "id": "noun-b-40",
+  "text": "Here is the correct way. It ends in آتْ, so look at the last vowel. It is كَسْرَة, which this plural uses for both. So it is مَنْصُوب or مَجْرُور.",
+  "group": 2,
+  "place": 11
+ },
+ {
+  "id": "pro-a-0",
+  "text": "You chose هُوَ. That means “he”.",
+  "group": 3,
+  "place": 1
+ },
+ {
+  "id": "pro-b-0",
+  "text": "But we need “he”. The correct word is هُوَ.",
+  "group": 3,
+  "place": 2
+ },
+ {
+  "id": "pro-a-1",
+  "text": "You chose هُمَا. That means “they two”.",
+  "group": 3,
+  "place": 3
+ },
+ {
+  "id": "pro-b-1",
+  "text": "But we need “they two”. The correct word is هُمَا.",
+  "group": 3,
+  "place": 4
+ },
+ {
+  "id": "pro-a-2",
+  "text": "You chose هُمْ. That means “they, many men”.",
+  "group": 3,
+  "place": 5
+ },
+ {
+  "id": "pro-b-2",
+  "text": "But we need “they, many men”. The correct word is هُمْ.",
+  "group": 3,
+  "place": 6
+ },
+ {
+  "id": "pro-a-3",
+  "text": "You chose هِيَ. That means “she”.",
+  "group": 3,
+  "place": 7
+ },
+ {
+  "id": "pro-b-3",
+  "text": "But we need “she”. The correct word is هِيَ.",
+  "group": 3,
+  "place": 8
+ },
+ {
+  "id": "pro-a-4",
+  "text": "You chose هُنَّ. That means “they, many women”.",
+  "group": 3,
+  "place": 9
+ },
+ {
+  "id": "pro-b-4",
+  "text": "But we need “they, many women”. The correct word is هُنَّ.",
+  "group": 3,
+  "place": 10
+ },
+ {
+  "id": "pro-a-5",
+  "text": "You chose أَنْتَ. That means “you, one man”.",
+  "group": 3,
+  "place": 11
+ },
+ {
+  "id": "pro-b-5",
+  "text": "But we need “you, one man”. The correct word is أَنْتَ.",
+  "group": 3,
+  "place": 12
+ },
+ {
+  "id": "pro-a-6",
+  "text": "You chose أَنْتُمَا. That means “you two”.",
+  "group": 3,
+  "place": 13
+ },
+ {
+  "id": "pro-b-6",
+  "text": "But we need “you two”. The correct word is أَنْتُمَا.",
+  "group": 3,
+  "place": 14
+ },
+ {
+  "id": "pro-a-7",
+  "text": "You chose أَنْتُمْ. That means “you, many men”.",
+  "group": 3,
+  "place": 15
+ },
+ {
+  "id": "pro-b-7",
+  "text": "But we need “you, many men”. The correct word is أَنْتُمْ.",
+  "group": 3,
+  "place": 16
+ },
+ {
+  "id": "pro-a-8",
+  "text": "You chose أَنْتِ. That means “you, one woman”.",
+  "group": 3,
+  "place": 17
+ },
+ {
+  "id": "pro-b-8",
+  "text": "But we need “you, one woman”. The correct word is أَنْتِ.",
+  "group": 3,
+  "place": 18
+ },
+ {
+  "id": "pro-a-9",
+  "text": "You chose أَنْتُنَّ. That means “you, many women”.",
+  "group": 3,
+  "place": 19
+ },
+ {
+  "id": "pro-b-9",
+  "text": "But we need “you, many women”. The correct word is أَنْتُنَّ.",
+  "group": 3,
+  "place": 20
+ },
+ {
+  "id": "pro-a-10",
+  "text": "You chose أَنَا. That means “I”.",
+  "group": 3,
+  "place": 21
+ },
+ {
+  "id": "pro-b-10",
+  "text": "But we need “I”. The correct word is أَنَا.",
+  "group": 3,
+  "place": 22
+ },
+ {
+  "id": "pro-a-11",
+  "text": "You chose نَحْنُ. That means “we”.",
+  "group": 3,
+  "place": 23
+ },
+ {
+  "id": "pro-b-11",
+  "text": "But we need “we”. The correct word is نَحْنُ.",
+  "group": 3,
+  "place": 24
+ },
+ {
+  "id": "pro-a-12",
+  "text": "You chose هٰذَا. That means “this, for a boy”.",
+  "group": 3,
+  "place": 25
+ },
+ {
+  "id": "pro-b-12",
+  "text": "But we need “this, for a boy”. The correct word is هٰذَا.",
+  "group": 3,
+  "place": 26
+ },
+ {
+  "id": "pro-a-13",
+  "text": "You chose هٰذِهِ. That means “this, for a girl”.",
+  "group": 3,
+  "place": 27
+ },
+ {
+  "id": "pro-b-13",
+  "text": "But we need “this, for a girl”. The correct word is هٰذِهِ.",
+  "group": 3,
+  "place": 28
+ },
+ {
+  "id": "pro-a-14",
+  "text": "You chose ذٰلِكَ. That means “that, for a boy”.",
+  "group": 3,
+  "place": 29
+ },
+ {
+  "id": "pro-b-14",
+  "text": "But we need “that, for a boy”. The correct word is ذٰلِكَ.",
+  "group": 3,
+  "place": 30
+ },
+ {
+  "id": "pro-a-15",
+  "text": "You chose تِلْكَ. That means “that, for a girl”.",
+  "group": 3,
+  "place": 31
+ },
+ {
+  "id": "pro-b-15",
+  "text": "But we need “that, for a girl”. The correct word is تِلْكَ.",
+  "group": 3,
+  "place": 32
+ },
+ {
+  "id": "pro-a-16",
+  "text": "You chose هٰؤُلَاءِ. That means “these people, near”.",
+  "group": 3,
+  "place": 33
+ },
+ {
+  "id": "pro-b-16",
+  "text": "But we need “these people, near”. The correct word is هٰؤُلَاءِ.",
+  "group": 3,
+  "place": 34
+ },
+ {
+  "id": "pro-a-17",
+  "text": "You chose أُولٰئِكَ. That means “those people, far”.",
+  "group": 3,
+  "place": 35
+ },
+ {
+  "id": "pro-b-17",
+  "text": "But we need “those people, far”. The correct word is أُولٰئِكَ.",
+  "group": 3,
+  "place": 36
+ },
+ {
+  "id": "verb-chose",
+  "text": "You chose",
+  "group": 4,
+  "place": 1
+ },
+ {
+  "id": "verb-here",
+  "text": "But the verb here is",
+  "group": 4,
+  "place": 2
+ },
+ {
+  "id": "verb-sign-past-0",
+  "text": "Nothing is added at the end. This is the basic form of the verb.",
+  "group": 4,
+  "place": 3
+ },
+ {
+  "id": "verb-sign-past-1",
+  "text": "The أَلِفْ at the end means two.",
+  "group": 4,
+  "place": 4
+ },
+ {
+  "id": "verb-sign-past-2",
+  "text": "The وَاوْ at the end means many. The أَلِفْ after it is written but not said.",
+  "group": 4,
+  "place": 5
+ },
+ {
+  "id": "verb-sign-past-3",
+  "text": "The تَاءْ سَاكِنَة at the end means “she”.",
+  "group": 4,
+  "place": 6
+ },
+ {
+  "id": "verb-sign-past-4",
+  "text": "The تَا at the end means two females: the تَاءْ of “she” with the أَلِفْ of two.",
+  "group": 4,
+  "place": 7
+ },
+ {
+  "id": "verb-sign-past-5",
+  "text": "The نَ at the end means many females.",
+  "group": 4,
+  "place": 8
+ },
+ {
+  "id": "verb-sign-past-6",
+  "text": "The تَ at the end means “you”, one male.",
+  "group": 4,
+  "place": 9
+ },
+ {
+  "id": "verb-sign-past-7",
+  "text": "The تُمَا at the end means “you two”.",
+  "group": 4,
+  "place": 10
+ },
+ {
+  "id": "verb-sign-past-8",
+  "text": "The تُمْ at the end means “you all”.",
+  "group": 4,
+  "place": 11
+ },
+ {
+  "id": "verb-sign-past-9",
+  "text": "The تِ at the end means “you”, one female.",
+  "group": 4,
+  "place": 12
+ },
+ {
+  "id": "verb-sign-past-10",
+  "text": "The تُنَّ at the end means “you all”, females.",
+  "group": 4,
+  "place": 13
+ },
+ {
+  "id": "verb-sign-past-11",
+  "text": "The تُ at the end means “I”.",
+  "group": 4,
+  "place": 14
+ },
+ {
+  "id": "verb-sign-past-12",
+  "text": "The نَا at the end means “we”.",
+  "group": 4,
+  "place": 15
+ },
+ {
+  "id": "verb-sign-present-0",
+  "text": "The يَاءْ at the front means “he”, and nothing is added after the root.",
+  "group": 4,
+  "place": 16
+ },
+ {
+  "id": "verb-sign-present-1",
+  "text": "The يَاءْ at the front is for “they”, and آنِ at the end means two.",
+  "group": 4,
+  "place": 17
+ },
+ {
+  "id": "verb-sign-present-2",
+  "text": "The يَاءْ at the front is for “they”, and the وَاوْ and نُونْ at the end mean many.",
+  "group": 4,
+  "place": 18
+ },
+ {
+  "id": "verb-sign-present-3",
+  "text": "The تَاءْ at the front means “she”, and nothing is added after the root.",
+  "group": 4,
+  "place": 19
+ },
+ {
+  "id": "verb-sign-present-4",
+  "text": "The تَاءْ at the front is for females here, and آنِ at the end means two.",
+  "group": 4,
+  "place": 20
+ },
+ {
+  "id": "verb-sign-present-5",
+  "text": "The يَاءْ at the front is for “they”, and نَ at the end means many females.",
+  "group": 4,
+  "place": 21
+ },
+ {
+  "id": "verb-sign-present-6",
+  "text": "The تَاءْ at the front means “you”, and nothing is added after the root.",
+  "group": 4,
+  "place": 22
+ },
+ {
+  "id": "verb-sign-present-7",
+  "text": "The تَاءْ at the front means “you”, and آنِ at the end means two.",
+  "group": 4,
+  "place": 23
+ },
+ {
+  "id": "verb-sign-present-8",
+  "text": "The تَاءْ at the front means “you”, and the وَاوْ and نُونْ at the end mean many.",
+  "group": 4,
+  "place": 24
+ },
+ {
+  "id": "verb-sign-present-9",
+  "text": "The تَاءْ at the front means “you”, and the يَاءْ and نُونْ at the end mean one female.",
+  "group": 4,
+  "place": 25
+ },
+ {
+  "id": "verb-sign-present-10",
+  "text": "The تَاءْ at the front means “you”, and نَ at the end means many females.",
+  "group": 4,
+  "place": 26
+ },
+ {
+  "id": "verb-sign-present-11",
+  "text": "The هَمْزَة at the front means “I”.",
+  "group": 4,
+  "place": 27
+ },
+ {
+  "id": "verb-sign-present-12",
+  "text": "The نُونْ at the front means “we”.",
+  "group": 4,
+  "place": 28
+ },
+ {
+  "id": "verb-goes-0",
+  "text": "That goes with هُوَ, for one male.",
+  "group": 4,
+  "place": 29
+ },
+ {
+  "id": "verb-need-0",
+  "text": "But here we need هُوَ, for one male.",
+  "group": 4,
+  "place": 30
+ },
+ {
+  "id": "verb-goes-1",
+  "text": "That goes with هُمَا, for two males.",
+  "group": 4,
+  "place": 31
+ },
+ {
+  "id": "verb-need-1",
+  "text": "But here we need هُمَا, for two males.",
+  "group": 4,
+  "place": 32
+ },
+ {
+  "id": "verb-goes-2",
+  "text": "That goes with هُمْ, for three or more males, or a mixed group.",
+  "group": 4,
+  "place": 33
+ },
+ {
+  "id": "verb-need-2",
+  "text": "But here we need هُمْ, for three or more males, or a mixed group.",
+  "group": 4,
+  "place": 34
+ },
+ {
+  "id": "verb-goes-3",
+  "text": "That goes with هِيَ, for one female.",
+  "group": 4,
+  "place": 35
+ },
+ {
+  "id": "verb-need-3",
+  "text": "But here we need هِيَ, for one female.",
+  "group": 4,
+  "place": 36
+ },
+ {
+  "id": "verb-goes-4",
+  "text": "That goes with هُمَا, for two females.",
+  "group": 4,
+  "place": 37
+ },
+ {
+  "id": "verb-need-4",
+  "text": "But here we need هُمَا, for two females.",
+  "group": 4,
+  "place": 38
+ },
+ {
+  "id": "verb-goes-5",
+  "text": "That goes with هُنَّ, for three or more females.",
+  "group": 4,
+  "place": 39
+ },
+ {
+  "id": "verb-need-5",
+  "text": "But here we need هُنَّ, for three or more females.",
+  "group": 4,
+  "place": 40
+ },
+ {
+  "id": "verb-goes-6",
+  "text": "That goes with أَنْتَ, for one male you speak to.",
+  "group": 4,
+  "place": 41
+ },
+ {
+  "id": "verb-need-6",
+  "text": "But here we need أَنْتَ, for one male you speak to.",
+  "group": 5,
+  "place": 1
+ },
+ {
+  "id": "verb-goes-7",
+  "text": "That goes with أَنْتُمَا, for two people you speak to, men or women.",
+  "group": 5,
+  "place": 2
+ },
+ {
+  "id": "verb-need-7",
+  "text": "But here we need أَنْتُمَا, for two people you speak to, men or women.",
+  "group": 5,
+  "place": 3
+ },
+ {
+  "id": "verb-goes-8",
+  "text": "That goes with أَنْتُمْ, for three or more people you speak to.",
+  "group": 5,
+  "place": 4
+ },
+ {
+  "id": "verb-need-8",
+  "text": "But here we need أَنْتُمْ, for three or more people you speak to.",
+  "group": 5,
+  "place": 5
+ },
+ {
+  "id": "verb-goes-9",
+  "text": "That goes with أَنْتِ, for one female you speak to.",
+  "group": 5,
+  "place": 6
+ },
+ {
+  "id": "verb-need-9",
+  "text": "But here we need أَنْتِ, for one female you speak to.",
+  "group": 5,
+  "place": 7
+ },
+ {
+  "id": "verb-goes-10",
+  "text": "That goes with أَنْتُنَّ, for three or more females you speak to.",
+  "group": 5,
+  "place": 8
+ },
+ {
+  "id": "verb-need-10",
+  "text": "But here we need أَنْتُنَّ, for three or more females you speak to.",
+  "group": 5,
+  "place": 9
+ },
+ {
+  "id": "verb-goes-11",
+  "text": "That goes with أَنَا, for yourself, man or woman.",
+  "group": 5,
+  "place": 10
+ },
+ {
+  "id": "verb-need-11",
+  "text": "But here we need أَنَا, for yourself, man or woman.",
+  "group": 5,
+  "place": 11
+ },
+ {
+  "id": "verb-goes-12",
+  "text": "That goes with نَحْنُ, for yourself and others.",
+  "group": 5,
+  "place": 12
+ },
+ {
+  "id": "verb-need-12",
+  "text": "But here we need نَحْنُ, for yourself and others.",
+  "group": 5,
+  "place": 13
+ },
+ {
+  "id": "verb-way",
+  "text": "Here is the correct way.",
+  "group": 5,
+  "place": 14
+ },
+ {
+  "id": "verb-say",
+  "text": "So we say",
+  "group": 5,
+  "place": 15
+ },
+ {
+  "id": "verb-for-0",
+  "text": "You chose هُوَ. That is for one male, and its verb is",
+  "group": 5,
+  "place": 16
+ },
+ {
+  "id": "verb-for-1",
+  "text": "You chose هُمَا. That is for two males, and its verb is",
+  "group": 5,
+  "place": 17
+ },
+ {
+  "id": "verb-for-2",
+  "text": "You chose هُمْ. That is for three or more males, or a mixed group, and its verb is",
+  "group": 5,
+  "place": 18
+ },
+ {
+  "id": "verb-for-3",
+  "text": "You chose هِيَ. That is for one female, and its verb is",
+  "group": 5,
+  "place": 19
+ },
+ {
+  "id": "verb-for-4",
+  "text": "You chose هُمَا. That is for two females, and its verb is",
+  "group": 5,
+  "place": 20
+ },
+ {
+  "id": "verb-for-5",
+  "text": "You chose هُنَّ. That is for three or more females, and its verb is",
+  "group": 5,
+  "place": 21
+ },
+ {
+  "id": "verb-for-6",
+  "text": "You chose أَنْتَ. That is for one male you speak to, and its verb is",
+  "group": 5,
+  "place": 22
+ },
+ {
+  "id": "verb-for-7",
+  "text": "You chose أَنْتُمَا. That is for two people you speak to, men or women, and its verb is",
+  "group": 5,
+  "place": 23
+ },
+ {
+  "id": "verb-for-8",
+  "text": "You chose أَنْتُمْ. That is for three or more people you speak to, and its verb is",
+  "group": 5,
+  "place": 24
+ },
+ {
+  "id": "verb-for-9",
+  "text": "You chose أَنْتِ. That is for one female you speak to, and its verb is",
+  "group": 5,
+  "place": 25
+ },
+ {
+  "id": "verb-for-10",
+  "text": "You chose أَنْتُنَّ. That is for three or more females you speak to, and its verb is",
+  "group": 5,
+  "place": 26
+ },
+ {
+  "id": "verb-for-11",
+  "text": "You chose أَنَا. That is for yourself, man or woman, and its verb is",
+  "group": 5,
+  "place": 27
+ },
+ {
+  "id": "verb-for-12",
+  "text": "You chose نَحْنُ. That is for yourself and others, and its verb is",
+  "group": 5,
+  "place": 28
+ },
+ {
+  "id": "story-1",
+  "text": "دَخَلَتْ طَالِبَتَانِ الْمَدْرَسَةَ.",
+  "group": 6,
+  "place": 1
+ },
+ {
+  "id": "story-why-1",
+  "text": "Two students, so مُثَنَّى. They did the action, so مَرْفُوع. The school is what they entered, so مَنْصُوب.",
+  "group": 6,
+  "place": 2
+ },
+ {
+  "id": "story-2",
+  "text": "وَجَدَتِ الطَّالِبَتَانِ حَقِيبَةً، وَهُمَا صَادِقَتَانِ.",
+  "group": 6,
+  "place": 3
+ },
+ {
+  "id": "story-why-2",
+  "text": "The bag is what they found, so مَنْصُوب. The pronoun هُمَا means “they two”.",
+  "group": 6,
+  "place": 4
+ },
+ {
+  "id": "story-3",
+  "text": "فِي الْحَقِيبَةِ كِتَابٌ وَقَلَمَانِ.",
+  "group": 6,
+  "place": 5
+ },
+ {
+  "id": "story-why-3",
+  "text": "The bag comes after “in”, so مَجْرُور. The book is one, مُفْرَد. The pens are two, مُثَنَّى. Both are نَكِرَة.",
+  "group": 6,
+  "place": 6
+ },
+ {
+  "id": "story-4",
+  "text": "سَأَلَتِ الطَّالِبَتَانِ مُعَلِّمَاتٍ فِي الْمَدْرَسَةِ.",
+  "group": 6,
+  "place": 7
+ },
+ {
+  "id": "story-why-4",
+  "text": "Many women, so جَمْع and مُؤَنَّث. They were asked, so مَنْصُوب, and this plural shows it with كَسْرَة.",
+  "group": 6,
+  "place": 8
+ },
+ {
+  "id": "story-5",
+  "text": "قَالَتِ الْمُعَلِّمَاتُ: نَحْنُ لَا نَعْرِفُ. اِسْأَلَا أُولٰئِكَ الْمُعَلِّمِينَ.",
+  "group": 6,
+  "place": 9
+ },
+ {
+  "id": "story-why-5",
+  "text": "The women teachers spoke, so مَرْفُوع. The pronoun نَحْنُ means “we”. The word أُولٰئِكَ means “those”, for people far away.",
+  "group": 6,
+  "place": 10
+ },
+ {
+  "id": "story-6",
+  "text": "ذَهَبَتِ الطَّالِبَتَانِ إِلَى الْمُعَلِّمِينَ.",
+  "group": 6,
+  "place": 11
+ },
+ {
+  "id": "story-why-6",
+  "text": "The teachers come after “to”, so مَجْرُور. Look at the letter يَاءْ before the نُونْ.",
+  "group": 6,
+  "place": 12
+ },
+ {
+  "id": "story-7",
+  "text": "كَانَ مَعَ هٰؤُلَاءِ الْمُعَلِّمِينَ وَلَدٌ حَزِينٌ.",
+  "group": 6,
+  "place": 13
+ },
+ {
+  "id": "story-why-7",
+  "text": "Now the teachers are near, so the word is هٰؤُلَاءِ, “these”. The boy is one, مُذَكَّر and نَكِرَة.",
+  "group": 6,
+  "place": 14
+ },
+ {
+  "id": "story-8",
+  "text": "قَالَتِ الطَّالِبَتَانِ: هَلْ أَنْتَ صَاحِبُ الْحَقِيبَةِ؟",
+  "group": 6,
+  "place": 15
+ },
+ {
+  "id": "story-why-8",
+  "text": "They speak to one boy, so the pronoun is أَنْتَ. The bag is second in “the owner of the bag”, so مَجْرُور.",
+  "group": 6,
+  "place": 16
+ },
+ {
+  "id": "story-9",
+  "text": "قَالَ الْوَلَدُ: نَعَمْ، أَنَا صَاحِبُ الْحَقِيبَةِ.",
+  "group": 6,
+  "place": 17
+ },
+ {
+  "id": "story-why-9",
+  "text": "The boy is now known to us, so he is مَعْرِفَة. He speaks about himself with أَنَا, “I”.",
+  "group": 6,
+  "place": 18
+ },
+ {
+  "id": "story-10",
+  "text": "أَخَذَ الْوَلَدُ الْحَقِيبَةَ وَقَالَ: الْحَمْدُ لِلّٰهِ.",
+  "group": 6,
+  "place": 19
+ },
+ {
+  "id": "story-why-10",
+  "text": "The boy took, so مَرْفُوع. The bag was taken, so مَنْصُوب.",
+  "group": 6,
+  "place": 20
+ },
+ {
+  "id": "story-11",
+  "text": "شَكَرَ الْمُعَلِّمُونَ الطَّالِبَتَيْنِ، وَهُمْ سُعَدَاءُ.",
+  "group": 6,
+  "place": 21
+ },
+ {
+  "id": "story-why-11",
+  "text": "The teachers thanked, so مَرْفُوع, with وَاوْ before the نُونْ. The two students were thanked, so مَنْصُوب, with يَاءْ before the نُونْ. The pronoun هُمْ means “they”, many men.",
+  "group": 6,
+  "place": 22
+ },
+ {
+  "id": "story-12",
+  "text": "قَالَ مُعَلِّمٌ: أَنْتُمَا صَادِقَتَانِ. الْأَمَانَةُ كَنْزٌ.",
+  "group": 6,
+  "place": 23
+ },
+ {
+  "id": "story-why-12",
+  "text": "He speaks to two, so the pronoun is أَنْتُمَا. Honesty has the feminine sign, تَاءْ مَرْبُوطَة, so مُؤَنَّث.",
+  "group": 6,
+  "place": 24
+ }
+]

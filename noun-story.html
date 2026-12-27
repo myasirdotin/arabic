@@ -12,9 +12,11 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/styles.css?v=39">
-  <script src="js/site.js?v=39"></script>
-  <script src="js/noun-story.js?v=39"></script>
+  <link rel="stylesheet" href="css/styles.css?v=40">
+  <script src="js/site.js?v=40"></script>
+  <script src="js/explain-voice.js?v=1"></script>
+  <script src="js/noun-story.js?v=40"></script>
+  <script src="js/noun-cartoon.js?v=40"></script>
 </head>
 <body data-page="noun-story">
 <main class="page cheat">
@@ -24,6 +26,10 @@
     <p class="ar-title" lang="ar" dir="rtl">الْحَقِيبَةُ الضَّائِعَةُ</p>
     <p class="lead">The lost bag. Read a short story, then ask the four questions about the nouns in it. This brings lessons 1 to 5 together, and then adds the 14 pronouns.</p>
   </header>
+
+  <h2>Watch the cartoon</h2>
+  <p>Press play. Each scene names the people and things, reads the sentence and explains one noun.</p>
+  <div id="noun-cartoon" class="noun-cartoon"></div>
 
   <h2>The four questions</h2>
   <ol>
@@ -39,62 +45,62 @@
   <div class="ex" data-explain>
     <p class="ar" lang="ar" dir="rtl">دَخَلَتْ طَالِبَتَانِ الْمَدْرَسَةَ.</p>
     <p class="en">Two (girl) students entered the school.</p>
-    <p class="why" data-say="Two students, so muthanna. They did the action, so marfu. The school is what they entered, so mansub.">Two students, so muthannā. They did the action, so marfū‘. The school is what they entered, so manṣūb.</p>
+    <p class="why" data-say="Two students, so مُثَنَّى. They did the action, so مَرْفُوع. The school is what they entered, so مَنْصُوب.">Two students, so muthannā. They did the action, so marfū‘. The school is what they entered, so manṣūb.</p>
   </div>
   <div class="ex" data-explain>
     <p class="ar" lang="ar" dir="rtl">وَجَدَتِ الطَّالِبَتَانِ حَقِيبَةً، وَهُمَا صَادِقَتَانِ.</p>
     <p class="en">The two students found a bag, and they are truthful.</p>
-    <p class="why" data-say="The bag is what they found, so mansub. The pronoun huma means they two.">The bag is what they found, so manṣūb. The pronoun humā means “they two”.</p>
+    <p class="why" data-say="The bag is what they found, so مَنْصُوب. The pronoun هُمَا means “they two”.">The bag is what they found, so manṣūb. The pronoun humā means “they two”.</p>
   </div>
   <div class="ex" data-explain>
     <p class="ar" lang="ar" dir="rtl">فِي الْحَقِيبَةِ كِتَابٌ وَقَلَمَانِ.</p>
     <p class="en">In the bag were a book and two pens.</p>
-    <p class="why" data-say="The bag comes after in, so majrur. The book is one, mufrad. The pens are two, muthanna. Both are nakirah.">The bag comes after “in”, so majrūr. The book is one, mufrad. The pens are two, muthannā. Both are nakirah.</p>
+    <p class="why" data-say="The bag comes after “in”, so مَجْرُور. The book is one, مُفْرَد. The pens are two, مُثَنَّى. Both are نَكِرَة.">The bag comes after “in”, so majrūr. The book is one, mufrad. The pens are two, muthannā. Both are nakirah.</p>
   </div>
   <div class="ex" data-explain>
     <p class="ar" lang="ar" dir="rtl">سَأَلَتِ الطَّالِبَتَانِ مُعَلِّمَاتٍ فِي الْمَدْرَسَةِ.</p>
     <p class="en">The two students asked some (women) teachers in the school.</p>
-    <p class="why" data-say="Many women, so jam and muannath. They were asked, so mansub, and this plural shows it with kasrah.">Many women, so jam‘ and mu’annath. They were asked, so manṣūb, and this plural shows it with kasrah.</p>
+    <p class="why" data-say="Many women, so جَمْع and مُؤَنَّث. They were asked, so مَنْصُوب, and this plural shows it with كَسْرَة.">Many women, so jam‘ and mu’annath. They were asked, so manṣūb, and this plural shows it with kasrah.</p>
   </div>
   <div class="ex" data-explain>
     <p class="ar" lang="ar" dir="rtl">قَالَتِ الْمُعَلِّمَاتُ: نَحْنُ لَا نَعْرِفُ. اِسْأَلَا أُولٰئِكَ الْمُعَلِّمِينَ.</p>
     <p class="en">The women teachers said, “We do not know. Ask those (men) teachers.”</p>
-    <p class="why" data-say="The women teachers spoke, so marfu. The pronoun nahnu means we. The word ulaika means those, for people far away.">The women teachers spoke, so marfū‘. The pronoun naḥnu means “we”. The word ulā’ika means “those”, for people far away.</p>
+    <p class="why" data-say="The women teachers spoke, so مَرْفُوع. The pronoun نَحْنُ means “we”. The word أُولٰئِكَ means “those”, for people far away.">The women teachers spoke, so marfū‘. The pronoun naḥnu means “we”. The word ulā’ika means “those”, for people far away.</p>
   </div>
   <div class="ex" data-explain>
     <p class="ar" lang="ar" dir="rtl">ذَهَبَتِ الطَّالِبَتَانِ إِلَى الْمُعَلِّمِينَ.</p>
     <p class="en">The two students went to the men teachers.</p>
-    <p class="why" data-say="The teachers come after to, so majrur. Look at the letter ya before the nun.">The teachers come after “to”, so majrūr. Look at the letter yā’ before the nūn.</p>
+    <p class="why" data-say="The teachers come after “to”, so مَجْرُور. Look at the letter يَاءْ before the نُونْ.">The teachers come after “to”, so majrūr. Look at the letter yā’ before the nūn.</p>
   </div>
   <div class="ex" data-explain>
     <p class="ar" lang="ar" dir="rtl">كَانَ مَعَ هٰؤُلَاءِ الْمُعَلِّمِينَ وَلَدٌ حَزِينٌ.</p>
     <p class="en">With these teachers was a sad boy.</p>
-    <p class="why" data-say="Now the teachers are near, so the word is haulai, these. The boy is one, mudhakkar and nakirah.">Now the teachers are near, so the word is hā’ulā’i, “these”. The boy is one, mudhakkar and nakirah.</p>
+    <p class="why" data-say="Now the teachers are near, so the word is هٰؤُلَاءِ, “these”. The boy is one, مُذَكَّر and نَكِرَة.">Now the teachers are near, so the word is hā’ulā’i, “these”. The boy is one, mudhakkar and nakirah.</p>
   </div>
   <div class="ex" data-explain>
     <p class="ar" lang="ar" dir="rtl">قَالَتِ الطَّالِبَتَانِ: هَلْ أَنْتَ صَاحِبُ الْحَقِيبَةِ؟</p>
     <p class="en">The two students said, “Are you the owner of the bag?”</p>
-    <p class="why" data-say="They speak to one boy, so the pronoun is anta. The bag is second in the owner of the bag, so majrur.">They speak to one boy, so the pronoun is anta. The bag is second in “the owner of the bag”, so majrūr.</p>
+    <p class="why" data-say="They speak to one boy, so the pronoun is أَنْتَ. The bag is second in “the owner of the bag”, so مَجْرُور.">They speak to one boy, so the pronoun is anta. The bag is second in “the owner of the bag”, so majrūr.</p>
   </div>
   <div class="ex" data-explain>
     <p class="ar" lang="ar" dir="rtl">قَالَ الْوَلَدُ: نَعَمْ، أَنَا صَاحِبُ الْحَقِيبَةِ.</p>
     <p class="en">The boy said, “Yes, I am the owner of the bag.”</p>
-    <p class="why" data-say="The boy is now known to us, so he is marifah. He speaks about himself with ana, I.">The boy is now known to us, so he is ma‘rifah. He speaks about himself with anā, “I”.</p>
+    <p class="why" data-say="The boy is now known to us, so he is مَعْرِفَة. He speaks about himself with أَنَا, “I”.">The boy is now known to us, so he is ma‘rifah. He speaks about himself with anā, “I”.</p>
   </div>
   <div class="ex" data-explain>
     <p class="ar" lang="ar" dir="rtl">أَخَذَ الْوَلَدُ الْحَقِيبَةَ وَقَالَ: الْحَمْدُ لِلّٰهِ.</p>
     <p class="en">The boy took the bag and said, “Praise be to Allah.”</p>
-    <p class="why" data-say="The boy took, so marfu. The bag was taken, so mansub.">The boy took, so marfū‘. The bag was taken, so manṣūb.</p>
+    <p class="why" data-say="The boy took, so مَرْفُوع. The bag was taken, so مَنْصُوب.">The boy took, so marfū‘. The bag was taken, so manṣūb.</p>
   </div>
   <div class="ex" data-explain>
     <p class="ar" lang="ar" dir="rtl">شَكَرَ الْمُعَلِّمُونَ الطَّالِبَتَيْنِ، وَهُمْ سُعَدَاءُ.</p>
     <p class="en">The teachers thanked the two students, and they were happy.</p>
-    <p class="why" data-say="The teachers thanked, so marfu, with waw before the nun. The two students were thanked, so mansub, with ya before the nun. The pronoun hum means they, many men.">The teachers thanked, so marfū‘, with wāw before the nūn. The two students were thanked, so manṣūb, with yā’ before the nūn. The pronoun hum means “they”, many men.</p>
+    <p class="why" data-say="The teachers thanked, so مَرْفُوع, with وَاوْ before the نُونْ. The two students were thanked, so مَنْصُوب, with يَاءْ before the نُونْ. The pronoun هُمْ means “they”, many men.">The teachers thanked, so marfū‘, with wāw before the nūn. The two students were thanked, so manṣūb, with yā’ before the nūn. The pronoun hum means “they”, many men.</p>
   </div>
   <div class="ex" data-explain>
     <p class="ar" lang="ar" dir="rtl">قَالَ مُعَلِّمٌ: أَنْتُمَا صَادِقَتَانِ. الْأَمَانَةُ كَنْزٌ.</p>
     <p class="en">A teacher said, “You two are truthful. Honesty is a treasure.”</p>
-    <p class="why" data-say="He speaks to two, so the pronoun is antuma. Honesty has the feminine sign, ta marbutah, so muannath.">He speaks to two, so the pronoun is antumā. Honesty has the feminine sign, tā’ marbūṭah, so mu’annath.</p>
+    <p class="why" data-say="He speaks to two, so the pronoun is أَنْتُمَا. Honesty has the feminine sign, تَاءْ مَرْبُوطَة, so مُؤَنَّث.">He speaks to two, so the pronoun is antumā. Honesty has the feminine sign, tā’ marbūṭah, so mu’annath.</p>
   </div>
 
   <h2>Now ask the four questions</h2>
