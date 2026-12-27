@@ -2,7 +2,8 @@
    recordings, or the device's Arabic voice, or a close English spelling. Works offline. Used by the games. */
 (function () {
   // Letters and endings are said by name or by sound.
-  var SOUND = { 'ـَانِ': 'aani', 'ـَيْنِ': 'ayni', 'ـُونَ': 'oona', 'ـِينَ': 'eena', 'ـَات': 'aat', 'انِ': 'aani', 'ن': 'noon', 'ي': 'yaa', 'ا': 'alif', 'و': 'waaw', 'ت': 'taa', 'ة': 'taa marboota', 'الـ': 'al',
+  var SOUND = { 'ـٌ': 'oon', 'ـًا': 'an', 'ـٍ': 'in', 'ـَةٌ': 'atoon', 'ـَةً': 'atan', 'ـَةٍ': 'atin', 'ـَتَانِ': 'a-taani', 'ـَتَيْنِ': 'a-tayni', 'ـَاتٌ': 'aatoon', 'ـَاتٍ': 'aatin',
+     'ـَانِ': 'aani', 'ـَيْنِ': 'ayni', 'ـُونَ': 'oona', 'ـِينَ': 'eena', 'ـَات': 'aat', 'انِ': 'aani', 'ن': 'noon', 'ي': 'yaa', 'ا': 'alif', 'و': 'waaw', 'ت': 'taa', 'ة': 'taa marboota', 'الـ': 'al',
     'تْ': 'silent taa', 'تَا': 'taa, with alif', 'نَ': 'na', 'تَ': 'ta', 'تِ': 'tee', 'تُ': 'too', 'تُمَا': 'toomaa', 'تُمْ': 'toom', 'تُنَّ': 'toonna', 'نَا': 'naa' };
   var CLOSE = { 'مُفْرَد': 'moof-rad', 'مُثَنَّى': 'moo-than-naa', 'جَمْع': 'jamm', 'مَرْفُوع': 'mar-foo', 'مَنْصُوب': 'man-soob', 'مَجْرُور': 'maj-roor', 'مُذَكَّر': 'moo-thak-kar', 'مُؤَنَّث': 'moo-an-nath', 'مَعْرِفَة': 'mah-ree-fah', 'نَكِرَة': 'nah-kee-rah',
     'نُونْ': 'noon', 'يَاءْ': 'yaa', 'وَاوْ': 'waaw', 'أَلِفْ': 'alif', 'تَاءْ': 'taa', 'مَرْبُوطَة': 'marboota', 'كَسْرَة': 'kasra', 'هُمَا': 'hoo-maa', 'نَحْنُ': 'nah-noo', 'أُولٰئِكَ': 'oo-laa-ika', 'هٰؤُلَاءِ': 'haa-oo-laa-ee', 'أَنْتَ': 'anta', 'أَنَا': 'anaa', 'هُمْ': 'hoom', 'أَنْتُمَا': 'an-too-maa' };
@@ -15,6 +16,7 @@
   function pieces(text) {
     var map = window.ArabicWordAudio || {}, out = [];
     if (Array.isArray(text)) return text.reduce(function (a, t) { return a.concat(pieces(t)); }, []);
+    if (map[text]) return [{ clip: map[text] }];
     if (!/[a-z]/i.test(text)) return [{ ar: text }];         // a whole Arabic sentence is read in one go
     function english(t) { var last = out[out.length - 1]; if (last && last.en) last.en += t; else out.push({ en: t }); }
     text.split(/([\u0600-\u06FF]+)/).forEach(function (p, i) {

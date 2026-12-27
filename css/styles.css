@@ -1930,3 +1930,21 @@ html:not([data-theme="dark"]) .chip.advanced, html:not([data-theme="dark"]) .w.o
 .sad { transform: rotate(5deg); }
 .shine { animation: nc-in 1s .6s both; }
 @media (prefers-reduced-motion: reduce) { .noun-cartoon * { animation: none !important; } }
+
+/* ---------- Joining game (join-game.html) ---------- */
+.join-ask { margin: 16px 0 6px; text-align: center; font-size: 1.2rem; font-weight: 600; }
+.join-ask::first-letter { text-transform: uppercase; }
+.join-frame { margin: 0 0 14px; text-align: center; color: var(--ink-soft); }
+.join-line { margin: 0 0 6px; text-align: center; }
+.join-line .ar { font-size: calc(2.3rem * var(--ar-scale, 1)); line-height: 1.8; }
+.join-word { display: inline-flex; align-items: center; color: var(--brand-strong); }
+.join-slot { display: inline-block; width: 58px; height: 44px; margin-right: 4px; border: 2px dashed var(--brand); border-radius: 12px; }
+.join-done { color: var(--brand-strong); animation: nc-pop .45s both; }
+.join-ends { grid-template-columns: repeat(3, 1fr); }
+.join-ends .verb-opt:disabled { color: var(--ink); opacity: 1; cursor: default; }
+.join-row, .join-tray { display: flex; flex-wrap: wrap; gap: 8px; }
+.join-row { min-height: 84px; padding: 8px; border: 2px dashed var(--line); border-radius: 16px; background: var(--brand-soft); }
+.join-tray { min-height: 76px; margin-top: 14px; justify-content: center; }
+.join-tile { min-height: 60px; padding: 2px 14px; }
+.join-tile .ar { font-size: calc(1.5rem * var(--ar-scale, 1)); }
+@media (prefers-reduced-motion: reduce) { .join-done { animation: none; } }

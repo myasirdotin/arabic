@@ -153,12 +153,12 @@
   }
   // Where the back arrow leads on every other page (none on the home page).
   function backTo(page) {
-    var up = { 'noun-story.html': ['stories.html', 'Stories'], 'noun-cheat-sheet.html': ['contents.html', 'Lessons'], 'verbs.html': ['practise.html', 'Practise'], 'noun-game.html': ['practise.html', 'Practise'], 'phrasebook.html': ['practise.html', 'Practise'] };
+    var up = { 'noun-story.html': ['stories.html', 'Stories'], 'noun-cheat-sheet.html': ['contents.html', 'Lessons'], 'verbs.html': ['practise.html', 'Practise'], 'noun-game.html': ['practise.html', 'Practise'], 'phrasebook.html': ['practise.html', 'Practise'], 'join-game.html': ['practise.html', 'Practise'] };
     return up[page] || (page === 'index.html' || !page ? null : ['index.html', 'Home']);
   }
   // Every page of the site, for the menu button at the top.
   var MENU = [['Learn', [['index.html', 'Home', 'home'], ['contents.html', 'Lessons', 'lessons'], ['noun-cheat-sheet.html', 'Noun cheat sheet', 'rules'], ['stories.html', 'Stories', 'stories'], ['noun-story.html', 'Noun story and cartoon', 'stories']]],
-    ['Games and practice', [['practise.html', 'All practice', 'practise'], ['noun-game.html', 'Noun and pronoun game', 'grid'], ['verbs.html', 'Verb game', 'keys'], ['verbs.html#test', 'Verb test', 'practise'], ['vocab.html', 'Words', 'words'], ['listen.html', 'Listen', 'listen'], ['speak.html', 'Speak', 'mic'], ['phrasebook.html', 'Phrasebook', 'case'], ['assess.html', 'Level test', 'compass'], ['20_review_test.html', 'Final test', 'flag']]]];
+    ['Games and practice', [['practise.html', 'All practice', 'practise'], ['noun-game.html', 'Noun and pronoun game', 'grid'], ['join-game.html', 'Joining game', 'next'], ['verbs.html', 'Verb game', 'keys'], ['verbs.html#test', 'Verb test', 'practise'], ['vocab.html', 'Words', 'words'], ['listen.html', 'Listen', 'listen'], ['speak.html', 'Speak', 'mic'], ['phrasebook.html', 'Phrasebook', 'case'], ['assess.html', 'Level test', 'compass'], ['20_review_test.html', 'Final test', 'flag']]]];
   function siteMenu(bar, page) {
     var b = bar.querySelector('.site-menu-btn'), box = el('nav', { class: 'site-menu', 'aria-label': 'All pages', id: 'site-menu' }, MENU.map(function (m) {
       return '<h4>' + m[0] + '</h4>' + m[1].map(function (x) { return '<a href="' + x[0] + '"' + (x[0] === page ? ' aria-current="page"' : '') + '>' + ic(x[2]) + '<span>' + x[1] + '</span></a>'; }).join('');
@@ -175,7 +175,7 @@
     if (focus) document.body.classList.add('focus');
     var page = location.pathname.split('/').pop() || 'index.html';
     function link(href, label, icon) {
-      var cur = (page === href || (href === 'contents.html' && /^(\d\d_|noun-cheat|noun-story)/.test(page)) || (href === 'stories.html' && /^story-\d/.test(page)) || (href === 'practise.html' && /^(listen|speak|phrasebook|assess|verbs|noun-game)\.html$/.test(page))) ? ' aria-current="page"' : '';
+      var cur = (page === href || (href === 'contents.html' && /^(\d\d_|noun-cheat|noun-story)/.test(page)) || (href === 'stories.html' && /^story-\d/.test(page)) || (href === 'practise.html' && /^(listen|speak|phrasebook|assess|verbs|noun-game|join-game)\.html$/.test(page))) ? ' aria-current="page"' : '';
       return '<a href="' + href + '"' + cur + '>' + ic(icon) + '<span class="label">' + label + '</span></a>';
     }
     var up = focus ? null : backTo(page);
@@ -1800,7 +1800,7 @@
         '<div class="foot-cols">' +
         '<div class="foot-brand"><b>Arabic Lessons</b><p>Stories, twenty grammar lessons and practice for learners of Arabic. Free to use, with nothing to sign up for.</p></div>' +
         '<div><b>Learn</b><a href="index.html">Home</a><a href="contents.html">All lessons</a><a href="stories.html">Stories</a><a href="assess.html">Level test</a></div>' +
-        '<div><b><a href="practise.html">Practise</a></b><a href="vocab.html">Words</a><a href="listen.html">Listen</a><a href="speak.html">Speak</a><a href="phrasebook.html">Phrasebook</a><a href="verbs.html">Verbs</a><a href="noun-game.html">Noun game</a></div>' +
+        '<div><b><a href="practise.html">Practise</a></b><a href="vocab.html">Words</a><a href="listen.html">Listen</a><a href="speak.html">Speak</a><a href="phrasebook.html">Phrasebook</a><a href="verbs.html">Verbs</a><a href="noun-game.html">Noun game</a><a href="join-game.html">Joining game</a></div>' +
         '<div><b>Test yourself</b><a href="20_review_test.html">Final test</a><a href="16_verb_doubling.html">Verb forms</a><a href="01_noun.html">Start at lesson 1</a></div>' +
         '</div><div class="foot-line">A learner’s Arabic notebook, shared freely. If it helps you, pass it on. · <a href="contents.html">All lessons</a> · <a href="privacy.html">Privacy</a></div>'));
     }
